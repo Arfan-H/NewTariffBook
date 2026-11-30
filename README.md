@@ -40,15 +40,15 @@ Kolom: `kategori_harga | nama_layanan | kelas_kamar | tarif | group_non_group | 
 
 | RS | PDF | Parser | Harga terbaca / harga terlihat di PDF |
 |---|---|---|---|
-| Primaya | Semarang | `Primaya Hospital/parser/primaya_parserv30.py` | 17.768 / 17.815 |
+| Primaya | Semarang | `Primaya Hospital/parser/primaya_parserv30.py` | 17.815 / 17.815 |
 | Siloam | Bangka Belitung | `Siloam Hospitals/parser/siloam_parserv27.py` | 29.318 / 29.319 |
 | Siloam | Banjarmasin | 〃 | 25.307 (hal. 31-44 angka tanpa titik ribuan) |
 | Siloam | Surabaya | 〃 | 25.608 / 25.640 (hal. 70 = halaman ketentuan, dilewati) |
-| Siloam | Sriwijaya Palembang | 〃 | 31.614 / 31.619 |
-| Mayapada | Bandung | `Mayapada Hospital/parser/mayapada_parserv7.py` | 26.054 / 26.051 (+2.111 tindakan daftar golongan) |
-| Mayapada | Surabaya | 〃 | 18.438 / 18.438 (+1.838 tindakan daftar golongan) |
-| Eka | Pluit | `Eka Hospital/eka/eka_parser_v9.py` | 11.467 / 11.526 (v8: 954) |
-| Premier | Jatinegara | `Premier/parser/premier_jatinegara_parserv1.py` | 5.111 / 5.153 (sisanya tarif rentang & catatan) |
+| Siloam | Sriwijaya Palembang | 〃 | 31.618 / 31.619 |
+| Mayapada | Bandung | `Mayapada Hospital/parser/mayapada_parserv7.py` | 26.061 / 26.061 (+2.111 tindakan daftar golongan) |
+| Mayapada | Surabaya | 〃 | 18.443 / 18.443 (+1.838 tindakan daftar golongan) |
+| Eka | Pluit | `Eka Hospital/eka/eka_parser_v9.py` | 11.526 / 11.526 (v8: 954) |
+| Premier | Jatinegara | `Premier/parser/premier_jatinegara_parserv1.py` | 5.132 / 5.153 (sisanya tarif rentang & catatan) |
 
 - `primaya_parserv30.py` = v29 + 3 perbaikan (judul panjang menelan kolom "III", nomor halaman
   & blok tanda tangan "Semarang, 1 Januari 2026 … Direktur" menempel ke nama item).
@@ -56,6 +56,15 @@ Kolom: `kategori_harga | nama_layanan | kelas_kamar | tarif | group_non_group | 
   (deteksi header multi-baris, halaman lanjutan tanpa header, nama wrap, kode/nomor urut,
   judul grup → `sales_item_type`, tarif rentang → 0 + teks di nama, induk bernomor → prefix nama).
   v26 (Siloam) dan v6 (Mayapada) tetap ada; pada PDF baru ini keduanya kehilangan banyak baris.
+
+### Catatan dari sumber PDF (bukan kesalahan parser)
+Baris dengan `kategori_harga + nama_layanan + kelas_kamar` sama tetapi tarif berbeda (sheet
+`Konflik_Tarif` di laporan) yang tersisa berasal dari PDF sendiri: item yang tertulis dua kali
+dengan harga beda (Siloam Surabaya *Frozen Section…*, *Temporary Filling*; Palembang
+*Electrophysiology Study*, *Bleaching Gel*; Mayapada Bandung *PLASTIC SURGERY MINOR* hal. 86),
+atau kode berbeda dengan nama sama (Primaya AG713 / AG713O / AG713K). Beberapa harga tampak
+janggal tetapi memang tertulis begitu di PDF (Siloam Surabaya VVIP *Anti Leptospira* 178.000,
+Eka S430100209 VIP (B) 1.320.000).
 
 ## Tidak dikerjakan
 
