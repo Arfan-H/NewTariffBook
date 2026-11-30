@@ -17672,16 +17672,12 @@
     "section": "",
     "sales_item_type": "Anesthetist",
     "item_code": "",
-    "item_name": "DOKTER ANESTHESI _TABLE _TARIF SPECIAL _ 1",
+    "item_name": "DOKTER ANESTHESI _TABLE _TARIF SPECIAL _ 1 (1.000.000 s/d 5.000.000)",
     "prices": {
-      "STANDARD": null,
-      "DELUXE": 1000000,
-      "VIP": 5000000
+      "DELUXE": 0
     },
     "raw_price_text": {
-      "DELUXE": "1.000.000",
-      "STANDARD": "-",
-      "VIP": "5.000.000"
+      "DELUXE": "1.000.000 s/d 5.000.000"
     },
     "remarks": ""
   },
@@ -17692,16 +17688,12 @@
     "section": "",
     "sales_item_type": "Anesthetist",
     "item_code": "",
-    "item_name": "DOKTER ANESTHESI _TABLE _TARIF SPECIAL _ 2",
+    "item_name": "DOKTER ANESTHESI _TABLE _TARIF SPECIAL _ 2 (5.000.000 s/d 10.000.000)",
     "prices": {
-      "STANDARD": null,
-      "DELUXE": 5000000,
-      "VIP": 10000000
+      "DELUXE": 0
     },
     "raw_price_text": {
-      "DELUXE": "5.000.000",
-      "STANDARD": "-",
-      "VIP": "10.000.000"
+      "DELUXE": "5.000.000 s/d 10.000.000"
     },
     "remarks": ""
   },
@@ -17712,16 +17704,12 @@
     "section": "",
     "sales_item_type": "Anesthetist",
     "item_code": "",
-    "item_name": "DOKTER ANESTHESI _TABLE _TARIF SPECIAL _ 3",
+    "item_name": "DOKTER ANESTHESI _TABLE _TARIF SPECIAL _ 3 (10.000.000 s/d 20.000.000)",
     "prices": {
-      "STANDARD": null,
-      "DELUXE": 10000000,
-      "VIP": 20000000
+      "DELUXE": 0
     },
     "raw_price_text": {
-      "DELUXE": "10.000.000",
-      "STANDARD": "-",
-      "VIP": "20.000.000"
+      "DELUXE": "10.000.000 s/d 20.000.000"
     },
     "remarks": ""
   },
@@ -17732,16 +17720,12 @@
     "section": "",
     "sales_item_type": "Anesthetist",
     "item_code": "",
-    "item_name": "DOKTER ANESTHESI _TABLE _TARIF SPECIAL _ 4",
+    "item_name": "DOKTER ANESTHESI _TABLE _TARIF SPECIAL _ 4 (20.000.000 s/d 50.000.000)",
     "prices": {
-      "STANDARD": null,
-      "DELUXE": 20000000,
-      "VIP": 50000000
+      "DELUXE": 0
     },
     "raw_price_text": {
-      "DELUXE": "20.000.000",
-      "STANDARD": "-",
-      "VIP": "50.000.000"
+      "DELUXE": "20.000.000 s/d 50.000.000"
     },
     "remarks": ""
   },
@@ -17784,16 +17768,12 @@
     "section": "",
     "sales_item_type": "Anesthetist",
     "item_code": "",
-    "item_name": "DOKTER ANESTHESI _TABLE _TARIF SPECIAL _ 6",
+    "item_name": "DOKTER ANESTHESI _TABLE _TARIF SPECIAL _ 6 (10.000.000 s/d 50.000.000)",
     "prices": {
-      "STANDARD": null,
-      "DELUXE": 10000000,
-      "VIP": 50000000
+      "DELUXE": 0
     },
     "raw_price_text": {
-      "DELUXE": "10.000.000",
-      "STANDARD": "-",
-      "VIP": "50.000.000"
+      "DELUXE": "10.000.000 s/d 50.000.000"
     },
     "remarks": ""
   },
@@ -17868,16 +17848,12 @@
     "section": "",
     "sales_item_type": "Anesthetist",
     "item_code": "",
-    "item_name": "DOKTER ANESTHESI_NEUROSURGERY",
+    "item_name": "DOKTER ANESTHESI_NEUROSURGERY (20.000.000 s/d 40.000.000)",
     "prices": {
-      "STANDARD": null,
-      "DELUXE": 20000000,
-      "VIP": 40000000
+      "DELUXE": 0
     },
     "raw_price_text": {
-      "DELUXE": "20.000.000",
-      "STANDARD": "-",
-      "VIP": "40.000.000"
+      "DELUXE": "20.000.000 s/d 40.000.000"
     },
     "remarks": ""
   },
@@ -54778,16 +54754,12 @@
     "section": "",
     "sales_item_type": "Procedure and Therapy",
     "item_code": "",
-    "item_name": "INJECTION INTRA MUSCULAR OR INTRA VENOUS",
+    "item_name": "INJECTION INTRA MUSCULAR OR INTRA VENOUS (300.000 s/d 2.000.000)",
     "prices": {
-      "STANDARD": null,
-      "DELUXE": 300000,
-      "VIP": 2000000
+      "DELUXE": 0
     },
     "raw_price_text": {
-      "DELUXE": "300.000",
-      "STANDARD": "-",
-      "VIP": "2.000.000"
+      "DELUXE": "300.000 s/d 2.000.000"
     },
     "remarks": ""
   },
