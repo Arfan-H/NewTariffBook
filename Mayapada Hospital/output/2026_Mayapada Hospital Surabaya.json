@@ -1220,12 +1220,12 @@
     "page": 6,
     "section": "BED RENTAL",
     "item_code": "",
-    "item_name": "- -",
+    "item_name": "- - Tarif kamar belum termasuk tarif semua Equipment. Kamar Perawatan harus digunakan sesuai dengan kapasitas ruangan dari setiap kelasnya dan penggolongan jenis penyakit atau usia, yang ditetapkan oleh Manajemen Rumah Sakit.",
     "sales_item_type": "> Pasien yang masuk Rawat Inap dan pulang pada hari yang sama dikenakan maksimal 1 hari tarip sewa kamar.",
     "golongan": "",
     "prices": {},
     "raw_price_text": {},
-    "remarks": "Tarif kamar belum termasuk tarif semua Equipment.; Kamar Perawatan harus digunakan sesuai dengan kapasitas ruangan dari setiap kelasnya dan penggolongan jenis penyakit atau usia, yang ditetapkan oleh; Manajemen Rumah Sakit."
+    "remarks": ""
   },
   {
     "hospital": "Mayapada Hospital Surabaya",
@@ -1233,12 +1233,12 @@
     "page": 6,
     "section": "BED RENTAL",
     "item_code": "",
-    "item_name": "-",
+    "item_name": "- Ruang Tindakan di CathLab Room sudah termasuk dengan pemakaian alat C-Arm.",
     "sales_item_type": "> Pasien yang masuk Rawat Inap dan pulang pada hari yang sama dikenakan maksimal 1 hari tarip sewa kamar.",
     "golongan": "",
     "prices": {},
     "raw_price_text": {},
-    "remarks": "Ruang Tindakan di CathLab Room sudah termasuk dengan pemakaian alat C-Arm."
+    "remarks": ""
   },
   {
     "hospital": "Mayapada Hospital Surabaya",
@@ -16640,7 +16640,7 @@
     "page": 19,
     "section": "OP / IP PROCEDURE",
     "item_code": "22",
-    "item_name": "Dressing Moderate (Buka Verban + Aff Hecting / Buka Verban dengan luka operasi > 10 cm tanpa Aff Hecting)",
+    "item_name": "Dressing Moderate (Buka Verban + Aff Hecting / Buka Verban dengan luka operasi > 10 cm tanpa Aff Hecting) (Specialist)",
     "sales_item_type": "OTHERS",
     "golongan": "",
     "prices": {
@@ -16667,7 +16667,7 @@
     "page": 19,
     "section": "OP / IP PROCEDURE",
     "item_code": "23",
-    "item_name": "(Specialist) Dressing Major (Buka Verban + Aff Hecting + Aff Drain) (Specialist)",
+    "item_name": "Dressing Major (Buka Verban + Aff Hecting + Aff Drain) (Specialist)",
     "sales_item_type": "OTHERS",
     "golongan": "",
     "prices": {
@@ -17208,7 +17208,7 @@
     "page": 19,
     "section": "OP / IP PROCEDURE",
     "item_code": "8",
-    "item_name": "Asesmen Ergonomi: NIOSH Liftting Index (termasuk visit",
+    "item_name": "Asesmen Ergonomi: NIOSH Liftting Index (termasuk visitasi ke tempat kerja)",
     "sales_item_type": "OCCUPATIONAL MEDICINE",
     "golongan": "",
     "prices": {
@@ -17327,7 +17327,7 @@
     "page": 19,
     "section": "OP / IP PROCEDURE",
     "item_code": "15",
-    "item_name": "Pemeriksaan Fisik Lengkap Oleh Dokter Spesialis Okupas",
+    "item_name": "Pemeriksaan Fisik Lengkap Oleh Dokter Spesialis Okupasi",
     "sales_item_type": "OCCUPATIONAL MEDICINE",
     "golongan": "",
     "prices": {
@@ -17344,7 +17344,7 @@
     "page": 19,
     "section": "OP / IP PROCEDURE",
     "item_code": "16",
-    "item_name": "Pemeriksaan Fisik Lengkap Oleh Dokter Spesialis Okupas",
+    "item_name": "Pemeriksaan Fisik Lengkap Oleh Dokter Spesialis Okupasi (Termasuk Interpretasi Hasil Pemeriksaan Kesehatan)",
     "sales_item_type": "OCCUPATIONAL MEDICINE",
     "golongan": "",
     "prices": {
@@ -17429,7 +17429,7 @@
     "page": 19,
     "section": "OP / IP PROCEDURE",
     "item_code": "21",
-    "item_name": "Sertifikat Kelaikan Kerja pada Pemeriksaan Kesehatan Pe",
+    "item_name": "Sertifikat Kelaikan Kerja pada Pemeriksaan Kesehatan Pekerja",
     "sales_item_type": "OCCUPATIONAL MEDICINE",
     "golongan": "",
     "prices": {
@@ -17871,7 +17871,7 @@
     "page": 20,
     "section": "OP / IP PROCEDURE",
     "item_code": "17",
-    "item_name": "MHCU Me and My Job (MJM) - Pola Kerja, Kepribadian",
+    "item_name": "MHCU Me and My Job (MJM) - Pola Kerja, Kepribadian Dalam Bekerja, Burnout Pekerjaan",
     "sales_item_type": "CLINICAL PSYCHOLOGY",
     "golongan": "",
     "prices": {
@@ -17888,7 +17888,7 @@
     "page": 20,
     "section": "OP / IP PROCEDURE",
     "item_code": "18",
-    "item_name": "Dalam Bekerja, Burnout Pekerjaan MHCU Complete Package - Stress, Depresi, Kecemasan, Coping Strategies, Tes Kepribadian",
+    "item_name": "MHCU Complete Package - Stress, Depresi, Kecemasan, Coping Strategies, Tes Kepribadian",
     "sales_item_type": "CLINICAL PSYCHOLOGY",
     "golongan": "",
     "prices": {
@@ -26967,7 +26967,7 @@
     "page": 32,
     "section": "EQUIPMENT",
     "item_code": "19",
-    "item_name": "Ventilator Transport",
+    "item_name": "Ventilator Transport ( 1 X Keluar Hospital ) 1 Hari",
     "sales_item_type": "EMERGENCY, OUTPATIENT, INPATIENT WARD & INTENSIVE CARE",
     "golongan": "",
     "prices": {
@@ -26994,7 +26994,7 @@
     "page": 32,
     "section": "EQUIPMENT",
     "item_code": "20",
-    "item_name": "( 1 X Keluar Hospital ) 1 Hari Ventilator Transport ( 1 X Keluar Hospital ) 1/2 Hari",
+    "item_name": "Ventilator Transport ( 1 X Keluar Hospital ) 1/2 Hari",
     "sales_item_type": "EMERGENCY, OUTPATIENT, INPATIENT WARD & INTENSIVE CARE",
     "golongan": "",
     "prices": {
@@ -43044,7 +43044,7 @@
     "page": 57,
     "section": "DAFTAR GOLONGAN TINDAKAN OPERASI",
     "item_code": "36",
-    "item_name": "Corrective surgery for bone & joint deformities and contractures (malunion/delayed union/non union/high tibial osteotomy,low femo",
+    "item_name": "Corrective surgery for bone & joint deformities and contractures (malunion/delayed union/non union/high tibial osteotomy,low femoral ostoetomy)",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
     "golongan": "Major (lanjutan",
     "prices": {},
@@ -45880,7 +45880,7 @@
     "page": 61,
     "section": "DAFTAR GOLONGAN TINDAKAN OPERASI",
     "item_code": "36",
-    "item_name": "Corrective surgery for bone & joint deformities and contractures (malunion/delayed union/non union/high tibial osteotomy,low femo",
+    "item_name": "Corrective surgery for bone & joint deformities and contractures (malunion/delayed union/non union/high tibial osteotomy,low femoral ostoetomy)",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
     "golongan": "Major (lanjutan",
     "prices": {},
@@ -48768,7 +48768,7 @@
     "page": 65,
     "section": "DAFTAR GOLONGAN TINDAKAN OPERASI",
     "item_code": "36",
-    "item_name": "Corrective surgery for bone & joint deformities and contractures (malunion/delayed union/non union/high tibial osteotomy,low femo",
+    "item_name": "Corrective surgery for bone & joint deformities and contractures (malunion/delayed union/non union/high tibial osteotomy,low femoral ostoetomy)",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
     "golongan": "Major (lanjutan",
     "prices": {},
@@ -57692,7 +57692,7 @@
     "page": 79,
     "section": "DAFTAR GOLONGAN TINDAKAN OPERASI",
     "item_code": "15",
-    "item_name": "Craniocervical junction CSF leakage * DSA tumor embolization, un * DSA tumor embolization, un ruptured simple aneurysm coilling",
+    "item_name": "Craniocervical junction CSF leakage * DSA tumor embolization, un ruptured * DSA tumor simple embolization, aneurysm coilling un ruptured simple aneurysm coilling",
     "sales_item_type": "OPERATING THEATRE (OT) - NEUROLOGY SURGERY",
     "golongan": "Special I",
     "prices": {},
@@ -59659,7 +59659,7 @@
     "page": 82,
     "section": "DAFTAR GOLONGAN TINDAKAN OPERASI",
     "item_code": "15",
-    "item_name": "Craniocervical junction CSF leakage * DSA tumor embolization, un * DSA tumor embolization, un ruptured simple aneurysm coilling",
+    "item_name": "Craniocervical junction CSF leakage * DSA tumor embolization, un ruptured * DSA tumor simple embolization, aneurysm coilling un ruptured simple aneurysm coilling",
     "sales_item_type": "OPERATING THEATRE (OT) - NEUROLOGY SURGERY - Sub specialist",
     "golongan": "Special I",
     "prices": {},
@@ -75213,7 +75213,7 @@
     "page": 96,
     "section": "DENTAL CLINIC",
     "item_code": "323",
-    "item_name": "Crimpable Hook / Lingual Button / Bite Turbo / Rotation Wedge/Stopper/Separa",
+    "item_name": "Crimpable Hook / Lingual Button / Bite Turbo / Rotation Wedge/Stopper/Separator",
     "sales_item_type": "DENTAL CLINIC",
     "golongan": "",
     "prices": {
@@ -89180,7 +89180,7 @@
     "page": 107,
     "section": "LABORATORY",
     "item_code": "22",
-    "item_name": "Complete Hemostasis (Routine Hemostasis, TT, Fibrinogen, D-",
+    "item_name": "Complete Hemostasis (Routine Hemostasis, TT, Fibrinogen, D- Dimer)",
     "sales_item_type": "Coagulation",
     "golongan": "",
     "prices": {
@@ -89207,7 +89207,7 @@
     "page": 107,
     "section": "LABORATORY",
     "item_code": "23",
-    "item_name": "Dimer) Complete Hemostasis Plus (Complete Hemostasis, AT III, Protein C, Protein S)",
+    "item_name": "Complete Hemostasis Plus (Complete Hemostasis, AT III, Protein C, Protein S)",
     "sales_item_type": "Coagulation",
     "golongan": "",
     "prices": {
@@ -107621,7 +107621,7 @@
     "page": 119,
     "section": "LABORATORY",
     "item_code": "703",
-    "item_name": "Mycobacterium tuberculosis (MTB) DNA Genexpert (TCM), Oth",
+    "item_name": "Mycobacterium tuberculosis (MTB) DNA Genexpert (TCM), Others",
     "sales_item_type": "IOC (Intra Operating Consultation)",
     "golongan": "",
     "prices": {
@@ -108961,7 +108961,7 @@
     "raw_price_text": {
       "OPD / GENERAL": "2.100.000"
     },
-    "remarks": "Paket Rehab (5x Modalitas Pilihan : SWD/MWD/Tens/USD/Lymphastim, 5x Electrical Stimulation, 5x Active E"
+    "remarks": "Paket Rehab (5x Modalitas Pilihan : SWD/MWD/Tens/USD/Lymphastim, 5x Electrical Stimulation, 5x Active Exercise)"
   },
   {
     "hospital": "Mayapada Hospital Surabaya",

@@ -131,6 +131,13 @@ def json_to_records(items: list[dict], stats: dict, warnings: list) -> list[dict
             stats["sel_tarif_teks"] += 1
             warnings.append(f"hal.{it.get('page')} {nama!r}, kolom {cls!r}: tarif berupa teks {rt!r}")
             rows.append((cls, None, f"teks asli tarif: {rt}"))
+        if not rows and remarks and not str(it.get("section", "")).startswith("DAFTAR GOLONGAN") \
+                and "TIDAK TERBACA" not in remarks:
+            # tarif berupa teks di kolom harga (mis. Primaya AD005 "7 % dari total biaya
+            # perawatan") → baris tetap ada, tarif kosong, teks asli dicatat (pipeline step 1)
+            stats["sel_tarif_teks"] += 1
+            warnings.append(f"hal.{it.get('page')} {nama!r}: tarif berupa teks {remarks!r}")
+            rows = [(next(iter(prices)), None, f"teks asli tarif: {remarks}")]
         if not rows:
             out.append({pl.COL_KATEGORI: kategori, pl.COL_NAMA: f"{nama} {pl.NO_TARIFF_TAG}".strip(),
                         pl.COL_KELAS: pl.NO_TARIFF_CLASS, pl.COL_TARIF: 0, "_catatan": ""})

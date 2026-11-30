@@ -204,6 +204,8 @@ class Config:
     header_inherit: bool = True
     header_color_strict: bool = False   # baris pita header harus sewarna (mis. teks putih)
     drop_header_re: re.Pattern = re.compile(r"$^")   # super-header yg dibuang (mis. KELAS PERAWATAN)
+    split_glued_price: bool = False  # pisah "THERAPY526000" → "THERAPY" + "526000"
+    text_clip: bool = True           # False: jangan potong teks yg melewati batas sel/clip
     header_gap: float = 0.9          # ambang jarak (x ukuran font) pemisah label header
     header_colors: Optional[set] = None  # warna teks header (mis. {0xffffff}) → skor min. 2 cukup
     page_filter: Optional[Callable[[int, list[Line]], bool]] = None
@@ -216,7 +218,13 @@ class Config:
 # ─────────────────────────────────────────────────────────────────────────────
 def extract_tokens(page: fitz.Page, cfg: Config) -> list[Tok]:
     """Kata-kata dengan bbox presisi (dari rawdict per karakter) + flag bold/ukuran."""
-    d = page.get_text("rawdict")
+    if cfg.text_clip:
+        d = page.get_text("rawdict")
+    else:
+        # tanpa clipping: teks yang tercetak melewati batas sel Excel tetap utuh
+        # (mis. "VODDER (MLDV)"); teks di luar halaman tetap dibuang di bawah
+        d = page.get_text("rawdict", flags=fitz.TEXTFLAGS_RAWDICT & ~fitz.TEXT_MEDIABOX_CLIP)
+    W, H = page.rect.width, page.rect.height
     toks: list[Tok] = []
     for b in d["blocks"]:
         for l in b.get("lines", []):
@@ -237,16 +245,32 @@ def extract_tokens(page: fitz.Page, cfg: Config) -> list[Tok]:
                     y0 = min(c["bbox"][1] for c in cur)
                     y1 = max(c["bbox"][3] for c in cur)
                     tk = Tok(txt, x0, y0, x1, y1, size, bold, sp["color"])
+                    if x1 < 0 or y1 < 0 or x0 > W or y0 > H:
+                        cur.clear()
+                        return
                     if not (cfg.drop_tok and cfg.drop_tok(tk)):
                         toks.append(tk)
                     cur.clear()
 
-                for ch in sp["chars"]:
-                    if ch["c"].isspace() or ch["c"] == "\xa0" and False:
+                def flush_split():
+                    # nama yang menempel ke harga tanpa spasi ("THERAPY526000") → 2 token
+                    txt = "".join(c["c"] for c in cur)
+                    m = re.match(r"^(.*[A-Za-z)\]])(\d{1,3}(?:[.,]\d{3})+|\d{5,10})$", txt) \
+                        if cfg.split_glued_price else None
+                    if m and len(m.group(1)) >= 5:
+                        k = len(m.group(1))
+                        head, tail = cur[:k], cur[k:]
+                        cur[:] = head
                         flush()
+                        cur[:] = tail
+                    flush()
+
+                for ch in sp["chars"]:
+                    if ch["c"].isspace():
+                        flush_split()
                     else:
                         cur.append(ch)
-                flush()
+                flush_split()
     return toks
 
 
@@ -868,8 +892,11 @@ def _parse_table(lines: list[Line], lay: Layout, cfg: Config, st: State,
         if not cand:
             continue
         # anchor nomor/kode TANPA nama (nama dicetak rata tengah: di atas & bawah nomor)
+        d_next = abs(rows[next_a].line.cy - r.line.cy) if next_a is not None else 1e9
+        d_prev = abs(rows[prev_a].line.cy - r.line.cy) if prev_a in cand else 1e9
         if next_a in cand and not rows[next_a].name and (rows[next_a].seq or rows[next_a].code) \
-                and not r.has_price and all(x not in owner for x in range(k, next_a)):
+                and not r.has_price and all(x not in owner for x in range(k, next_a)) \
+                and (d_next <= d_prev or cfg.valign == "bottom"):
             owner[k] = next_a
             continue
         if cfg.valign == "top":
@@ -948,6 +975,15 @@ def _parse_table(lines: list[Line], lay: Layout, cfg: Config, st: State,
                 if lab not in raw or (not raw[lab] and v):
                     raw[lab] = v
         texts = [(lab, v) for r in rs for lab, v in r.texts]
+        # lanjutan nama yang tercetak menjorok ke area kolom harga ("... (CBC + DIFF COUNT"
+        # + "+ LED)") → sambung ke nama bila nama masih menggantung
+        cont = [v for lab, v in texts if not lab and not is_price_tok(v)]
+        cj = " ".join(cont)
+        if cont and name and (name.count("(") > name.count(")") or re.search(r"[,+&/(-]$", name)
+                              or cj.count(")") > cj.count("(")):
+            if cont:
+                name = _norm(name + " " + " ".join(cont))
+                texts = [(lab, v) for lab, v in texts if lab or is_price_tok(v)]
         ttxt = _norm(" ".join(r.type_text for r in rs if r.type_text))
         if ttxt:
             it["_type"] = ttxt

@@ -76,6 +76,10 @@ def _post(rec):
         rec["sales_item_type"], rec["item_code"], rec["item_name"] = m.group(1), m.group(2), m.group(3)
     # "<No> <KODE><NAMA>" menempel tanpa spasi di PDF (Lab hal. 100-105:
     # "267 DH202314030001HPSA ...") → pisahkan nomor, kode, nama
+    # kode terpisah spasi di PDF ("DH 240418003 PERIPHERAL ...")
+    m = re.match(r"^([A-Z]{1,4})\s(\d{6,14})\s+(\S.*)$", rec["item_name"])
+    if m and not rec["item_code"].strip():
+        rec["item_code"], rec["item_name"] = m.group(1) + m.group(2), m.group(3)
     m = re.match(r"^(\d{1,4})\s+'?([A-Z]{0,4}\d{10,14})\s*(\S.*)$", rec["item_name"])
     if m and not rec["item_code"]:
         rec["item_code"], rec["item_name"] = m.group(2), m.group(3)
@@ -123,6 +127,8 @@ def make_config(pdf_path: Path) -> te.Config:
         group_needs_bold=False,
         dash_rows_are_groups=True,
         header_gap=0.6,
+        text_clip=False,   # teks melewati batas sel Excel tetap utuh
+        split_glued_price=True,
         postprocess=_post,
     )
 
