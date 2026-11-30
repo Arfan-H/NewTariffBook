@@ -10,6 +10,8 @@ BUG 30C - Blok tanda tangan "<Kota>, 1 Januari 2026 / Mengetahui / Direktur" men
   ke item terakhir halaman.
 BUG 30E - Catatan "KETERANGAN :" di bawah tabel menempel ke item terakhir.
 BUG 30F - Tarif teks ("7 % dari total biaya perawatan", "Sesuai kebutuhan") → remarks.
+BUG 30G - Sel tarif teks yang di-merge vertikal ("Sesuai kebutuhan" AD013–AD020) diberlakukan
+  ke semua item di sel tsb.
 BUG 30D - Baris ber-kode tanpa harga terbuang, lanjutan namanya menempel ke item
   sebelumnya (hal. 86 "Fibroscan Ablation) Aritmia").
 ==============================
@@ -3155,6 +3157,22 @@ def _move_text_tariff(items: list[dict]) -> list[dict]:
                 re.search(r"dari total$", a["remarks"], re.I) and a["page"] == b["page"]:
             b["remarks"] = f"{a['remarks']} {b['remarks']}"
             a["remarks"] = ""
+    # FIX BUG 30G (v30): sel tarif teks yang di-MERGE vertikal (hal. 5 "Sesuai kebutuhan"
+    # untuk AD013–AD020) hanya terbaca di baris tengahnya → berlakukan ke semua item tanpa
+    # harga & tanpa remarks yang berurutan langsung dengannya di halaman yang sama.
+    def _empty(it):
+        return not any(v for v in it["prices"].values()) and not it.get("remarks")
+
+    for i, it in enumerate(items):
+        r = it.get("remarks", "")
+        if not r or any(v for v in it["prices"].values()) or not _TEXT_TARIFF_RE.search(" " + r):
+            continue
+        for step in (-1, 1):
+            j = i + step
+            while 0 <= j < len(items) and items[j]["page"] == it["page"] and \
+                    items[j]["section"] == it["section"] and _empty(items[j]):
+                items[j]["remarks"] = r
+                j += step
     return items
 
 
