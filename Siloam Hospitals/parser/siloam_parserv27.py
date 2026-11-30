@@ -60,6 +60,10 @@ def make_config(pdf_path: Path) -> te.Config:
 
     def _post(rec):
         rec["item_name"] = re.sub(r"(\s+Manual Input)+$", "", rec["item_name"], flags=re.I).strip()
+        # Palembang hal. 6: label "VVIP" tertimpa fragmen "KELAS" → kolom terbaca "KELAS"
+        for d in (rec["prices"], rec["raw_price_text"]):
+            if "KELAS" in d and "VVIP" not in d and "VIP" in d:
+                d["VVIP"] = d.pop("KELAS")
         return rec
     cfg.postprocess = _post
     low = stem.lower()

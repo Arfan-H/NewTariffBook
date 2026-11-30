@@ -17,6 +17,15 @@ Hasil per PDF ada di folder `output/` milik masing-masing RS:
 | `<nama>.json` | output parser (skema: `hospital, file, page, section, sales_item_type, item_code, item_name, prices, raw_price_text, remarks`; Mayapada + `golongan`) |
 | `<nama>.xlsx` | format lebar (1 kolom per kelas kamar), dibuat oleh converter milik RS (`convert_*_to_xlsx.py` / `jsontoexcel.py`) |
 | `<nama>_normalized.xlsx` | format panjang `kategori_harga | nama_layanan | kelas_kamar | tarif`, aturan sama dengan `normalize_tarifUpdate3.py` |
+| `db ready/<nama>_normalized_notDuplicate.xlsx` | **siap database**: hasil `common/db_ready.py` = cleaning awalan penomoran + `pipeline_buku_tarif.py` (mapping kelas, UPPERCASE/Title Case, kolom group, dedup, flag_nan) |
+| `_laporan_db_ready_<nama>.xlsx` | laporan cek kualitas pipeline (sengaja di luar folder `db ready`) |
+
+### Folder `db ready`
+Kolom: `kategori_harga | nama_layanan | kelas_kamar | tarif | group_non_group | nama_group | rumah_sakit | pct_increase | tahun | flag_nan`.
+- Awalan penomoran dihapus (hanya awalannya): `A. SEWA KAMAR` → `SEWA KAMAR`, `G. 1.2 HEMATOLOGY` → `HEMATOLOGY`,
+  `... - a. Lama operasi` → `... - Lama operasi`. Pengecualian nama organisme (`H. Pylori`).
+- Tambahan mapping kelas: `TARIF (RP)`, `TARIF (RP) PERHARI`, `TARIF (RP) PER 1 X PERTEMUAN`, `JUMLAH (RP)`, `HARGA (RP)` → `UMUM/NON-KELAS`.
+- `rumah_sakit` mengikuti daftar nama master; `nama_group`: Primaya, Siloam, Mayapada, Eka, Premier; `tahun` 2026.
 
 ## Parser yang dipakai
 

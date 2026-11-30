@@ -69,6 +69,16 @@ def _post(rec):
         return lab
     rec["prices"] = {fix(k): v for k, v in rec["prices"].items()}
     rec["raw_price_text"] = {fix(k): v for k, v in rec["raw_price_text"].items()}
+    # tabel menu kafetaria "NO | KATEGORI | KODE | NAMA MENU | TARIF" (hal. 120-121):
+    # "BURGERS 0804110060001 Beef Burgers ..." → tipe = kategori, kode, nama
+    m = re.match(r"^(?:\d{1,4}\s+)?([A-Z][A-Z &/,.-]*?)\s+'?(\d{10,15})\s+(.+)$", rec["item_name"])
+    if m and len(rec["item_code"]) < 6:
+        rec["sales_item_type"], rec["item_code"], rec["item_name"] = m.group(1), m.group(2), m.group(3)
+    # "<No> <KODE><NAMA>" menempel tanpa spasi di PDF (Lab hal. 100-105:
+    # "267 DH202314030001HPSA ...") → pisahkan nomor, kode, nama
+    m = re.match(r"^(\d{1,4})\s+'?([A-Z]{0,4}\d{10,14})\s*(\S.*)$", rec["item_name"])
+    if m and not rec["item_code"]:
+        rec["item_code"], rec["item_name"] = m.group(2), m.group(3)
     if not rec["sales_item_type"]:
         rec["sales_item_type"] = rec["section"]
     _flag_unreadable(rec)
@@ -94,12 +104,13 @@ def make_config(pdf_path: Path) -> te.Config:
         hospital=hospital_name(pdf_path),
         class_re=CLASS_RE,
         name_label_re=re.compile(r"^(ITEM\s*NAME|PROCEDURE\s*NAME|DESKRIPSI|DESCRIPTION|"
-                                 r"ORDER\s+ITEM\s+NAME|NAMA\b.*)$", re.I),
+                                 r"ORDER\s+ITEM\s+NAME|NAMA\b.*|NEMA\b.*|NAMA IETM)$", re.I),
         code_label_re=re.compile(r"^(KODE|CODE|Code)$", re.I),
         seq_label_re=re.compile(r"^(NO\.?|No\.?)$"),
-        text_col_re=re.compile(r"^(KET\.?|KETERANGAN|NOTE|DESCRIPTION|Keterangan|KM)$", re.I),
+        text_col_re=re.compile(r"^(KET\.?|KETERANGAN|NOTE|DESCRIPTION|Keterangan|KM|KATEGORI)$", re.I),
+        type_col_re=re.compile(r"^KATEGORI$", re.I),
         mode="seq",
-        code_re=re.compile(r"^(?P<code>'?\d{10,15})(?=\s|$)"),
+        code_re=re.compile(r"^(?P<code>'?(?:\d{10,15}|[A-Z]{1,4}\d{6,12}))(?=\s|$)"),
         seq_re=re.compile(r"^\d{1,4}\.?$"),
         valign="center",
         tight=1.45,
@@ -209,10 +220,41 @@ def _parse_golongan_page(page, page_no, cfg, st, filename) -> list[dict]:
     return out
 
 
+TOTAL_RE = re.compile(r"^(TOTAL|TOTAL BIAYA|SUB\s?TOTAL|GRAND TOTAL)$", re.I)
+
+
+def _name_totals(items: list[dict]) -> list[dict]:
+    """Baris "TOTAL" tanpa kode di blok paket (Cath Lab hal. 27, Broncos-Endos hal. 25)
+    → "<item pertama blok> - TOTAL" agar tidak menjadi nama generik "TOTAL"."""
+    first = None
+    sec = None
+    for rec in items:
+        if rec["section"] != sec:
+            first, sec = None, rec["section"]
+        if not rec["prices"]:
+            continue
+        if TOTAL_RE.match(rec["item_name"].strip()):
+            if first:
+                rec["item_name"] = f"{first} - {rec['item_name'].strip()}"
+            first = None
+        elif first is None:
+            first = rec["item_name"]
+    return items
+
+
 def parse_pdf(pdf_path) -> list[dict]:
     pdf_path = Path(pdf_path)
     cfg = make_config(pdf_path)
     doc = fitz.open(str(pdf_path))
+    # PDF dengan kolom KODE di tiap baris (Bandung): KODE = penanda awal item. Nomor urut
+    # dicetak di tengah blok induk (hal. 27 Cath Lab) dan bisa sejajar dengan harga baris
+    # lain, jadi nomor urut saja tidak dijadikan awal item.
+    n_code = sum(1 for pi in range(min(12, len(doc)))
+                 for w in doc[pi].get_text("words") if re.fullmatch(r"'?\d{13}", w[4]))
+    # (blok paket: baris "TOTAL" tanpa kode diberi nama item pertama blok, lihat _name_totals)
+    if n_code > 100:
+        cfg.mode = "code"
+        cfg.seq_is_anchor = False
     st = te.State()
     out = []
     started = False
@@ -235,7 +277,7 @@ def parse_pdf(pdf_path) -> list[dict]:
             continue
         out.extend(te.parse_page(page, pi + 1, cfg, st, pdf_path.name))
     doc.close()
-    return out
+    return _name_totals(out)
 
 
 if __name__ == "__main__":

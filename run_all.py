@@ -6,6 +6,7 @@ Menjalankan pipeline lengkap untuk semua PDF tarif yang ada di repo:
     PDF ──parser──> <RS>/output/<nama>.json
         ──converter (script convert_* milik RS tsb)──> <RS>/output/<nama>.xlsx   (format lebar)
         ──common/normalize_json.py──> <RS>/output/<nama>_normalized.xlsx           (format panjang)
+        ──common/db_ready.py (pipeline_buku_tarif)──> <RS>/output/db ready/<nama>_normalized_notDuplicate.xlsx
 
 Tidak dikerjakan (sesuai permintaan): folder "Mitra Keluarga", "Siloam Hospitals/gambar",
 dan PDF yang butuh OCR / ekstraksi gambar.
@@ -27,6 +28,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "common"))
 import normalize_json  # noqa: E402
+import db_ready  # noqa: E402
 
 
 def load_module(path: Path, argv: list[str] | None = None) -> types.ModuleType:
@@ -90,6 +92,9 @@ def main(filters: list[str]):
             convert_wide(hdir / conv_rel, js, xl)
             st = normalize_json.normalize_file(js, outdir / f"{pdf.stem}_normalized.xlsx")
             print(f"  NORM  : {st['rows']:,} baris ({st['no_tariff_rows']:,} [NO TARIFF])")
+            dbs = db_ready.build(js)
+            print(f"  DB    : {dbs['baris_hasil']:,} baris, {dbs['duplikat_dihapus']:,} duplikat dihapus, "
+                  f"{dbs['baris_flag_nan']:,} flag NaN → {Path(dbs['output']).relative_to(ROOT)}")
             n_prices = sum(1 for it in items for v in (it.get("prices") or {}).values()
                            if isinstance(v, (int, float)))
             summary.append((str(pdf.relative_to(ROOT)), len(items), n_prices, st["rows"]))
