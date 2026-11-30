@@ -9660,12 +9660,28 @@
     "section": "TARIF TINDAKAN POLIKLINIK",
     "sales_item_type": "POLIKLINIK ANAK",
     "item_code": "PED015",
-    "item_name": "JASA TETES VAKSIN TKB04 TINDIK BAYI - POLIKLINIK",
+    "item_name": "JASA TETES VAKSIN",
     "prices": {
       "TARIF": 5000
     },
     "raw_price_text": {
       "TARIF": "5,000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Eka Hospital Pluit",
+    "file": "2026_Eka Hospital Pluit.pdf",
+    "page": 17,
+    "section": "TARIF TINDAKAN POLIKLINIK",
+    "sales_item_type": "POLIKLINIK ANAK",
+    "item_code": "TKB04",
+    "item_name": "TINDIK BAYI - POLIKLINIK",
+    "prices": {
+      "TARIF": 100000
+    },
+    "raw_price_text": {
+      "TARIF": "100,000"
     },
     "remarks": ""
   },

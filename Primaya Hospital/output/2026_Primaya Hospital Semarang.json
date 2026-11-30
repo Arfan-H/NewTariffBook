@@ -23183,6 +23183,22 @@
     "page": 40,
     "section": "TARIF GIGI",
     "sales_item_type": "XI. PROSTODONTI & AESTHETIC UTK DOKTER GIGI UMUM & DOKTER GIGI SPESIALIS LAIN",
+    "item_code": "GB002",
+    "item_name": "Crown Porcelain Emax / Crown-Bridge All Porcelain Emax per-Gigi",
+    "prices": {
+      "TARIF": 6002000
+    },
+    "raw_price_text": {
+      "TARIF": "6.002.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "2026_Primaya Hospital Semarang",
+    "file": "2026_Primaya Hospital Semarang.pdf",
+    "page": 40,
+    "section": "TARIF GIGI",
+    "sales_item_type": "XI. PROSTODONTI & AESTHETIC UTK DOKTER GIGI UMUM & DOKTER GIGI SPESIALIS LAIN",
     "item_code": "GB003",
     "item_name": "Crown Zirconia / Crown-Bridge Zirconia per-Gigi",
     "prices": {
@@ -24374,6 +24390,22 @@
     },
     "raw_price_text": {
       "TARIF": "1.404.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "2026_Primaya Hospital Semarang",
+    "file": "2026_Primaya Hospital Semarang.pdf",
+    "page": 42,
+    "section": "TARIF GIGI",
+    "sales_item_type": "XIII. ENDODONTIK & AESTHETIC KHUSUS DOKTER GIGI SPESIALIS KONSERVASI (Sp. KG)",
+    "item_code": "GB088",
+    "item_name": "Onlay / Inlay Komposit (Sp. KG)",
+    "prices": {
+      "TARIF": 1701000
+    },
+    "raw_price_text": {
+      "TARIF": "1.701.000"
     },
     "remarks": ""
   },
@@ -28901,6 +28933,32 @@
     "sales_item_type": "",
     "item_code": "RM080",
     "item_name": "Vibrator",
+    "prices": {
+      "RJ": 105000,
+      "III": 116000,
+      "II": 133000,
+      "I": 144000,
+      "SUITE": 164000,
+      "P SUITE": 179000
+    },
+    "raw_price_text": {
+      "RJ": "105.000",
+      "III": "116.000",
+      "II": "133.000",
+      "I": "144.000",
+      "SUITE": "164.000",
+      "P SUITE": "179.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "2026_Primaya Hospital Semarang",
+    "file": "2026_Primaya Hospital Semarang.pdf",
+    "page": 48,
+    "section": "TARIF REHABILITASI MEDIK",
+    "sales_item_type": "",
+    "item_code": "RM081",
+    "item_name": "Walker",
     "prices": {
       "RJ": 105000,
       "III": 116000,
@@ -33596,6 +33654,32 @@
       "I": "1.621.000",
       "SUITE": "1.838.000",
       "P SUITE": "2.022.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "2026_Primaya Hospital Semarang",
+    "file": "2026_Primaya Hospital Semarang.pdf",
+    "page": 54,
+    "section": "B. KIMIA",
+    "sales_item_type": "B9. KIMIA - LOGAM BERAT",
+    "item_code": "B9008",
+    "item_name": "Cadmium (Cd)",
+    "prices": {
+      "RJ": 527000,
+      "III": 580000,
+      "II": 667000,
+      "I": 720000,
+      "SUITE": 816000,
+      "P SUITE": 898000
+    },
+    "raw_price_text": {
+      "RJ": "527.000",
+      "III": "580.000",
+      "II": "667.000",
+      "I": "720.000",
+      "SUITE": "816.000",
+      "P SUITE": "898.000"
     },
     "remarks": ""
   },
@@ -39914,6 +39998,32 @@
       "I": "496.000",
       "SUITE": "563.000",
       "P SUITE": "619.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "2026_Primaya Hospital Semarang",
+    "file": "2026_Primaya Hospital Semarang.pdf",
+    "page": 61,
+    "section": "K. OBAT - DRUG ABUS",
+    "sales_item_type": "",
+    "item_code": "K1022",
+    "item_name": "Cotinine Urine",
+    "prices": {
+      "RJ": 250000,
+      "III": 275000,
+      "II": 316000,
+      "I": 341000,
+      "SUITE": 365000,
+      "P SUITE": 398000
+    },
+    "raw_price_text": {
+      "RJ": "250.000",
+      "III": "275.000",
+      "II": "316.000",
+      "I": "341.000",
+      "SUITE": "365.000",
+      "P SUITE": "398.000"
     },
     "remarks": ""
   },
@@ -53053,6 +53163,32 @@
     "page": 77,
     "section": "E. Pemeriksaan Radiologi MRI Tanpa Kontras",
     "sales_item_type": "",
+    "item_code": "MR048",
+    "item_name": "MRI Prostate",
+    "prices": {
+      "RJ": 3781000,
+      "III": 4159000,
+      "II": 4783000,
+      "I": 5166000,
+      "SUITE": 5859000,
+      "PRES SUITE": 6445000
+    },
+    "raw_price_text": {
+      "RJ": "3.781.000",
+      "III": "4.159.000",
+      "II": "4.783.000",
+      "I": "5.166.000",
+      "SUITE": "5.859.000",
+      "PRES SUITE": "6.445.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "2026_Primaya Hospital Semarang",
+    "file": "2026_Primaya Hospital Semarang.pdf",
+    "page": 77,
+    "section": "E. Pemeriksaan Radiologi MRI Tanpa Kontras",
+    "sales_item_type": "",
     "item_code": "MR051",
     "item_name": "MRI Shoulder Bilateral",
     "prices": {
@@ -53902,6 +54038,32 @@
       "I": "8.147.000",
       "SUITE": "9.238.000",
       "PRES SUITE": "10.162.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "2026_Primaya Hospital Semarang",
+    "file": "2026_Primaya Hospital Semarang.pdf",
+    "page": 78,
+    "section": "F. Pemeriksaan Radiologi MRI Dengan Kontras",
+    "sales_item_type": "",
+    "item_code": "MK002",
+    "item_name": "MRA Brain Carotis",
+    "prices": {
+      "RJ": 9174000,
+      "III": 10092000,
+      "II": 11606000,
+      "I": 12535000,
+      "SUITE": 14215000,
+      "PRES SUITE": 15636000
+    },
+    "raw_price_text": {
+      "RJ": "9.174.000",
+      "III": "10.092.000",
+      "II": "11.606.000",
+      "I": "12.535.000",
+      "SUITE": "14.215.000",
+      "PRES SUITE": "15.636.000"
     },
     "remarks": ""
   },
@@ -62440,14 +62602,14 @@
     "item_code": "OK128O",
     "item_name": "Jasa Operator Operasi Bedah Mulut Gol Besar II",
     "prices": {
-      "III": null,
+      "III": 7186000,
       "II": 8983000,
       "I": 11229000,
       "SUITE": 14148000,
       "P SUITE": 16978000
     },
     "raw_price_text": {
-      "III": "",
+      "III": "7.186.000",
       "II": "8.983.000",
       "I": "11.229.000",
       "SUITE": "14.148.000",
@@ -62464,14 +62626,14 @@
     "item_code": "OK011O",
     "item_name": "Jasa Operator Operasi Bedah Mulut Gol Khusus I",
     "prices": {
-      "III": null,
+      "III": 10060000,
       "II": 12575000,
       "I": 15719000,
       "SUITE": 19806000,
       "P SUITE": 23767000
     },
     "raw_price_text": {
-      "III": "",
+      "III": "10.060.000",
       "II": "12.575.000",
       "I": "15.719.000",
       "SUITE": "19.806.000",
@@ -62488,14 +62650,14 @@
     "item_code": "OK012O",
     "item_name": "Jasa Operator Operasi Bedah Mulut Gol Khusus II",
     "prices": {
-      "III": null,
+      "III": 13078000,
       "II": 16348000,
       "I": 20435000,
       "SUITE": 25748000,
       "P SUITE": 30898000
     },
     "raw_price_text": {
-      "III": "",
+      "III": "13.078.000",
       "II": "16.348.000",
       "I": "20.435.000",
       "SUITE": "25.748.000",
@@ -65344,14 +65506,14 @@
     "item_code": "OK058O",
     "item_name": "Jasa Operator Operasi Bedah Umum Gol Khusus I",
     "prices": {
-      "III": null,
+      "III": 10060000,
       "II": 12575000,
       "I": 15719000,
       "SUITE": 19806000,
       "P SUITE": 23767000
     },
     "raw_price_text": {
-      "III": "",
+      "III": "10.060.000",
       "II": "12.575.000",
       "I": "15.719.000",
       "SUITE": "19.806.000",
@@ -65368,14 +65530,14 @@
     "item_code": "OK059O",
     "item_name": "Jasa Operator Operasi Bedah Umum Gol Khusus II",
     "prices": {
-      "III": null,
+      "III": 13078000,
       "II": 16348000,
       "I": 20435000,
       "SUITE": 25748000,
       "P SUITE": 30898000
     },
     "raw_price_text": {
-      "III": "",
+      "III": "13.078.000",
       "II": "16.348.000",
       "I": "20.435.000",
       "SUITE": "25.748.000",
@@ -66784,14 +66946,14 @@
     "item_code": "OK081O",
     "item_name": "Jasa Operator Operasi Bedah Anak Gol Khusus I",
     "prices": {
-      "III": null,
+      "III": 10060000,
       "II": 12575000,
       "I": 15719000,
       "SUITE": 19806000,
       "P SUITE": 23767000
     },
     "raw_price_text": {
-      "III": "",
+      "III": "10.060.000",
       "II": "12.575.000",
       "I": "15.719.000",
       "SUITE": "19.806.000",
@@ -66808,14 +66970,14 @@
     "item_code": "OK082O",
     "item_name": "Jasa Operator Operasi Bedah Anak Gol Khusus II",
     "prices": {
-      "III": null,
+      "III": 13078000,
       "II": 16348000,
       "I": 20435000,
       "SUITE": 25748000,
       "P SUITE": 30898000
     },
     "raw_price_text": {
-      "III": "",
+      "III": "13.078.000",
       "II": "16.348.000",
       "I": "20.435.000",
       "SUITE": "25.748.000",
@@ -68152,14 +68314,14 @@
     "item_code": "OK097O",
     "item_name": "Jasa Operator Operasi Bedah Digestive Gol Khusus I",
     "prices": {
-      "III": null,
+      "III": 13050000,
       "II": 16313000,
       "I": 20391000,
       "SUITE": 25693000,
       "P SUITE": 30832000
     },
     "raw_price_text": {
-      "III": "",
+      "III": "13.050.000",
       "II": "16.313.000",
       "I": "20.391.000",
       "SUITE": "25.693.000",
@@ -68176,14 +68338,14 @@
     "item_code": "OK098O",
     "item_name": "Jasa Operator Operasi Bedah Digestive Gol Khusus II",
     "prices": {
-      "III": null,
+      "III": 17100000,
       "II": 21375000,
       "I": 26719000,
       "SUITE": 33666000,
       "P SUITE": 40399000
     },
     "raw_price_text": {
-      "III": "",
+      "III": "17.100.000",
       "II": "21.375.000",
       "I": "26.719.000",
       "SUITE": "33.666.000",
@@ -73456,7 +73618,7 @@
     "section": "TARIF ENDOSKOPI (KGEH)",
     "sales_item_type": "",
     "item_code": "EN113A",
-    "item_name": "Kolonoskopi Corpus Alienum Dengan",
+    "item_name": "Kolonoskopi Corpus Alienum Dengan Anestesi KGEH (Jasa Dokter Anestesi)",
     "prices": {
       "RJ": 1701000,
       "III": 1871000,
@@ -76810,22 +76972,22 @@
     "section": "TARIF ENDOSKOPI (KGEH)",
     "sales_item_type": "",
     "item_code": "EN147",
-    "item_name": "ERCP - Papilotomi/ Spingterektomi + Pasang",
+    "item_name": "ERCP - Papilotomi/ Spingterektomi + Pasang Stent Dengan Anestesi KGEH",
     "prices": {
-      "RJ": null,
-      "III": null,
-      "II": null,
-      "I": null,
-      "SUITE": null,
-      "P SUITE": null
+      "RJ": 14180000,
+      "III": 15598000,
+      "II": 17938000,
+      "I": 19373000,
+      "SUITE": 21970000,
+      "P SUITE": 24167000
     },
     "raw_price_text": {
-      "RJ": "",
-      "III": "",
-      "II": "",
-      "I": "",
-      "SUITE": "",
-      "P SUITE": ""
+      "RJ": "14.180.000",
+      "III": "15.598.000",
+      "II": "17.938.000",
+      "I": "19.373.000",
+      "SUITE": "21.970.000",
+      "P SUITE": "24.167.000"
     },
     "remarks": ""
   },
@@ -76940,7 +77102,7 @@
     "section": "TARIF ENDOSKOPI (KGEH)",
     "sales_item_type": "",
     "item_code": "EN148O",
-    "item_name": "ERCP - Pre Cur dengan needle knife Dengan",
+    "item_name": "ERCP - Pre Cur dengan needle knife Dengan Anestasi KGEH (Jasa Dokter Operator)",
     "prices": {
       "RJ": 6051000,
       "III": 6656000,
@@ -84870,78 +85032,6 @@
       "I": "18.630.000",
       "SUITE": "21.127.000",
       "P SUITE": "23.240.000"
-    },
-    "remarks": ""
-  },
-  {
-    "hospital": "2026_Primaya Hospital Semarang",
-    "file": "2026_Primaya Hospital Semarang.pdf",
-    "page": 194,
-    "section": "TARIF ANGIO NON JANTUNG",
-    "sales_item_type": "SPORT INJURY -",
-    "item_code": "",
-    "item_name": "ONCOLOGY PEDIATRIK SEDANG II TRAUMA -",
-    "prices": {
-      "III": null,
-      "II": null,
-      "I": null,
-      "SUITE": null,
-      "P SUITE": null
-    },
-    "raw_price_text": {
-      "III": "-",
-      "II": "",
-      "I": "",
-      "SUITE": "",
-      "P SUITE": ""
-    },
-    "remarks": ""
-  },
-  {
-    "hospital": "2026_Primaya Hospital Semarang",
-    "file": "2026_Primaya Hospital Semarang.pdf",
-    "page": 195,
-    "section": "TARIF ANGIO NON JANTUNG",
-    "sales_item_type": "SHOULDER AND ELBOW -",
-    "item_code": "",
-    "item_name": "ONCOLOGY PEDIATRIK 1 SEDANG III TRAUMA - dislocation with general anaesthesia",
-    "prices": {
-      "III": null,
-      "II": null,
-      "I": null,
-      "SUITE": null,
-      "P SUITE": null
-    },
-    "raw_price_text": {
-      "III": "-",
-      "II": "",
-      "I": "",
-      "SUITE": "",
-      "P SUITE": ""
-    },
-    "remarks": ""
-  },
-  {
-    "hospital": "2026_Primaya Hospital Semarang",
-    "file": "2026_Primaya Hospital Semarang.pdf",
-    "page": 195,
-    "section": "TARIF ANGIO NON JANTUNG",
-    "sales_item_type": "SHOULDER AND ELBOW -",
-    "item_code": "",
-    "item_name": "ONCOLOGY PEDIATRIK fixation, external fixation) fixation drainage",
-    "prices": {
-      "III": null,
-      "II": null,
-      "I": null,
-      "SUITE": null,
-      "P SUITE": null
-    },
-    "raw_price_text": {
-      "III": "-",
-      "II": "",
-      "I": "",
-      "SUITE": "",
-      "P SUITE": ""
     },
     "remarks": ""
   }

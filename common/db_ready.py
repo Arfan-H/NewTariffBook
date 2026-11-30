@@ -51,6 +51,7 @@ pl.MAPPING_EXACT.update({
     "TARIF (RP) PER 1 X PERTEMUAN": "UMUM/NON-KELAS",
     "JUMLAH (RP)": "UMUM/NON-KELAS",
     "HARGA (RP)": "UMUM/NON-KELAS",
+    "FEES": "UMUM/NON-KELAS",
 })
 pl.GROUP_NAMES.update({"Eka": "Eka", "Premier": "Premier"})
 

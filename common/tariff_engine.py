@@ -199,12 +199,15 @@ class Config:
     group_needs_bold: bool = False
     dash_bold_is_group: bool = True  # baris semua "-" + nama bold → judul grup
     price_rows_are_items: bool = True  # (mode seq/code) baris harga + nama tanpa nomor = item
+    seq_row_is_parent: bool = False  # (mode code) baris bernomor tanpa kode = induk nama
+    seq_parent_re: re.Pattern = re.compile(r"$^")     # label induk yg sah (mis. MINOR/MAJOR)
     seq_is_anchor: bool = True       # (mode code) baris bernomor tanpa kode juga awal item
     dash_rows_are_groups: bool = False  # baris nama + semua "-" tanpa nomor = judul grup
     parent_prefix: bool = True       # item bernomor tanpa harga diikuti sub-item → prefix nama
     header_inherit: bool = True
     header_color_strict: bool = False   # baris pita header harus sewarna (mis. teks putih)
     drop_header_re: re.Pattern = re.compile(r"$^")   # super-header yg dibuang (mis. KELAS PERAWATAN)
+    left_column_is_group: bool = False  # teks di kiri kolom nama = judul grup (sel gabungan)
     split_glued_price: bool = False  # pisah "THERAPY526000" → "THERAPY" + "526000"
     text_clip: bool = True           # False: jangan potong teks yg melewati batas sel/clip
     header_gap: float = 0.9          # ambang jarak (x ukuran font) pemisah label header
@@ -344,6 +347,26 @@ def build_layout(band: list[Line], cfg: Config, data_lines: list[Line]) -> Optio
     rest: list[Tok] = []
     frags = [f for f in frags if not cfg.drop_header_re.search(_norm(f.text))
              and not re.fullmatch(r"[\d.,:]+", f.text.strip())]
+    # label "No" yang menyatu dengan label berikutnya ("No ITEM NAME", "NO KODE") → pisah
+    split_frags = []
+    for f in frags:
+        m = re.match(r"^(NO\.?)\s+(.+)$", _norm(f.text), re.I)
+        if m and (cfg.name_label_re.match(m.group(2)) or cfg.code_label_re.match(m.group(2))
+                  or cfg.code_label_re.match(m.group(2).split()[0])):
+            w = f.size * 0.6
+            x_mid = f.x0 + len(m.group(1)) * w
+            split_frags.append(Tok(m.group(1), f.x0, f.y0, x_mid, f.y1, f.size, f.bold, f.color))
+            rest_lbl = m.group(2)
+            rm = re.match(r"^(\S+)\s+(.+)$", rest_lbl)
+            if rm and cfg.code_label_re.match(rm.group(1)) and cfg.name_label_re.match(rm.group(2)):
+                x2 = x_mid + w + len(rm.group(1)) * w
+                split_frags.append(Tok(rm.group(1), x_mid + w, f.y0, x2, f.y1, f.size, f.bold, f.color))
+                split_frags.append(Tok(rm.group(2), x2 + w, f.y0, f.x1, f.y1, f.size, f.bold, f.color))
+            else:
+                split_frags.append(Tok(rest_lbl, x_mid + w, f.y0, f.x1, f.y1, f.size, f.bold, f.color))
+        else:
+            split_frags.append(f)
+    frags = split_frags
     for f in frags:
         t = _norm(f.text)
         if cfg.seq_label_re.match(t) and f.x0 < 120:
@@ -532,6 +555,7 @@ class RowInfo:
     type_text: str = ""
     name_bold: bool = False
     ranges: list = field(default_factory=list)
+    left_group: str = ""            # isi kolom kategori di kiri nama ("OPD/Rawat Jalan")
     text_cols: list = field(default_factory=list)   # [(teks di area harga, kolom yg ditutupi)]
 
 
@@ -550,6 +574,16 @@ def analyse_line(ln: Line, lay: Layout, cfg: Config) -> RowInfo:
             merged.append(Tok(f"{a.text} s/d {b.text}", a.x0, min(a.y0, b.y0), b.x1, max(a.y1, b.y1),
                               a.size, a.bold, a.color))
             k += 3
+            continue
+        # teks tarif yang diakhiri "Rp." / "Max" + angka di sel yang sama ("6% Max Rp. 2.000.000")
+        if k + 1 < len(ph) and not is_price_tok(ph[k].text, cfg.allow_plain_price) \
+                and re.search(r"(?i)(\brp\.?|\bmax\.?|maks\w*|maximal|\+)$", ph[k].text.strip()) \
+                and is_price_tok(ph[k + 1].text, False) and ph[k].x1 > lay.name_end \
+                and ph[k + 1].x0 - ph[k].x1 < 2 * ph[k].size:
+            a, b = ph[k], ph[k + 1]
+            merged.append(Tok(f"{a.text} {b.text}", a.x0, min(a.y0, b.y0), b.x1, max(a.y1, b.y1),
+                              a.size, a.bold, a.color))
+            k += 2
             continue
         merged.append(ph[k])
         k += 1
@@ -622,9 +656,11 @@ def analyse_line(ln: Line, lay: Layout, cfg: Config) -> RowInfo:
         if cfg.seq_re.match(t0.text.strip()) and near_seq:
             ri.seq = t0.text.strip().rstrip(".")
             left = left[1:]
-        elif cfg.mode == "seq" and near_seq and (
+        elif (cfg.mode == "seq" and near_seq and (
                 (lay.seq_x1 is not None and t0.x0 < lay.name_x0 - 2) or
-                (lay.seq_x1 is None and t0.x0 < lay.name_x0 + 30)):
+                (lay.seq_x1 is None and t0.x0 < lay.name_x0 + 30))) or (
+                cfg.mode == "code" and lay.seq_x1 is not None and near_seq and
+                t0.x0 + len(t0.text.split()[0]) * t0.size * 0.6 <= lay.seq_x1 + 6):
             # nomor menempel ke nama dalam satu frasa ("329 GIC Gigi Sulung")
             m = re.match(r"^(\S+)\s+(.+)$", t0.text.strip())
             if m and cfg.seq_re.match(m.group(1)):
@@ -633,7 +669,7 @@ def analyse_line(ln: Line, lay: Layout, cfg: Config) -> RowInfo:
     # mode kode: "<nomor> <KODE> nama" bisa menyatu dalam satu frasa / nomor tanpa label NO
     if left and cfg.mode == "code" and not ri.seq:
         t0 = left[0]
-        mm = re.match(r"^(\d{1,4})\.?(?:\s+(.*))?$", t0.text.strip())
+        mm = re.match(r"^(\d{1,4}|[IVX]{1,5})\.?(?:\s+(.*))?$", t0.text.strip())
         if mm:
             rest = (mm.group(2) or "").strip()
             nxt = rest or (left[1].text.strip() if len(left) > 1 else "")
@@ -654,6 +690,13 @@ def analyse_line(ln: Line, lay: Layout, cfg: Config) -> RowInfo:
                 left[0] = Tok(rest_txt, t0.x0, t0.y0, t0.x1, t0.y1, t0.size, t0.bold)
             else:
                 left = left[1:]
+    if left and cfg.left_column_is_group and lay.name_x0 > 100:
+        lg = [t for t in left if t.x1 < lay.name_x0 - 5]
+        rest_l = [t for t in left if t not in lg]
+        if lg and rest_l and rest_l[0].x0 - lg[-1].x1 > 3 * lg[-1].size and \
+                lg[0].x0 < lay.name_x0 - 40:
+            ri.left_group = _norm(" ".join(t.text for t in lg))
+            left = [t for t in left if t not in lg]
     if left:
         ri.name = _norm(" ".join(t.text for t in left))
         ri.name_x0 = left[0].x0
@@ -857,6 +900,17 @@ def _parse_table(lines: list[Line], lay: Layout, cfg: Config, st: State,
     if not rows:
         return []
 
+    # label di satu baris & harganya di baris tepat di bawah tanpa nama ("TOTAL" /
+    # "35.764.500 ...", Mayapada hal. 46) → satu baris item
+    for k in range(len(rows) - 1):
+        a, b = rows[k], rows[k + 1]
+        if a.name and not (a.has_price or a.dash_only or a.seq or a.code or a.texts) \
+                and (b.has_price) and not (b.name or b.seq or b.code) \
+                and abs(b.line.cy - a.line.cy) <= cfg.tight * max(a.line.size, b.line.size) \
+                and re.match(r"(?i)^(sub\s?total|total|grand total|jumlah)\b", a.name):
+            b.name, b.name_x0, b.name_bold = a.name, a.name_x0, a.name_bold
+            a.name = ""
+
     # anchor
     def is_anchor(r: RowInfo) -> bool:
         if r.dash_only and cfg.dash_bold_is_group and r.name_bold and not r.seq and not r.code:
@@ -938,6 +992,21 @@ def _parse_table(lines: list[Line], lay: Layout, cfg: Config, st: State,
                 choice = prev_a
         else:
             choice = min(cand, key=lambda a: abs(rows[a].line.cy - r.line.cy))
+            if len(cand) == 2 and not r.has_price:
+                # petunjuk isi: nama baris kode yang berupa sambungan ("(PERIPHERAL)") atau
+                # nama yang menggantung ("... DENGAN") menarik baris teks di dekatnya
+                def _incomplete_start(a):
+                    nm = rows[a].name
+                    return bool(nm) and (nm[0] in "(-/&+," or nm[0].islower())
+                def _incomplete_end(a):
+                    nm = rows[a].name
+                    return bool(nm) and (nm.count("(") > nm.count(")") or
+                                         re.search(r"(?i)\b(dengan|dan|atau|with|and|or|of)$|[+/,&-]$", nm))
+                pa, na = cand[0], cand[1]
+                if na == k + 1 and _incomplete_start(na) and not (pa == k - 1 and _incomplete_end(pa)):
+                    choice = na
+                elif pa == k - 1 and _incomplete_end(pa) and not (na == k + 1 and _incomplete_start(na)):
+                    choice = pa
             if len(cand) == 1 and cfg.mode != "cluster" and not r.has_price:
                 a = cand[0]
                 # simetri untuk perataan tengah: baris di atas anchor wajib punya pasangan di bawah
@@ -966,7 +1035,13 @@ def _parse_table(lines: list[Line], lay: Layout, cfg: Config, st: State,
 
     items: list[dict] = []
     built: dict[int, dict] = {}
+    pctx = (st.section, st.table_title)
+    if st.extra.get("seq_parent_ctx") != pctx:
+        st.extra["seq_parent"] = ""
+        st.extra["seq_parent_ctx"] = pctx
     for k, r in enumerate(rows):
+        if r.left_group:
+            st.group = r.left_group
         if k in owner:
             a = owner[k]
             it = built.get(a)
@@ -976,6 +1051,7 @@ def _parse_table(lines: list[Line], lay: Layout, cfg: Config, st: State,
                 items.append(it)
                 it["_type"] = st.group or st.table_title or ""
                 it["_section"] = st.section
+                it["_parent"] = st.extra.get("seq_parent", "")
             it["_rows"].append(r)
             continue
         # baris teks bebas → judul grup / section
@@ -986,6 +1062,13 @@ def _parse_table(lines: list[Line], lay: Layout, cfg: Config, st: State,
             continue
         if not _is_group_text(r, cfg):
             continue
+        if cfg.seq_row_is_parent and r.seq and not r.code and not r.has_price:
+            # baris induk bernomor tanpa kode/harga berlabel golongan ("1 MINOR") → awalan
+            # nama sub-baris ("MINOR - OT ROOM"), konvensi Mayapada v1-v6
+            if cfg.seq_parent_re.search(r.name):
+                st.extra["seq_parent"] = r.name
+                continue
+            st.extra["seq_parent"] = ""
         if cfg.group_to_section_re and cfg.group_to_section_re.search(t):
             st.section = t
             st.group = ""
@@ -997,6 +1080,8 @@ def _parse_table(lines: list[Line], lay: Layout, cfg: Config, st: State,
         seq = next((r.seq for r in rs if r.seq), "")
         code = next((r.code for r in rs if r.code), "")
         name = _norm(" ".join(r.name for r in rs if r.name))
+        if it.get("_parent") and name and not name.upper().startswith(it["_parent"].upper()):
+            name = f"{it['_parent']} - {name}"
         name = re.sub(r"(\w)- (\w)", r"\1-\2", name) if False else name
         raw: dict[str, str] = {}
         for r in rs:

@@ -71,7 +71,7 @@ def _post(rec):
     rec["raw_price_text"] = {fix(k): v for k, v in rec["raw_price_text"].items()}
     # tabel menu kafetaria "NO | KATEGORI | KODE | NAMA MENU | TARIF" (hal. 120-121):
     # "BURGERS 0804110060001 Beef Burgers ..." → tipe = kategori, kode, nama
-    m = re.match(r"^(?:\d{1,4}\s+)?([A-Z][A-Z &/,.-]*?)\s+'?(\d{10,15})\s+(.+)$", rec["item_name"])
+    m = re.match(r"^(?:\d{1,4}\s+)?([A-Za-z][A-Za-z &/,.-]*?)\s+'?(\d{10,15})\s+(.+)$", rec["item_name"])
     if m and len(rec["item_code"]) < 6:
         rec["sales_item_type"], rec["item_code"], rec["item_name"] = m.group(1), m.group(2), m.group(3)
     # "<No> <KODE><NAMA>" menempel tanpa spasi di PDF (Lab hal. 100-105:
@@ -80,9 +80,9 @@ def _post(rec):
     m = re.match(r"^([A-Z]{1,4})\s(\d{6,14})\s+(\S.*)$", rec["item_name"])
     if m and not rec["item_code"].strip():
         rec["item_code"], rec["item_name"] = m.group(1) + m.group(2), m.group(3)
-    m = re.match(r"^(\d{1,4})\s+'?([A-Z]{0,4}\d{10,14})\s*(\S.*)$", rec["item_name"])
+    m = re.match(r"^(?:\d{1,4}\s+)?'?([A-Z]{0,4}\d{10,14})\s*([A-Za-z(].*)$", rec["item_name"])
     if m and not rec["item_code"]:
-        rec["item_code"], rec["item_name"] = m.group(2), m.group(3)
+        rec["item_code"], rec["item_name"] = m.group(1), m.group(2)
     if not rec["sales_item_type"]:
         rec["sales_item_type"] = rec["section"]
     _flag_unreadable(rec)
@@ -261,6 +261,9 @@ def parse_pdf(pdf_path) -> list[dict]:
     if n_code > 100:
         cfg.mode = "code"
         cfg.seq_is_anchor = False
+        cfg.seq_row_is_parent = True
+        cfg.seq_parent_re = re.compile(r"^(MINOR|MODERATE|MAJOR|SPECIAL|SPESIAL|SC\b|KECIL|SEDANG|"
+                                       r"BESAR|KHUSUS|GOLONGAN)", re.I)
     st = te.State()
     out = []
     started = False
