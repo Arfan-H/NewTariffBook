@@ -2,6 +2,86 @@
   {
     "hospital": "2026_Siloam Sriwijaya Palembang",
     "file": "2026_Siloam Sriwijaya Palembang.pdf",
+    "page": 3,
+    "section": "A. ADMINISTRATION FEES",
+    "sales_item_type": "OPD/Rawat Jalan",
+    "item_code": "",
+    "item_name": "ADMINISTRATION FEE GP CLINIC",
+    "prices": {
+      "Fees": 30000
+    },
+    "raw_price_text": {
+      "Fees": "30.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "2026_Siloam Sriwijaya Palembang",
+    "file": "2026_Siloam Sriwijaya Palembang.pdf",
+    "page": 3,
+    "section": "A. ADMINISTRATION FEES",
+    "sales_item_type": "OPD/Rawat Jalan",
+    "item_code": "",
+    "item_name": "ADMINISTRATION FEE SPECIALIST CLINIC",
+    "prices": {
+      "Fees": 30000
+    },
+    "raw_price_text": {
+      "Fees": "30.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "2026_Siloam Sriwijaya Palembang",
+    "file": "2026_Siloam Sriwijaya Palembang.pdf",
+    "page": 3,
+    "section": "A. ADMINISTRATION FEES",
+    "sales_item_type": "OPD/Rawat Jalan",
+    "item_code": "",
+    "item_name": "ADMINISTRATION FEE DENTIST",
+    "prices": {
+      "Fees": 30000
+    },
+    "raw_price_text": {
+      "Fees": "30.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "2026_Siloam Sriwijaya Palembang",
+    "file": "2026_Siloam Sriwijaya Palembang.pdf",
+    "page": 3,
+    "section": "A. ADMINISTRATION FEES",
+    "sales_item_type": "ED/Emergency Department",
+    "item_code": "",
+    "item_name": "ADMINISTRATION FEE EMERGENCY DEPARTMENT",
+    "prices": {
+      "Fees": 30000
+    },
+    "raw_price_text": {
+      "Fees": "30.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "2026_Siloam Sriwijaya Palembang",
+    "file": "2026_Siloam Sriwijaya Palembang.pdf",
+    "page": 3,
+    "section": "A. ADMINISTRATION FEES",
+    "sales_item_type": "IPD/ Rawat Inap",
+    "item_code": "",
+    "item_name": "ADMINISTRATION FEE INPATIENT",
+    "prices": {
+      "Fees": null
+    },
+    "raw_price_text": {
+      "Fees": "6% Max Rp. 2.000.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "2026_Siloam Sriwijaya Palembang",
+    "file": "2026_Siloam Sriwijaya Palembang.pdf",
     "page": 4,
     "section": "B. ROOM RATE",
     "sales_item_type": "KAMAR PERAWATAN",

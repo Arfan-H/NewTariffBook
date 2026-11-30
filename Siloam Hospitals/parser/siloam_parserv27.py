@@ -32,7 +32,7 @@ import tariff_engine as te  # noqa: E402
 
 CLASS_RE = re.compile(
     r"\b(ED|OPD|ODC|BASIC|STANDARD|DELUXE|SUPERIOR|VIP|VVIP|SUITE|EXECUTIVE|PRESIDEN\w*|"
-    r"CLASS|KELAS|ICU|ICCU|NICU|PICU|HCU|IMC|TARIF\w*|PRICE|HARGA|SILOAM)\b", re.I)
+    r"CLASS|KELAS|ICU|ICCU|NICU|PICU|HCU|IMC|TARIF\w*|PRICE|HARGA|SILOAM)\b|^FEES$", re.I)
 
 
 def make_config(pdf_path: Path) -> te.Config:
@@ -52,6 +52,7 @@ def make_config(pdf_path: Path) -> te.Config:
         header_inherit=True,
         text_clip=False,   # teks melewati batas sel Excel tetap utuh
         split_glued_price=True,
+        left_column_is_group=True,
         text_col_re=re.compile(r"^Sales Item Type$", re.I),
         type_col_re=re.compile(r"^Sales Item Type$", re.I),
     )

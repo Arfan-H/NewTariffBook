@@ -12,6 +12,11 @@ BUG 30E - Catatan "KETERANGAN :" di bawah tabel menempel ke item terakhir.
 BUG 30F - Tarif teks ("7 % dari total biaya perawatan", "Sesuai kebutuhan") → remarks.
 BUG 30G - Sel tarif teks yang di-merge vertikal ("Sesuai kebutuhan" AD013–AD020) diberlakukan
   ke semua item di sel tsb.
+BUG 30H - Halaman lanjutan: zona y header warisan membuang baris data (MR048, GB002, GB088).
+BUG 30I - Harga rata kanan berpadding kiri terbuang → kolom III kosong (OK128O dkk.).
+BUG 30J - Nama + beberapa harga dalam satu span (EN147 hal. 125) dipisah semua.
+BUG 30K - Nama terpotong ganti halaman (EN113A, EN148O) disambung bila jelas menggantung.
+BUG 30L - Potongan teks halaman penggolongan (tanpa kode/harga) dibuang.
 BUG 30D - Baris ber-kode tanpa harga terbuang, lanjutan namanya menempel ke item
   sebelumnya (hal. 86 "Fibroscan Ablation) Aritmia").
 ==============================
@@ -1133,6 +1138,21 @@ def _split_name_trailing_price(sp_dict: dict) -> list[dict]:
     return _split_span_by_tokens(sp_dict, txt, [prefix, suffix])
 
 
+def _split_name_multi_prices(sp_dict: dict) -> list[dict]:
+    """FIX BUG 30J (v30): nama + >=2 harga dalam satu span ("Stent Dengan Anestesi KGEH
+    14.180.000 15.598.000 ... 24.167.000", EN147 hal. 125) → nama + tiap harga terpisah.
+    Hanya berlaku bila bagian depan berakhir huruf/kurung (bukan angka)."""
+    txt = sp_dict.get("text", "")
+    mm = re.match(r"^(.*?[A-Za-z)\]])\s+((?:\d{1,3}(?:[.,]\d{3})+\s+)+\d{1,3}(?:[.,]\d{3})+)\s*$",
+                  txt.strip())
+    if not mm or len(mm.group(1).strip()) < 3:
+        return [sp_dict]
+    toks = [mm.group(1).strip()] + mm.group(2).split()
+    if not all(is_price_text(t) for t in toks[1:]):
+        return [sp_dict]
+    return _split_span_by_tokens(sp_dict, txt, toks)
+
+
 def _split_span_by_tokens(sp_dict: dict, txt: str, tokens: list[str]) -> list[dict]:
     """Helper: bagi span menjadi sub-span berdasarkan list token, proporsi karakter."""
     x0_total = sp_dict["bbox"][0]
@@ -1276,7 +1296,10 @@ def extract_spans(page: fitz.Page) -> list[Span]:
                             ))
                 else:
                     # Jalur normal: pakai teks dari dict
-                    sub_sps = _split_multi_price_span(sp)
+                    # FIX BUG 30J: span "nama  harga harga ..." dipisah dulu
+                    sub_sps = []
+                    for _s0 in _split_name_multi_prices(dict(sp, text=sp.get("text", "").strip())):
+                        sub_sps.extend(_split_multi_price_span(_s0))
                     for sub_sp in sub_sps:
                         sub_txt = sub_sp.get("text", "").strip()
                         if not sub_txt:
@@ -2288,7 +2311,13 @@ def assign_prices(
     prices_raw: dict[str, str]           = {c: ""   for c in col_names}
 
     for sp in row:
-        if sp.x0 < col_map.name_x_end - 20:
+        # FIX BUG 30I (v30): harga rata kanan dengan padding kiri ("7.186.000" x0=224, x1=277)
+        # dulu terbuang karena x0 < name_x_end-20 → kolom III kosong (OK128O dkk. hal. 92-105).
+        # Harga dinilai dari tepi kanan; teks lain tetap memakai x0.
+        if is_price_text(sp.text.strip()):
+            if sp.x1 < col_map.name_x_end + 5:
+                continue
+        elif sp.x0 < col_map.name_x_end - 20:
             continue
         if col_map.remarks_x is not None and sp.x0 >= col_map.remarks_x - 10:
             continue
@@ -2696,6 +2725,7 @@ def parse_page(
     inherited_col_map: Optional[ColMap] = None,
     inherited_section: str = "",
     inherited_type:    str = "",
+    inherited_last_item: Optional["TariffItem"] = None,
 ) -> tuple[list[TariffItem], Optional[ColMap], str, str]:
     spans = extract_spans(page)
     if not spans:
@@ -2736,8 +2766,14 @@ def parse_page(
     col_map = detect_column_map(rows, page_height=page.rect.height)
     if col_map is None:
         col_map = detect_column_map_fallback(rows)
-    if col_map is None:
-        col_map = inherited_col_map
+    if col_map is None and inherited_col_map is not None:
+        # FIX BUG 30H (v30): halaman lanjutan memakai kolom warisan, tetapi zona y pita
+        # header halaman sebelumnya TIDAK berlaku di halaman ini. Dulu baris data yang
+        # kebetulan berada di y tsb dianggap header & dibuang (MR048 hal. 77, GB002 hal. 40,
+        # GB088 hal. 42).
+        from dataclasses import replace as _dc_replace
+        col_map = _dc_replace(inherited_col_map, y_header=-1.0, y_header_end=-1.0,
+                              y_header_last_row=-1.0)
     if col_map is None:
         return [], None, inherited_section, inherited_type
 
@@ -2782,6 +2818,15 @@ def parse_page(
     current_section  = inherited_section
     current_type     = inherited_type
     last_item: Optional[TariffItem] = None
+    # FIX BUG 30K (v30): nama item yang terpotong di akhir halaman ("... Corpus Alienum Dengan",
+    # EN113A hal. 117) dilanjutkan di awal halaman berikutnya ("Anestesi KGEH (Jasa Dokter
+    # Anestesi)"). Item terakhir halaman sebelumnya dipakai sebagai last_item HANYA bila namanya
+    # jelas menggantung (kata sambung di akhir / kurung belum ditutup).
+    if inherited_last_item is not None:
+        _n = inherited_last_item.item_name.strip()
+        if _n.count("(") > _n.count(")") or re.search(
+                r"(?i)\b(dengan|dan|atau|tanpa|untuk|per|di|ke|of|with|and|or)$|[+/,&-]$", _n):
+            last_item = inherited_last_item
     next_header_idx  = 0
     # FIX BUG 15C: track y koordinat baris section/type terakhir untuk deteksi multi-line wrap
     _last_header_row_y: float = -999.0
@@ -3131,10 +3176,15 @@ def parse_pdf(pdf_path: str | Path, password: Optional[str] = None) -> list[dict
             inherited_col_map=col_map,
             inherited_section=section,
             inherited_type=sales_type,
+            inherited_last_item=all_items[-1] if all_items else None,
         )
         all_items.extend(items)
     doc.close()
-    return _move_text_tariff([asdict(item) for item in all_items])
+    out = _move_text_tariff([asdict(item) for item in all_items])
+    # FIX BUG 30L (v30): potongan teks halaman penggolongan operasi (hal. 194-195: "ONCOLOGY
+    # PEDIATRIK SEDANG II TRAUMA -") tanpa kode, tanpa harga & tanpa keterangan bukan item tarif
+    return [it for it in out if it["item_code"] or any(v for v in it["prices"].values())
+            or it.get("remarks")]
 
 
 # FIX BUG 30F (v30): tarif berupa teks di kolom TARIF ("7 % dari total / biaya perawatan",

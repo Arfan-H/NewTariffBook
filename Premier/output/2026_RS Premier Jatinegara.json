@@ -13256,19 +13256,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 65,
     "section": "TARIF RAWAT INAP",
-    "sales_item_type": "VISIT DOKTER RAWAT INAP",
-    "item_code": "A",
-    "item_name": "DOKTER SPESIALIS",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": ""
-  },
-  {
-    "hospital": "RS Premier Jatinegara",
-    "file": "2026_RS Premier Jatinegara.pdf",
-    "page": 65,
-    "section": "TARIF RAWAT INAP",
-    "sales_item_type": "VISIT DOKTER RAWAT INAP",
+    "sales_item_type": "A. DOKTER SPESIALIS",
     "item_code": "1",
     "item_name": "Jasa Visite Perawatan / IMC / Stroke Unit / Perina",
     "prices": {
@@ -13290,7 +13278,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 65,
     "section": "TARIF RAWAT INAP",
-    "sales_item_type": "VISIT DOKTER RAWAT INAP",
+    "sales_item_type": "A. DOKTER SPESIALIS",
     "item_code": "2",
     "item_name": "Jasa Visite ICU/ICCU - NICU/ PICU",
     "prices": {
@@ -13308,7 +13296,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 65,
     "section": "TARIF RAWAT INAP",
-    "sales_item_type": "VISIT DOKTER RAWAT INAP",
+    "sales_item_type": "A. DOKTER SPESIALIS",
     "item_code": "3",
     "item_name": "Jasa Dokter Visite - Isolasi/ Khusus *",
     "prices": {
@@ -13326,7 +13314,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 65,
     "section": "TARIF RAWAT INAP",
-    "sales_item_type": "VISIT DOKTER RAWAT INAP",
+    "sales_item_type": "A. DOKTER SPESIALIS",
     "item_code": "4",
     "item_name": "Jasa Monitoring ICU/ICCU - NICU/PICU (Intensivist)",
     "prices": {
@@ -13344,7 +13332,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 65,
     "section": "TARIF RAWAT INAP",
-    "sales_item_type": "VISIT DOKTER RAWAT INAP",
+    "sales_item_type": "A. DOKTER SPESIALIS",
     "item_code": "5",
     "item_name": "Jasa Intensive ICU/ICCU - NICU/PICU (Intensivist)",
     "prices": {
@@ -13362,7 +13350,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 65,
     "section": "TARIF RAWAT INAP",
-    "sales_item_type": "VISIT DOKTER RAWAT INAP",
+    "sales_item_type": "A. DOKTER SPESIALIS",
     "item_code": "6",
     "item_name": "Jasa Post Operasi Jantung (onsite) - ICU / ICCU",
     "prices": {
@@ -13380,7 +13368,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 65,
     "section": "TARIF RAWAT INAP",
-    "sales_item_type": "VISIT DOKTER RAWAT INAP",
+    "sales_item_type": "A. DOKTER SPESIALIS",
     "item_code": "7",
     "item_name": "Konsultasi Dokter luar dengan keahlian khusus**",
     "prices": {
@@ -13402,7 +13390,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 65,
     "section": "TARIF RAWAT INAP",
-    "sales_item_type": "VISIT DOKTER RAWAT INAP",
+    "sales_item_type": "A. DOKTER SPESIALIS",
     "item_code": "8",
     "item_name": "Jasa Medis ON-SITE",
     "prices": {
@@ -13424,7 +13412,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 65,
     "section": "TARIF RAWAT INAP",
-    "sales_item_type": "VISIT DOKTER RAWAT INAP",
+    "sales_item_type": "A. DOKTER SPESIALIS",
     "item_code": "9",
     "item_name": "Jasa Tim Dokter Paliatif",
     "prices": {
@@ -13442,7 +13430,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 65,
     "section": "TARIF RAWAT INAP",
-    "sales_item_type": "VISIT DOKTER RAWAT INAP",
+    "sales_item_type": "A. DOKTER SPESIALIS",
     "item_code": "10",
     "item_name": "Jasa Tim Pelayanan Stroke Unit",
     "prices": {
@@ -13460,19 +13448,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 65,
     "section": "TARIF RAWAT INAP",
-    "sales_item_type": "VISIT DOKTER RAWAT INAP",
-    "item_code": "B",
-    "item_name": "DOKTER UMUM",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": ""
-  },
-  {
-    "hospital": "RS Premier Jatinegara",
-    "file": "2026_RS Premier Jatinegara.pdf",
-    "page": 65,
-    "section": "TARIF RAWAT INAP",
-    "sales_item_type": "VISIT DOKTER RAWAT INAP",
+    "sales_item_type": "B. DOKTER UMUM",
     "item_code": "1",
     "item_name": "Jasa Jaga ICU/ICCU - NICU/ PICU - Dokter Umum",
     "prices": {
@@ -13494,7 +13470,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 65,
     "section": "TARIF RAWAT INAP",
-    "sales_item_type": "VISIT DOKTER RAWAT INAP",
+    "sales_item_type": "B. DOKTER UMUM",
     "item_code": "2",
     "item_name": "Jasa Dokter Umum UGD",
     "prices": {
@@ -13516,7 +13492,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 65,
     "section": "TARIF RAWAT INAP",
-    "sales_item_type": "VISIT DOKTER RAWAT INAP",
+    "sales_item_type": "B. DOKTER UMUM",
     "item_code": "3",
     "item_name": "Jasa Layanan Dokter Bangsal",
     "prices": {
@@ -13538,7 +13514,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 65,
     "section": "TARIF RAWAT INAP",
-    "sales_item_type": "VISIT DOKTER RAWAT INAP",
+    "sales_item_type": "B. DOKTER UMUM",
     "item_code": "4",
     "item_name": "Jasa Pengkajian Angiografi - Dokter Umum",
     "prices": {
@@ -31997,8 +31973,8 @@
     "page": 116,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
-    "item_code": "2",
-    "item_name": "OPERASI BESAR KHUSUS - Kraniotomi / Trepanasi Konvensional - Koreksi Likworhoe",
+    "item_code": "",
+    "item_name": "OPERASI BESAR KHUSUS - Kraniotomi / Trepanasi Konvensional - 2. Koreksi Likworhoe",
     "prices": {
       "Premier / Suite (Rp)": 48500000,
       "KELAS I (Rp)": 37000000,
@@ -32019,8 +31995,8 @@
     "page": 116,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
-    "item_code": "3",
-    "item_name": "OPERASI BESAR KHUSUS - Kraniotomi / Trepanasi Konvensional - Penyakit Vaskuler",
+    "item_code": "",
+    "item_name": "OPERASI BESAR KHUSUS - Kraniotomi / Trepanasi Konvensional - 3. Penyakit Vaskuler",
     "prices": {
       "Premier / Suite (Rp)": 60300000,
       "KELAS I (Rp)": 41600000,
@@ -32041,8 +32017,8 @@
     "page": 116,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
-    "item_code": "4",
-    "item_name": "OPERASI BESAR KHUSUS - Kraniotomi / Trepanasi Konvensional - Epidural / Subdural Hematoma",
+    "item_code": "",
+    "item_name": "OPERASI BESAR KHUSUS - Kraniotomi / Trepanasi Konvensional - 4. Epidural / Subdural Hematoma",
     "prices": {
       "Premier / Suite (Rp)": 48500000,
       "KELAS I (Rp)": 37000000,
@@ -32151,8 +32127,8 @@
     "page": 116,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
-    "item_code": "3",
-    "item_name": "OPERASI BESAR KHUSUS - Kraniotomi / Trepanasi Bedah Mikro - Traspenoidal Approach",
+    "item_code": "",
+    "item_name": "OPERASI BESAR KHUSUS - Kraniotomi / Trepanasi Bedah Mikro - 3. Traspenoidal Approach",
     "prices": {
       "Premier / Suite (Rp)": 60300000,
       "KELAS I (Rp)": 41600000,
@@ -32305,8 +32281,8 @@
     "page": 117,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
-    "item_code": "1",
-    "item_name": "OPERASI BESAR KHUSUS - Rekonstruksi Meningoensefalokel - Kranial Anterior / Posterior",
+    "item_code": "",
+    "item_name": "OPERASI BESAR KHUSUS - Rekonstruksi Meningoensefalokel - 1. Kranial Anterior / Posterior",
     "prices": {
       "Premier / Suite (Rp)": 48500000,
       "KELAS I (Rp)": 37000000,
@@ -32327,8 +32303,8 @@
     "page": 117,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
-    "item_code": "2",
-    "item_name": "OPERASI BESAR KHUSUS - Rekonstruksi Meningoensefalokel - Spinal (Spina Bifida)",
+    "item_code": "",
+    "item_name": "OPERASI BESAR KHUSUS - Rekonstruksi Meningoensefalokel - 2. Spinal (Spina Bifida)",
     "prices": {
       "Premier / Suite (Rp)": 48500000,
       "KELAS I (Rp)": 37000000,
@@ -32547,8 +32523,8 @@
     "page": 117,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
-    "item_code": "2",
-    "item_name": "OPERASI BESAR KHUSUS - Neuroplasti / Anastomosis & Eksplorasi - Konvensional",
+    "item_code": "",
+    "item_name": "OPERASI BESAR KHUSUS - Neuroplasti / Anastomosis & Eksplorasi - 2. Konvensional",
     "prices": {
       "Premier / Suite (Rp)": 48500000,
       "KELAS I (Rp)": 37000000,
@@ -32569,20 +32545,8 @@
     "page": 117,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
-    "item_code": "IX",
-    "item_name": "OPERASI BESAR KHUSUS - Anastomosis / Pemasangan Pintasan",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": ""
-  },
-  {
-    "hospital": "RS Premier Jatinegara",
-    "file": "2026_RS Premier Jatinegara.pdf",
-    "page": 117,
-    "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
-    "item_code": "1",
-    "item_name": "OPERASI BESAR KHUSUS - Ventrikulo Atrium (VA- Shunt)",
+    "item_code": "",
+    "item_name": "OPERASI BESAR KHUSUS - Anastomosis / Pemasangan Pintasan - 1. Ventrikulo Atrium (VA- Shunt)",
     "prices": {
       "Premier / Suite (Rp)": 48500000,
       "KELAS I (Rp)": 37000000,
@@ -32603,8 +32567,8 @@
     "page": 117,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
-    "item_code": "2",
-    "item_name": "OPERASI BESAR KHUSUS - Ventrikulo Peritonium (VP-Shunt)",
+    "item_code": "",
+    "item_name": "OPERASI BESAR KHUSUS - Anastomosis / Pemasangan Pintasan - 2. Ventrikulo Peritonium (VP-Shunt)",
     "prices": {
       "Premier / Suite (Rp)": 48500000,
       "KELAS I (Rp)": 37000000,
@@ -32625,20 +32589,8 @@
     "page": 117,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
-    "item_code": "X",
-    "item_name": "OPERASI BESAR KHUSUS - Complicated Functional Neurosurgery",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": ""
-  },
-  {
-    "hospital": "RS Premier Jatinegara",
-    "file": "2026_RS Premier Jatinegara.pdf",
-    "page": 117,
-    "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
-    "item_code": "1",
-    "item_name": "OPERASI BESAR KHUSUS - Operasi Stereotaktik",
+    "item_code": "",
+    "item_name": "OPERASI BESAR KHUSUS - Complicated Functional Neurosurgery - 1. Operasi Stereotaktik",
     "prices": {
       "Premier / Suite (Rp)": 61400000,
       "KELAS I (Rp)": 41600000,
@@ -32659,8 +32611,8 @@
     "page": 117,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
-    "item_code": "2",
-    "item_name": "OPERASI BESAR KHUSUS - Perkutaneus Paravertebral / Viseral Blok",
+    "item_code": "",
+    "item_name": "OPERASI BESAR KHUSUS - Complicated Functional Neurosurgery - 2. Perkutaneus Paravertebral / Viseral Blok",
     "prices": {
       "Premier / Suite (Rp)": 61400000,
       "KELAS I (Rp)": 41600000,
@@ -32681,8 +32633,8 @@
     "page": 117,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
-    "item_code": "3",
-    "item_name": "OPERASI BESAR KHUSUS - Perkutaneus Kordotomi",
+    "item_code": "",
+    "item_name": "OPERASI BESAR KHUSUS - Complicated Functional Neurosurgery - 3. Perkutaneus Kordotomi",
     "prices": {
       "Premier / Suite (Rp)": 61400000,
       "KELAS I (Rp)": 41600000,
@@ -32857,20 +32809,8 @@
     "page": 118,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
-    "item_code": "XVI",
-    "item_name": "OPERASI SEDANG - Eksptirpasi Tumor",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": ""
-  },
-  {
-    "hospital": "RS Premier Jatinegara",
-    "file": "2026_RS Premier Jatinegara.pdf",
-    "page": 118,
-    "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
-    "item_code": "1",
-    "item_name": "OPERASI SEDANG - Ekstirpasi Kista Jinak Kranium",
+    "item_code": "",
+    "item_name": "OPERASI SEDANG - Eksptirpasi Tumor - 1. Ekstirpasi Kista Jinak Kranium",
     "prices": {
       "Premier / Suite (Rp)": 23900000,
       "KELAS I (Rp)": 20800000,
@@ -32891,8 +32831,8 @@
     "page": 118,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
-    "item_code": "2",
-    "item_name": "OPERASI SEDANG - Ekstirpasi Eksostose Tulang",
+    "item_code": "",
+    "item_name": "OPERASI SEDANG - Eksptirpasi Tumor - 2. Ekstirpasi Eksostose Tulang",
     "prices": {
       "Premier / Suite (Rp)": 23900000,
       "KELAS I (Rp)": 20800000,
@@ -33057,14 +32997,12 @@
     "page": 119,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
-    "item_code": "8",
-    "item_name": "Jika diperlukan penyimpanan tempurung kepala dikenakan charge Rp",
+    "item_code": "",
+    "item_name": "8. Jika diperlukan penyimpanan tempurung kepala dikenakan charge Rp 25.000",
     "prices": {
-      "KELAS I (Rp)": 25000,
       "KELAS II (Rp)": null
     },
     "raw_price_text": {
-      "KELAS I (Rp)": "25.000",
       "KELAS II (Rp)": "perminggu"
     },
     "remarks": ""
@@ -33362,7 +33300,7 @@
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
     "item_code": "14",
-    "item_name": "Laparascopy Inguinal Hernia",
+    "item_name": "Laparascopy Inguinal Hernia 1 Sisi",
     "prices": {
       "Premier / Suite (Rp)": 20800000,
       "Kelas I (Rp)": 14300000,
@@ -33375,18 +33313,6 @@
       "Kelas II (Rp)": "12.200.000",
       "Kelas III (Rp)": "7.700.000"
     },
-    "remarks": ""
-  },
-  {
-    "hospital": "RS Premier Jatinegara",
-    "file": "2026_RS Premier Jatinegara.pdf",
-    "page": 120,
-    "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
-    "item_code": "1",
-    "item_name": "Sisi",
-    "prices": {},
-    "raw_price_text": {},
     "remarks": ""
   },
   {

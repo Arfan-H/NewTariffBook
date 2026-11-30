@@ -52,7 +52,7 @@ def make_config(pdf_path: Path) -> te.Config:
         code_label_re=re.compile(r"^(KODE(\s+ITEM)?|KODE ITEM)$", re.I),
         text_col_re=re.compile(r"^(KAMAR|OPERASI|KAMAR\s+OPERASI|KETERANGAN|GOLONGAN)$", re.I),
         mode="code",
-        code_re=re.compile(r"^(?P<code>[A-Z]{1,7}\d{3,}[A-Z0-9]{0,4}/?)(?=\s|$)"),
+        code_re=re.compile(r"^(?P<code>[A-Z]{1,7}\d{3,}[A-Z0-9]{0,4}/?|[A-Z]{2,4}\d{2})(?=\s|$)"),
         valign="center",  # kode di tengah blok nama, harga di baris terakhir (hal. 51)
         tight=1.45,
         skip_line_res=[
