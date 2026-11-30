@@ -1284,22 +1284,22 @@
       "KELAS 2": 140000,
       "KELAS 1": 170000,
       "VIP": 200000,
-      "KELAS": 200000,
       "SUITE": 220000,
       "EXECUTIVE SUITE": 220000,
       "SILOAM SUITE": 260000,
-      "PRESIDENTIAL SUITE": 260000
+      "PRESIDENTIAL SUITE": 260000,
+      "VVIP": 200000
     },
     "raw_price_text": {
       "KELAS 3": "120.000",
       "KELAS 2": "140.000",
       "KELAS 1": "170.000",
       "VIP": "200.000",
-      "KELAS": "200.000",
       "SUITE": "220.000",
       "EXECUTIVE SUITE": "220.000",
       "SILOAM SUITE": "260.000",
-      "PRESIDENTIAL SUITE": "260.000"
+      "PRESIDENTIAL SUITE": "260.000",
+      "VVIP": "200.000"
     },
     "remarks": ""
   },
@@ -1316,22 +1316,22 @@
       "KELAS 2": 180000,
       "KELAS 1": 220000,
       "VIP": 260000,
-      "KELAS": 260000,
       "SUITE": 280000,
       "EXECUTIVE SUITE": 280000,
       "SILOAM SUITE": 340000,
-      "PRESIDENTIAL SUITE": 340000
+      "PRESIDENTIAL SUITE": 340000,
+      "VVIP": 260000
     },
     "raw_price_text": {
       "KELAS 3": "150.000",
       "KELAS 2": "180.000",
       "KELAS 1": "220.000",
       "VIP": "260.000",
-      "KELAS": "260.000",
       "SUITE": "280.000",
       "EXECUTIVE SUITE": "280.000",
       "SILOAM SUITE": "340.000",
-      "PRESIDENTIAL SUITE": "340.000"
+      "PRESIDENTIAL SUITE": "340.000",
+      "VVIP": "260.000"
     },
     "remarks": ""
   },
@@ -1348,22 +1348,22 @@
       "KELAS 2": 375000,
       "KELAS 1": 400000,
       "VIP": 425000,
-      "KELAS": 425000,
       "SUITE": 450000,
       "EXECUTIVE SUITE": 450000,
       "SILOAM SUITE": 475000,
-      "PRESIDENTIAL SUITE": 475000
+      "PRESIDENTIAL SUITE": 475000,
+      "VVIP": 425000
     },
     "raw_price_text": {
       "KELAS 3": "350.000",
       "KELAS 2": "375.000",
       "KELAS 1": "400.000",
       "VIP": "425.000",
-      "KELAS": "425.000",
       "SUITE": "450.000",
       "EXECUTIVE SUITE": "450.000",
       "SILOAM SUITE": "475.000",
-      "PRESIDENTIAL SUITE": "475.000"
+      "PRESIDENTIAL SUITE": "475.000",
+      "VVIP": "425.000"
     },
     "remarks": ""
   },
@@ -1380,22 +1380,22 @@
       "KELAS 2": 30000,
       "KELAS 1": 30000,
       "VIP": 40000,
-      "KELAS": 40000,
       "SUITE": 40000,
       "EXECUTIVE SUITE": 40000,
       "SILOAM SUITE": 40000,
-      "PRESIDENTIAL SUITE": 40000
+      "PRESIDENTIAL SUITE": 40000,
+      "VVIP": 40000
     },
     "raw_price_text": {
       "KELAS 3": "30.000",
       "KELAS 2": "30.000",
       "KELAS 1": "30.000",
       "VIP": "40.000",
-      "KELAS": "40.000",
       "SUITE": "40.000",
       "EXECUTIVE SUITE": "40.000",
       "SILOAM SUITE": "40.000",
-      "PRESIDENTIAL SUITE": "40.000"
+      "PRESIDENTIAL SUITE": "40.000",
+      "VVIP": "40.000"
     },
     "remarks": ""
   },
@@ -1412,22 +1412,22 @@
       "KELAS 2": 160000,
       "KELAS 1": 200000,
       "VIP": 240000,
-      "KELAS": 240000,
       "SUITE": 260000,
       "EXECUTIVE SUITE": 260000,
       "SILOAM SUITE": 310000,
-      "PRESIDENTIAL SUITE": 310000
+      "PRESIDENTIAL SUITE": 310000,
+      "VVIP": 240000
     },
     "raw_price_text": {
       "KELAS 3": "140.000",
       "KELAS 2": "160.000",
       "KELAS 1": "200.000",
       "VIP": "240.000",
-      "KELAS": "240.000",
       "SUITE": "260.000",
       "EXECUTIVE SUITE": "260.000",
       "SILOAM SUITE": "310.000",
-      "PRESIDENTIAL SUITE": "310.000"
+      "PRESIDENTIAL SUITE": "310.000",
+      "VVIP": "240.000"
     },
     "remarks": ""
   },
@@ -1444,22 +1444,22 @@
       "KELAS 2": 180000,
       "KELAS 1": 220000,
       "VIP": 260000,
-      "KELAS": 260000,
       "SUITE": 280000,
       "EXECUTIVE SUITE": 280000,
       "SILOAM SUITE": 340000,
-      "PRESIDENTIAL SUITE": 340000
+      "PRESIDENTIAL SUITE": 340000,
+      "VVIP": 260000
     },
     "raw_price_text": {
       "KELAS 3": "150.000",
       "KELAS 2": "180.000",
       "KELAS 1": "220.000",
       "VIP": "260.000",
-      "KELAS": "260.000",
       "SUITE": "280.000",
       "EXECUTIVE SUITE": "280.000",
       "SILOAM SUITE": "340.000",
-      "PRESIDENTIAL SUITE": "340.000"
+      "PRESIDENTIAL SUITE": "340.000",
+      "VVIP": "260.000"
     },
     "remarks": ""
   },
@@ -1476,22 +1476,22 @@
       "KELAS 2": 420000,
       "KELAS 1": 420000,
       "VIP": 420000,
-      "KELAS": 420000,
       "SUITE": 420000,
       "EXECUTIVE SUITE": 420000,
       "SILOAM SUITE": 420000,
-      "PRESIDENTIAL SUITE": 420000
+      "PRESIDENTIAL SUITE": 420000,
+      "VVIP": 420000
     },
     "raw_price_text": {
       "KELAS 3": "420.000",
       "KELAS 2": "420.000",
       "KELAS 1": "420.000",
       "VIP": "420.000",
-      "KELAS": "420.000",
       "SUITE": "420.000",
       "EXECUTIVE SUITE": "420.000",
       "SILOAM SUITE": "420.000",
-      "PRESIDENTIAL SUITE": "420.000"
+      "PRESIDENTIAL SUITE": "420.000",
+      "VVIP": "420.000"
     },
     "remarks": ""
   },

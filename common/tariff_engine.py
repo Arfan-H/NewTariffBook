@@ -198,6 +198,7 @@ class Config:
     group_needs_bold: bool = False
     dash_bold_is_group: bool = True  # baris semua "-" + nama bold → judul grup
     price_rows_are_items: bool = True  # (mode seq/code) baris harga + nama tanpa nomor = item
+    seq_is_anchor: bool = True       # (mode code) baris bernomor tanpa kode juga awal item
     dash_rows_are_groups: bool = False  # baris nama + semua "-" tanpa nomor = judul grup
     parent_prefix: bool = True       # item bernomor tanpa harga diikuti sub-item → prefix nama
     header_inherit: bool = True
@@ -578,6 +579,19 @@ def analyse_line(ln: Line, lay: Layout, cfg: Config) -> RowInfo:
             if m and cfg.seq_re.match(m.group(1)):
                 ri.seq = m.group(1).rstrip(".")
                 left[0] = Tok(m.group(2), t0.x0, t0.y0, t0.x1, t0.y1, t0.size, t0.bold, t0.color)
+    # mode kode: "<nomor> <KODE> nama" bisa menyatu dalam satu frasa / nomor tanpa label NO
+    if left and cfg.mode == "code" and not ri.seq:
+        t0 = left[0]
+        mm = re.match(r"^(\d{1,4})\.?(?:\s+(.*))?$", t0.text.strip())
+        if mm:
+            rest = (mm.group(2) or "").strip()
+            nxt = rest or (left[1].text.strip() if len(left) > 1 else "")
+            if (not rest and len(left) == 1) or cfg.code_re.match(nxt):
+                ri.seq = mm.group(1)
+                if rest:
+                    left[0] = Tok(rest, t0.x0, t0.y0, t0.x1, t0.y1, t0.size, t0.bold, t0.color)
+                else:
+                    left = left[1:]
     if left:
         t0 = left[0]
         m = cfg.code_re.match(t0.text.strip())
@@ -795,7 +809,7 @@ def _parse_table(lines: list[Line], lay: Layout, cfg: Config, st: State,
         if r.dash_only and cfg.dash_bold_is_group and r.name_bold and not r.seq and not r.code:
             return False
         if cfg.mode in ("seq", "code"):
-            if r.seq or r.code:
+            if r.code or (r.seq and (cfg.seq_is_anchor or cfg.mode == "seq")):
                 return True
             # baris ber-harga dengan nama sendiri (sub-item tanpa nomor/kode) = item baru
             if cfg.price_rows_are_items and (r.has_price or (r.dash_only and not cfg.dash_rows_are_groups)) \

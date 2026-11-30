@@ -18074,7 +18074,7 @@
     "page": 21,
     "section": "CHEMOTHERAPY PROCEDURE",
     "item_code": "",
-    "item_name": "Total",
+    "item_name": "Doctor Fee Chemotherapy - Total",
     "sales_item_type": "10% 20% 40% 50% 60%",
     "golongan": "",
     "prices": {
@@ -18178,7 +18178,7 @@
     "page": 21,
     "section": "CHEMOTHERAPY PROCEDURE",
     "item_code": "",
-    "item_name": "Total",
+    "item_name": "Doctor Fee Chemotherapy - Total",
     "sales_item_type": "CHEMOTHERAPY PROCEDURE - Professor",
     "golongan": "",
     "prices": {
@@ -19767,7 +19767,7 @@
     "page": 24,
     "section": "ESWL",
     "item_code": "",
-    "item_name": "TOTAL",
+    "item_name": "ESWL ROOM - TOTAL",
     "sales_item_type": "ESWL",
     "golongan": "",
     "prices": {
@@ -19875,7 +19875,7 @@
     "page": 24,
     "section": "ESWL",
     "item_code": "",
-    "item_name": "TOTAL",
+    "item_name": "ESWL ROOM - TOTAL",
     "sales_item_type": "ESWL",
     "golongan": "",
     "prices": {
@@ -19983,7 +19983,7 @@
     "page": 24,
     "section": "ESWL",
     "item_code": "",
-    "item_name": "TOTAL",
+    "item_name": "ESWL ROOM - TOTAL",
     "sales_item_type": "ESWL",
     "golongan": "",
     "prices": {
