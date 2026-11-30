@@ -30,6 +30,7 @@ KEPUTUSAN DESAIN (mengikuti v1-v6)
    "SPECIAL III", "Moderate"), sales_item_type = judul halaman, prices = {}.
    Halaman 2 kolom (Bandung) dibaca per kolom kiri lalu kanan.
 """
+import collections
 import json
 import re
 import sys
@@ -229,22 +230,52 @@ def _parse_golongan_page(page, page_no, cfg, st, filename) -> list[dict]:
 TOTAL_RE = re.compile(r"^(TOTAL|TOTAL BIAYA|SUB\s?TOTAL|GRAND TOTAL)$", re.I)
 
 
+_ROLE_SUFFIX_RE = re.compile(r"(?i)\s+(dokter\s+(operator|anest\w*)|equipment|operator|anest\w*)$")
+
+
 def _name_totals(items: list[dict]) -> list[dict]:
-    """Baris "TOTAL" tanpa kode di blok paket (Cath Lab hal. 27, Broncos-Endos hal. 25)
-    → "<item pertama blok> - TOTAL" agar tidak menjadi nama generik "TOTAL"."""
-    first = None
-    sec = None
+    """Baris "TOTAL" tanpa kode di blok paket (Cath Lab hal. 27, Broncos-Endos hal. 22-25)
+    → "<nama blok> - TOTAL" agar tidak menjadi nama generik "TOTAL".
+    Nama blok = item pertama blok; bila item pertama sama di banyak blok (mis. "Endoscopy
+    Room" di tiap paket endoskopi) dipakai item pertama yang unik, tanpa akhiran peran
+    ("COLONOSCOPY Dokter Operator" → "COLONOSCOPY", paket ESWL → "ESWL 1")."""
+    blocks = []          # (section, [item...], total_rec)
+    cur, sec = [], None
     for rec in items:
         if rec["section"] != sec:
-            first, sec = None, rec["section"]
+            cur, sec = [], rec["section"]
         if not rec["prices"]:
             continue
-        if TOTAL_RE.match(rec["item_name"].strip()):
-            if first:
-                rec["item_name"] = f"{first} - {rec['item_name'].strip()}"
-            first = None
-        elif first is None:
-            first = rec["item_name"]
+        nm = rec["item_name"].strip()
+        if TOTAL_RE.match(nm.split(" - ")[-1].strip()):
+            # "MINOR - TOTAL" (sudah berawalan induk bernomor) = penutup blok, namanya tetap
+            if cur and TOTAL_RE.match(nm):
+                blocks.append((sec, cur, rec))
+            cur = []
+        else:
+            cur.append(rec)
+    member = collections.Counter((sec, r["item_name"].strip().upper()) for sec, blk, _ in blocks for r in blk)
+    for sec, blk, tot in blocks:
+        name = blk[0]["item_name"].strip()
+        if member[(sec, name.upper())] > 1:
+            # item pertama bukan pembeda paket → item pertama yang unik di section ini
+            uniq = [r["item_name"].strip() for r in blk if member[(sec, r["item_name"].strip().upper())] == 1]
+            if uniq:
+                name = _ROLE_SUFFIX_RE.sub("", uniq[0]) or uniq[0]
+        tot["item_name"] = f"{name} - {tot['item_name'].strip()}"
+        tot["_block"] = name
+    # komponen generik paket ("OT ROOM" di tiap paket Pain Clinic, tarif berbeda per paket)
+    # → "<nama blok> - OT ROOM" agar tidak bentrok antar paket
+    prices_by = collections.defaultdict(set)
+    for sec, blk, _ in blocks:
+        for r in blk[1:]:
+            prices_by[(sec, r["item_name"].strip().upper())].add(tuple(sorted(r["prices"].items())))
+    for sec, blk, tot in blocks:
+        for r in blk[1:]:
+            if len(prices_by[(sec, r["item_name"].strip().upper())]) > 1 \
+                    and not r["item_name"].upper().startswith(tot["_block"].upper()):
+                r["item_name"] = f"{tot['_block']} - {r['item_name'].strip()}"
+        tot.pop("_block", None)
     return items
 
 

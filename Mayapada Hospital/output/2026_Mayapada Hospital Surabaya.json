@@ -18002,7 +18002,7 @@
     "section": "CHEMOTHERAPY PROCEDURE",
     "item_code": "1",
     "item_name": "Doctor Fee Chemotherapy",
-    "sales_item_type": "10% 20% 40% 50% 60%",
+    "sales_item_type": "CHEMOTHERAPY PROCEDURE",
     "golongan": "",
     "prices": {
       "ODC/OPD": 1250000,
@@ -18031,7 +18031,7 @@
     "section": "CHEMOTHERAPY PROCEDURE",
     "item_code": "2",
     "item_name": "Procedure Chemotherapy",
-    "sales_item_type": "10% 20% 40% 50% 60%",
+    "sales_item_type": "CHEMOTHERAPY PROCEDURE",
     "golongan": "",
     "prices": {
       "ODC/OPD": 1000000,
@@ -18060,7 +18060,7 @@
     "section": "CHEMOTHERAPY PROCEDURE",
     "item_code": "3",
     "item_name": "Chemotherapy Room",
-    "sales_item_type": "10% 20% 40% 50% 60%",
+    "sales_item_type": "CHEMOTHERAPY PROCEDURE",
     "golongan": "",
     "prices": {
       "ODC/OPD": 400000
@@ -18077,7 +18077,7 @@
     "section": "CHEMOTHERAPY PROCEDURE",
     "item_code": "",
     "item_name": "Doctor Fee Chemotherapy - Total",
-    "sales_item_type": "10% 20% 40% 50% 60%",
+    "sales_item_type": "CHEMOTHERAPY PROCEDURE",
     "golongan": "",
     "prices": {
       "ODC/OPD": 2650000,
@@ -19797,7 +19797,7 @@
     "page": 24,
     "section": "ESWL",
     "item_code": "",
-    "item_name": "ESWL ROOM - TOTAL",
+    "item_name": "ESWL 1 - TOTAL",
     "sales_item_type": "ESWL",
     "golongan": "",
     "prices": {
@@ -19905,7 +19905,7 @@
     "page": 24,
     "section": "ESWL",
     "item_code": "",
-    "item_name": "ESWL ROOM - TOTAL",
+    "item_name": "ESWL 2 - TOTAL",
     "sales_item_type": "ESWL",
     "golongan": "",
     "prices": {
@@ -20013,7 +20013,7 @@
     "page": 24,
     "section": "ESWL",
     "item_code": "",
-    "item_name": "ESWL ROOM - TOTAL",
+    "item_name": "ESWL 3 - TOTAL",
     "sales_item_type": "ESWL",
     "golongan": "",
     "prices": {

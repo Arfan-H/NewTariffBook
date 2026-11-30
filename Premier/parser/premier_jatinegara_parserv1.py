@@ -81,6 +81,7 @@ def make_config(pdf_path: Path) -> te.Config:
         title_min_size=99,
         section_hook=_section_hook,
         group_needs_bold=True,
+        subheader_rows=True,
         header_color_strict=True,
         header_colors={0xFFFFFF},
         page_filter=_page_filter,
@@ -88,9 +89,35 @@ def make_config(pdf_path: Path) -> te.Config:
     return cfg
 
 
+_LEVEL_RE = re.compile(r"^(.*\S)\s+(?:-\s+)?([A-E])$")
+
+
+def _fill_level_names(items: list[dict]) -> list[dict]:
+    """Baris tingkat "B"/"C" tanpa nama (nama induk hanya tercetak di baris "A",
+    mis. Klinik Orthopedi hal. 30) → "<nama induk> B", mengikuti format hal. 25-27."""
+    base = None
+    parent = None
+    for it in items:
+        nm = (it.get("item_name") or "").strip()
+        # induk tanpa harga ("Angkat cerumen 1 telinga :") + sub-baris "- Ringan" (hal. 39)
+        has_num = any(isinstance(v, (int, float)) for v in (it.get("prices") or {}).values())
+        if nm.startswith("- ") and not it.get("item_code") and parent \
+                and parent[0] == (it["page"], it["section"], it["sales_item_type"]):
+            it["item_name"] = f"{parent[1]} {nm}"
+        elif not nm.startswith("- "):
+            parent = ((it["page"], it["section"], it["sales_item_type"]), nm.rstrip(" :;")) \
+                if (not has_num and it.get("item_code") and nm) else None
+        if re.fullmatch(r"[A-E]", nm) and base and base[0] == (it["page"], it["section"], it["sales_item_type"]):
+            it["item_name"] = f"{base[1]} {nm}"
+            continue
+        m = _LEVEL_RE.match(nm)
+        base = ((it["page"], it["section"], it["sales_item_type"]), m.group(1)) if m else None
+    return items
+
+
 def parse_pdf(pdf_path) -> list[dict]:
     pdf_path = Path(pdf_path)
-    return te.parse_pdf(pdf_path, make_config(pdf_path))
+    return _fill_level_names(te.parse_pdf(pdf_path, make_config(pdf_path)))
 
 
 if __name__ == "__main__":

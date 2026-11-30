@@ -29125,7 +29125,7 @@
     "page": 22,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "ENDOSCOPY ROOM - Total Biaya",
+    "item_name": "COLONOSCOPY - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -29270,7 +29270,7 @@
     "page": 22,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "Colonoscopy and Biopsi - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -29415,7 +29415,7 @@
     "page": 22,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "Polipectomy colonoscopy / colonoscopy terapeutik - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -29473,7 +29473,7 @@
     "page": 22,
     "section": "BRONCOS-ENDOS",
     "item_code": "0506050420001",
-    "item_name": "SKLEROTERAPHY HEMORHOID COLONOSCOPY Dokter Operator SKLEROTERAPHY HEMORHOID COLONOSCOPY Dokter",
+    "item_name": "SKLEROTERAPHY HEMORHOID COLONOSCOPY Dokter Operator",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -29502,7 +29502,7 @@
     "page": 22,
     "section": "BRONCOS-ENDOS",
     "item_code": "0507050760001",
-    "item_name": "Anesthesia",
+    "item_name": "SKLEROTERAPHY HEMORHOID COLONOSCOPY Dokter Anesthesia",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -29560,7 +29560,7 @@
     "page": 22,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "SKLEROTERAPHY HEMORHOID COLONOSCOPY - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -29705,7 +29705,7 @@
     "page": 22,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "Ligasi Hemorhoid Colonoscopy - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -29850,7 +29850,7 @@
     "page": 22,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "Gastroscopy - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -29995,7 +29995,7 @@
     "page": 22,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "Gastroscopy and Biopsi - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -30140,7 +30140,7 @@
     "page": 22,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "Esophagoscopy - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -30285,7 +30285,7 @@
     "page": 22,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "Polipectomi polip gaster Gastroscopy - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -30430,7 +30430,7 @@
     "page": 22,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "GASTRIC BALON INSERTION GASTROSCOPY - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -30575,7 +30575,7 @@
     "page": 23,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "GASTRIC BALON REMOVAL GASTROSCOPY - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -30720,7 +30720,7 @@
     "page": 23,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "Foreign Body removal (Corpus Alienum) Gastroscopy - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -30865,7 +30865,7 @@
     "page": 23,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "Ligation Varices Esophagus - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -31010,7 +31010,7 @@
     "page": 23,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "Skleroteraphy Histocryl Of Varices Fundus - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -31155,7 +31155,7 @@
     "page": 23,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "ERCP Diagnostic - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -31300,7 +31300,7 @@
     "page": 23,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "ERCP and Papillotomy - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -31445,7 +31445,7 @@
     "page": 23,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "ERCP and Sphinterotomy - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -31590,7 +31590,7 @@
     "page": 23,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "ERCP and Sphinterotomy and Stent CBD - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -31735,7 +31735,7 @@
     "page": 23,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "ERCP and Sphinterotomy with simple stone Extraction - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -31880,7 +31880,7 @@
     "page": 23,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "ERCP and Sphinterotomy with Complex stone Extraction - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -32025,7 +32025,7 @@
     "page": 23,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "ERCP Extraction Stent CBD - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -32170,7 +32170,7 @@
     "page": 24,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "Rectoscopy - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -32315,7 +32315,7 @@
     "page": 24,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "Rectosigmoidoscopy - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -32460,7 +32460,7 @@
     "page": 24,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "RECTOSIGMOIDOSCOPY AND BIOPSI - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -32605,7 +32605,7 @@
     "page": 24,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "Gastroduodenoscopy and Colonoscopy - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -32847,7 +32847,7 @@
     "page": 24,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "Gastroscopy Ligation Varices - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -32992,7 +32992,7 @@
     "page": 24,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "Percutaneus Endoscopic Gastrotomy (PEG) - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -33137,7 +33137,7 @@
     "page": 24,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "EGD + STENT - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -33282,7 +33282,7 @@
     "page": 24,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "EGD + Hemostasis - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -33427,7 +33427,7 @@
     "page": 24,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "Endoscopy Colonic Stent Insertion - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -33601,7 +33601,7 @@
     "page": 24,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "COLONOSCOPY PEDIATRIC - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -33775,7 +33775,7 @@
     "page": 24,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "GASTROSCOPY PEDIATRIC - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -33949,7 +33949,7 @@
     "page": 25,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "COLONOSCOPY BIOPSY PEDIATRIC - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -34123,7 +34123,7 @@
     "page": 25,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "GASTROSCOPY BIOPSI PEDIATRIC - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -34268,7 +34268,7 @@
     "page": 25,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "Colonoscopy + Hemostasis - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -34413,7 +34413,7 @@
     "page": 25,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "Endoscopic Mucosal Resection (EMR) - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -34558,7 +34558,7 @@
     "page": 25,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "Broncoscopy Diagnostic - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -34703,7 +34703,7 @@
     "page": 25,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "Bronchial Toilet - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -34848,7 +34848,7 @@
     "page": 25,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "Broncoscopy + Bronchial Toilet - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -34993,7 +34993,7 @@
     "page": 25,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "Trans Bronchial Lung Biopsi (TBLB) - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -35051,7 +35051,7 @@
     "page": 25,
     "section": "BRONCOS-ENDOS",
     "item_code": "0506050710001",
-    "item_name": "Trans Bronchial Needle Aspiration (TBNA) Dokter Operator TRANS BRONCHIAL NEEDLE ASPIRATION (TBNA) Dokter",
+    "item_name": "Trans Bronchial Needle Aspiration (TBNA) Dokter Operator",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -35080,7 +35080,7 @@
     "page": 25,
     "section": "BRONCOS-ENDOS",
     "item_code": "0507051050001",
-    "item_name": "Anesthesia",
+    "item_name": "TRANS BRONCHIAL NEEDLE ASPIRATION (TBNA) Dokter Anesthesia",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -35138,7 +35138,7 @@
     "page": 25,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "Trans Bronchial Needle Aspiration (TBNA) - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -35283,7 +35283,7 @@
     "page": 25,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "Broncoscopy + Broncoscopy Terapeutik - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -35428,7 +35428,7 @@
     "page": 25,
     "section": "BRONCOS-ENDOS",
     "item_code": "",
-    "item_name": "Endoscopy Room - Total Biaya",
+    "item_name": "TEE - Total Biaya",
     "sales_item_type": "BRONCOS-ENDOS",
     "golongan": "",
     "prices": {
@@ -36617,7 +36617,7 @@
     "page": 27,
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0510051100007",
-    "item_name": "PERMANENT PACE MAKER PROCEDURE - 2 CHAMBER CATHLAB ROOM PERMANENT PACE MAKER PROCEDURE - 2",
+    "item_name": "PERMANENT PACE MAKER PROCEDURE - 2 CHAMBER",
     "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
@@ -36646,7 +36646,7 @@
     "page": 27,
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0304030160008",
-    "item_name": "CHAMBER",
+    "item_name": "CATHLAB ROOM PERMANENT PACE MAKER PROCEDURE - 2 CHAMBER",
     "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
@@ -36675,7 +36675,7 @@
     "page": 27,
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "",
-    "item_name": "PERMANENT PACE MAKER PROCEDURE - 2 CHAMBER CATHLAB ROOM PERMANENT PACE MAKER PROCEDURE - 2 - TOTAL",
+    "item_name": "PERMANENT PACE MAKER PROCEDURE - 2 CHAMBER - TOTAL",
     "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
@@ -37050,7 +37050,7 @@
     "page": 27,
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0510051100012",
-    "item_name": "PERCUTANEUS TRANSLUMINAL CORONARY ANGIOPLASTY (PTCA) CATHLAB ROOM PERCUTANEUS TRANSLUMINAL CORONARY",
+    "item_name": "PERCUTANEUS TRANSLUMINAL CORONARY ANGIOPLASTY (PTCA)",
     "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
@@ -37079,7 +37079,7 @@
     "page": 27,
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0304030160013",
-    "item_name": "ANGIOPLASTY (PTCA)",
+    "item_name": "CATHLAB ROOM PERCUTANEUS TRANSLUMINAL CORONARY ANGIOPLASTY (PTCA)",
     "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
@@ -37108,7 +37108,7 @@
     "page": 27,
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "",
-    "item_name": "PERCUTANEUS TRANSLUMINAL CORONARY ANGIOPLASTY (PTCA) CATHLAB ROOM PERCUTANEUS TRANSLUMINAL CORONARY - TOTAL",
+    "item_name": "PERCUTANEUS TRANSLUMINAL CORONARY ANGIOPLASTY (PTCA) - TOTAL",
     "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
@@ -37137,7 +37137,7 @@
     "page": 28,
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0510051100013",
-    "item_name": "PERCUTANEUS TRANSLUMINAL CORONARY ANGIOPLASTY (PTCA) COMPLEX CATHLAB ROOM PERCUTANEUS TRANSLUMINAL CORONARY",
+    "item_name": "PERCUTANEUS TRANSLUMINAL CORONARY ANGIOPLASTY (PTCA) COMPLEX",
     "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
@@ -37166,7 +37166,7 @@
     "page": 28,
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0304030160014",
-    "item_name": "ANGIOPLASTY (PTCA) COMPLEX",
+    "item_name": "CATHLAB ROOM PERCUTANEUS TRANSLUMINAL CORONARY ANGIOPLASTY (PTCA) COMPLEX",
     "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
@@ -37195,7 +37195,7 @@
     "page": 28,
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "",
-    "item_name": "PERCUTANEUS TRANSLUMINAL CORONARY ANGIOPLASTY (PTCA) COMPLEX CATHLAB ROOM PERCUTANEUS TRANSLUMINAL CORONARY - TOTAL",
+    "item_name": "PERCUTANEUS TRANSLUMINAL CORONARY ANGIOPLASTY (PTCA) COMPLEX - TOTAL",
     "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
@@ -37891,8 +37891,8 @@
     "page": 28,
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0304030160020",
-    "item_name": "ROOT BLOCK",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "item_name": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE ROOT BLOCK",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 5300000,
@@ -37921,7 +37921,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "",
     "item_name": "TRANSFORAMINAL SELECTIVE NERVE ROOT BLOCK - TOTAL",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 12200000,
@@ -37950,7 +37950,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0510051100023",
     "item_name": "STENTING VERTEBRAL / CAROTIS",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 15800000,
@@ -37979,7 +37979,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0304030160021",
     "item_name": "CATHLAB ROOM STENTING VERTEBRAL / CAROTIS",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 6600000,
@@ -38008,7 +38008,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "",
     "item_name": "STENTING VERTEBRAL / CAROTIS - TOTAL",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 22400000,
@@ -38037,7 +38037,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0510051100024",
     "item_name": "STENT GRAFT ANEURISMA OTAK",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 15800000,
@@ -38066,7 +38066,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0304030160022",
     "item_name": "CATHLAB ROOM STENT GRAFT ANEURISMA OTAK",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 6600000,
@@ -38095,7 +38095,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "",
     "item_name": "STENT GRAFT ANEURISMA OTAK - TOTAL",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 22400000,
@@ -38124,7 +38124,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0510051100025",
     "item_name": "COILING ANEURISMA OTAK",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 15800000,
@@ -38153,7 +38153,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0304030160023",
     "item_name": "CATHLAB ROOM COILING ANEURISMA OTAK",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 6600000,
@@ -38182,7 +38182,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "",
     "item_name": "COILING ANEURISMA OTAK - TOTAL",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 22400000,
@@ -38211,7 +38211,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0510051100026",
     "item_name": "EMBOLISASI AVM OTAK",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 15800000,
@@ -38240,7 +38240,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0304030160024",
     "item_name": "CATHLAB ROOM EMBOLISASI AVM OTAK",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 6600000,
@@ -38269,7 +38269,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "",
     "item_name": "EMBOLISASI AVM OTAK - TOTAL",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 22400000,
@@ -38298,7 +38298,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0510051100027",
     "item_name": "THROMBECTOMY",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 12100000,
@@ -38327,7 +38327,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0304030160025",
     "item_name": "CATHLAB ROOM THROMBECTOMY",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 6600000,
@@ -38356,7 +38356,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "",
     "item_name": "THROMBECTOMY - TOTAL",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 18700000,
@@ -38385,7 +38385,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0510051100030",
     "item_name": "EVLA 1 TUNGKAI",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 10000000,
@@ -38414,7 +38414,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0304030160026",
     "item_name": "CATHLAB ROOM EVLA 1 TUNGKAI",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 5300000,
@@ -38443,7 +38443,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "",
     "item_name": "EVLA 1 TUNGKAI - TOTAL",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 15300000,
@@ -38472,7 +38472,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0510051100031",
     "item_name": "EVLA 2 TUNGKAI",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 12600000,
@@ -38501,7 +38501,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0304030160027",
     "item_name": "CATHLAB ROOM EVLA 2 TUNGKAI",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 6600000,
@@ -38530,7 +38530,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "",
     "item_name": "EVLA 2 TUNGKAI - TOTAL",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 19200000,
@@ -38559,7 +38559,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0510051100032",
     "item_name": "EVAR / TEVAR 3 STENT",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 14700000,
@@ -38588,7 +38588,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0304030160028",
     "item_name": "CATHLAB ROOM EVAR / TEVAR 3 STENT",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 6600000,
@@ -38617,7 +38617,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "",
     "item_name": "EVAR / TEVAR 3 STENT - TOTAL",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 21300000,
@@ -38646,7 +38646,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0510051100033",
     "item_name": "CDL SEMI PERMANEN/LONG TERM",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 8300000,
@@ -38675,7 +38675,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0304030160029",
     "item_name": "CATHLAB ROOM CDL SEMI PERMANEN/LONG TERM",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 5300000,
@@ -38704,7 +38704,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "",
     "item_name": "CDL SEMI PERMANEN/LONG TERM - TOTAL",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 13600000,
@@ -38733,7 +38733,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0304030160030",
     "item_name": "CATHLAB ROOM ELECTROPHYSIOLOGY STUDY 2D",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 6600000,
@@ -38762,7 +38762,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "",
     "item_name": "CATHLAB ROOM ELECTROPHYSIOLOGY STUDY 2D - TOTAL",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 6600000,
@@ -38791,7 +38791,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0510051100035",
     "item_name": "ABLASI 2D NON ATRIAL FIBRILASI",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 20000000,
@@ -38820,7 +38820,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0304030160031",
     "item_name": "CATHLAB ROOM ABLASI 2D NON ATRIAL FIBRILASI",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 6600000,
@@ -38849,7 +38849,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "",
     "item_name": "ABLASI 2D NON ATRIAL FIBRILASI - TOTAL",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 26600000,
@@ -38878,7 +38878,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0510051100036",
     "item_name": "ABLASI 3D NON ATRIAL FIBRILASI",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 25000000,
@@ -38907,7 +38907,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0304030160032",
     "item_name": "CATHLAB ROOM ABLASI 3D NON ATRIAL FIBRILASI",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 6600000,
@@ -38936,7 +38936,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "",
     "item_name": "ABLASI 3D NON ATRIAL FIBRILASI - TOTAL",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 31600000,
@@ -38965,7 +38965,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0510051100037",
     "item_name": "ABLASI 3D ATRIAL FIBRILASI",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 30000000,
@@ -38994,7 +38994,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0304030160135",
     "item_name": "CATHLAB ROOM ABLASI 3D ATRIAL FIBRILASI",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 6600000,
@@ -39023,7 +39023,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "",
     "item_name": "ABLASI 3D ATRIAL FIBRILASI - TOTAL",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 36600000,
@@ -39052,7 +39052,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0603080360005",
     "item_name": "SET - INSTRUMENT MESIN 2D",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 39000000,
@@ -39081,7 +39081,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0603080360006",
     "item_name": "SET - INSTRUMENT MESIN 3D",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 72150000,
@@ -39110,7 +39110,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0603080360007",
     "item_name": "INSTRUMENTMESIN ABLASI PFA",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 72150000,
@@ -39139,7 +39139,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0510051100039",
     "item_name": "ICD IMPLANATION - 1 CHAMBER",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 12800000,
@@ -39168,7 +39168,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0304030160136",
     "item_name": "CATHLAB ROOM ICD IMPLANATION - 1 CHAMBER",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 6600000,
@@ -39197,7 +39197,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "",
     "item_name": "SET - INSTRUMENT MESIN 2D - TOTAL",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 19400000,
@@ -39226,7 +39226,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0510051100040",
     "item_name": "ICD IMPLANATION - 2 CHAMBER",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 14800000,
@@ -39255,7 +39255,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0304030160137",
     "item_name": "CATHLAB ROOM ICD IMPLANATION - 2 CHAMBER",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 6600000,
@@ -39284,7 +39284,7 @@
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "",
     "item_name": "ICD IMPLANATION - 2 CHAMBER - TOTAL",
-    "sales_item_type": "CATHLAB ROOM TRANSFORAMINAL SELECTIVE NERVE",
+    "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
       "GENERAL / ODC": 21400000,
@@ -39341,8 +39341,8 @@
     "page": 30,
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160094",
-    "item_name": "DRAINAGE (PTBD)",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "item_name": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY DRAINAGE (PTBD)",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 5300000,
@@ -39371,7 +39371,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "PERCUTANEOUS TRANSHEPATIC BILLIARY DRAINAGE (PTBD) - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 14300000,
@@ -39400,7 +39400,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120038",
     "item_name": "PERCUTANEOUS TRANHEPATIC BILLIARY STENT",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 15000000,
@@ -39429,7 +39429,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160095",
     "item_name": "CATHLAB ROOM PERCUTANEOUS TRANHEPATIC BILLIARY STENT",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -39458,7 +39458,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "PERCUTANEOUS TRANHEPATIC BILLIARY STENT - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 21600000,
@@ -39487,7 +39487,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120001",
     "item_name": "HEPATIKA (IMA,SMA)",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 8700000,
@@ -39516,7 +39516,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160035",
     "item_name": "CATHLAB ROOM HEPATIKA (IMA, SMA)",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 5300000,
@@ -39545,7 +39545,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "HEPATIKA (IMA,SMA) - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 14000000,
@@ -39574,7 +39574,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120002",
     "item_name": "ANTEGRADE PERCUTANEOUS NEPHROSTOMY",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 8700000,
@@ -39603,7 +39603,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160036",
     "item_name": "CATHLAB ROOM ANTEGRADE PERCUTANEOUS NEPHROSTOMY",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 5300000,
@@ -39632,7 +39632,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "ANTEGRADE PERCUTANEOUS NEPHROSTOMY - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 14000000,
@@ -39661,7 +39661,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120003",
     "item_name": "ANTEGRADE PERCUTANEOUS URETERAL STENT",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 12900000,
@@ -39690,7 +39690,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160037",
     "item_name": "CATHLAB ROOM ANTEGRADE PERCUTANEOUS URETERAL STENT",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -39719,7 +39719,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "ANTEGRADE PERCUTANEOUS URETERAL STENT - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 19500000,
@@ -39748,7 +39748,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120004",
     "item_name": "AORTOGRAPHY CAB. BESAR",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 8700000,
@@ -39777,7 +39777,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160038",
     "item_name": "CATHLAB ROOM AORTOGRAPHY CAB. BESAR",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 5300000,
@@ -39806,7 +39806,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "AORTOGRAPHY CAB. BESAR - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 14000000,
@@ -39835,7 +39835,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120005",
     "item_name": "AORTOGRAPHY WHOLE",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 8700000,
@@ -39864,7 +39864,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160039",
     "item_name": "CATHLAB ROOM AORTOGRAPHY WHOLE",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 5300000,
@@ -39893,7 +39893,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "AORTOGRAPHY WHOLE - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 14000000,
@@ -39922,7 +39922,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120006",
     "item_name": "ARTERIOGRAPHY CEREBRAL / DSA",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 8700000,
@@ -39951,7 +39951,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160040",
     "item_name": "CATHLAB ROOM ARTERIOGRAPHY CEREBRAL / DSA",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 5300000,
@@ -39980,7 +39980,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "ARTERIOGRAPHY CEREBRAL / DSA - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 14000000,
@@ -40009,7 +40009,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120007",
     "item_name": "BRAIN ENDOVASCULAR TREATMENT",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 17500000,
@@ -40038,7 +40038,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160041",
     "item_name": "CATHLAB ROOM BRAIN ENDOVASCULAR TREATMENT",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -40067,7 +40067,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "BRAIN ENDOVASCULAR TREATMENT - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 24100000,
@@ -40096,7 +40096,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120008",
     "item_name": "CAROTID ANGIOPLASTY",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 15000000,
@@ -40125,7 +40125,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051210001",
     "item_name": "ANESTHESIA CAROTID ANGIOPLASTY",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 5250000,
@@ -40154,7 +40154,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160042",
     "item_name": "CATHLAB ROOM CAROTID ANGIOPLASTY",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -40183,7 +40183,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "CAROTID ANGIOPLASTY - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 26850000,
@@ -40212,7 +40212,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120009",
     "item_name": "CAROTID ANGIOPLASTY - STENTING",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 20000000,
@@ -40241,7 +40241,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160043",
     "item_name": "CATHLAB ROOM CAROTID ANGIOPLASTY - STENTING",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -40270,7 +40270,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "CAROTID ANGIOPLASTY - STENTING - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 26600000,
@@ -40299,7 +40299,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120010",
     "item_name": "CENTRAL VENOGRAPHY",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 4000000,
@@ -40328,7 +40328,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160044",
     "item_name": "CATHLAB ROOM CENTRAL VENOGRAPHY",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 5300000,
@@ -40357,7 +40357,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "CENTRAL VENOGRAPHY - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 9300000,
@@ -40386,7 +40386,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120011",
     "item_name": "CENTRAL VENOPLASTY",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6000000,
@@ -40415,7 +40415,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160045",
     "item_name": "CATHLAB ROOM CENTRAL VENOPLASTY",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 5300000,
@@ -40444,7 +40444,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "CENTRAL VENOPLASTY - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 11300000,
@@ -40473,7 +40473,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120012",
     "item_name": "COILING CEREBRAL ANEURYSM",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 20000000,
@@ -40502,7 +40502,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160046",
     "item_name": "CATHLAB ROOM COILING CEREBRAL ANEURYSM",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -40531,7 +40531,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "COILING CEREBRAL ANEURYSM - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 26600000,
@@ -40560,7 +40560,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120013",
     "item_name": "EKST. ATAS UNILATERAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 8700000,
@@ -40589,7 +40589,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160047",
     "item_name": "CATHLAB ROOM EKST. ATAS UNILATERAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 5300000,
@@ -40618,7 +40618,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "EKST. ATAS UNILATERAL - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 14000000,
@@ -40647,7 +40647,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120014",
     "item_name": "EKST. BAWAH BILATERAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 11000000,
@@ -40676,7 +40676,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160048",
     "item_name": "CATHLAB ROOM EKST. BAWAH BILATERAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -40705,7 +40705,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "EKST. BAWAH BILATERAL - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 17600000,
@@ -40734,7 +40734,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120015",
     "item_name": "EKST. BAWAH UNILATERAL (INTERVENTIONAL RADIOLOGY)",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 8700000,
@@ -40763,7 +40763,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160049",
     "item_name": "CATHLAB ROOM EKST. BAWAH UNILATERAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 5300000,
@@ -40792,7 +40792,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "EKST. BAWAH UNILATERAL (INTERVENTIONAL RADIOLOGY) - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 14000000,
@@ -40821,7 +40821,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120016",
     "item_name": "EMBOL. ARTERI PROSTATIKA PD HYPERTROPY",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 17300000,
@@ -40850,7 +40850,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160050",
     "item_name": "CATHLAB ROOM EMBOL. ARTERI PROSTATIKA PD HYPERTROPY",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -40879,7 +40879,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "EMBOL. ARTERI PROSTATIKA PD HYPERTROPY - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 23900000,
@@ -40908,7 +40908,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120017",
     "item_name": "EMBOLISASI ARTERI BRONCHIALIS",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 17300000,
@@ -40937,7 +40937,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160051",
     "item_name": "CATHLAB ROOM EMBOLISASI ARTERI BRONCHIALIS",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -40966,7 +40966,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "EMBOLISASI ARTERI BRONCHIALIS - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 23900000,
@@ -40995,7 +40995,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120018",
     "item_name": "EMBOLISASI ARTERI UTERINA",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 17300000,
@@ -41024,7 +41024,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160052",
     "item_name": "CATHLAB ROOM EMBOLISASI ARTERI UTERINA",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -41053,7 +41053,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "EMBOLISASI ARTERI UTERINA - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 23900000,
@@ -41082,7 +41082,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120019",
     "item_name": "EMBOLISASI EXTRACRANIAL HEAD & NECK",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 17300000,
@@ -41111,7 +41111,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160053",
     "item_name": "CATHLAB ROOM EMBOLISASI EXTRACRANIAL HEAD & NECK",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -41140,7 +41140,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "EMBOLISASI EXTRACRANIAL HEAD & NECK - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 23900000,
@@ -41169,7 +41169,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120020",
     "item_name": "EMBOLISASI GI BLEEDING",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 20000000,
@@ -41198,7 +41198,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160054",
     "item_name": "CATHLAB ROOM EMBOLISASI GI BLEEDING",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -41227,7 +41227,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "EMBOLISASI GI BLEEDING - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 26600000,
@@ -41256,7 +41256,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120021",
     "item_name": "EMBOLISASI HEAD TUMOR",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 17300000,
@@ -41285,7 +41285,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160055",
     "item_name": "CATHLAB ROOM EMBOLISASI HEAD TUMOR",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -41314,7 +41314,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "EMBOLISASI HEAD TUMOR - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 23900000,
@@ -41343,7 +41343,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120022",
     "item_name": "EMBOLISASI HEPAR TAE",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 17300000,
@@ -41372,7 +41372,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160056",
     "item_name": "CATHLAB ROOM EMBOLISASI HEPAR TAE",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -41401,7 +41401,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "EMBOLISASI HEPAR TAE - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 23900000,
@@ -41430,7 +41430,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120023",
     "item_name": "EMBOLISASI LIEN",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 17000000,
@@ -41459,7 +41459,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160057",
     "item_name": "CATHLAB ROOM EMBOLISASI LIEN",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -41488,7 +41488,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "EMBOLISASI LIEN - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 23600000,
@@ -41517,7 +41517,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120024",
     "item_name": "EMBOLISASI PARU",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 17300000,
@@ -41546,7 +41546,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160058",
     "item_name": "CATHLAB ROOM EMBOLISASI PARU",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -41575,7 +41575,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "EMBOLISASI PARU - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 23900000,
@@ -41604,7 +41604,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120025",
     "item_name": "EMBOLISASI PELVIC REGION",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 17300000,
@@ -41633,7 +41633,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160059",
     "item_name": "CATHLAB ROOM EMBOLISASI PELVIC REGION",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -41662,7 +41662,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "EMBOLISASI PELVIC REGION - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 23900000,
@@ -41691,7 +41691,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120026",
     "item_name": "EMBOLISASI PERDARAHAN GASTROINTESTINAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 17300000,
@@ -41720,7 +41720,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160060",
     "item_name": "CATHLAB ROOM EMBOLISASI PERDARAHAN GASTROINTESTINAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -41749,7 +41749,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "EMBOLISASI PERDARAHAN GASTROINTESTINAL - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 23900000,
@@ -41778,7 +41778,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120027",
     "item_name": "EMBOLISASI TAE",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 17300000,
@@ -41807,7 +41807,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160061",
     "item_name": "CATHLAB ROOM EMBOLISASI TAE",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -41836,7 +41836,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "EMBOLISASI TAE - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 23900000,
@@ -41865,7 +41865,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120028",
     "item_name": "ENDOVASCULAR AORTIC ANEURYSM REPAIR (EVAR)",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 20000000,
@@ -41894,7 +41894,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051210002",
     "item_name": "ANESTHESIA ENDOVASCULAR AORTIC ANEURYSM REPAIR (EVAR)",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 7000000,
@@ -41922,8 +41922,8 @@
     "page": 31,
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160062",
-    "item_name": "(EVAR)",
-    "sales_item_type": "CATHLAB ROOM ENDOVASCULAR AORTIC ANEURYSM REPAIR",
+    "item_name": "CATHLAB ROOM ENDOVASCULAR AORTIC ANEURYSM REPAIR (EVAR)",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -41952,7 +41952,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "ENDOVASCULAR AORTIC ANEURYSM REPAIR (EVAR) - TOTAL",
-    "sales_item_type": "CATHLAB ROOM ENDOVASCULAR AORTIC ANEURYSM REPAIR",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 33600000,
@@ -41981,7 +41981,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120029",
     "item_name": "FISTULOPLASTY",
-    "sales_item_type": "CATHLAB ROOM ENDOVASCULAR AORTIC ANEURYSM REPAIR",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 8000000,
@@ -42010,7 +42010,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160063",
     "item_name": "CATHLAB ROOM FISTULOPLASTY",
-    "sales_item_type": "CATHLAB ROOM ENDOVASCULAR AORTIC ANEURYSM REPAIR",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 5300000,
@@ -42039,7 +42039,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "FISTULOPLASTY - TOTAL",
-    "sales_item_type": "CATHLAB ROOM ENDOVASCULAR AORTIC ANEURYSM REPAIR",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 13300000,
@@ -42068,7 +42068,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120030",
     "item_name": "GASTROINSTINAL STRICTURE DILATASI & STENT",
-    "sales_item_type": "CATHLAB ROOM ENDOVASCULAR AORTIC ANEURYSM REPAIR",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 15000000,
@@ -42097,7 +42097,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160064",
     "item_name": "CATHLAB ROOM GASTROINSTINAL STRICTURE DILATASI & STENT",
-    "sales_item_type": "CATHLAB ROOM ENDOVASCULAR AORTIC ANEURYSM REPAIR",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -42126,7 +42126,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "GASTROINSTINAL STRICTURE DILATASI & STENT - TOTAL",
-    "sales_item_type": "CATHLAB ROOM ENDOVASCULAR AORTIC ANEURYSM REPAIR",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 21600000,
@@ -42155,7 +42155,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120031",
     "item_name": "IMPLANTASI PORT-A-CATH/CHEMOPORT/IMPLANTED PORT",
-    "sales_item_type": "CATHLAB ROOM ENDOVASCULAR AORTIC ANEURYSM REPAIR",
+    "sales_item_type": "INTERVENTIONAL RADIOLOGY",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 12900000,
@@ -42705,8 +42705,8 @@
     "page": 32,
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160071",
-    "item_name": "DRAINAGE (PTBD)",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "item_name": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY DRAINAGE (PTBD)",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 5300000,
@@ -42735,7 +42735,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "PERCUTANEOUS TRANSHEPATIC BILLIARY DRAINAGE (PTBD) - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 14300000,
@@ -42764,7 +42764,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120038",
     "item_name": "PERCUTANEOUS TRANHEPATIC BILLIARY STENT",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 15000000,
@@ -42793,7 +42793,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160072",
     "item_name": "CATHLAB ROOM PERCUTANEOUS TRANHEPATIC BILLIARY STENT",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -42822,7 +42822,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "PERCUTANEOUS TRANHEPATIC BILLIARY STENT - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 21600000,
@@ -42851,7 +42851,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120039",
     "item_name": "PERICARDIOCENTESIS / TAPPING PERICARD",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 10200000,
@@ -42880,7 +42880,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160073",
     "item_name": "CATHLAB ROOM PERICARDIOCENTESIS / TAPPING PERICARD",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 5300000,
@@ -42909,7 +42909,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "PERICARDIOCENTESIS / TAPPING PERICARD - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 15500000,
@@ -42938,7 +42938,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120040",
     "item_name": "PERIPHERAL ANGIOPLASTY",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 11200000,
@@ -42967,7 +42967,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160074",
     "item_name": "CATHLAB ROOM PERIPHERAL ANGIOPLASTY",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -42996,7 +42996,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "PERIPHERAL ANGIOPLASTY - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 17800000,
@@ -43025,7 +43025,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120041",
     "item_name": "PERMANEN CATHETER/DIALYSIS INSERTION",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 7500000,
@@ -43054,7 +43054,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160075",
     "item_name": "CATHLAB ROOM PERMANEN CATHETER/DIALYSIS INSERTION",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 5300000,
@@ -43083,7 +43083,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "PERMANEN CATHETER/DIALYSIS INSERTION - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 12800000,
@@ -43112,7 +43112,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120042",
     "item_name": "PERMANEN/BROVIAC/HICKMAN CATHETER INSERTION",
-    "sales_item_type": "CATHLAB ROOM PERCUTANEOUS TRANSHEPATIC BILLIARY",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 4500000,
@@ -43140,8 +43140,8 @@
     "page": 32,
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160076",
-    "item_name": "INSERTION",
-    "sales_item_type": "CATHLAB ROOM PERMANEN/BROVIAC/HICKMAN CATHETER",
+    "item_name": "CATHLAB ROOM PERMANEN/BROVIAC/HICKMAN CATHETER INSERTION",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 5300000,
@@ -43170,7 +43170,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "PERMANEN/BROVIAC/HICKMAN CATHETER INSERTION - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERMANEN/BROVIAC/HICKMAN CATHETER",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 9800000,
@@ -43199,7 +43199,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120043",
     "item_name": "PHERIPHERAL STENTING",
-    "sales_item_type": "CATHLAB ROOM PERMANEN/BROVIAC/HICKMAN CATHETER",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 15000000,
@@ -43228,7 +43228,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051210003",
     "item_name": "ANESTHESIA PHERIPHERAL STENTING",
-    "sales_item_type": "CATHLAB ROOM PERMANEN/BROVIAC/HICKMAN CATHETER",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 5250000,
@@ -43257,7 +43257,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160077",
     "item_name": "CATHLAB ROOM PHERIPHERAL STENTING",
-    "sales_item_type": "CATHLAB ROOM PERMANEN/BROVIAC/HICKMAN CATHETER",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -43286,7 +43286,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "PHERIPHERAL STENTING - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERMANEN/BROVIAC/HICKMAN CATHETER",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 26850000,
@@ -43315,7 +43315,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120044",
     "item_name": "RADIO FREKWENSI ABLASI (RFA)",
-    "sales_item_type": "CATHLAB ROOM PERMANEN/BROVIAC/HICKMAN CATHETER",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 10000000,
@@ -43344,7 +43344,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160078",
     "item_name": "CATHLAB ROOM RADIO FREKWENSI ABLASI (RFA)",
-    "sales_item_type": "CATHLAB ROOM PERMANEN/BROVIAC/HICKMAN CATHETER",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 5300000,
@@ -43373,7 +43373,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "RADIO FREKWENSI ABLASI (RFA) - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERMANEN/BROVIAC/HICKMAN CATHETER",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 15300000,
@@ -43402,7 +43402,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120045",
     "item_name": "REKANALISASI TUBA",
-    "sales_item_type": "CATHLAB ROOM PERMANEN/BROVIAC/HICKMAN CATHETER",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 13000000,
@@ -43431,7 +43431,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160079",
     "item_name": "CATHLAB ROOM REKANALISASI TUBA",
-    "sales_item_type": "CATHLAB ROOM PERMANEN/BROVIAC/HICKMAN CATHETER",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -43460,7 +43460,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "REKANALISASI TUBA - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERMANEN/BROVIAC/HICKMAN CATHETER",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 19600000,
@@ -43489,7 +43489,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120046",
     "item_name": "REMOVAL DRAINASE CATHETER",
-    "sales_item_type": "CATHLAB ROOM PERMANEN/BROVIAC/HICKMAN CATHETER",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 2400000,
@@ -43518,7 +43518,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160080",
     "item_name": "CATHLAB ROOM REMOVAL DRAINASE CATHETER",
-    "sales_item_type": "CATHLAB ROOM PERMANEN/BROVIAC/HICKMAN CATHETER",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 5300000,
@@ -43547,7 +43547,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "REMOVAL DRAINASE CATHETER - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERMANEN/BROVIAC/HICKMAN CATHETER",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 7700000,
@@ -43576,7 +43576,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120047",
     "item_name": "REMOVAL PERICARDIO CATHETER",
-    "sales_item_type": "CATHLAB ROOM PERMANEN/BROVIAC/HICKMAN CATHETER",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 2500000,
@@ -43605,7 +43605,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160081",
     "item_name": "CATHLAB ROOM REMOVAL PERICARDIO CATHETER",
-    "sales_item_type": "CATHLAB ROOM PERMANEN/BROVIAC/HICKMAN CATHETER",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 5300000,
@@ -43634,7 +43634,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "REMOVAL PERICARDIO CATHETER - TOTAL",
-    "sales_item_type": "CATHLAB ROOM PERMANEN/BROVIAC/HICKMAN CATHETER",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 7800000,
@@ -43663,7 +43663,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120048",
     "item_name": "REMOVAL PICC, PERMANENT/TUNNELED CATH./PORT-A-CATH",
-    "sales_item_type": "CATHLAB ROOM PERMANEN/BROVIAC/HICKMAN CATHETER",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 3000000,
@@ -43691,8 +43691,8 @@
     "page": 33,
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160082",
-    "item_name": "CATH./PORT-A-CATH",
-    "sales_item_type": "CATHLAB ROOM REMOVAL PICC, PERMANENT/TUNNELED",
+    "item_name": "CATHLAB ROOM REMOVAL PICC, PERMANENT/TUNNELED CATH./PORT-A-CATH",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 5300000,
@@ -43721,7 +43721,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "REMOVAL PICC, PERMANENT/TUNNELED CATH./PORT-A-CATH - TOTAL",
-    "sales_item_type": "CATHLAB ROOM REMOVAL PICC, PERMANENT/TUNNELED",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 8300000,
@@ -43750,7 +43750,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120049",
     "item_name": "ANGIOGRAPHY RENAL",
-    "sales_item_type": "CATHLAB ROOM REMOVAL PICC, PERMANENT/TUNNELED",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 8700000,
@@ -43779,7 +43779,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160083",
     "item_name": "CATHLAB ROOM ANGIOGRAPHY RENAL",
-    "sales_item_type": "CATHLAB ROOM REMOVAL PICC, PERMANENT/TUNNELED",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 5300000,
@@ -43808,7 +43808,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "ANGIOGRAPHY RENAL - TOTAL",
-    "sales_item_type": "CATHLAB ROOM REMOVAL PICC, PERMANENT/TUNNELED",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 14000000,
@@ -43837,7 +43837,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120050",
     "item_name": "RENAL ARTERY ANGIOPLASTY",
-    "sales_item_type": "CATHLAB ROOM REMOVAL PICC, PERMANENT/TUNNELED",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 13000000,
@@ -43866,7 +43866,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160084",
     "item_name": "CATHLAB ROOM RENAL ARTERY ANGIOPLASTY",
-    "sales_item_type": "CATHLAB ROOM REMOVAL PICC, PERMANENT/TUNNELED",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -43895,7 +43895,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "RENAL ARTERY ANGIOPLASTY - TOTAL",
-    "sales_item_type": "CATHLAB ROOM REMOVAL PICC, PERMANENT/TUNNELED",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 19600000,
@@ -43924,7 +43924,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120051",
     "item_name": "RENAL ARTERY ANGIOPLASTY DAN STENTING",
-    "sales_item_type": "CATHLAB ROOM REMOVAL PICC, PERMANENT/TUNNELED",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 17500000,
@@ -43953,7 +43953,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160085",
     "item_name": "CATHLAB ROOM RENAL ARTERY ANGIOPLASTY DAN STENTING",
-    "sales_item_type": "CATHLAB ROOM REMOVAL PICC, PERMANENT/TUNNELED",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -43982,7 +43982,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "RENAL ARTERY ANGIOPLASTY DAN STENTING - TOTAL",
-    "sales_item_type": "CATHLAB ROOM REMOVAL PICC, PERMANENT/TUNNELED",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 24100000,
@@ -44011,7 +44011,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120052",
     "item_name": "REPOSISI DRAINAGE CATHETER / PTBD",
-    "sales_item_type": "CATHLAB ROOM REMOVAL PICC, PERMANENT/TUNNELED",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 4000000,
@@ -44040,7 +44040,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160086",
     "item_name": "CATHLAB ROOM REPOSISI DRAINAGE CATHETER / PTBD",
-    "sales_item_type": "CATHLAB ROOM REMOVAL PICC, PERMANENT/TUNNELED",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 5300000,
@@ -44069,7 +44069,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "REPOSISI DRAINAGE CATHETER / PTBD - TOTAL",
-    "sales_item_type": "CATHLAB ROOM REMOVAL PICC, PERMANENT/TUNNELED",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 9300000,
@@ -44098,7 +44098,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120053",
     "item_name": "RETRIEVAL CORPUS ALIENUM",
-    "sales_item_type": "CATHLAB ROOM REMOVAL PICC, PERMANENT/TUNNELED",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 11200000,
@@ -44127,7 +44127,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160087",
     "item_name": "CATHLAB ROOM RETRIEVAL CORPUS ALIENUM",
-    "sales_item_type": "CATHLAB ROOM REMOVAL PICC, PERMANENT/TUNNELED",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -44156,7 +44156,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "RETRIEVAL CORPUS ALIENUM - TOTAL",
-    "sales_item_type": "CATHLAB ROOM REMOVAL PICC, PERMANENT/TUNNELED",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 17800000,
@@ -44185,7 +44185,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120054",
     "item_name": "TEMPORARY CENTRAL VENOUS CATHETER (CVC) INSERTION",
-    "sales_item_type": "CATHLAB ROOM REMOVAL PICC, PERMANENT/TUNNELED",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 2500000,
@@ -44213,8 +44213,8 @@
     "page": 33,
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160088",
-    "item_name": "INSERTION",
-    "sales_item_type": "CATHLAB ROOM TEMPORARY CENTRAL VENOUS CATHETER (CVC)",
+    "item_name": "CATHLAB ROOM TEMPORARY CENTRAL VENOUS CATHETER (CVC) INSERTION",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 5300000,
@@ -44243,7 +44243,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "TEMPORARY CENTRAL VENOUS CATHETER (CVC) INSERTION - TOTAL",
-    "sales_item_type": "CATHLAB ROOM TEMPORARY CENTRAL VENOUS CATHETER (CVC)",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 7800000,
@@ -44272,7 +44272,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120055",
     "item_name": "TEVAR",
-    "sales_item_type": "CATHLAB ROOM TEMPORARY CENTRAL VENOUS CATHETER (CVC)",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 20000000,
@@ -44301,7 +44301,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051210004",
     "item_name": "ANESTHESIA TEVAR",
-    "sales_item_type": "CATHLAB ROOM TEMPORARY CENTRAL VENOUS CATHETER (CVC)",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 7000000,
@@ -44330,7 +44330,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160089",
     "item_name": "CATHLAB ROOM TEVAR",
-    "sales_item_type": "CATHLAB ROOM TEMPORARY CENTRAL VENOUS CATHETER (CVC)",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -44359,7 +44359,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "TEVAR - TOTAL",
-    "sales_item_type": "CATHLAB ROOM TEMPORARY CENTRAL VENOUS CATHETER (CVC)",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 33600000,
@@ -44388,7 +44388,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120056",
     "item_name": "TRANSCATH. EMBOL. MALFORMASI",
-    "sales_item_type": "CATHLAB ROOM TEMPORARY CENTRAL VENOUS CATHETER (CVC)",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 15000000,
@@ -44417,7 +44417,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160090",
     "item_name": "CATHLAB ROOM TRANSCATH. EMBOL. MALFORMASI",
-    "sales_item_type": "CATHLAB ROOM TEMPORARY CENTRAL VENOUS CATHETER (CVC)",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -44446,7 +44446,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "TRANSCATH. EMBOL. MALFORMASI - TOTAL",
-    "sales_item_type": "CATHLAB ROOM TEMPORARY CENTRAL VENOUS CATHETER (CVC)",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 21600000,
@@ -44475,7 +44475,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120057",
     "item_name": "TRANSCATHETER THROMBECTOMY INTRAARTERIAL",
-    "sales_item_type": "CATHLAB ROOM TEMPORARY CENTRAL VENOUS CATHETER (CVC)",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 20000000,
@@ -44503,8 +44503,8 @@
     "page": 33,
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160091",
-    "item_name": "INTRAARTERIAL",
-    "sales_item_type": "CATHLAB ROOM TRANSCATHETER THROMBECTOMY",
+    "item_name": "CATHLAB ROOM TRANSCATHETER THROMBECTOMY INTRAARTERIAL",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -44533,7 +44533,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "TRANSCATHETER THROMBECTOMY INTRAARTERIAL - TOTAL",
-    "sales_item_type": "CATHLAB ROOM TRANSCATHETER THROMBECTOMY",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 26600000,
@@ -44562,7 +44562,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120058",
     "item_name": "EMBOLISASI TRANSARTERIAL CHEMO INFUSION (TACI)",
-    "sales_item_type": "CATHLAB ROOM TRANSCATHETER THROMBECTOMY",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 17300000,
@@ -44591,7 +44591,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051210005",
     "item_name": "ANESTHESIA EMBOLISASI TRANSARTERIAL CHEMO INFUSION (TACI)",
-    "sales_item_type": "CATHLAB ROOM TRANSCATHETER THROMBECTOMY",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6055000,
@@ -44619,8 +44619,8 @@
     "page": 33,
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160092",
-    "item_name": "(TACI)",
-    "sales_item_type": "CATHLAB ROOM EMBOLISASI TRANSARTERIAL CHEMO INFUSION",
+    "item_name": "CATHLAB ROOM EMBOLISASI TRANSARTERIAL CHEMO INFUSION (TACI)",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -44649,7 +44649,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "EMBOLISASI TRANSARTERIAL CHEMO INFUSION (TACI) - TOTAL",
-    "sales_item_type": "CATHLAB ROOM EMBOLISASI TRANSARTERIAL CHEMO INFUSION",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 29955000,
@@ -44678,7 +44678,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120059",
     "item_name": "EMBOLISASI TRANSARTERIAL CHEMO EMBOLISASI (TACE)",
-    "sales_item_type": "CATHLAB ROOM EMBOLISASI TRANSARTERIAL CHEMO INFUSION",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 17300000,
@@ -44707,7 +44707,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051210006",
     "item_name": "ANESTHESIA EMBOLISASI TRANSARTERIAL CHEMO EMBOLISASI (TACE)",
-    "sales_item_type": "CATHLAB ROOM EMBOLISASI TRANSARTERIAL CHEMO INFUSION",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6055000,
@@ -44736,7 +44736,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160093",
     "item_name": "CATHLAB ROOM EMBOLISASI TRANSARTERIAL CHEMO EMBOLISASI (TACE)",
-    "sales_item_type": "CATHLAB ROOM EMBOLISASI TRANSARTERIAL CHEMO INFUSION",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 6600000,
@@ -44765,7 +44765,7 @@
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
     "item_name": "EMBOLISASI TRANSARTERIAL CHEMO EMBOLISASI (TACE) - TOTAL",
-    "sales_item_type": "CATHLAB ROOM EMBOLISASI TRANSARTERIAL CHEMO INFUSION",
+    "sales_item_type": "CATHLAB ROOM IMPLANTASI PORT-A-",
     "golongan": "",
     "prices": {
       "GENERAL OPD/ODC": 29955000,
@@ -61039,7 +61039,7 @@
     "page": 50,
     "section": "OPERATING THEATRE (OT)",
     "item_code": "",
-    "item_name": "MINOR - OBSTETRIC AND GYNECOLOGY SURGERY MINOR - TOTAL",
+    "item_name": "OBSTETRIC AND GYNECOLOGY CURRETAGE - TOTAL",
     "sales_item_type": "CURRETAGE",
     "golongan": "",
     "prices": {
@@ -92444,7 +92444,7 @@
     "page": 88,
     "section": "PAIN CLINIC / ANASTHESIOLOGY",
     "item_code": "0401040900001",
-    "item_name": "OT ROOM",
+    "item_name": "REGIONAL LUMBAR PROCEDURE GUIDE C-ARM - OT ROOM",
     "sales_item_type": "PAIN CLINIC / ANASTHESIOLOGY",
     "golongan": "",
     "prices": {
@@ -92531,7 +92531,7 @@
     "page": 88,
     "section": "PAIN CLINIC / ANASTHESIOLOGY",
     "item_code": "0401040910001",
-    "item_name": "OT ROOM",
+    "item_name": "REGIONAL HIP SACRUM PROCEDURE GUIDE C-ARM - OT ROOM",
     "sales_item_type": "PAIN CLINIC / ANASTHESIOLOGY",
     "golongan": "",
     "prices": {
@@ -92618,7 +92618,7 @@
     "page": 88,
     "section": "PAIN CLINIC / ANASTHESIOLOGY",
     "item_code": "0401040920001",
-    "item_name": "OT ROOM",
+    "item_name": "REGIONAL CERVICAL PROCEDURE GUIDE C-ARM - OT ROOM",
     "sales_item_type": "PAIN CLINIC / ANASTHESIOLOGY",
     "golongan": "",
     "prices": {
@@ -92705,7 +92705,7 @@
     "page": 88,
     "section": "PAIN CLINIC / ANASTHESIOLOGY",
     "item_code": "0401040930001",
-    "item_name": "OT ROOM",
+    "item_name": "REGIONAL HEAD PROCEDURE GUIDE C-ARM - OT ROOM",
     "sales_item_type": "PAIN CLINIC / ANASTHESIOLOGY",
     "golongan": "",
     "prices": {
@@ -92792,7 +92792,7 @@
     "page": 88,
     "section": "PAIN CLINIC / ANASTHESIOLOGY",
     "item_code": "0401040940001",
-    "item_name": "OT ROOM",
+    "item_name": "RADIOFREKWENSI AT OTHER PROCEDURE GUIDE C-ARM - OT ROOM",
     "sales_item_type": "PAIN CLINIC / ANASTHESIOLOGY",
     "golongan": "",
     "prices": {
@@ -93631,7 +93631,7 @@
     "page": 89,
     "section": "OPERATING THEATRE (OT)",
     "item_code": "",
-    "item_name": "MINOR - ORAL SURGEON MINOR - TOTAL",
+    "item_name": "PEDODONTI MOUTH PERPARATION MILD - TOTAL",
     "sales_item_type": "MOUTH PERPARATION MILD",
     "golongan": "",
     "prices": {

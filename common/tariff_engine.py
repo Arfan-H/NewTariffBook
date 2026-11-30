@@ -35,6 +35,8 @@ from __future__ import annotations
 
 import collections
 import re
+
+WS_RE = re.compile(r"\s+")
 from dataclasses import dataclass, field
 from pathlib import Path
 from statistics import median
@@ -203,6 +205,7 @@ class Config:
     seq_parent_re: re.Pattern = re.compile(r"$^")     # label induk yg sah (mis. MINOR/MAJOR)
     seq_is_anchor: bool = True       # (mode code) baris bernomor tanpa kode juga awal item
     dash_rows_are_groups: bool = False  # baris nama + semua "-" tanpa nomor = judul grup
+    subheader_rows: bool = False     # baris teks tak tebal tanpa harga di antara sub-item → awalan nama
     parent_prefix: bool = True       # item bernomor tanpa harga diikuti sub-item → prefix nama
     header_inherit: bool = True
     header_color_strict: bool = False   # baris pita header harus sewarna (mis. teks putih)
@@ -653,7 +656,10 @@ def analyse_line(ln: Line, lay: Layout, cfg: Config) -> RowInfo:
     if left and cfg.mode in ("seq",) or (left and lay.seq_x1 is not None):
         t0 = left[0]
         near_seq = lay.seq_x1 is None or t0.x0 < lay.seq_x1 + 25
-        if cfg.seq_re.match(t0.text.strip()) and near_seq:
+        # romawi/huruf rata dengan kolom nama = sambungan nama ("Tingkat" | "II"), bukan nomor
+        in_name_col = lay.seq_x1 is not None and t0.x0 >= max(lay.name_x0 - 6, lay.seq_x1 + 8) \
+            and not t0.text.strip().rstrip(".").isdigit()
+        if cfg.seq_re.match(t0.text.strip()) and near_seq and not in_name_col:
             ri.seq = t0.text.strip().rstrip(".")
             left = left[1:]
         elif (cfg.mode == "seq" and near_seq and (
@@ -665,7 +671,7 @@ def analyse_line(ln: Line, lay: Layout, cfg: Config) -> RowInfo:
             m = re.match(r"^(\S+)\s+(.+)$", t0.text.strip())
             if m and cfg.seq_re.match(m.group(1)):
                 ri.seq = m.group(1).rstrip(".")
-                left[0] = Tok(m.group(2), t0.x0, t0.y0, t0.x1, t0.y1, t0.size, t0.bold, t0.color)
+                left[0] = _tail_tok(t0, len(t0.text.strip()) - len(m.group(2)), m.group(2))
     # mode kode: "<nomor> <KODE> nama" bisa menyatu dalam satu frasa / nomor tanpa label NO
     if left and cfg.mode == "code" and not ri.seq:
         t0 = left[0]
@@ -676,7 +682,7 @@ def analyse_line(ln: Line, lay: Layout, cfg: Config) -> RowInfo:
             if (not rest and len(left) == 1) or cfg.code_re.match(nxt):
                 ri.seq = mm.group(1)
                 if rest:
-                    left[0] = Tok(rest, t0.x0, t0.y0, t0.x1, t0.y1, t0.size, t0.bold, t0.color)
+                    left[0] = _tail_tok(t0, len(t0.text.strip()) - len(rest), rest)
                 else:
                     left = left[1:]
     if left:
@@ -687,7 +693,7 @@ def analyse_line(ln: Line, lay: Layout, cfg: Config) -> RowInfo:
             rest_txt = t0.text.strip()[m.end():].strip()
             rest_txt = re.sub(r"^[-–:]\s*", "", rest_txt)
             if rest_txt:
-                left[0] = Tok(rest_txt, t0.x0, t0.y0, t0.x1, t0.y1, t0.size, t0.bold)
+                left[0] = _tail_tok(t0, len(t0.text) - len(rest_txt), rest_txt)
             else:
                 left = left[1:]
     if left and cfg.left_column_is_group and lay.name_x0 > 100:
@@ -702,6 +708,15 @@ def analyse_line(ln: Line, lay: Layout, cfg: Config) -> RowInfo:
         ri.name_x0 = left[0].x0
         ri.name_bold = all(t.bold for t in left)
     return ri
+
+
+def _tail_tok(t: Tok, consumed: int, rest: str) -> Tok:
+    """Sisa frasa setelah `consumed` karakter pertama dibuang (kode/nomor), dengan x0
+    diperkirakan proporsional terhadap panjang teks."""
+    full = t.text
+    frac = min(1.0, consumed / max(1, len(full)))
+    nx0 = t.x0 + (t.x1 - t.x0) * frac
+    return Tok(rest, nx0, t.y0, t.x1, t.y1, t.size, t.bold, t.color)
 
 
 def _matches_any(res, s):
@@ -858,6 +873,9 @@ def _handle_titles(seg_lines: list[Line], cfg: Config, st: State, before_table: 
         t = _norm(ln.text)
         if not t or _matches_any(cfg.stop_res, t) or t == st.section:
             continue
+        # baris persen di atas kolom harga ("10% 20% 40%", Mayapada Surabaya hal. 21) = super-header
+        if re.fullmatch(r"(?:\d{1,3}(?:[.,]\d+)?\s?%\s*)+", t):
+            continue
         if ln.size >= cfg.title_min_size and cfg.section_from_title:
             if t != st.section:
                 st.section = t
@@ -974,6 +992,17 @@ def _parse_table(lines: list[Line], lay: Layout, cfg: Config, st: State,
             cand.append(next_a)
         if not cand:
             continue
+        # nama berulang: teks + nama baris kode berikut = "<awalan> " + nama lengkap item
+        # sebelumnya ("CATHLAB ROOM PERCUTANEUS ..." | "ANGIOPLASTY (PTCA) COMPLEX") → milik berikut
+        if next_a in cand and prev_a is not None and r.name and not r.has_price \
+                and rows[next_a].name and all(x not in owner for x in range(k, next_a)):
+            prev_full = " ".join(rows[x].name for x in range(max(0, prev_a - 3), k)
+                                 if (x == prev_a or owner.get(x) == prev_a) and rows[x].name)
+            joined = WS_RE.sub(" ", f"{r.name} {rows[next_a].name}").upper()
+            prev_full = WS_RE.sub(" ", prev_full).upper().strip()
+            if len(prev_full) >= 12 and joined.endswith(prev_full) and len(joined) > len(prev_full) + 3:
+                owner[k] = next_a
+                continue
         # anchor nomor/kode TANPA nama (nama dicetak rata tengah: di atas & bawah nomor)
         d_next = abs(rows[next_a].line.cy - r.line.cy) if next_a is not None else 1e9
         d_prev = abs(rows[prev_a].line.cy - r.line.cy) if prev_a in cand else 1e9
@@ -1003,7 +1032,21 @@ def _parse_table(lines: list[Line], lay: Layout, cfg: Config, st: State,
                     return bool(nm) and (nm.count("(") > nm.count(")") or
                                          re.search(r"(?i)\b(dengan|dan|atau|with|and|or|of)$|[+/,&-]$", nm))
                 pa, na = cand[0], cand[1]
-                if na == k + 1 and _incomplete_start(na) and not (pa == k - 1 and _incomplete_end(pa)):
+
+                # perataan tengah: anchor sebelumnya sudah punya nama 1 baris di barisnya sendiri
+                # (tanpa baris di atasnya) → nama itu lengkap; teks di bawahnya = awal nama
+                # anchor berikut yg barisnya berisi sambungan ("CATHLAB ROOM ... NERVE" |
+                # "ROOT BLOCK", Mayapada Cath Lab hal. 28/30)
+                def _own_single(a):
+                    return bool(rows[a].name) and not any(
+                        owner.get(x) == a and rows[x].name for x in range(max(0, a - 3), a))
+                if pa < k < na and _own_single(pa) and rows[na].name and rows[na].code \
+                        and all(x == k or not (rows[x].name or rows[x].code or rows[x].texts)
+                                for x in range(pa + 1, na)) \
+                        and not _incomplete_end(pa) and not rows[na].name[:1].isdigit() \
+                        and r.name and r.name[:1].isupper():
+                    choice = na
+                elif na == k + 1 and _incomplete_start(na) and not (pa == k - 1 and _incomplete_end(pa)):
                     choice = na
                 elif pa == k - 1 and _incomplete_end(pa) and not (na == k + 1 and _incomplete_start(na)):
                     choice = pa
@@ -1052,6 +1095,9 @@ def _parse_table(lines: list[Line], lay: Layout, cfg: Config, st: State,
                 it["_type"] = st.group or st.table_title or ""
                 it["_section"] = st.section
                 it["_parent"] = st.extra.get("seq_parent", "")
+                if r.seq or r.code:
+                    st.extra["subhdr"] = ""
+                it["_sub"] = st.extra.get("subhdr", "")
             it["_rows"].append(r)
             continue
         # baris teks bebas → judul grup / section
@@ -1059,7 +1105,24 @@ def _parse_table(lines: list[Line], lay: Layout, cfg: Config, st: State,
         if not t or is_price_tok(t):
             continue
         if r.texts and not r.name:
+            # sub-judul tebal di tengah tabel, tercetak di area kolom harga ("SEWA KAMAR
+            # OPERASI" / "HONOR DOKTER BEDAH ONKOLOGI", Premier hal. 122) → judul grup
+            if not r.has_price and not r.seq and not r.code and r.line.bold \
+                    and re.fullmatch(r"[A-Z][A-Z &/()\-.,]{3,80}", t) \
+                    and not cfg.class_re.search(t):
+                outline = re.match(r"^[A-Z]{1,3}\.\s", t)     # "F. RADIOLOGY" = bagian baru
+                st.group = t if outline or not st.table_title or t in st.table_title \
+                    else f"{st.table_title} - {t}"
             continue
+        if cfg.subheader_rows and r.name and not r.name_bold and not r.has_price and not r.seq \
+                and not r.code and abs(r.name_x0 - lay.name_x0) < 12 and len(r.name) <= 40 \
+                and not re.match(r"^(\d{1,3}|[A-Za-z])[.)]\s", r.name):
+            # "Hari Senin - Sabtu" di antara "1 HD Standar" dan "VIP 2.800.000" (Premier hal. 105)
+            nxt = next((x for x in range(k + 1, len(rows)) if x in owner), None)
+            if nxt is not None and owner[nxt] == nxt and rows[nxt].has_price \
+                    and not rows[nxt].seq and not rows[nxt].code:
+                st.extra["subhdr"] = r.name
+                continue
         if not _is_group_text(r, cfg):
             continue
         if cfg.seq_row_is_parent and r.seq and not r.code and not r.has_price:
@@ -1080,6 +1143,8 @@ def _parse_table(lines: list[Line], lay: Layout, cfg: Config, st: State,
         seq = next((r.seq for r in rs if r.seq), "")
         code = next((r.code for r in rs if r.code), "")
         name = _norm(" ".join(r.name for r in rs if r.name))
+        if it.get("_sub") and name:
+            name = f"{it['_sub']} - {name}"
         if it.get("_parent") and name and not name.upper().startswith(it["_parent"].upper()):
             name = f"{it['_parent']} - {name}"
         name = re.sub(r"(\w)- (\w)", r"\1-\2", name) if False else name
@@ -1206,6 +1271,10 @@ def _parse_table(lines: list[Line], lay: Layout, cfg: Config, st: State,
     for rec in out:
         rec.pop("_key", None)
         rec.pop("_noprice", None)
+        # baris pemisah kosong yang seluruh selnya "-" (Palembang hal. 41) bukan item
+        if re.fullmatch(r"[-–—\s]*", rec.get("item_name") or "") and not rec.get("item_code") \
+                and not any(isinstance(v, (int, float)) for v in (rec.get("prices") or {}).values()):
+            continue
         if cfg.postprocess:
             rec = cfg.postprocess(rec)
             if rec is None:

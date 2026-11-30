@@ -4684,7 +4684,7 @@
     "section": "TARIF RAWAT JALAN",
     "sales_item_type": "KLINIK SPESIALIS ORTHOPEDI",
     "item_code": "",
-    "item_name": "B",
+    "item_name": "Injeksi Intra Artikular B",
     "prices": {
       "TARIF (Rp)": 960000
     },
@@ -4700,7 +4700,7 @@
     "section": "TARIF RAWAT JALAN",
     "sales_item_type": "KLINIK SPESIALIS ORTHOPEDI",
     "item_code": "",
-    "item_name": "C",
+    "item_name": "Injeksi Intra Artikular C",
     "prices": {
       "TARIF (Rp)": 1080000
     },
@@ -4732,7 +4732,7 @@
     "section": "TARIF RAWAT JALAN",
     "sales_item_type": "KLINIK SPESIALIS ORTHOPEDI",
     "item_code": "",
-    "item_name": "B",
+    "item_name": "Injeksi Trigger Point B",
     "prices": {
       "TARIF (Rp)": 540000
     },
@@ -4748,7 +4748,7 @@
     "section": "TARIF RAWAT JALAN",
     "sales_item_type": "KLINIK SPESIALIS ORTHOPEDI",
     "item_code": "",
-    "item_name": "C",
+    "item_name": "Injeksi Trigger Point C",
     "prices": {
       "TARIF (Rp)": 690000
     },
@@ -4780,7 +4780,7 @@
     "section": "TARIF RAWAT JALAN",
     "sales_item_type": "KLINIK SPESIALIS ORTHOPEDI",
     "item_code": "",
-    "item_name": "B",
+    "item_name": "Infus IV Monitoring spt Aclasta B",
     "prices": {
       "TARIF (Rp)": 1800000
     },
@@ -4796,7 +4796,7 @@
     "section": "TARIF RAWAT JALAN",
     "sales_item_type": "KLINIK SPESIALIS ORTHOPEDI",
     "item_code": "",
-    "item_name": "C",
+    "item_name": "Infus IV Monitoring spt Aclasta C",
     "prices": {
       "TARIF (Rp)": 5100000
     },
@@ -4828,7 +4828,7 @@
     "section": "TARIF RAWAT JALAN",
     "sales_item_type": "KLINIK SPESIALIS ORTHOPEDI",
     "item_code": "",
-    "item_name": "B",
+    "item_name": "Cabut K Wire Lokal B",
     "prices": {
       "TARIF (Rp)": 2400000
     },
@@ -4844,7 +4844,7 @@
     "section": "TARIF RAWAT JALAN",
     "sales_item_type": "KLINIK SPESIALIS ORTHOPEDI",
     "item_code": "",
-    "item_name": "C",
+    "item_name": "Cabut K Wire Lokal C",
     "prices": {
       "TARIF (Rp)": 2860000
     },
@@ -4876,7 +4876,7 @@
     "section": "TARIF RAWAT JALAN",
     "sales_item_type": "KLINIK SPESIALIS ORTHOPEDI",
     "item_code": "",
-    "item_name": "B",
+    "item_name": "Insisi Abses Lokal B",
     "prices": {
       "TARIF (Rp)": 1300000
     },
@@ -4892,7 +4892,7 @@
     "section": "TARIF RAWAT JALAN",
     "sales_item_type": "KLINIK SPESIALIS ORTHOPEDI",
     "item_code": "",
-    "item_name": "C",
+    "item_name": "Insisi Abses Lokal C",
     "prices": {
       "TARIF (Rp)": 1800000
     },
@@ -4924,7 +4924,7 @@
     "section": "TARIF RAWAT JALAN",
     "sales_item_type": "KLINIK SPESIALIS ORTHOPEDI",
     "item_code": "",
-    "item_name": "B",
+    "item_name": "Pemasangan Plaster Lebar B",
     "prices": {
       "TARIF (Rp)": 1300000
     },
@@ -4940,7 +4940,7 @@
     "section": "TARIF RAWAT JALAN",
     "sales_item_type": "KLINIK SPESIALIS ORTHOPEDI",
     "item_code": "",
-    "item_name": "C",
+    "item_name": "Pemasangan Plaster Lebar C",
     "prices": {
       "TARIF (Rp)": 1500000
     },
@@ -4972,7 +4972,7 @@
     "section": "TARIF RAWAT JALAN",
     "sales_item_type": "KLINIK SPESIALIS ORTHOPEDI",
     "item_code": "",
-    "item_name": "B",
+    "item_name": "Tapping Straping / Elastis Verband B",
     "prices": {
       "TARIF (Rp)": 700000
     },
@@ -4988,7 +4988,7 @@
     "section": "TARIF RAWAT JALAN",
     "sales_item_type": "KLINIK SPESIALIS ORTHOPEDI",
     "item_code": "",
-    "item_name": "C",
+    "item_name": "Tapping Straping / Elastis Verband C",
     "prices": {
       "TARIF (Rp)": 1070000
     },
@@ -5116,7 +5116,7 @@
     "section": "TARIF RAWAT JALAN",
     "sales_item_type": "KLINIK SPESIALIS ORTHOPEDI",
     "item_code": "",
-    "item_name": "B",
+    "item_name": "Hand Wrist B",
     "prices": {
       "TARIF (Rp)": 1070000
     },
@@ -5132,7 +5132,7 @@
     "section": "TARIF RAWAT JALAN",
     "sales_item_type": "KLINIK SPESIALIS ORTHOPEDI",
     "item_code": "",
-    "item_name": "C",
+    "item_name": "Hand Wrist C",
     "prices": {
       "TARIF (Rp)": 1420000
     },
@@ -6862,7 +6862,7 @@
     "section": "TARIF RAWAT JALAN",
     "sales_item_type": "KLINIK SPESIALIS TELINGA HIDUNG TENGGOROKAN (THT)",
     "item_code": "",
-    "item_name": "- Ringan",
+    "item_name": "Angkat cerumen 1 telinga - Ringan",
     "prices": {
       "TARIF (Rp)": 177000
     },
@@ -6878,7 +6878,7 @@
     "section": "TARIF RAWAT JALAN",
     "sales_item_type": "KLINIK SPESIALIS TELINGA HIDUNG TENGGOROKAN (THT)",
     "item_code": "",
-    "item_name": "- Sedang",
+    "item_name": "Angkat cerumen 1 telinga - Sedang",
     "prices": {
       "TARIF (Rp)": 230000
     },
@@ -6894,7 +6894,7 @@
     "section": "TARIF RAWAT JALAN",
     "sales_item_type": "KLINIK SPESIALIS TELINGA HIDUNG TENGGOROKAN (THT)",
     "item_code": "",
-    "item_name": "- Berat",
+    "item_name": "Angkat cerumen 1 telinga - Berat",
     "prices": {
       "TARIF (Rp)": 343000
     },
@@ -6926,7 +6926,7 @@
     "section": "TARIF RAWAT JALAN",
     "sales_item_type": "KLINIK SPESIALIS TELINGA HIDUNG TENGGOROKAN (THT)",
     "item_code": "",
-    "item_name": "- Ringan",
+    "item_name": "Angkat cerumen 2 telinga - Ringan",
     "prices": {
       "TARIF (Rp)": 260000
     },
@@ -6942,7 +6942,7 @@
     "section": "TARIF RAWAT JALAN",
     "sales_item_type": "KLINIK SPESIALIS TELINGA HIDUNG TENGGOROKAN (THT)",
     "item_code": "",
-    "item_name": "- Sedang",
+    "item_name": "Angkat cerumen 2 telinga - Sedang",
     "prices": {
       "TARIF (Rp)": 370000
     },
@@ -6958,7 +6958,7 @@
     "section": "TARIF RAWAT JALAN",
     "sales_item_type": "KLINIK SPESIALIS TELINGA HIDUNG TENGGOROKAN (THT)",
     "item_code": "",
-    "item_name": "- Berat",
+    "item_name": "Angkat cerumen 2 telinga - Berat",
     "prices": {
       "TARIF (Rp)": 540000
     },
@@ -7452,7 +7452,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 42,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - GENERAL",
     "item_code": "1",
     "item_name": "Regular Check up / consultation / stiches removal",
     "prices": {
@@ -7470,7 +7470,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 42,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - GENERAL",
     "item_code": "2",
     "item_name": "Dental X-Ray",
     "prices": {
@@ -7488,7 +7488,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 42,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - GENERAL",
     "item_code": "3",
     "item_name": "Study model impression",
     "prices": {
@@ -7506,7 +7506,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 42,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - CONSERVATIVE TREATMENT",
     "item_code": "1",
     "item_name": "Temporary filling",
     "prices": {
@@ -7524,7 +7524,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 42,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - CONSERVATIVE TREATMENT",
     "item_code": "2",
     "item_name": "Amalgam standard",
     "prices": {
@@ -7542,7 +7542,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 42,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - CONSERVATIVE TREATMENT",
     "item_code": "3",
     "item_name": "Amalgam complex",
     "prices": {
@@ -7560,7 +7560,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 42,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - CONSERVATIVE TREATMENT",
     "item_code": "4",
     "item_name": "Pollishing amalgam",
     "prices": {
@@ -7578,7 +7578,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 42,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - CONSERVATIVE TREATMENT",
     "item_code": "5",
     "item_name": "Metal crown - deciduous",
     "prices": {
@@ -7596,7 +7596,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 42,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - CONSERVATIVE TREATMENT",
     "item_code": "6",
     "item_name": "GIC",
     "prices": {
@@ -7614,7 +7614,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 42,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - CONSERVATIVE TREATMENT",
     "item_code": "7",
     "item_name": "Pit and fissure sealant",
     "prices": {
@@ -7632,7 +7632,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 42,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - CONSERVATIVE TREATMENT",
     "item_code": "8",
     "item_name": "Light cured Composite - standard",
     "prices": {
@@ -7650,7 +7650,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 42,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - CONSERVATIVE TREATMENT",
     "item_code": "9",
     "item_name": "Light cured Composite - complex",
     "prices": {
@@ -7668,7 +7668,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 42,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - CONSERVATIVE TREATMENT",
     "item_code": "10",
     "item_name": "Composite crown - deciduous",
     "prices": {
@@ -7686,7 +7686,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 42,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - CONSERVATIVE TREATMENT",
     "item_code": "11",
     "item_name": "Diastema closure",
     "prices": {
@@ -7704,7 +7704,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 42,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - CONSERVATIVE TREATMENT",
     "item_code": "12",
     "item_name": "Veneer - Composite",
     "prices": {
@@ -7722,7 +7722,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 42,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - CONSERVATIVE TREATMENT",
     "item_code": "13",
     "item_name": "Veneer - porcelain",
     "prices": {
@@ -7740,7 +7740,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 42,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - CONSERVATIVE TREATMENT",
     "item_code": "14",
     "item_name": "Inlay - metal / ceramic - standard",
     "prices": {
@@ -7758,7 +7758,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 42,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - CONSERVATIVE TREATMENT",
     "item_code": "15",
     "item_name": "Inlay - metal / ceramic - complex",
     "prices": {
@@ -7776,7 +7776,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 42,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - CONSERVATIVE TREATMENT",
     "item_code": "16",
     "item_name": "GIC III",
     "prices": {
@@ -7794,7 +7794,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 42,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - CONSERVATIVE TREATMENT",
     "item_code": "17",
     "item_name": "MTA",
     "prices": {
@@ -7812,7 +7812,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 42,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - CONSERVATIVE TREATMENT",
     "item_code": "18",
     "item_name": "Seluloid Crown / Komposite Seluloid",
     "prices": {
@@ -7830,7 +7830,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 42,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - CONSERVATIVE TREATMENT",
     "item_code": "19",
     "item_name": "Onlay - metal / ceramic - standard",
     "prices": {
@@ -7848,7 +7848,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 42,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - CONSERVATIVE TREATMENT",
     "item_code": "20",
     "item_name": "Onlay - metal / ceramic - complex",
     "prices": {
@@ -7866,7 +7866,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 42,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - CONSERVATIVE TREATMENT",
     "item_code": "21",
     "item_name": "Bleaching - non vital",
     "prices": {
@@ -7884,7 +7884,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 42,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - CONSERVATIVE TREATMENT",
     "item_code": "22",
     "item_name": "Bleaching - vital - home bleaching",
     "prices": {
@@ -7902,7 +7902,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 42,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - CONSERVATIVE TREATMENT",
     "item_code": "23",
     "item_name": "Bleaching - vital - in office bleaching",
     "prices": {
@@ -7920,7 +7920,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 42,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - CONSERVATIVE TREATMENT",
     "item_code": "24",
     "item_name": "Topical Flour Aplication",
     "prices": {
@@ -7938,7 +7938,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - CONSERVATIVE TREATMENT",
     "item_code": "25",
     "item_name": "RK Composite III",
     "prices": {
@@ -7956,7 +7956,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - CONSERVATIVE TREATMENT",
     "item_code": "26",
     "item_name": "Base GIC Light Cure",
     "prices": {
@@ -7974,7 +7974,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - CONSERVATIVE TREATMENT",
     "item_code": "27",
     "item_name": "Gluma / Desensitizer",
     "prices": {
@@ -7992,7 +7992,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - CONSERVATIVE TREATMENT",
     "item_code": "28",
     "item_name": "Rubber Dam",
     "prices": {
@@ -8010,7 +8010,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - EDODONTIC TREATMENT",
     "item_code": "1",
     "item_name": "Pulp capping",
     "prices": {
@@ -8028,7 +8028,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - EDODONTIC TREATMENT",
     "item_code": "2",
     "item_name": "Pulpotomy - deciduous",
     "prices": {
@@ -8046,7 +8046,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - EDODONTIC TREATMENT",
     "item_code": "3",
     "item_name": "Root canal treatment 1 canal",
     "prices": {
@@ -8064,7 +8064,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - EDODONTIC TREATMENT",
     "item_code": "4",
     "item_name": "Root canal treatment 2 canal",
     "prices": {
@@ -8082,7 +8082,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - EDODONTIC TREATMENT",
     "item_code": "5",
     "item_name": "Root canal treatment 3 canal",
     "prices": {
@@ -8100,7 +8100,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PERIODONTIC TREATMENT",
     "item_code": "1",
     "item_name": "Scaling / Oral prophylaxis",
     "prices": {
@@ -8118,7 +8118,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PERIODONTIC TREATMENT",
     "item_code": "2",
     "item_name": "Root planing",
     "prices": {
@@ -8136,7 +8136,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PERIODONTIC TREATMENT",
     "item_code": "3",
     "item_name": "Occlusal Adjustment - simple",
     "prices": {
@@ -8154,7 +8154,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PERIODONTIC TREATMENT",
     "item_code": "4",
     "item_name": "Occlusal Adjustment - complex",
     "prices": {
@@ -8172,7 +8172,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PERIODONTIC TREATMENT",
     "item_code": "5",
     "item_name": "Deep scaling",
     "prices": {
@@ -8190,7 +8190,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PERIODONTIC TREATMENT",
     "item_code": "6",
     "item_name": "Currettage - simple",
     "prices": {
@@ -8208,7 +8208,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PERIODONTIC TREATMENT",
     "item_code": "7",
     "item_name": "Currettage - complex",
     "prices": {
@@ -8226,7 +8226,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PERIODONTIC TREATMENT",
     "item_code": "8",
     "item_name": "Flap operation - simple",
     "prices": {
@@ -8244,7 +8244,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PERIODONTIC TREATMENT",
     "item_code": "9",
     "item_name": "Flap operation - complex (escluded bone graft material)",
     "prices": {
@@ -8262,7 +8262,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PERIODONTIC TREATMENT",
     "item_code": "10",
     "item_name": "Frenectomy, vestibulopasty",
     "prices": {
@@ -8280,7 +8280,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PERIODONTIC TREATMENT",
     "item_code": "11",
     "item_name": "Desensitisasi (gigi)",
     "prices": {
@@ -8298,7 +8298,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PERIODONTIC TREATMENT",
     "item_code": "12",
     "item_name": "Ties (gigi)",
     "prices": {
@@ -8316,7 +8316,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PERIODONTIC TREATMENT",
     "item_code": "13",
     "item_name": "Medikasi",
     "prices": {
@@ -8334,7 +8334,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PERIODONTIC TREATMENT",
     "item_code": "14",
     "item_name": "Gingivectomy, gingivoplasty",
     "prices": {
@@ -8352,7 +8352,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PERIODONTIC TREATMENT",
     "item_code": "15",
     "item_name": "Gingival graft",
     "prices": {
@@ -8370,7 +8370,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PERIODONTIC TREATMENT",
     "item_code": "16",
     "item_name": "Crown lengthening",
     "prices": {
@@ -8388,7 +8388,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PERIODONTIC TREATMENT",
     "item_code": "17",
     "item_name": "Splinting - wire + composite",
     "prices": {
@@ -8406,7 +8406,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PERIODONTIC TREATMENT",
     "item_code": "18",
     "item_name": "Splinting - acrylic",
     "prices": {
@@ -8424,7 +8424,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PERIODONTIC TREATMENT",
     "item_code": "19",
     "item_name": "Splinting - permanent",
     "prices": {
@@ -8442,7 +8442,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PERIODONTIC TREATMENT",
     "item_code": "20",
     "item_name": "Bruxim spilnt",
     "prices": {
@@ -8460,7 +8460,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 43,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PERIODONTIC TREATMENT",
     "item_code": "21",
     "item_name": "Elektro Surgery",
     "prices": {
@@ -8478,7 +8478,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORAL SURGERY",
     "item_code": "1",
     "item_name": "Extraction - standard",
     "prices": {
@@ -8496,7 +8496,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORAL SURGERY",
     "item_code": "2",
     "item_name": "Extraction - complex",
     "prices": {
@@ -8514,7 +8514,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORAL SURGERY",
     "item_code": "3",
     "item_name": "Extraction - deciduos",
     "prices": {
@@ -8532,7 +8532,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORAL SURGERY",
     "item_code": "4",
     "item_name": "Dry socket treatment",
     "prices": {
@@ -8550,7 +8550,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORAL SURGERY",
     "item_code": "5",
     "item_name": "Odontectomy - standard",
     "prices": {
@@ -8568,7 +8568,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORAL SURGERY",
     "item_code": "6",
     "item_name": "Odontectomy - complex",
     "prices": {
@@ -8586,7 +8586,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORAL SURGERY",
     "item_code": "7",
     "item_name": "Frenectomy",
     "prices": {
@@ -8604,7 +8604,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORAL SURGERY",
     "item_code": "8",
     "item_name": "Alveolectomy",
     "prices": {
@@ -8622,7 +8622,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORAL SURGERY",
     "item_code": "9",
     "item_name": "Operculectomy",
     "prices": {
@@ -8640,7 +8640,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORAL SURGERY",
     "item_code": "10",
     "item_name": "Windowing - simple",
     "prices": {
@@ -8658,7 +8658,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORAL SURGERY",
     "item_code": "11",
     "item_name": "Windowing - complex",
     "prices": {
@@ -8676,7 +8676,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORAL SURGERY",
     "item_code": "12",
     "item_name": "Resposision & fixation - dentoalveolar fracture",
     "prices": {
@@ -8694,7 +8694,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORAL SURGERY",
     "item_code": "13",
     "item_name": "Reimplantion & fixation - tooth",
     "prices": {
@@ -8712,7 +8712,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORAL SURGERY",
     "item_code": "14",
     "item_name": "Enucleation - cyst",
     "prices": {
@@ -8730,7 +8730,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORAL SURGERY",
     "item_code": "15",
     "item_name": "Excision - tumor",
     "prices": {
@@ -8748,7 +8748,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORAL SURGERY",
     "item_code": "16",
     "item_name": "Biopsy - incision",
     "prices": {
@@ -8766,7 +8766,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORAL SURGERY",
     "item_code": "17",
     "item_name": "Biopsy - excision",
     "prices": {
@@ -8784,7 +8784,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORAL SURGERY",
     "item_code": "18",
     "item_name": "Ablasi Ginsiva",
     "prices": {
@@ -8802,7 +8802,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORAL SURGERY",
     "item_code": "19",
     "item_name": "Apex resection - anterior",
     "prices": {
@@ -8820,7 +8820,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORAL SURGERY",
     "item_code": "20",
     "item_name": "Apex resection - posterior",
     "prices": {
@@ -8838,7 +8838,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORAL SURGERY",
     "item_code": "21",
     "item_name": "Dental implant (surgery & abutment)",
     "prices": {
@@ -8856,7 +8856,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORTHODONTIC TREATMENT",
     "item_code": "1",
     "item_name": "Removable appliance",
     "prices": {
@@ -8874,7 +8874,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORTHODONTIC TREATMENT",
     "item_code": "2",
     "item_name": "Space maintainer",
     "prices": {
@@ -8892,7 +8892,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORTHODONTIC TREATMENT",
     "item_code": "3",
     "item_name": "Fixed appliance - metal braces - standard",
     "prices": {
@@ -8910,7 +8910,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORTHODONTIC TREATMENT",
     "item_code": "4",
     "item_name": "Fixed appliance - metal braces - complex",
     "prices": {
@@ -8928,7 +8928,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORTHODONTIC TREATMENT",
     "item_code": "5",
     "item_name": "Fixed appliance - ceramic braces - standard",
     "prices": {
@@ -8946,7 +8946,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORTHODONTIC TREATMENT",
     "item_code": "6",
     "item_name": "Fixed appliance - ceramic braces - complex",
     "prices": {
@@ -8964,7 +8964,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORTHODONTIC TREATMENT",
     "item_code": "7",
     "item_name": "Extra oral appliances",
     "prices": {
@@ -8982,7 +8982,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORTHODONTIC TREATMENT",
     "item_code": "8",
     "item_name": "Control visit",
     "prices": {
@@ -9000,7 +9000,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 44,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORTHODONTIC TREATMENT",
     "item_code": "9",
     "item_name": "Removable retainer",
     "prices": {
@@ -9018,7 +9018,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 45,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORTHODONTIC TREATMENT",
     "item_code": "10",
     "item_name": "Fixed retainer",
     "prices": {
@@ -9036,7 +9036,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 45,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORTHODONTIC TREATMENT",
     "item_code": "11",
     "item_name": "Additional / lost band, braces, archwire",
     "prices": {
@@ -9054,7 +9054,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 45,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORTHODONTIC TREATMENT",
     "item_code": "12",
     "item_name": "Transfer Fee Orthodonti",
     "prices": {
@@ -9072,7 +9072,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 45,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORTHODONTIC TREATMENT",
     "item_code": "13",
     "item_name": "Intinial stage = 100% normal price",
     "prices": {},
@@ -9084,7 +9084,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 45,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORTHODONTIC TREATMENT",
     "item_code": "14",
     "item_name": "Finishing stage = control visit + appliance 25%",
     "prices": {},
@@ -9096,7 +9096,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 45,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORTHODONTIC TREATMENT",
     "item_code": "15",
     "item_name": "Implan Ortho / Mini screw",
     "prices": {
@@ -9114,7 +9114,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 45,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORTHODONTIC TREATMENT",
     "item_code": "16",
     "item_name": "Fixed Braces Domon Metal",
     "prices": {
@@ -9132,7 +9132,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 45,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORTHODONTIC TREATMENT",
     "item_code": "17",
     "item_name": "Fixed Braces Domon Clear",
     "prices": {
@@ -9150,7 +9150,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 45,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - ORTHODONTIC TREATMENT",
     "item_code": "18",
     "item_name": "Debonding Braces 4/L",
     "prices": {
@@ -9168,7 +9168,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 45,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PROSTHODONTIC TREATMENT",
     "item_code": "1",
     "item_name": "Crown - metal porcelain - non / semi precious",
     "prices": {
@@ -9186,7 +9186,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 45,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PROSTHODONTIC TREATMENT",
     "item_code": "2",
     "item_name": "Crown - metal porcelain - precious",
     "prices": {
@@ -9204,7 +9204,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 45,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PROSTHODONTIC TREATMENT",
     "item_code": "3",
     "item_name": "Crown - all porcelain",
     "prices": {
@@ -9222,7 +9222,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 45,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PROSTHODONTIC TREATMENT",
     "item_code": "4",
     "item_name": "Post Core",
     "prices": {
@@ -9240,7 +9240,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 45,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PROSTHODONTIC TREATMENT",
     "item_code": "5",
     "item_name": "Bridge - metal porcelain - semi precious",
     "prices": {
@@ -9258,7 +9258,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 45,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PROSTHODONTIC TREATMENT",
     "item_code": "6",
     "item_name": "Bridge - metal porcelain - precious",
     "prices": {
@@ -9276,7 +9276,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 45,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PROSTHODONTIC TREATMENT",
     "item_code": "7",
     "item_name": "Partical denture - acrylic base only",
     "prices": {
@@ -9294,7 +9294,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 45,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PROSTHODONTIC TREATMENT",
     "item_code": "8",
     "item_name": "Partical denture - metal base only",
     "prices": {
@@ -9312,7 +9312,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 45,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PROSTHODONTIC TREATMENT",
     "item_code": "9",
     "item_name": "Additional tooth",
     "prices": {
@@ -9330,7 +9330,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 45,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PROSTHODONTIC TREATMENT",
     "item_code": "10",
     "item_name": "Fuul denture - acrylic",
     "prices": {
@@ -9348,7 +9348,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 45,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PROSTHODONTIC TREATMENT",
     "item_code": "11",
     "item_name": "Denture repair - simple",
     "prices": {
@@ -9366,7 +9366,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 45,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PROSTHODONTIC TREATMENT",
     "item_code": "12",
     "item_name": "Denture repair - complex (technician needed)",
     "prices": {
@@ -9384,7 +9384,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 45,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PROSTHODONTIC TREATMENT",
     "item_code": "13",
     "item_name": "Recementation",
     "prices": {
@@ -9402,7 +9402,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 45,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PROSTHODONTIC TREATMENT",
     "item_code": "14",
     "item_name": "Crown removal / tooth",
     "prices": {
@@ -9420,7 +9420,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 45,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PROSTHODONTIC TREATMENT",
     "item_code": "15",
     "item_name": "Bongkar Crown Pergigi",
     "prices": {
@@ -9438,7 +9438,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 45,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 885 - PROSTHODONTIC TREATMENT",
     "item_code": "16",
     "item_name": "Crown Sementara / Protemp / akrilik",
     "prices": {
@@ -9650,7 +9650,7 @@
     "section": "TARIF RAWAT JALAN",
     "sales_item_type": "RESTORASI DIREK / TAMBAHAN PERMANEN",
     "item_code": "",
-    "item_name": "Klinik Gigi 888 - Restorasi Direk - Light Cure Filling - Tingkat",
+    "item_name": "Klinik Gigi 888 - Restorasi Direk - Light Cure Filling - Tingkat II",
     "prices": {
       "TARIF (Rp)": 925000
     },
@@ -9666,7 +9666,7 @@
     "section": "TARIF RAWAT JALAN",
     "sales_item_type": "RESTORASI DIREK / TAMBAHAN PERMANEN",
     "item_code": "",
-    "item_name": "Klinik Gigi 888 - Restorasi Direk - Light Cure Filling - Tingkat",
+    "item_name": "Klinik Gigi 888 - Restorasi Direk - Light Cure Filling - Tingkat III",
     "prices": {
       "TARIF (Rp)": 1100000
     },
@@ -29394,7 +29394,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 101,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - GASTROSKOPI",
     "item_code": "",
     "item_name": "Diagnostik",
     "prices": {
@@ -29424,7 +29424,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 101,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - GASTROSKOPI",
     "item_code": "",
     "item_name": "- Polypektomi Sederhana",
     "prices": {
@@ -29454,7 +29454,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 101,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - GASTROSKOPI",
     "item_code": "",
     "item_name": "- Polypektomi Sedang",
     "prices": {
@@ -29484,7 +29484,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 101,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - GASTROSKOPI",
     "item_code": "",
     "item_name": "- Polypektomi Sulit / Multiple",
     "prices": {
@@ -29514,7 +29514,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 101,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - CLIPS TERAPI",
     "item_code": "",
     "item_name": "Sederhana / Single",
     "prices": {
@@ -29544,7 +29544,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 101,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - CLIPS TERAPI",
     "item_code": "",
     "item_name": "Sulit / Multiple",
     "prices": {
@@ -29574,7 +29574,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 101,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - CLIPS TERAPI",
     "item_code": "",
     "item_name": "- Dilatasi Esofagus",
     "prices": {
@@ -29604,7 +29604,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 101,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - CLIPS TERAPI",
     "item_code": "",
     "item_name": "- Pasang Stent",
     "prices": {
@@ -29634,7 +29634,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 101,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - CLIPS TERAPI",
     "item_code": "",
     "item_name": "- Ligasi Varices",
     "prices": {
@@ -29664,7 +29664,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 101,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - CLIPS TERAPI",
     "item_code": "",
     "item_name": "- Histoacryl Sederhana",
     "prices": {
@@ -29694,7 +29694,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 101,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - CLIPS TERAPI",
     "item_code": "",
     "item_name": "- Histoacryl Sulit",
     "prices": {
@@ -29724,7 +29724,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 101,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - CLIPS TERAPI",
     "item_code": "",
     "item_name": "- Mukosektomie Sederhana",
     "prices": {
@@ -29754,7 +29754,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 101,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - CLIPS TERAPI",
     "item_code": "",
     "item_name": "- Mukosektomie Sulit",
     "prices": {
@@ -29784,7 +29784,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 101,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - CLIPS TERAPI",
     "item_code": "",
     "item_name": "Skleroterapi",
     "prices": {
@@ -29814,7 +29814,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 101,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - CLIPS TERAPI",
     "item_code": "",
     "item_name": "Rectosigmodei skopi Diagnostik",
     "prices": {
@@ -29844,7 +29844,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 101,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - KOLONOSKOPI",
     "item_code": "",
     "item_name": "Diagnostik",
     "prices": {
@@ -29874,7 +29874,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 101,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - KOLONOSKOPI",
     "item_code": "",
     "item_name": "- Polypektomie Sederhana (1 polip)",
     "prices": {
@@ -29904,7 +29904,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 101,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - KOLONOSKOPI",
     "item_code": "",
     "item_name": "- Multiple Polip",
     "prices": {
@@ -29934,7 +29934,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 102,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - KOLONOSKOPI",
     "item_code": "",
     "item_name": "- Polipektomi + Clips",
     "prices": {
@@ -29964,7 +29964,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 102,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - KOLONOSKOPI",
     "item_code": "",
     "item_name": "- Ligasi Haemorroid",
     "prices": {
@@ -29994,7 +29994,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 102,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - ERCP",
     "item_code": "",
     "item_name": "Diagnostik",
     "prices": {
@@ -30024,7 +30024,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 102,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - ERCP",
     "item_code": "",
     "item_name": "- Papilatomy",
     "prices": {
@@ -30054,7 +30054,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 102,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - ERCP",
     "item_code": "",
     "item_name": "- Stent / Nasobilier",
     "prices": {
@@ -30084,7 +30084,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 102,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - ERCP",
     "item_code": "",
     "item_name": "- Extrasi Batu",
     "prices": {
@@ -30114,7 +30114,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 102,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - ERCP",
     "item_code": "",
     "item_name": "- Extrasi Batu Besar",
     "prices": {
@@ -30144,7 +30144,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 102,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - ERCP",
     "item_code": "",
     "item_name": "- Dilatasi Choledochus / Papilla",
     "prices": {
@@ -30174,7 +30174,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 102,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - ERCP",
     "item_code": "",
     "item_name": "ENDOSONOGR APHIE",
     "prices": {
@@ -30204,7 +30204,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 102,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - ERCP",
     "item_code": "",
     "item_name": "ENDOSONOGR APHIE +",
     "prices": {
@@ -30234,7 +30234,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 102,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - ERCP",
     "item_code": "",
     "item_name": "*ANUSKOPI",
     "prices": {
@@ -30264,7 +30264,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 102,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - ERCP",
     "item_code": "",
     "item_name": "*PUNKSI ASITES (ASPIRASI CAIRAN PERUT)",
     "prices": {
@@ -30294,7 +30294,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 102,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - ERCP",
     "item_code": "",
     "item_name": "*LIGASI HEMORRHOID (PENGIKATAN WASIR)",
     "prices": {
@@ -30324,7 +30324,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 102,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - ERCP",
     "item_code": "",
     "item_name": "*ASPIRASI ABSES HEPAR (USG JARUM HALUS)",
     "prices": {
@@ -30354,7 +30354,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 102,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - ERCP",
     "item_code": "",
     "item_name": "*ASPIRASI ABSES KISTA",
     "prices": {
@@ -30384,7 +30384,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 102,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - ERCP",
     "item_code": "",
     "item_name": "*ASPIRASI ABSES KISTA Dengan Suction",
     "prices": {
@@ -30414,7 +30414,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 102,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - ERCP",
     "item_code": "",
     "item_name": "*PTBD (Percutanuos Trans Bile Drainage)",
     "prices": {
@@ -30444,7 +30444,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 102,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - ERCP",
     "item_code": "",
     "item_name": "*Pemasangan PEG (Percutaneuos Endoscopic Gastrostomy)",
     "prices": {
@@ -30474,7 +30474,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 103,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - ERCP",
     "item_code": "",
     "item_name": "*RFA (Radiofrequency Ablation)**",
     "prices": {
@@ -30504,7 +30504,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 103,
     "section": "TARIF ENDOSKOPI",
-    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI",
+    "sales_item_type": "TARIF TINDAKAN ENDOSKOPI - ERCP",
     "item_code": "",
     "item_name": "*Biopsi Hepar",
     "prices": {
@@ -30536,7 +30536,7 @@
     "section": "TARIF HEMODIALISA & LAYANAN KHUSUS",
     "sales_item_type": "HEMODIALISA",
     "item_code": "",
-    "item_name": "HD Standar - VIP",
+    "item_name": "HD Standar - Hari Senin - Sabtu - VIP",
     "prices": {
       "TRAVELLING": 2800000,
       "RUTIN": 2600000
@@ -30554,7 +30554,7 @@
     "section": "TARIF HEMODIALISA & LAYANAN KHUSUS",
     "sales_item_type": "HEMODIALISA",
     "item_code": "",
-    "item_name": "HD Standar - NON VIP",
+    "item_name": "HD Standar - Hari Senin - Sabtu - NON VIP",
     "prices": {
       "TRAVELLING": 2600000,
       "RUTIN": 2080000
@@ -30572,7 +30572,7 @@
     "section": "TARIF HEMODIALISA & LAYANAN KHUSUS",
     "sales_item_type": "HEMODIALISA",
     "item_code": "",
-    "item_name": "HD Standar - VIP",
+    "item_name": "HD Standar - Hari Minggu / Libur - VIP",
     "prices": {
       "TRAVELLING": 3500000,
       "RUTIN": 2800000
@@ -30590,7 +30590,7 @@
     "section": "TARIF HEMODIALISA & LAYANAN KHUSUS",
     "sales_item_type": "HEMODIALISA",
     "item_code": "",
-    "item_name": "HD Standar - NON VIP",
+    "item_name": "HD Standar - Hari Minggu / Libur - NON VIP",
     "prices": {
       "TRAVELLING": 2800000,
       "RUTIN": 2600000
@@ -30922,7 +30922,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 108,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "REHABILITASI MEDIK",
+    "sales_item_type": "REHABILITASI MEDIK - LATIHAN / EXERCISE",
     "item_code": "1",
     "item_name": "RM Fisio - Exercise Umum",
     "prices": {
@@ -30946,7 +30946,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 108,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "REHABILITASI MEDIK",
+    "sales_item_type": "REHABILITASI MEDIK - LATIHAN / EXERCISE",
     "item_code": "2",
     "item_name": "RM Fisio - Exercise Khusus (Rekondisi Rehab Stroke/ Cardio/ Muskulokeletal sederhana)",
     "prices": {
@@ -30970,7 +30970,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 108,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "REHABILITASI MEDIK",
+    "sales_item_type": "REHABILITASI MEDIK - LATIHAN / EXERCISE",
     "item_code": "1",
     "item_name": "RM OT - Exercise Umum",
     "prices": {
@@ -30994,7 +30994,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 108,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "REHABILITASI MEDIK",
+    "sales_item_type": "REHABILITASI MEDIK - LATIHAN / EXERCISE",
     "item_code": "2",
     "item_name": "RM OT - Exercise kasus tangan",
     "prices": {
@@ -31018,7 +31018,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 108,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "REHABILITASI MEDIK",
+    "sales_item_type": "REHABILITASI MEDIK - LATIHAN / EXERCISE",
     "item_code": "3",
     "item_name": "RM OT - Gangguan fungsi luhur",
     "prices": {
@@ -31042,7 +31042,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 108,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "REHABILITASI MEDIK",
+    "sales_item_type": "REHABILITASI MEDIK - LATIHAN / EXERCISE",
     "item_code": "4",
     "item_name": "RM OT - Gangguan perilaku (Hiper aktif, dll)",
     "prices": {
@@ -31066,7 +31066,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 108,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "REHABILITASI MEDIK",
+    "sales_item_type": "REHABILITASI MEDIK - LATIHAN / EXERCISE",
     "item_code": "5",
     "item_name": "RM OT - Aktivitas kehidupan sehari- hari/AKS (Transfer, Personal Care, dll)",
     "prices": {
@@ -31090,7 +31090,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 108,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "REHABILITASI MEDIK",
+    "sales_item_type": "REHABILITASI MEDIK - LATIHAN / EXERCISE",
     "item_code": "6",
     "item_name": "RM OT - Exercise khusus (Rekondisi Rehab Stroke/ Cardio/ Muskuloskeletal sederhana)",
     "prices": {
@@ -31114,7 +31114,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 108,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "REHABILITASI MEDIK",
+    "sales_item_type": "REHABILITASI MEDIK - LATIHAN / EXERCISE",
     "item_code": "1",
     "item_name": "RM ST - Gangguan komunikasi (Afasia, Stuttering, dll)",
     "prices": {
@@ -31138,7 +31138,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 108,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "REHABILITASI MEDIK",
+    "sales_item_type": "REHABILITASI MEDIK - LATIHAN / EXERCISE",
     "item_code": "2",
     "item_name": "RM ST - Gangguan menelan",
     "prices": {
@@ -31162,7 +31162,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 108,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "REHABILITASI MEDIK",
+    "sales_item_type": "REHABILITASI MEDIK - LATIHAN / EXERCISE",
     "item_code": "3",
     "item_name": "RM ST - Gangguan perilaku (hiperaktif), dll)",
     "prices": {
@@ -31186,7 +31186,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 109,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "REHABILITASI MEDIK",
+    "sales_item_type": "REHABILITASI MEDIK - LATIHAN / EXERCISE",
     "item_code": "4",
     "item_name": "RM ST - Exercise khusus (gangguan ≥",
     "prices": {
@@ -31210,7 +31210,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 109,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "REHABILITASI MEDIK",
+    "sales_item_type": "REHABILITASI MEDIK - LATIHAN / EXERCISE",
     "item_code": "2",
     "item_name": "masalah)",
     "prices": {},
@@ -31222,7 +31222,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 109,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "REHABILITASI MEDIK",
+    "sales_item_type": "II. PELAYANAN REHAB MEDIK KHUSUS KOMPLEKS",
     "item_code": "1",
     "item_name": "RM - Rekondisi rehabilitasi cardiovaskuler complex (+ Biodex Gait Trainer dan atau Unweighing System)",
     "prices": {
@@ -31246,7 +31246,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 109,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "REHABILITASI MEDIK",
+    "sales_item_type": "II. PELAYANAN REHAB MEDIK KHUSUS KOMPLEKS",
     "item_code": "2",
     "item_name": "RM - Rekondisi rehabilitasi stroke complex (+ Biodex Gait Trainer dan atau Unweighing System)",
     "prices": {
@@ -31270,7 +31270,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 109,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "REHABILITASI MEDIK",
+    "sales_item_type": "II. PELAYANAN REHAB MEDIK KHUSUS KOMPLEKS",
     "item_code": "3",
     "item_name": "RM - Rekondisi Muskuloskeletal complex (+ Biodex Gait Trainer dan atau Unweighing System)",
     "prices": {
@@ -31294,7 +31294,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 109,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "REHABILITASI MEDIK",
+    "sales_item_type": "III. LAIN - LAIN",
     "item_code": "1",
     "item_name": "Penggunaan Alat Bantu (Static Cycle / Shoulder Wheel / Pulley En Tree / CPM / Tilt Table / Ergocycle)",
     "prices": {
@@ -31318,7 +31318,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 109,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "REHABILITASI MEDIK",
+    "sales_item_type": "III. LAIN - LAIN",
     "item_code": "2",
     "item_name": "Pengukuran Stocking / Korset Lumbal / Cervical Collar / Tongkat Kruk",
     "prices": {
@@ -31342,7 +31342,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 109,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "REHABILITASI MEDIK",
+    "sales_item_type": "III. LAIN - LAIN",
     "item_code": "3",
     "item_name": "Jasa Pemasangan Kinesio Tape",
     "prices": {
@@ -31366,7 +31366,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 110,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "JASA TINDAKAN DOKTER SPESIALIS",
+    "sales_item_type": "JASA TINDAKAN DOKTER SPESIALIS - TINDAKAN DOKTER ANESTESI",
     "item_code": "1",
     "item_name": "Pemasangan akses vena dalam dan perifer",
     "prices": {
@@ -31388,7 +31388,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 110,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "JASA TINDAKAN DOKTER SPESIALIS",
+    "sales_item_type": "JASA TINDAKAN DOKTER SPESIALIS - TINDAKAN DOKTER ANESTESI",
     "item_code": "2",
     "item_name": "Aff Kateter akses sentral",
     "prices": {
@@ -31410,7 +31410,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 110,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "JASA TINDAKAN DOKTER SPESIALIS",
+    "sales_item_type": "JASA TINDAKAN DOKTER SPESIALIS - TINDAKAN DOKTER ANESTESI",
     "item_code": "3",
     "item_name": "Aff Kateter Peripheral / Pleksus Blockade",
     "prices": {
@@ -31432,7 +31432,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 110,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "JASA TINDAKAN DOKTER SPESIALIS",
+    "sales_item_type": "JASA TINDAKAN DOKTER SPESIALIS - TINDAKAN DOKTER ANESTESI",
     "item_code": "4",
     "item_name": "Pemasangan arterial line",
     "prices": {
@@ -31454,7 +31454,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 110,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "JASA TINDAKAN DOKTER SPESIALIS",
+    "sales_item_type": "JASA TINDAKAN DOKTER SPESIALIS - TINDAKAN DOKTER ANESTESI",
     "item_code": "5",
     "item_name": "Aff Kateter Epidural",
     "prices": {
@@ -31476,7 +31476,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 110,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "JASA TINDAKAN DOKTER SPESIALIS",
+    "sales_item_type": "JASA TINDAKAN DOKTER SPESIALIS - TINDAKAN DOKTER ANESTESI",
     "item_code": "6",
     "item_name": "Intubasi Dokter Anestesi",
     "prices": {
@@ -31498,7 +31498,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 110,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "JASA TINDAKAN DOKTER SPESIALIS",
+    "sales_item_type": "JASA TINDAKAN DOKTER SPESIALIS - TINDAKAN DOKTER ANESTESI",
     "item_code": "7",
     "item_name": "PICC (Peripheral Insertion Central Catheter)",
     "prices": {
@@ -31520,7 +31520,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 110,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "JASA TINDAKAN DOKTER SPESIALIS",
+    "sales_item_type": "JASA TINDAKAN DOKTER SPESIALIS - TINDAKAN DOKTER ANESTESI",
     "item_code": "8",
     "item_name": "Insersi Epidural kateter pro anestesi dan analgesia pelayanan nyeri akut",
     "prices": {
@@ -31542,7 +31542,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 110,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "JASA TINDAKAN DOKTER SPESIALIS",
+    "sales_item_type": "JASA TINDAKAN DOKTER SPESIALIS - TINDAKAN DOKTER ANESTESI",
     "item_code": "9",
     "item_name": "Epidural Analgesia Pro Pelayanan Obstetri / Labour Analgesia",
     "prices": {
@@ -31564,7 +31564,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 110,
     "section": "TARIF TINDAKAN RAWAT JALAN",
-    "sales_item_type": "JASA TINDAKAN DOKTER SPESIALIS",
+    "sales_item_type": "JASA TINDAKAN DOKTER SPESIALIS - TINDAKAN DOKTER ANESTESI",
     "item_code": "10",
     "item_name": "Pemasangan Swans Ganz",
     "prices": {
@@ -33012,7 +33012,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 120,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS I",
     "item_code": "1",
     "item_name": "Partial Gastrektomi",
     "prices": {
@@ -33034,7 +33034,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 120,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS I",
     "item_code": "2",
     "item_name": "Gastrojejunostomy",
     "prices": {
@@ -33056,7 +33056,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 120,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS I",
     "item_code": "3",
     "item_name": "Drainage External Kista Pancreas",
     "prices": {
@@ -33078,7 +33078,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 120,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS I",
     "item_code": "4",
     "item_name": "Laparaskopi Kholesistektomi",
     "prices": {
@@ -33100,7 +33100,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 120,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS I",
     "item_code": "5",
     "item_name": "Choledocoduodenostomi",
     "prices": {
@@ -33122,7 +33122,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 120,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS I",
     "item_code": "6",
     "item_name": "Trauma Hepar Simple",
     "prices": {
@@ -33144,7 +33144,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 120,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS I",
     "item_code": "7",
     "item_name": "Reseksi Usus Halus Open",
     "prices": {
@@ -33166,7 +33166,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 120,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS I",
     "item_code": "8",
     "item_name": "Adhesiolisis Open",
     "prices": {
@@ -33188,7 +33188,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 120,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS I",
     "item_code": "9",
     "item_name": "Ileostomy",
     "prices": {
@@ -33210,7 +33210,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 120,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS I",
     "item_code": "10",
     "item_name": "Tutup Ileostomy",
     "prices": {
@@ -33232,7 +33232,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 120,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS I",
     "item_code": "11",
     "item_name": "Colostomy",
     "prices": {
@@ -33254,7 +33254,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 120,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS I",
     "item_code": "12",
     "item_name": "Tutup Colostomy",
     "prices": {
@@ -33276,7 +33276,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 120,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS I",
     "item_code": "13",
     "item_name": "Splenektomi",
     "prices": {
@@ -33298,7 +33298,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 120,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS I",
     "item_code": "14",
     "item_name": "Laparascopy Inguinal Hernia 1 Sisi",
     "prices": {
@@ -33320,7 +33320,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 120,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS I",
     "item_code": "15",
     "item_name": "Repair Hernia Insisionalis",
     "prices": {
@@ -33342,7 +33342,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 120,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS I",
     "item_code": "16",
     "item_name": "Laparascopy Diagnostik",
     "prices": {
@@ -33364,7 +33364,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 120,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS I",
     "item_code": "17",
     "item_name": "Reseksi Tumor Intra Abdomen / Retroperitoneal Sederhana",
     "prices": {
@@ -33386,7 +33386,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 120,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS II",
     "item_code": "1",
     "item_name": "Reseksi Esophagus Abdominal Approach",
     "prices": {
@@ -33408,7 +33408,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 120,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS II",
     "item_code": "2",
     "item_name": "Gastrectomy",
     "prices": {
@@ -33430,7 +33430,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 120,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS II",
     "item_code": "3",
     "item_name": "Repair Perforasi Gaster / Duodenum Per Laparascopy",
     "prices": {
@@ -33452,7 +33452,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 120,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS II",
     "item_code": "4",
     "item_name": "Distal Pankreatektomi",
     "prices": {
@@ -33474,7 +33474,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 120,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS II",
     "item_code": "5",
     "item_name": "Drainage Kista Pancreas- Cystojejunostomi",
     "prices": {
@@ -33496,7 +33496,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 120,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS II",
     "item_code": "6",
     "item_name": "Pankreatiko - Jejunostomi",
     "prices": {
@@ -33518,7 +33518,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 121,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS II",
     "item_code": "7",
     "item_name": "Cholecystektomy + explorasi CBD",
     "prices": {
@@ -33540,7 +33540,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 121,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS II",
     "item_code": "8",
     "item_name": "By Pass Billion Digestive : Rouxen Y",
     "prices": {
@@ -33562,7 +33562,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 121,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS II",
     "item_code": "9",
     "item_name": "Hartman Procedure",
     "prices": {
@@ -33584,7 +33584,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 121,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS II",
     "item_code": "10",
     "item_name": "Reseksi Hepar Simple",
     "prices": {
@@ -33606,7 +33606,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 121,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS II",
     "item_code": "11",
     "item_name": "By Pass Billion - Digestive : Rouxen Y",
     "prices": {
@@ -33628,7 +33628,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 121,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS II",
     "item_code": "12",
     "item_name": "Reseksi Hepar Simple",
     "prices": {
@@ -33650,7 +33650,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 121,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS II",
     "item_code": "13",
     "item_name": "Trauma Hepar Kompleks",
     "prices": {
@@ -33672,7 +33672,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 121,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS II",
     "item_code": "14",
     "item_name": "Laparaskopi Adhesiolisis",
     "prices": {
@@ -33694,7 +33694,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 121,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS II",
     "item_code": "15",
     "item_name": "Ileal Conduit",
     "prices": {
@@ -33716,7 +33716,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 121,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS II",
     "item_code": "16",
     "item_name": "Low Anterior Resection",
     "prices": {
@@ -33738,7 +33738,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 121,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS II",
     "item_code": "17",
     "item_name": "Extended Hemikolektomi / total kolektomi",
     "prices": {
@@ -33760,7 +33760,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 121,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS II",
     "item_code": "18",
     "item_name": "Reseksi Tumor Intra Abdomen / Retroperitoneal Kompleks",
     "prices": {
@@ -33782,7 +33782,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 121,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS II",
     "item_code": "19",
     "item_name": "Hemikolektomi Kanan",
     "prices": {
@@ -33804,7 +33804,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 121,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS II",
     "item_code": "20",
     "item_name": "Hemikolektomi Kiri",
     "prices": {
@@ -33826,7 +33826,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 121,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS II",
     "item_code": "21",
     "item_name": "Miles Operation",
     "prices": {
@@ -33848,7 +33848,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 121,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS III",
     "item_code": "1",
     "item_name": "Reseksi Esofagus Thoraco Abdominal Approach",
     "prices": {
@@ -33870,7 +33870,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 121,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS III",
     "item_code": "2",
     "item_name": "Pankreatikoduodenektomi (whipple's procedure)",
     "prices": {
@@ -33892,7 +33892,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 121,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH DIGESTIF - OPERASI KHUSUS III",
     "item_code": "3",
     "item_name": "Reseksi Hepar Kompleks (lobektomi lobus kanan/kiri)",
     "prices": {
@@ -33914,7 +33914,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 122,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH ONKOLOGI",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH ONKOLOGI - SEWA KAMAR OPERASI",
     "item_code": "",
     "item_name": "Operasi Gol 1",
     "prices": {
@@ -33938,7 +33938,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 122,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH ONKOLOGI",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH ONKOLOGI - SEWA KAMAR OPERASI",
     "item_code": "",
     "item_name": "Operasi Gol 2",
     "prices": {
@@ -33962,7 +33962,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 122,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH ONKOLOGI",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH ONKOLOGI - SEWA KAMAR OPERASI",
     "item_code": "",
     "item_name": "Operasi Gol 3",
     "prices": {
@@ -33986,7 +33986,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 122,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH ONKOLOGI",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH ONKOLOGI - SEWA KAMAR OPERASI",
     "item_code": "",
     "item_name": "Operasi Gol Khusus 1",
     "prices": {
@@ -34010,7 +34010,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 122,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH ONKOLOGI",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH ONKOLOGI - SEWA KAMAR OPERASI",
     "item_code": "",
     "item_name": "Operasi Gol Khusus 2",
     "prices": {
@@ -34034,7 +34034,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 122,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH ONKOLOGI",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH ONKOLOGI - HONOR DOKTER BEDAH ONKOLOGI",
     "item_code": "",
     "item_name": "Operasi Gol 1",
     "prices": {
@@ -34058,7 +34058,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 122,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH ONKOLOGI",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH ONKOLOGI - HONOR DOKTER BEDAH ONKOLOGI",
     "item_code": "",
     "item_name": "Operasi Gol 2",
     "prices": {
@@ -34082,7 +34082,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 122,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH ONKOLOGI",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH ONKOLOGI - HONOR DOKTER BEDAH ONKOLOGI",
     "item_code": "",
     "item_name": "Operasi Gol 3",
     "prices": {
@@ -34106,7 +34106,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 122,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH ONKOLOGI",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH ONKOLOGI - HONOR DOKTER BEDAH ONKOLOGI",
     "item_code": "",
     "item_name": "Operasi Gol Khusus 1",
     "prices": {
@@ -34130,7 +34130,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 122,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH ONKOLOGI",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH ONKOLOGI - HONOR DOKTER BEDAH ONKOLOGI",
     "item_code": "",
     "item_name": "Operasi Gol Khusus 2",
     "prices": {
@@ -34154,7 +34154,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 122,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH ONKOLOGI",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH ONKOLOGI - HONOR DOKTER BEDAH ONKOLOGI",
     "item_code": "",
     "item_name": "HONOR DOKTER ANESTESI",
     "prices": {
@@ -34178,7 +34178,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 122,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF OPERASI DOKTER BEDAH ONKOLOGI",
+    "sales_item_type": "TARIF OPERASI DOKTER BEDAH ONKOLOGI - HONOR DOKTER BEDAH ONKOLOGI",
     "item_code": "",
     "item_name": "HONOR DOKTER ASISTEN (jika diperlukan)",
     "prices": {
@@ -35020,7 +35020,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 128,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN OPERASI JANTUNG",
+    "sales_item_type": "TARIF TINDAKAN OPERASI JANTUNG - ICS (MINIMALLY INVASIVE CARDIAC SURGERY)",
     "item_code": "1",
     "item_name": "Jasa Dokter Tindakan MICS",
     "prices": {
@@ -35042,7 +35042,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 128,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN OPERASI JANTUNG",
+    "sales_item_type": "TARIF TINDAKAN OPERASI JANTUNG - ICS (MINIMALLY INVASIVE CARDIAC SURGERY)",
     "item_code": "2",
     "item_name": "Jasa Tim Nurse Tindakan MICS",
     "prices": {
@@ -35064,7 +35064,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 128,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN OPERASI JANTUNG",
+    "sales_item_type": "TARIF TINDAKAN OPERASI JANTUNG - CABG (CORONARY ARTERY BYPASS GRAFT)",
     "item_code": "1",
     "item_name": "Jasa Tindakan Tim CABG",
     "prices": {
@@ -35086,7 +35086,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 129,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN OPERASI",
+    "sales_item_type": "TARIF TINDAKAN OPERASI - SEWA RUANG KAMAR OPERASI",
     "item_code": "",
     "item_name": "Operasi Golongan 1 / Sedang 1",
     "prices": {
@@ -35108,7 +35108,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 129,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN OPERASI",
+    "sales_item_type": "TARIF TINDAKAN OPERASI - SEWA RUANG KAMAR OPERASI",
     "item_code": "",
     "item_name": "Operasi Golongan 2 / Sedang 2 / Sedang 3",
     "prices": {
@@ -35130,7 +35130,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 129,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN OPERASI",
+    "sales_item_type": "TARIF TINDAKAN OPERASI - SEWA RUANG KAMAR OPERASI",
     "item_code": "",
     "item_name": "Operasi Golongan 3 / Besar",
     "prices": {
@@ -35152,7 +35152,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 129,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN OPERASI",
+    "sales_item_type": "TARIF TINDAKAN OPERASI - SEWA RUANG KAMAR OPERASI",
     "item_code": "",
     "item_name": "/ Besar 2 / Besar 3 - Operasi Khusus / Khusus 1 / Khusus 2 / Khusus 3",
     "prices": {
@@ -35174,7 +35174,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 129,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN OPERASI",
+    "sales_item_type": "TARIF TINDAKAN OPERASI - HONOR DOKTER BEDAH",
     "item_code": "",
     "item_name": "/ Besar 2 / Besar 3 - Operasi Golongan 1",
     "prices": {
@@ -35196,7 +35196,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 129,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN OPERASI",
+    "sales_item_type": "TARIF TINDAKAN OPERASI - HONOR DOKTER BEDAH",
     "item_code": "",
     "item_name": "/ Besar 2 / Besar 3 - Operasi Golongan 2",
     "prices": {
@@ -35218,7 +35218,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 129,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN OPERASI",
+    "sales_item_type": "TARIF TINDAKAN OPERASI - HONOR DOKTER BEDAH",
     "item_code": "",
     "item_name": "/ Besar 2 / Besar 3 - Operasi Golongan 3",
     "prices": {
@@ -35240,7 +35240,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 129,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN OPERASI",
+    "sales_item_type": "TARIF TINDAKAN OPERASI - HONOR DOKTER BEDAH",
     "item_code": "",
     "item_name": "/ Besar 2 / Besar 3 - Operasi Khusus",
     "prices": {
@@ -35310,7 +35310,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 132,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN OPERASI BEDAH UMUM",
+    "sales_item_type": "TARIF TINDAKAN OPERASI BEDAH UMUM - SEWA RUANG KAMAR OPERASI",
     "item_code": "",
     "item_name": "Operasi Golongan 1 / Sedang 1",
     "prices": {
@@ -35332,7 +35332,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 132,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN OPERASI BEDAH UMUM",
+    "sales_item_type": "TARIF TINDAKAN OPERASI BEDAH UMUM - SEWA RUANG KAMAR OPERASI",
     "item_code": "",
     "item_name": "Operasi Golongan 2 / Sedang 2 / Sedang 3",
     "prices": {
@@ -35354,7 +35354,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 132,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN OPERASI BEDAH UMUM",
+    "sales_item_type": "TARIF TINDAKAN OPERASI BEDAH UMUM - SEWA RUANG KAMAR OPERASI",
     "item_code": "",
     "item_name": "Operasi Golongan 3 / Besar",
     "prices": {
@@ -35376,7 +35376,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 132,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN OPERASI BEDAH UMUM",
+    "sales_item_type": "TARIF TINDAKAN OPERASI BEDAH UMUM - SEWA RUANG KAMAR OPERASI",
     "item_code": "",
     "item_name": "/ Besar 2 / Besar 3 - Operasi Khusus / Khusus 1 / Khusus 2 / Khusus 3",
     "prices": {
@@ -35398,7 +35398,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 132,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN OPERASI BEDAH UMUM",
+    "sales_item_type": "TARIF TINDAKAN OPERASI BEDAH UMUM - HONOR DOKTER BEDAH",
     "item_code": "",
     "item_name": "/ Besar 2 / Besar 3 - Operasi Golongan 1",
     "prices": {
@@ -35420,7 +35420,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 132,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN OPERASI BEDAH UMUM",
+    "sales_item_type": "TARIF TINDAKAN OPERASI BEDAH UMUM - HONOR DOKTER BEDAH",
     "item_code": "",
     "item_name": "/ Besar 2 / Besar 3 - Operasi Golongan 2",
     "prices": {
@@ -35442,7 +35442,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 132,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN OPERASI BEDAH UMUM",
+    "sales_item_type": "TARIF TINDAKAN OPERASI BEDAH UMUM - HONOR DOKTER BEDAH",
     "item_code": "",
     "item_name": "/ Besar 2 / Besar 3 - Operasi Golongan 3",
     "prices": {
@@ -35464,7 +35464,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 132,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN OPERASI BEDAH UMUM",
+    "sales_item_type": "TARIF TINDAKAN OPERASI BEDAH UMUM - HONOR DOKTER BEDAH",
     "item_code": "",
     "item_name": "/ Besar 2 / Besar 3 - Operasi Khusus I",
     "prices": {
@@ -35486,7 +35486,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 132,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN OPERASI BEDAH UMUM",
+    "sales_item_type": "TARIF TINDAKAN OPERASI BEDAH UMUM - HONOR DOKTER BEDAH",
     "item_code": "",
     "item_name": "/ Besar 2 / Besar 3 - Operasi Khusus II",
     "prices": {
@@ -35508,7 +35508,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 132,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN OPERASI BEDAH UMUM",
+    "sales_item_type": "TARIF TINDAKAN OPERASI BEDAH UMUM - HONOR DOKTER BEDAH",
     "item_code": "",
     "item_name": "/ Besar 2 / Besar 3 - HONOR DOKTER ANESTESI (dari honor dokter operator)",
     "prices": {
@@ -35530,7 +35530,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 133,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN OPERASI BEDAH UMUM",
+    "sales_item_type": "TARIF TINDAKAN OPERASI BEDAH UMUM - HONOR DOKTER BEDAH",
     "item_code": "",
     "item_name": "/ Besar 2 / Besar 3 - SPESIALIS",
     "prices": {
@@ -35550,7 +35550,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 134,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN DOKTER SPESIALIS UROLOGI",
+    "sales_item_type": "TARIF TINDAKAN DOKTER SPESIALIS UROLOGI - SEWA RUANG KAMAR OPERASI",
     "item_code": "",
     "item_name": "Operasi Golongan 1",
     "prices": {
@@ -35572,7 +35572,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 134,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN DOKTER SPESIALIS UROLOGI",
+    "sales_item_type": "TARIF TINDAKAN DOKTER SPESIALIS UROLOGI - SEWA RUANG KAMAR OPERASI",
     "item_code": "",
     "item_name": "Operasi Golongan 2",
     "prices": {
@@ -35594,7 +35594,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 134,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN DOKTER SPESIALIS UROLOGI",
+    "sales_item_type": "TARIF TINDAKAN DOKTER SPESIALIS UROLOGI - SEWA RUANG KAMAR OPERASI",
     "item_code": "",
     "item_name": "Operasi Golongan 3",
     "prices": {
@@ -35616,7 +35616,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 134,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN DOKTER SPESIALIS UROLOGI",
+    "sales_item_type": "TARIF TINDAKAN DOKTER SPESIALIS UROLOGI - SEWA RUANG KAMAR OPERASI",
     "item_code": "",
     "item_name": "Operasi Khusus 1",
     "prices": {
@@ -35638,7 +35638,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 134,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN DOKTER SPESIALIS UROLOGI",
+    "sales_item_type": "TARIF TINDAKAN DOKTER SPESIALIS UROLOGI - SEWA RUANG KAMAR OPERASI",
     "item_code": "",
     "item_name": "Operasi Khusus 2",
     "prices": {
@@ -35660,7 +35660,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 134,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN DOKTER SPESIALIS UROLOGI",
+    "sales_item_type": "TARIF TINDAKAN DOKTER SPESIALIS UROLOGI - SEWA RUANG KAMAR OPERASI",
     "item_code": "",
     "item_name": "Operasi Khusus 3",
     "prices": {
@@ -35682,7 +35682,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 134,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN DOKTER SPESIALIS UROLOGI",
+    "sales_item_type": "TARIF TINDAKAN DOKTER SPESIALIS UROLOGI - HONOR DOKTER UROLOGI",
     "item_code": "",
     "item_name": "Operasi Golongan 1",
     "prices": {
@@ -35704,7 +35704,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 134,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN DOKTER SPESIALIS UROLOGI",
+    "sales_item_type": "TARIF TINDAKAN DOKTER SPESIALIS UROLOGI - HONOR DOKTER UROLOGI",
     "item_code": "",
     "item_name": "Operasi Golongan 2",
     "prices": {
@@ -35726,7 +35726,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 134,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN DOKTER SPESIALIS UROLOGI",
+    "sales_item_type": "TARIF TINDAKAN DOKTER SPESIALIS UROLOGI - HONOR DOKTER UROLOGI",
     "item_code": "",
     "item_name": "Operasi Golongan 3",
     "prices": {
@@ -35748,7 +35748,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 134,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN DOKTER SPESIALIS UROLOGI",
+    "sales_item_type": "TARIF TINDAKAN DOKTER SPESIALIS UROLOGI - HONOR DOKTER UROLOGI",
     "item_code": "",
     "item_name": "Operasi Khusus I",
     "prices": {
@@ -35770,7 +35770,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 134,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN DOKTER SPESIALIS UROLOGI",
+    "sales_item_type": "TARIF TINDAKAN DOKTER SPESIALIS UROLOGI - HONOR DOKTER UROLOGI",
     "item_code": "",
     "item_name": "Operasi Khusus 2",
     "prices": {
@@ -35792,7 +35792,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 134,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
-    "sales_item_type": "TARIF TINDAKAN DOKTER SPESIALIS UROLOGI",
+    "sales_item_type": "TARIF TINDAKAN DOKTER SPESIALIS UROLOGI - HONOR DOKTER UROLOGI",
     "item_code": "",
     "item_name": "Operasi Khusus 3",
     "prices": {
