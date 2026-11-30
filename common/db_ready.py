@@ -15,13 +15,15 @@ Langkah:
        - nama_layanan   : di depan teks dan di depan tiap bagian setelah " - "
                           ("Kranioplasti - a. Lama operasi" → "Kranioplasti - Lama operasi")
        - Pengecualian singkatan nama organisme: "H. PYLORI ..." tidak diubah.
+  ATURAN TAMBAHAN (user):
+     - tarif persen / rentang / keterangan ("Sesuai kurs", "Manual Input") → nama_layanan =
+       "nama (teks harga)", tarif = 0 (per kelas kamar)
+     - kategori_harga = section + " - " + sales_item_type, bagian berulang ditulis sekali
   1. WIDE → LONG (pipeline step 1, dibaca dari JSON):
        - tiap kolom harga = kelas_kamar; sel "-"/kosong di-skip
        - semua kelas kosong → 1 baris "[NO TARIFF]", kelas "Harga", tarif 0
-       - sel tarif berupa TEKS tidak dibuang: baris tetap ada, tarif kosong, teks asli
-         dicatat di flag_nan (mis. Eka "PASIEN UMUM | 9.5% Dari Total Tagihan")
+       - sel tarif berupa TEKS tidak dibuang: lihat aturan tambahan di atas (tarif 0)
        - item tanpa kolom harga sama sekali (daftar golongan tindakan Mayapada) dilewati
-       - kategori_harga = section; bila kosong → sales_item_type
   2-6. pipeline_buku_tarif.transform(): mapping kelas_kamar, UPPERCASE/Title Case,
        kolom group (group_non_group, nama_group, rumah_sakit, pct_increase, tahun),
        dedup (kategori_harga, nama_layanan, kelas_kamar, tarif), flag_nan.
@@ -37,6 +39,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pipeline_buku_tarif as pl  # noqa: E402
+import tariff_rules as tr  # noqa: E402
 
 TAHUN = 2026
 
@@ -67,85 +70,34 @@ RS_INFO = {
 
 DB_DIRNAME = "db ready"
 
-# ── step 0: hapus awalan penomoran ───────────────────────────────────────────
-# huruf/romawi + titik (+ angka bertingkat, titik akhir opsional): "A. ", "II.2 ", "G. 1.2 "
-# angka + titik WAJIB diakhiri titik: "1. ", "2.1. " (agar "1.5 Tesla" tidak terpotong)
-PREFIX_RE = re.compile(
-    r"^(?:(?:[A-Za-z]|[IVX]{1,5})\.(?:\s?\d{1,3}(?:\.\d{1,3})*)?\.?|\d{1,3}(?:\.\d{1,3})*\.)\s+(?=\S)")
-KEEP_ABBR = {"PYLORI", "COLI", "AUREUS", "TUBERCULOSIS", "GONDII", "TRACHOMATIS",
-             "PNEUMONIAE", "DIFFICILE", "TYPHI", "ALBICANS", "VAGINALIS", "PALLIDUM"}
+# ── step 0-1: awalan nomor, kategori, tarif teks, wide → long (lihat tariff_rules.py) ──
+strip_prefix = tr.strip_prefix
+strip_prefix_segments = tr.strip_prefix_segments
 
 
-def strip_prefix(text: str) -> str:
-    if not text:
-        return text
-    m = PREFIX_RE.match(text)
-    if not m:
-        return text
-    rest = text[m.end():]
-    first = rest.split()[0].strip(",.()").upper() if rest.split() else ""
-    if first in KEEP_ABBR:
-        return text
-    return rest.strip() or text
-
-
-def strip_prefix_segments(name: str) -> str:
-    """Hapus awalan di depan nama dan di depan tiap bagian setelah ' - '."""
-    return " - ".join(strip_prefix(seg) for seg in name.split(" - "))
-
-
-# ── step 1: JSON → long ──────────────────────────────────────────────────────
 def json_to_records(items: list[dict], stats: dict, warnings: list) -> list[dict]:
     out = []
     for it in items:
         name = pl.clean_text(it.get("item_name"))
-        prices = it.get("prices") or {}
-        raw = it.get("raw_price_text") or {}
         if not name and not pl.clean_text(it.get("item_code")):
             continue
-        kategori = pl.clean_text(it.get("section")) or pl.clean_text(it.get("sales_item_type"))
-        kategori = strip_prefix(kategori)
-        nama = strip_prefix_segments(name)
-        remarks = pl.clean_text(it.get("remarks"))
-
-        if not prices:
-            if not remarks or str(it.get("section", "")).startswith("DAFTAR GOLONGAN"):
-                stats["item_tanpa_kolom_harga"] += 1
-                continue
-            # tarif berupa teks (mis. "9.5% Dari Total Tagihan") → simpan, tarif kosong
-            stats["sel_tarif_teks"] += 1
-            warnings.append(f"hal.{it.get('page')} {nama!r}: tarif berupa teks {remarks!r}")
-            out.append({pl.COL_KATEGORI: kategori, pl.COL_NAMA: nama, pl.COL_KELAS: pl.NO_TARIFF_CLASS,
-                        pl.COL_TARIF: None, "_catatan": f"teks asli tarif: {remarks}"})
+        rows, status = tr.item_rows(it, strip=True)
+        if status == "skip":
+            stats["item_tanpa_kolom_harga"] += 1
             continue
-
         stats["baris_sumber"] += 1
-        rows = []
-        for cls, v in prices.items():
-            if isinstance(v, (int, float)) and not isinstance(v, bool):
-                rows.append((cls, v, ""))
-                continue
-            rt = pl.clean_text(raw.get(cls))
-            if pl.is_dash(rt):
-                continue
-            stats["sel_tarif_teks"] += 1
-            warnings.append(f"hal.{it.get('page')} {nama!r}, kolom {cls!r}: tarif berupa teks {rt!r}")
-            rows.append((cls, None, f"teks asli tarif: {rt}"))
-        if not rows and remarks and not str(it.get("section", "")).startswith("DAFTAR GOLONGAN") \
-                and "TIDAK TERBACA" not in remarks:
-            # tarif berupa teks di kolom harga (mis. Primaya AD005 "7 % dari total biaya
-            # perawatan") → baris tetap ada, tarif kosong, teks asli dicatat (pipeline step 1)
-            stats["sel_tarif_teks"] += 1
-            warnings.append(f"hal.{it.get('page')} {nama!r}: tarif berupa teks {remarks!r}")
-            rows = [(next(iter(prices)), None, f"teks asli tarif: {remarks}")]
-        if not rows:
+        kategori = tr.kategori_harga(it.get("section"), it.get("sales_item_type"), strip=True)
+        nama = tr.strip_prefix_segments(name)
+        if status == "no_tariff":
             out.append({pl.COL_KATEGORI: kategori, pl.COL_NAMA: f"{nama} {pl.NO_TARIFF_TAG}".strip(),
                         pl.COL_KELAS: pl.NO_TARIFF_CLASS, pl.COL_TARIF: 0, "_catatan": ""})
             stats["baris_no_tariff"] += 1
             continue
-        for cls, v, cat in rows:
-            out.append({pl.COL_KATEGORI: kategori, pl.COL_NAMA: nama, pl.COL_KELAS: cls,
-                        pl.COL_TARIF: v, "_catatan": cat})
+        for cls, nm, tarif, cat in rows:
+            if cat:
+                stats["sel_tarif_teks"] += 1
+            out.append({pl.COL_KATEGORI: kategori, pl.COL_NAMA: nm, pl.COL_KELAS: cls,
+                        pl.COL_TARIF: tarif, "_catatan": ""})
     return out
 
 

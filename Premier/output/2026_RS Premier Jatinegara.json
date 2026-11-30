@@ -188,7 +188,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 15,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "TINDAKAN",
+    "sales_item_type": "KLINIK LAKTASI",
     "item_code": "3",
     "item_name": "Klinik Laktasi - Laktasi kondisi khusus",
     "prices": {
@@ -212,7 +212,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 15,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "TINDAKAN",
+    "sales_item_type": "KLINIK LAKTASI",
     "item_code": "4",
     "item_name": "Klinik Laktasi - Ekstraksi nipple pore",
     "prices": {
@@ -236,7 +236,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 15,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "TINDAKAN",
+    "sales_item_type": "KLINIK LAKTASI",
     "item_code": "5",
     "item_name": "Klinik Laktasi - Insisi Tongue Tie",
     "prices": {
@@ -260,7 +260,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 15,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "TINDAKAN",
+    "sales_item_type": "KLINIK LAKTASI",
     "item_code": "6",
     "item_name": "Klinik Laktasi - Insisi Lip Tie",
     "prices": {
@@ -284,7 +284,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 15,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "TINDAKAN",
+    "sales_item_type": "KLINIK LAKTASI",
     "item_code": "7",
     "item_name": "Klinik Laktasi - Double Insisi (Tongue Tie dan Lip Tie)",
     "prices": {
@@ -308,7 +308,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 15,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "TINDAKAN",
+    "sales_item_type": "KLINIK LAKTASI",
     "item_code": "8",
     "item_name": "Klinik Laktasi - Tongue Exercise",
     "prices": {
@@ -332,7 +332,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 15,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "TINDAKAN",
+    "sales_item_type": "KLINIK LAKTASI",
     "item_code": "9",
     "item_name": "Klinik Laktasi - Pijat Oksitosin",
     "prices": {
@@ -356,7 +356,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 15,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "TINDAKAN",
+    "sales_item_type": "KLINIK LAKTASI",
     "item_code": "10",
     "item_name": "Klinik Laktasi - Injeksi Oksitosin",
     "prices": {
@@ -380,7 +380,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 15,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "TINDAKAN",
+    "sales_item_type": "KLINIK LAKTASI",
     "item_code": "11",
     "item_name": "Klinik Laktasi - Hipnoterapi dan Akupresur",
     "prices": {
@@ -6175,9 +6175,13 @@
     "sales_item_type": "KLINIK SPESIALIS PSIKIATRI",
     "item_code": "5",
     "item_name": "KONSULTASI / VISIT",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": "Mengikuti tarif visit dokter rawat inap"
+    "prices": {
+      "TARIF (Rp) per 1 x pertemuan": null
+    },
+    "raw_price_text": {
+      "TARIF (Rp) per 1 x pertemuan": "Mengikuti tarif visit dokter rawat inap"
+    },
+    "remarks": ""
   },
   {
     "hospital": "RS Premier Jatinegara",
@@ -9452,7 +9456,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 46,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "PEMERIKSAAN",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 888",
     "item_code": "",
     "item_name": "Klinik Gigi 888 - Konsultasi dengan tindakan",
     "prices": {
@@ -9468,7 +9472,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 46,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "PEMERIKSAAN",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 888",
     "item_code": "",
     "item_name": "Klinik Gigi 888 - Konsultasi tanpa tindakan / Check Up (per kunjungan)",
     "prices": {
@@ -9484,7 +9488,7 @@
     "file": "2026_RS Premier Jatinegara.pdf",
     "page": 46,
     "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "PEMERIKSAAN",
+    "sales_item_type": "KLINIK SPESIALIS GIGI - POLI 888",
     "item_code": "",
     "item_name": "Klinik Gigi 888 - Dental X-ray (per-photo)",
     "prices": {
@@ -13037,9 +13041,13 @@
     "sales_item_type": "PELAYANAN KAMAR",
     "item_code": "",
     "item_name": "Roming in & Roming in & 50% of Mother’s Class Except - Nursery Room Nursery Room",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": "class 3, 100% of Mother’s; KETERANGAN: 08, 09, 10; Class for class 3"
+    "prices": {
+      "TARIF (Rp) Perhari": null
+    },
+    "raw_price_text": {
+      "TARIF (Rp) Perhari": "class 3, 100% of Mother’s"
+    },
+    "remarks": "KETERANGAN: 08, 09, 10"
   },
   {
     "hospital": "RS Premier Jatinegara",
@@ -30494,18 +30502,26 @@
     "item_code": "",
     "item_name": "*RFA (Radiofrequency Ablation)**",
     "prices": {
+      "Premier / Suite - Sewa Alat": null,
       "Premier / Suite - Operator": 8000000,
+      "KELAS I - Sewa Alat": null,
       "KELAS I - Operator": 7400000,
+      "KELAS II / ODC - Sewa Alat": null,
       "KELAS II / ODC - Operator": 6400000,
+      "KELAS III - Sewa Alat": null,
       "KELAS III - Operator": 6000000
     },
     "raw_price_text": {
       "Premier / Suite - Operator": "8.000.000",
       "KELAS I - Operator": "7.400.000",
       "KELAS II / ODC - Operator": "6.400.000",
-      "KELAS III - Operator": "6.000.000"
+      "KELAS III - Operator": "6.000.000",
+      "Premier / Suite - Sewa Alat": "**",
+      "KELAS I - Sewa Alat": "**",
+      "KELAS II / ODC - Sewa Alat": "**",
+      "KELAS III - Sewa Alat": "**"
     },
-    "remarks": "**; **; **; **"
+    "remarks": ""
   },
   {
     "hospital": "RS Premier Jatinegara",
@@ -33044,12 +33060,14 @@
     "item_code": "8",
     "item_name": "Jika diperlukan penyimpanan tempurung kepala dikenakan charge Rp",
     "prices": {
-      "KELAS I (Rp)": 25000
+      "KELAS I (Rp)": 25000,
+      "KELAS II (Rp)": null
     },
     "raw_price_text": {
-      "KELAS I (Rp)": "25.000"
+      "KELAS I (Rp)": "25.000",
+      "KELAS II (Rp)": "perminggu"
     },
-    "remarks": "perminggu"
+    "remarks": ""
   },
   {
     "hospital": "RS Premier Jatinegara",
@@ -34213,9 +34231,21 @@
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH ONKOLOGI",
     "item_code": "",
     "item_name": "HONOR DOKTER ANESTESI",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": "40%; 40%; 35%; 35%; 33,33%"
+    "prices": {
+      "Premier": null,
+      "Suite A/B/C": null,
+      "Kelas 1": null,
+      "Kelas 2": null,
+      "Kelas 3": null
+    },
+    "raw_price_text": {
+      "Premier": "40%",
+      "Suite A/B/C": "40%",
+      "Kelas 1": "35%",
+      "Kelas 2": "35%",
+      "Kelas 3": "33,33%"
+    },
+    "remarks": ""
   },
   {
     "hospital": "RS Premier Jatinegara",
@@ -34225,9 +34255,21 @@
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH ONKOLOGI",
     "item_code": "",
     "item_name": "HONOR DOKTER ASISTEN (jika diperlukan)",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": "30%; 30%; 25%; 25%; 20%"
+    "prices": {
+      "Premier": null,
+      "Suite A/B/C": null,
+      "Kelas 1": null,
+      "Kelas 2": null,
+      "Kelas 3": null
+    },
+    "raw_price_text": {
+      "Premier": "30%",
+      "Suite A/B/C": "30%",
+      "Kelas 1": "25%",
+      "Kelas 2": "25%",
+      "Kelas 3": "20%"
+    },
+    "remarks": ""
   },
   {
     "hospital": "RS Premier Jatinegara",
@@ -35543,9 +35585,19 @@
     "sales_item_type": "TARIF TINDAKAN OPERASI BEDAH UMUM",
     "item_code": "",
     "item_name": "/ Besar 2 / Besar 3 - HONOR DOKTER ANESTESI (dari honor dokter operator)",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": "40%; 35%; 35%; 33,33%"
+    "prices": {
+      "Premier / Suite (Rp)": null,
+      "Kelas I (Rp)": null,
+      "Kelas II / ODC (Rp)": null,
+      "Kelas III (Rp)": null
+    },
+    "raw_price_text": {
+      "Premier / Suite (Rp)": "40%",
+      "Kelas I (Rp)": "35%",
+      "Kelas II / ODC (Rp)": "35%",
+      "Kelas III (Rp)": "33,33%"
+    },
+    "remarks": ""
   },
   {
     "hospital": "RS Premier Jatinegara",
@@ -35555,9 +35607,17 @@
     "sales_item_type": "TARIF TINDAKAN OPERASI BEDAH UMUM",
     "item_code": "",
     "item_name": "/ Besar 2 / Besar 3 - SPESIALIS",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": "30%; 25%; 25%; 20%"
+    "prices": {
+      "Kelas I (Rp)": null,
+      "Kelas II / ODC (Rp)": null,
+      "Kelas III (Rp)": null
+    },
+    "raw_price_text": {
+      "Kelas I (Rp)": "30%",
+      "Kelas II / ODC (Rp)": "25%",
+      "Kelas III (Rp)": "25%"
+    },
+    "remarks": "20%"
   },
   {
     "hospital": "RS Premier Jatinegara",
@@ -35952,6 +36012,22 @@
   {
     "hospital": "RS Premier Jatinegara",
     "file": "2026_RS Premier Jatinegara.pdf",
+    "page": 136,
+    "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
+    "sales_item_type": "EXTRACORPOREAL SHORT WAVE LITROTRIPSI (ESWL) KHUSUS BATU EMPEDU",
+    "item_code": "4",
+    "item_name": "Pemakaian obat & alkes",
+    "prices": {
+      "KELAS II": null
+    },
+    "raw_price_text": {
+      "KELAS II": "sesuai dengan resep"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "RS Premier Jatinegara",
+    "file": "2026_RS Premier Jatinegara.pdf",
     "page": 139,
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF TINDAKAN PEMBEDAHAN TUMOR MATA",
@@ -36002,12 +36078,18 @@
     "item_code": "6",
     "item_name": "HAND",
     "prices": {
-      "Premier / Suite (Rp)": 0
+      "Premier / Suite (Rp)": 0,
+      "Kelas I (Rp)": null,
+      "Kelas II (Rp)": null,
+      "Kelas III (Rp)": null
     },
     "raw_price_text": {
-      "Premier / Suite (Rp)": "Free"
+      "Premier / Suite (Rp)": "Free",
+      "Kelas I (Rp)": "1. Nerve, Various lesions,",
+      "Kelas II (Rp)": "1. Nerve, Various lesions,",
+      "Kelas III (Rp)": "1. Nerve, Various lesions,"
     },
-    "remarks": "1. Nerve, Various lesions,; 2. Kulit dan jaringan subkutis; (Single digit) ,; full; 3. Jari, various lesions, Ray; (Single); 4. Nerve (Ekstremitas atas); syndrome (others) ,; (unilateral); 5. Nerve (Ekstremitas atas); syndrome (others) ,; (unilateral); 6. Nerve (Ekstremitas atas),; tunnel syndrome, release; 7. Tendon sheath (ekstremitas; Quervain's (unilateral), release; 8. Tendon Sheath (ekstremitas; trigger jari (Multiple), release; 9. Jari, Defect/ contracture; rekonstruksi; 10. Jari, trauma, terminalisation; 11. Jari, Closed fracture/; reduksi terbuka dan fixation; 12. Jaringan lunak (palmar; abscess, drainage; 13. Jari, Defect/ contracture; rekonstruksi; 14. Jari, ring constriction; koreksi; 15. Jari, trauma, terminalisation; 16. Jari, Deformities, osteotomy; 17. Tendon - flexor (Ekstremitas; injury, tendon graft"
+    "remarks": ""
   },
   {
     "hospital": "RS Premier Jatinegara",
@@ -36017,9 +36099,41 @@
     "sales_item_type": "NO JENIS PENYAKIT",
     "item_code": "7",
     "item_name": "HIP",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": "1. Advance ORIF; 2. Simple Arthroscopy Hip; 3. Hip Arthroscopy CAM; 4. Pincer resection"
+    "prices": {
+      "Premier / Suite (Rp)": null,
+      "Kelas I (Rp)": null,
+      "Kelas II (Rp)": null,
+      "Kelas III (Rp)": null
+    },
+    "raw_price_text": {
+      "Premier / Suite (Rp)": "1. Advance ORIF",
+      "Kelas I (Rp)": "2. Simple Arthroscopy Hip",
+      "Kelas II (Rp)": "2. Simple Arthroscopy Hip",
+      "Kelas III (Rp)": "2. Simple Arthroscopy Hip"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "RS Premier Jatinegara",
+    "file": "2026_RS Premier Jatinegara.pdf",
+    "page": 156,
+    "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
+    "sales_item_type": "NO JENIS PENYAKIT",
+    "item_code": "8",
+    "item_name": "SPORT INJURY",
+    "prices": {
+      "Premier / Suite (Rp)": null,
+      "Kelas I (Rp)": null,
+      "Kelas II (Rp)": null,
+      "Kelas III (Rp)": null
+    },
+    "raw_price_text": {
+      "Premier / Suite (Rp)": "1. Diagnostic: Arthroscopic",
+      "Kelas I (Rp)": "1. Diagnostic: Arthroscopic",
+      "Kelas II (Rp)": "1. Diagnostic: Arthroscopic",
+      "Kelas III (Rp)": "1. Diagnostic: Arthroscopic"
+    },
+    "remarks": ""
   },
   {
     "hospital": "RS Premier Jatinegara",
@@ -36623,9 +36737,13 @@
     "sales_item_type": "TARIF TINDAKAN NEUROLOGY INTERVENTIONAL",
     "item_code": "",
     "item_name": "Obat dan Alkes",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": "sesuai resep"
+    "prices": {
+      "Kelas II - OPERATOR": null
+    },
+    "raw_price_text": {
+      "Kelas II - OPERATOR": "sesuai resep"
+    },
+    "remarks": ""
   },
   {
     "hospital": "RS Premier Jatinegara",
@@ -36806,6 +36924,22 @@
   {
     "hospital": "RS Premier Jatinegara",
     "file": "2026_RS Premier Jatinegara.pdf",
+    "page": 168,
+    "section": "TARIF CATHLAB",
+    "sales_item_type": "TARIF TINDAKAN PTCA",
+    "item_code": "3",
+    "item_name": "Pemakaian obat & alkes",
+    "prices": {
+      "Kelas I (Rp)": null
+    },
+    "raw_price_text": {
+      "Kelas I (Rp)": "sesuai resep"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "RS Premier Jatinegara",
+    "file": "2026_RS Premier Jatinegara.pdf",
     "page": 169,
     "section": "TARIF CATHLAB",
     "sales_item_type": "TARIF TINDAKAN EMBOLISASI",
@@ -36855,9 +36989,29 @@
     "sales_item_type": "TARIF TINDAKAN EMBOLISASI",
     "item_code": "3",
     "item_name": "Pemakaian obat & alkes",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": "sesuai resep"
+    "prices": {
+      "Kelas I (Rp)": null
+    },
+    "raw_price_text": {
+      "Kelas I (Rp)": "sesuai resep"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "RS Premier Jatinegara",
+    "file": "2026_RS Premier Jatinegara.pdf",
+    "page": 169,
+    "section": "TARIF CATHLAB",
+    "sales_item_type": "TARIF TINDAKAN EMBOLISASI",
+    "item_code": "4",
+    "item_name": "Perlengkapan dasar",
+    "prices": {
+      "Kelas I (Rp)": null
+    },
+    "raw_price_text": {
+      "Kelas I (Rp)": "sesuai resep"
+    },
+    "remarks": ""
   },
   {
     "hospital": "RS Premier Jatinegara",
@@ -37067,9 +37221,19 @@
     "sales_item_type": "TARIF TINDAKAN TEMPORARY PACEMAKER",
     "item_code": "4",
     "item_name": "Jasa Dokter TPM Standby",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": "10% dari total jasa operator tindakan angiography"
+    "prices": {
+      "Premier / Suite (Rp)": null,
+      "Kelas I (Rp)": null,
+      "Kelas II (Rp)": null,
+      "Kelas III (Rp)": null
+    },
+    "raw_price_text": {
+      "Premier / Suite (Rp)": "10% dari total jasa operator tindakan angiography",
+      "Kelas I (Rp)": "10% dari total jasa operator tindakan angiography",
+      "Kelas II (Rp)": "10% dari total jasa operator tindakan angiography",
+      "Kelas III (Rp)": "10% dari total jasa operator tindakan angiography"
+    },
+    "remarks": ""
   },
   {
     "hospital": "RS Premier Jatinegara",
@@ -37112,6 +37276,22 @@
       "Kelas I (Rp)": "2.000.000",
       "Kelas II (Rp)": "1.600.000",
       "Kelas III (Rp)": "1.140.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "RS Premier Jatinegara",
+    "file": "2026_RS Premier Jatinegara.pdf",
+    "page": 172,
+    "section": "TARIF CATHLAB",
+    "sales_item_type": "TARIF TINDAKAN TEMPORARY PACEMAKER",
+    "item_code": "7",
+    "item_name": "Pemakaian obat & alkes",
+    "prices": {
+      "Kelas I (Rp)": null
+    },
+    "raw_price_text": {
+      "Kelas I (Rp)": "sesuai resep dokter"
     },
     "remarks": ""
   },

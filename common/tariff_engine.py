@@ -33,6 +33,7 @@ Cara kerja singkat:
 
 from __future__ import annotations
 
+import collections
 import re
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -468,6 +469,29 @@ def _nearest_by_header(pcs: list[Column], p: Tok) -> int:
     return best
 
 
+def _cols_covered(lay: Layout, p: Tok) -> list[str]:
+    """Kolom harga yang tertutup teks (mis. "8.5% dari Total Billing" selebar BASIC..SUITE,
+    "Sesuai kurs" satu kolom). Rentang kolom = (tepi kanan kolom sebelumnya, tepi kanan kolom)."""
+    pcs = lay.price_cols
+    if not pcs:
+        return []
+    rights = [c.ref_x1 if c.ref_x1 is not None else c.x1 for c in pcs]
+    spans = []
+    for i, r in enumerate(rights):
+        left = rights[i - 1] if i > 0 else r - max(30.0, (rights[1] - rights[0]) if len(rights) > 1 else 60.0)
+        spans.append((left, r))
+    hit = []
+    for c, (l, r) in zip(pcs, spans):
+        ov = min(r, p.x1) - max(l, p.x0)
+        if ov > 0.4 * (r - l) or (p.x0 >= l - 2 and p.x1 <= r + 6):
+            hit.append(c.label)
+    if hit:
+        return hit
+    cxs = [(l + r) / 2 for l, r in spans]
+    i = min(range(len(pcs)), key=lambda i: abs(cxs[i] - p.cx))
+    return [pcs[i].label] if abs(cxs[i] - p.cx) < 60 else []
+
+
 def assign_col(lay: Layout, p: Tok) -> Optional[int]:
     pcs = lay.price_cols
     if not pcs:
@@ -508,6 +532,7 @@ class RowInfo:
     type_text: str = ""
     name_bold: bool = False
     ranges: list = field(default_factory=list)
+    text_cols: list = field(default_factory=list)   # [(teks di area harga, kolom yg ditutupi)]
 
 
 def analyse_line(ln: Line, lay: Layout, cfg: Config) -> RowInfo:
@@ -551,6 +576,7 @@ def analyse_line(ln: Line, lay: Layout, cfg: Config) -> RowInfo:
             if left and p.x1 > lay.name_end + 5 and p.x0 - left[-1].x1 > 3 * p.size \
                     and not is_price_tok(p.text, cfg.allow_plain_price):
                 ri.texts.append(("", p.text))
+                ri.text_cols.append((p.text, _cols_covered(lay, p)))
                 continue
             left.append(p)
             continue
@@ -584,6 +610,7 @@ def analyse_line(ln: Line, lay: Layout, cfg: Config) -> RowInfo:
             ri.prices[lab] = p.text
         else:
             ri.texts.append(("", p.text))
+            ri.text_cols.append((p.text, _cols_covered(lay, p)))
     vals = list(ri.prices.values())
     ri.has_price = any(is_price_tok(v, cfg.allow_plain_price) or " s/d " in v for v in vals)
     ri.dash_only = bool(vals) and all(is_dash(v) for v in vals)
@@ -811,6 +838,8 @@ def _is_group_text(ri: RowInfo, cfg: Config) -> bool:
         return False
     if re.search(r"\d{7,}", ri.name):     # memuat kode/angka panjang → bukan judul grup
         return False
+    if cfg.name_label_re.match(ri.name) or cfg.code_label_re.match(ri.name):
+        return False                        # label header kolom ("PROCEDURE NAME") bukan grup
     return True
 
 
@@ -987,6 +1016,36 @@ def _parse_table(lines: list[Line], lay: Layout, cfg: Config, st: State,
         ttxt = _norm(" ".join(r.type_text for r in rs if r.type_text))
         if ttxt:
             it["_type"] = ttxt
+        # tarif berupa teks (persen / keterangan, mis. "8.5% dari Total Billing", "Sesuai kurs",
+        # "Manual Input") → raw_price_text kolom yang ditutupinya; prices kolom tsb = None
+        labels = [c.label for c in lay.price_cols]
+        remaining = collections.Counter(v for lab, v in texts if not lab)  # belum dipakai jadi nama
+        used = collections.Counter()
+        for r in rs:
+            for v, cols in r.text_cols:
+                if not name or not cols or used[v] >= remaining[v]:
+                    continue
+                if len(cols) >= 2:
+                    # sel gabungan: teks dicetak di tengah sel yang lebih lebar dari teksnya
+                    # ("8.5% dari Total Billing" di sel BASIC..SUITE) → perluas ke kolom kosong
+                    idx = sorted(labels.index(c) for c in cols if c in labels)
+                    lo, hi = idx[0], idx[-1]
+                    while lo - 1 >= 0 and not raw.get(labels[lo - 1]):
+                        lo -= 1
+                    while hi + 1 < len(labels) and not raw.get(labels[hi + 1]):
+                        hi += 1
+                    cols = labels[lo:hi + 1]
+                for col in cols:
+                    if not raw.get(col) or is_dash(raw[col]):
+                        raw[col] = v
+                used[v] += 1
+        kept = []
+        for lab, v in texts:
+            if not lab and used[v] > 0:
+                used[v] -= 1
+                continue
+            kept.append((lab, v))
+        texts = kept
         if not name and not code and not raw:
             continue
         if not name and not code and not any(is_price_tok(v, cfg.allow_plain_price) for v in raw.values()):

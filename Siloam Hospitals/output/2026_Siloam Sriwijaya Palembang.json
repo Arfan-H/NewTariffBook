@@ -69647,9 +69647,13 @@
     "sales_item_type": "ADDITIONAL",
     "item_code": "",
     "item_name": "S_TINDAKAN DRG SPESIALIS LAIN2",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": "MANUAL INPUT"
+    "prices": {
+      "OPD/RJ": null
+    },
+    "raw_price_text": {
+      "OPD/RJ": "MANUAL INPUT"
+    },
+    "remarks": ""
   },
   {
     "hospital": "2026_Siloam Sriwijaya Palembang",
@@ -69659,9 +69663,13 @@
     "sales_item_type": "ADDITIONAL",
     "item_code": "",
     "item_name": "SL_DRG SPESIALIS BAHAN & LAB",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": "MANUAL INPUT"
+    "prices": {
+      "OPD/RJ": null
+    },
+    "raw_price_text": {
+      "OPD/RJ": "MANUAL INPUT"
+    },
+    "remarks": ""
   },
   {
     "hospital": "2026_Siloam Sriwijaya Palembang",
@@ -69671,9 +69679,13 @@
     "sales_item_type": "ADDITIONAL",
     "item_code": "",
     "item_name": "S_MATERIAL HOSPITAL(ADDITIONAL)",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": "MANUAL INPUT"
+    "prices": {
+      "OPD/RJ": null
+    },
+    "raw_price_text": {
+      "OPD/RJ": "MANUAL INPUT"
+    },
+    "remarks": ""
   },
   {
     "hospital": "2026_Siloam Sriwijaya Palembang",

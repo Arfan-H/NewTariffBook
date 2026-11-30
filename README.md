@@ -24,6 +24,15 @@ Hasil per PDF ada di folder `output/` milik masing-masing RS:
 Kolom: `kategori_harga | nama_layanan | kelas_kamar | tarif | group_non_group | nama_group | rumah_sakit | pct_increase | tahun | flag_nan`.
 - Awalan penomoran dihapus (hanya awalannya): `A. SEWA KAMAR` → `SEWA KAMAR`, `G. 1.2 HEMATOLOGY` → `HEMATOLOGY`,
   `... - a. Lama operasi` → `... - Lama operasi`. Pengecualian nama organisme (`H. Pylori`).
+- **Tarif bukan angka** → `nama_layanan` = `nama (teks harga)`, `tarif` = 0, per kelas kamar:
+  persen (`9.5% Dari Total Tagihan`, `Obsgyn Fee + 40%`), rentang (`575.000 s/d 975.000`),
+  keterangan (`Sesuai kurs`, `Sesuai kebutuhan`, `Manual Input`). Kelas yang berisi angka tetap
+  memakai nama & angka aslinya. Teks di sel gabungan (mis. selebar BASIC..SUITE) berlaku untuk
+  semua kelas yang ditutupinya.
+- **kategori_harga** = `section - sales_item_type`; bagian yang sama/berulang ditulis sekali
+  (`OPERATING THEATRE (OT)` + `OPERATING THEATRE (OT) - UROLOGY SURGERY` → `OPERATING THEATRE (OT) - UROLOGY SURGERY`).
+  Section yang tertinggal (`B. KIMIA` + `C1. HEPATITIS`) tidak dipakai; nomor grup (`2 MODERATE I`) dibuang.
+- Aturan ini ada di `common/tariff_rules.py` dan dipakai juga oleh file `_normalized.xlsx`.
 - Tambahan mapping kelas: `TARIF (RP)`, `TARIF (RP) PERHARI`, `TARIF (RP) PER 1 X PERTEMUAN`, `JUMLAH (RP)`, `HARGA (RP)` → `UMUM/NON-KELAS`.
 - `rumah_sakit` mengikuti daftar nama master; `nama_group`: Primaya, Siloam, Mayapada, Eka, Premier; `tahun` 2026.
 

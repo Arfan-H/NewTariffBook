@@ -97,7 +97,7 @@ def _section_hook(page_no, lines, st):
     # judul pertama halaman (bold, di atas) = section
     for ln in lines[:2]:
         t = te._norm(ln.text)
-        if ln.bold and ln.cy < 90 and not te.is_price_tok(t) and len(t) < 70 \
+        if ln.bold and ln.cy < 140 and not te.is_price_tok(t) and len(t) < 70 \
                 and not re.match(r"^(NO|No)\b", t):
             return t
     return None
