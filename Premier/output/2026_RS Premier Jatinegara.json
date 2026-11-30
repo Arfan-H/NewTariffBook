@@ -13036,7 +13036,7 @@
     "section": "TARIF RAWAT INAP",
     "sales_item_type": "PELAYANAN KAMAR",
     "item_code": "",
-    "item_name": "Roming in & Roming in & - Nursery Room Nursery Room",
+    "item_name": "Roming in & Roming in & 50% of Mother’s Class Except - Nursery Room Nursery Room",
     "prices": {},
     "raw_price_text": {},
     "remarks": "class 3, 100% of Mother’s; KETERANGAN: 08, 09, 10; Class for class 3"
@@ -34636,7 +34636,7 @@
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH VASKULER DAN ENDOVASKULER",
     "item_code": "5",
-    "item_name": "Operasi Khusus 2 (",
+    "item_name": "Operasi Khusus 2 ( Tim )",
     "prices": {
       "Premier / Suite (Rp)": 36000000,
       "Kelas I (Rp)": 27500000,
@@ -34658,7 +34658,7 @@
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH VASKULER DAN ENDOVASKULER",
     "item_code": "6",
-    "item_name": "Tim ) Operasi Khusus 3 (",
+    "item_name": "Operasi Khusus 3 ( Tim )",
     "prices": {
       "Premier / Suite (Rp)": 54000000,
       "Kelas I (Rp)": 46000000,
@@ -34680,7 +34680,7 @@
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH VASKULER DAN ENDOVASKULER",
     "item_code": "7",
-    "item_name": "Tim ) Ganti Verband Sederhana",
+    "item_name": "Ganti Verband Sederhana",
     "prices": {
       "Premier / Suite (Rp)": 185000,
       "Kelas I (Rp)": 150000,

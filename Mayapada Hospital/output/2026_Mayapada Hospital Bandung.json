@@ -1331,7 +1331,7 @@
     "page": 5,
     "section": "BED RENTAL",
     "item_code": "0303030110002",
-    "item_name": "EMERGENCY OBSERVATION ROOM < 6",
+    "item_name": "EMERGENCY OBSERVATION ROOM < 6 HOURS",
     "sales_item_type": "OTHER",
     "golongan": "",
     "prices": {
@@ -1362,7 +1362,7 @@
     "page": 5,
     "section": "BED RENTAL",
     "item_code": "0303030110003",
-    "item_name": "HOURS EMERGENCY OBSERVATION ROOM >= 6",
+    "item_name": "EMERGENCY OBSERVATION ROOM >= 6 HOURS",
     "sales_item_type": "OTHER",
     "golongan": "",
     "prices": {
@@ -1393,7 +1393,7 @@
     "page": 5,
     "section": "BED RENTAL",
     "item_code": "0303030110004",
-    "item_name": "HOURS LDR OBSERVATION ROOM < 6 HOURS",
+    "item_name": "LDR OBSERVATION ROOM < 6 HOURS (PONEK)",
     "sales_item_type": "OTHER",
     "golongan": "",
     "prices": {
@@ -1424,7 +1424,7 @@
     "page": 5,
     "section": "BED RENTAL",
     "item_code": "0303030110005",
-    "item_name": "(PONEK) LDR OBSERVATION ROOM >= 6 HOURS (PONEK)",
+    "item_name": "LDR OBSERVATION ROOM >= 6 HOURS (PONEK)",
     "sales_item_type": "OTHER",
     "golongan": "",
     "prices": {
@@ -9964,7 +9964,7 @@
     "page": 10,
     "section": "OP / IP PROCEDURE",
     "item_code": "0501050140003",
-    "item_name": "COMPLICATED SERUMEN (SUCTION, EXTRACTION, IRIGATION)",
+    "item_name": "COMPLICATED SERUMEN (SUCTION, EXTRACTION, IRIGATION) UNILATERAL",
     "sales_item_type": "OTOLARYNGOLOGY (ENT)",
     "golongan": "",
     "prices": {
@@ -9993,7 +9993,7 @@
     "page": 10,
     "section": "OP / IP PROCEDURE",
     "item_code": "0501050140004",
-    "item_name": "UNILATERAL COMPLICATED SERUMEN (SUCTION, EXTRACTION, IRIGATION) BILATERAL",
+    "item_name": "COMPLICATED SERUMEN (SUCTION, EXTRACTION, IRIGATION) BILATERAL",
     "sales_item_type": "OTOLARYNGOLOGY (ENT)",
     "golongan": "",
     "prices": {
@@ -12255,7 +12255,7 @@
     "page": 11,
     "section": "OP / IP PROCEDURE",
     "item_code": "0501050140081",
-    "item_name": "MINOR SURGERY I (PARASINTESIS, MIRINGOTOMI, INSERT",
+    "item_name": "MINOR SURGERY I (PARASINTESIS, MIRINGOTOMI, INSERT GROMMET, DLL) UNILATERAL",
     "sales_item_type": "OTOLARYNGOLOGY (ENT)",
     "golongan": "",
     "prices": {
@@ -12284,7 +12284,7 @@
     "page": 11,
     "section": "OP / IP PROCEDURE",
     "item_code": "0501050140082",
-    "item_name": "GROMMET, DLL) UNILATERAL MINOR SURGERY I (PARASINTESIS, MIRINGOTOMI, INSERT GROMMET, DLL) BILATERAL",
+    "item_name": "MINOR SURGERY I (PARASINTESIS, MIRINGOTOMI, INSERT GROMMET, DLL) BILATERAL",
     "sales_item_type": "OTOLARYNGOLOGY (ENT)",
     "golongan": "",
     "prices": {
@@ -27964,7 +27964,7 @@
     "page": 20,
     "section": "OP / IP PROCEDURE",
     "item_code": "0201020060063",
-    "item_name": "PAKET TUMBUH KEMBANG ANAK (TERAPI PERILAKU / REMEDIAL ) 4",
+    "item_name": "PAKET TUMBUH KEMBANG ANAK (TERAPI PERILAKU / REMEDIAL ) 4 KALI",
     "sales_item_type": "OP / IP PROCEDURE",
     "golongan": "",
     "prices": {
@@ -27981,7 +27981,7 @@
     "page": 20,
     "section": "OP / IP PROCEDURE",
     "item_code": "0201020060064",
-    "item_name": "KALI PAKET TUMBUH KEMBANG ANAK (TERAPI PERILAKU / REMEDIAL ) 6",
+    "item_name": "PAKET TUMBUH KEMBANG ANAK (TERAPI PERILAKU / REMEDIAL ) 6 KALI",
     "sales_item_type": "OP / IP PROCEDURE",
     "golongan": "",
     "prices": {
@@ -27998,7 +27998,7 @@
     "page": 20,
     "section": "OP / IP PROCEDURE",
     "item_code": "0201020060065",
-    "item_name": "KALI PAKET TUMBUH KEMBANG ANAK (TERAPI PERILAKU / REMEDIAL) 8",
+    "item_name": "PAKET TUMBUH KEMBANG ANAK (TERAPI PERILAKU / REMEDIAL) 8 KALI",
     "sales_item_type": "OP / IP PROCEDURE",
     "golongan": "",
     "prices": {
@@ -28015,7 +28015,7 @@
     "page": 20,
     "section": "OP / IP PROCEDURE",
     "item_code": "0201020060066",
-    "item_name": "KALI PAKET TUMBUH KEMBANG ANAK (TERAPI PERILAKU / REMEDIAL) 12 KALI",
+    "item_name": "PAKET TUMBUH KEMBANG ANAK (TERAPI PERILAKU / REMEDIAL) 12 KALI",
     "sales_item_type": "OP / IP PROCEDURE",
     "golongan": "",
     "prices": {
@@ -28564,7 +28564,7 @@
     "page": 20,
     "section": "OP / IP PROCEDURE",
     "item_code": "0201020060063",
-    "item_name": "PAKET TUMBUH KEMBANG ANAK (TERAPI PERILAKU / REMEDIAL ) 4",
+    "item_name": "PAKET TUMBUH KEMBANG ANAK (TERAPI PERILAKU / REMEDIAL ) 4 KALI",
     "sales_item_type": "TUMBUH KEMBANG CLINIC",
     "golongan": "",
     "prices": {
@@ -28581,7 +28581,7 @@
     "page": 20,
     "section": "OP / IP PROCEDURE",
     "item_code": "0201020060064",
-    "item_name": "KALI PAKET TUMBUH KEMBANG ANAK (TERAPI PERILAKU / REMEDIAL ) 6",
+    "item_name": "PAKET TUMBUH KEMBANG ANAK (TERAPI PERILAKU / REMEDIAL ) 6 KALI",
     "sales_item_type": "TUMBUH KEMBANG CLINIC",
     "golongan": "",
     "prices": {
@@ -28598,7 +28598,7 @@
     "page": 20,
     "section": "OP / IP PROCEDURE",
     "item_code": "0201020060065",
-    "item_name": "KALI PAKET TUMBUH KEMBANG ANAK (TERAPI PERILAKU / REMEDIAL) 8",
+    "item_name": "PAKET TUMBUH KEMBANG ANAK (TERAPI PERILAKU / REMEDIAL) 8 KALI",
     "sales_item_type": "TUMBUH KEMBANG CLINIC",
     "golongan": "",
     "prices": {
@@ -28615,7 +28615,7 @@
     "page": 20,
     "section": "OP / IP PROCEDURE",
     "item_code": "0201020060066",
-    "item_name": "KALI PAKET TUMBUH KEMBANG ANAK (TERAPI PERILAKU / REMEDIAL) 12 KALI",
+    "item_name": "PAKET TUMBUH KEMBANG ANAK (TERAPI PERILAKU / REMEDIAL) 12 KALI",
     "sales_item_type": "TUMBUH KEMBANG CLINIC",
     "golongan": "",
     "prices": {
@@ -37002,7 +37002,7 @@
     "page": 27,
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0510051100012",
-    "item_name": "PERCUTANEUS TRANSLUMINAL CORONARY ANGIOPLASTY (PTCA)",
+    "item_name": "PERCUTANEUS TRANSLUMINAL CORONARY ANGIOPLASTY (PTCA) CATHLAB ROOM PERCUTANEUS TRANSLUMINAL CORONARY",
     "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
@@ -37060,7 +37060,7 @@
     "page": 27,
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "",
-    "item_name": "PERCUTANEUS TRANSLUMINAL CORONARY ANGIOPLASTY (PTCA) - TOTAL",
+    "item_name": "PERCUTANEUS TRANSLUMINAL CORONARY ANGIOPLASTY (PTCA) CATHLAB ROOM PERCUTANEUS TRANSLUMINAL CORONARY - TOTAL",
     "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
@@ -37089,7 +37089,7 @@
     "page": 28,
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "0510051100013",
-    "item_name": "COMPLEX",
+    "item_name": "PERCUTANEUS TRANSLUMINAL CORONARY ANGIOPLASTY (PTCA) COMPLEX CATHLAB ROOM PERCUTANEUS TRANSLUMINAL CORONARY",
     "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
@@ -37147,7 +37147,7 @@
     "page": 28,
     "section": "CATHETERIZATION LABORATORY (CATH LAB)",
     "item_code": "",
-    "item_name": "COMPLEX - TOTAL",
+    "item_name": "PERCUTANEUS TRANSLUMINAL CORONARY ANGIOPLASTY (PTCA) COMPLEX CATHLAB ROOM PERCUTANEUS TRANSLUMINAL CORONARY - TOTAL",
     "sales_item_type": "CATHETERIZATION LABORATORY (CATH LAB)",
     "golongan": "",
     "prices": {
@@ -42019,7 +42019,7 @@
     "page": 31,
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120030",
-    "item_name": "",
+    "item_name": "GASTROINSTINAL STRICTURE DILATASI & STENT",
     "sales_item_type": "CATHLAB ROOM ENDOVASCULAR AORTIC ANEURYSM REPAIR",
     "golongan": "",
     "prices": {
@@ -42048,7 +42048,7 @@
     "page": 31,
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160064",
-    "item_name": "GASTROINSTINAL STRICTURE DILATASI & STENT CATHLAB ROOM GASTROINSTINAL STRICTURE DILATASI & STENT",
+    "item_name": "CATHLAB ROOM GASTROINSTINAL STRICTURE DILATASI & STENT",
     "sales_item_type": "CATHLAB ROOM ENDOVASCULAR AORTIC ANEURYSM REPAIR",
     "golongan": "",
     "prices": {
@@ -42077,7 +42077,7 @@
     "page": 31,
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
-    "item_name": "TOTAL",
+    "item_name": "GASTROINSTINAL STRICTURE DILATASI & STENT - TOTAL",
     "sales_item_type": "CATHLAB ROOM ENDOVASCULAR AORTIC ANEURYSM REPAIR",
     "golongan": "",
     "prices": {
@@ -44629,7 +44629,7 @@
     "page": 33,
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051120059",
-    "item_name": "",
+    "item_name": "EMBOLISASI TRANSARTERIAL CHEMO EMBOLISASI (TACE)",
     "sales_item_type": "CATHLAB ROOM EMBOLISASI TRANSARTERIAL CHEMO INFUSION",
     "golongan": "",
     "prices": {
@@ -44658,7 +44658,7 @@
     "page": 33,
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0510051210006",
-    "item_name": "EMBOLISASI TRANSARTERIAL CHEMO EMBOLISASI (TACE) ANESTHESIA EMBOLISASI TRANSARTERIAL CHEMO EMBOLISASI",
+    "item_name": "ANESTHESIA EMBOLISASI TRANSARTERIAL CHEMO EMBOLISASI (TACE)",
     "sales_item_type": "CATHLAB ROOM EMBOLISASI TRANSARTERIAL CHEMO INFUSION",
     "golongan": "",
     "prices": {
@@ -44687,7 +44687,7 @@
     "page": 33,
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "0304030160093",
-    "item_name": "(TACE) CATHLAB ROOM EMBOLISASI TRANSARTERIAL CHEMO EMBOLISASI (TACE)",
+    "item_name": "CATHLAB ROOM EMBOLISASI TRANSARTERIAL CHEMO EMBOLISASI (TACE)",
     "sales_item_type": "CATHLAB ROOM EMBOLISASI TRANSARTERIAL CHEMO INFUSION",
     "golongan": "",
     "prices": {
@@ -44716,7 +44716,7 @@
     "page": 33,
     "section": "INTERVENTIONAL RADIOLOGY",
     "item_code": "",
-    "item_name": "TOTAL",
+    "item_name": "EMBOLISASI TRANSARTERIAL CHEMO EMBOLISASI (TACE) - TOTAL",
     "sales_item_type": "CATHLAB ROOM EMBOLISASI TRANSARTERIAL CHEMO INFUSION",
     "golongan": "",
     "prices": {
@@ -54081,7 +54081,7 @@
     "page": 41,
     "section": "EQUIPMENT",
     "item_code": "0605080390039",
-    "item_name": "VENTILATOR TRANSPORT",
+    "item_name": "VENTILATOR TRANSPORT ( 1 X KELUAR HOSPITAL ) 1 HARI",
     "sales_item_type": "EMERGENCY, OUTPATIENT, INPATIENT WARD & INTENSIVE CARE",
     "golongan": "",
     "prices": {
@@ -54110,7 +54110,7 @@
     "page": 41,
     "section": "EQUIPMENT",
     "item_code": "0605080390040",
-    "item_name": "( 1 X KELUAR HOSPITAL ) 1 HARI VENTILATOR TRANSPORT ( 1 X KELUAR HOSPITAL ) 1/2 HARI",
+    "item_name": "VENTILATOR TRANSPORT ( 1 X KELUAR HOSPITAL ) 1/2 HARI",
     "sales_item_type": "EMERGENCY, OUTPATIENT, INPATIENT WARD & INTENSIVE CARE",
     "golongan": "",
     "prices": {
@@ -66064,7 +66064,7 @@
     "page": 57,
     "section": "DAFTAR GOLONGAN TINDAKAN OPERASI",
     "item_code": "0402041351004",
-    "item_name": "EXTRACTION CORPUS ALIENUM EAR/NOSE/ORAL CAVITY/OROPHARY",
+    "item_name": "EXTRACTION CORPUS ALIENUM EAR/NOSE/ORAL CAVITY/OROPHARYNGEAL",
     "sales_item_type": "PENGGOLONGAN ENT SURGERY",
     "golongan": "MINOR",
     "prices": {},
@@ -66298,7 +66298,7 @@
     "page": 57,
     "section": "DAFTAR GOLONGAN TINDAKAN OPERASI",
     "item_code": "0402041361016",
-    "item_name": "INCISION & DRAINAGE OTHAEHEMATOMA / PSEUDO OTHAHAEMATO",
+    "item_name": "INCISION & DRAINAGE OTHAEHEMATOMA / PSEUDO OTHAHAEMATOMA21",
     "sales_item_type": "PENGGOLONGAN ENT SURGERY",
     "golongan": "MODERATE",
     "prices": {},
@@ -66804,21 +66804,8 @@
     "file": "2026_Mayapada Hospital Bandung.pdf",
     "page": 57,
     "section": "DAFTAR GOLONGAN TINDAKAN OPERASI",
-    "item_code": "0402041371006",
-    "item_name": "CLOSED REDUCTION OF TMJ DISLOCATION",
-    "sales_item_type": "PENGGOLONGAN ENT SURGERY",
-    "golongan": "MAJOR",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": ""
-  },
-  {
-    "hospital": "Mayapada Hospital Bandung",
-    "file": "2026_Mayapada Hospital Bandung.pdf",
-    "page": 57,
-    "section": "DAFTAR GOLONGAN TINDAKAN OPERASI",
     "item_code": "0402041371009",
-    "item_name": "EXCISION BENIGN LESSION OF HEAD AND NECK REGION",
+    "item_name": "0402041371006 CLOSED REDUCTION OF TMJ DISLOCATION EXCISION BENIGN LESSION OF HEAD AND NECK REGION",
     "sales_item_type": "PENGGOLONGAN ENT SURGERY",
     "golongan": "MAJOR",
     "prices": {},
@@ -66961,7 +66948,7 @@
     "page": 58,
     "section": "DAFTAR GOLONGAN TINDAKAN OPERASI",
     "item_code": "0402041381025",
-    "item_name": "INCISION & DRAINAGE ABCESS OF THE FACE/SUBMANDIBULA/ANGIN",
+    "item_name": "INCISION & DRAINAGE ABCESS OF THE FACE/SUBMANDIBULA/ANGINA",
     "sales_item_type": "PENGGOLONGAN ENT SURGERY",
     "golongan": "SPECIAL I",
     "prices": {},
@@ -67480,21 +67467,8 @@
     "file": "2026_Mayapada Hospital Bandung.pdf",
     "page": 58,
     "section": "DAFTAR GOLONGAN TINDAKAN OPERASI",
-    "item_code": "0402041381045",
-    "item_name": "PALATOPLASTY",
-    "sales_item_type": "PENGGOLONGAN ENT SURGERY",
-    "golongan": "SPECIAL I",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": ""
-  },
-  {
-    "hospital": "Mayapada Hospital Bandung",
-    "file": "2026_Mayapada Hospital Bandung.pdf",
-    "page": 58,
-    "section": "DAFTAR GOLONGAN TINDAKAN OPERASI",
     "item_code": "0402041381055",
-    "item_name": "REVISION PALATOPLASTY",
+    "item_name": "LUDWIG 41 0402041381045 PALATOPLASTY REVISION PALATOPLASTY",
     "sales_item_type": "PENGGOLONGAN ENT SURGERY",
     "golongan": "SPECIAL I",
     "prices": {},
@@ -84467,7 +84441,7 @@
     "page": 77,
     "section": "DAFTAR GOLONGAN TINDAKAN OPERASI",
     "item_code": "0402041721008",
-    "item_name": "SIMPLE FRACTURE IMPRESSION",
+    "item_name": "SIMPLE FRACTURE IMPRESSION LUMBAR EPIDURAL STEROID INJECTION",
     "sales_item_type": "PENGGOLONGAN NEURO SURGERY",
     "golongan": "MAJOR",
     "prices": {},
@@ -85000,7 +84974,7 @@
     "page": 78,
     "section": "DAFTAR GOLONGAN TINDAKAN OPERASI",
     "item_code": "0402041741033",
-    "item_name": "SYMPATECTOMY ( )",
+    "item_name": "SYMPATECTOMY ANTERIOR CERVICAL DECOMPRESSION STABILIZATION (ACDF ACCF)",
     "sales_item_type": "PENGGOLONGAN NEURO SURGERY",
     "golongan": "SPECIAL II",
     "prices": {},
@@ -85026,7 +85000,7 @@
     "page": 78,
     "section": "DAFTAR GOLONGAN TINDAKAN OPERASI",
     "item_code": "0402041741003",
-    "item_name": "BALLOONING CCF 1-2 (SIMPLE) ( )",
+    "item_name": "BALLOONING CCF 1-2 (SIMPLE) EDAMS (ENCEPHALODUROARTERIOMYOSYNANGIOSIS)",
     "sales_item_type": "PENGGOLONGAN NEURO SURGERY",
     "golongan": "SPECIAL II",
     "prices": {},
@@ -85039,7 +85013,7 @@
     "page": 78,
     "section": "DAFTAR GOLONGAN TINDAKAN OPERASI",
     "item_code": "0402041741010",
-    "item_name": "PROCEDURES /",
+    "item_name": "PROCEDURES POSTERIOR THORAX/LUMBAR DECOMPRESS STABILIZATION 1-2",
     "sales_item_type": "PENGGOLONGAN NEURO SURGERY",
     "golongan": "SPECIAL II",
     "prices": {},
@@ -85104,7 +85078,7 @@
     "page": 78,
     "section": "DAFTAR GOLONGAN TINDAKAN OPERASI",
     "item_code": "0402041741006",
-    "item_name": "DSA CCF CLOSURE /",
+    "item_name": "DSA CCF CLOSURE DSA UNRUPTURE ANEURYSM/BALLOON -ASSISTED COILING",
     "sales_item_type": "PENGGOLONGAN NEURO SURGERY",
     "golongan": "SPECIAL II",
     "prices": {},
@@ -85455,7 +85429,7 @@
     "page": 78,
     "section": "DAFTAR GOLONGAN TINDAKAN OPERASI",
     "item_code": "0402041751005",
-    "item_name": "ATLANTO OCCIPITAL FUSION ( )",
+    "item_name": "ATLANTO OCCIPITAL FUSION ANTERIOR CERVICAL DECOMPRESSION STABILIZATION (ACDF ACCF)",
     "sales_item_type": "PENGGOLONGAN NEURO SURGERY",
     "golongan": "SPECIAL III",
     "prices": {},
@@ -85598,7 +85572,7 @@
     "page": 78,
     "section": "DAFTAR GOLONGAN TINDAKAN OPERASI",
     "item_code": "0402041751009",
-    "item_name": "CAROTID ENDARTERECTOMY ( , ,",
+    "item_name": "CAROTID ENDARTERECTOMY COMPLEX NEUROINTERVENSION (COIL, BALLOONING >2,",
     "sales_item_type": "PENGGOLONGAN NEURO SURGERY",
     "golongan": "SPECIAL III",
     "prices": {},
@@ -85611,7 +85585,7 @@
     "page": 78,
     "section": "DAFTAR GOLONGAN TINDAKAN OPERASI",
     "item_code": "0402041751012",
-    "item_name": "EMBOLIZATION AVM) (",
+    "item_name": "EMBOLIZATION AVM) COMPLEX FORAMEN MAGNUM DECOMPRESSION (TONSIL",
     "sales_item_type": "PENGGOLONGAN NEURO SURGERY",
     "golongan": "SPECIAL III",
     "prices": {},
@@ -100667,7 +100641,7 @@
     "page": 94,
     "section": "DENTAL CLINIC",
     "item_code": "0501050320189",
-    "item_name": "ORTHO FIXED BRACKET SELF LIGATING METAL SIMPLE PER",
+    "item_name": "ORTHO FIXED BRACKET SELF LIGATING METAL SIMPLE PER RAHANG",
     "sales_item_type": "DENTAL CLINIC",
     "golongan": "",
     "prices": {
@@ -100696,7 +100670,7 @@
     "page": 94,
     "section": "DENTAL CLINIC",
     "item_code": "0501050320190",
-    "item_name": "RAHANG ORTHO FIXED BRACKET SELF LIGATING METAL KOMPLEKS",
+    "item_name": "ORTHO FIXED BRACKET SELF LIGATING METAL KOMPLEKS RA+RB**",
     "sales_item_type": "DENTAL CLINIC",
     "golongan": "",
     "prices": {
@@ -100725,7 +100699,7 @@
     "page": 94,
     "section": "DENTAL CLINIC",
     "item_code": "0501050320191",
-    "item_name": "RA+RB** ORTHO FIXED BRACKET SELF LIGATING PORCELAIN SIMPLE PER",
+    "item_name": "ORTHO FIXED BRACKET SELF LIGATING PORCELAIN SIMPLE PER RAHANG",
     "sales_item_type": "DENTAL CLINIC",
     "golongan": "",
     "prices": {
@@ -100754,7 +100728,7 @@
     "page": 94,
     "section": "DENTAL CLINIC",
     "item_code": "0501050320192",
-    "item_name": "RAHANG ORTHO FIXED BRACKET SELF LIGATING PORCELAIN KOMPLEKS RA+RB",
+    "item_name": "ORTHO FIXED BRACKET SELF LIGATING PORCELAIN KOMPLEKS RA+RB",
     "sales_item_type": "DENTAL CLINIC",
     "golongan": "",
     "prices": {
@@ -102291,7 +102265,7 @@
     "page": 95,
     "section": "DENTAL CLINIC",
     "item_code": "0501050320247",
-    "item_name": "SELECTIVE GRINDING (EMERGENCY TREATMENT FOR FOCAL",
+    "item_name": "SELECTIVE GRINDING (EMERGENCY TREATMENT FOR FOCAL INFECTION)",
     "sales_item_type": "DENTAL CLINIC",
     "golongan": "",
     "prices": {
@@ -102320,7 +102294,7 @@
     "page": 95,
     "section": "DENTAL CLINIC",
     "item_code": "0501050320248",
-    "item_name": "INFECTION) SCALING PER REGIO (EMERGENCY TREATMENT FOR FOCAL INFECTION)",
+    "item_name": "SCALING PER REGIO (EMERGENCY TREATMENT FOR FOCAL INFECTION)",
     "sales_item_type": "DENTAL CLINIC",
     "golongan": "",
     "prices": {
@@ -104321,7 +104295,7 @@
     "page": 96,
     "section": "MEDICAL REHABILITATION",
     "item_code": "0511070050019",
-    "item_name": "BREATHING EXERCISE + POSTURAL DRAINAG",
+    "item_name": "BREATHING EXERCISE + POSTURAL DRAINAGE",
     "sales_item_type": "INHALASI ANAK & DEWASA",
     "golongan": "",
     "prices": {
@@ -104524,7 +104498,7 @@
     "page": 96,
     "section": "MEDICAL REHABILITATION",
     "item_code": "0511070050007",
-    "item_name": "MANUAL LYMPH DRAINAGE VODDER (MLDV",
+    "item_name": "MANUAL LYMPH DRAINAGE VODDER (MLDV)",
     "sales_item_type": "EXERCISE",
     "golongan": "",
     "prices": {
@@ -104945,7 +104919,7 @@
     "page": 96,
     "section": "MEDICAL REHABILITATION",
     "item_code": "0511070060007",
-    "item_name": "TRANSPORTASI HOME VISIT (10 KM PERTAM",
+    "item_name": "TRANSPORTASI HOME VISIT (10 KM PERTAMA)",
     "sales_item_type": "HOME CARE",
     "golongan": "",
     "prices": {
@@ -104962,7 +104936,7 @@
     "page": 96,
     "section": "MEDICAL REHABILITATION",
     "item_code": "0511070060008",
-    "item_name": "TRANSPORTASI HOME VISIT (PER KM TAMBA",
+    "item_name": "TRANSPORTASI HOME VISIT (PER KM TAMBAHAN)",
     "sales_item_type": "HOME CARE",
     "golongan": "",
     "prices": {
@@ -105936,7 +105910,7 @@
     "page": 98,
     "section": "LABORATORY",
     "item_code": "DH240418003",
-    "item_name": "PERIPHERAL BLOOD SMEAR + ROUTINE BLOOD COUNT (CBC + D",
+    "item_name": "PERIPHERAL BLOOD SMEAR + ROUTINE BLOOD COUNT (CBC + DIFF COUNT + LED)",
     "sales_item_type": "HEMATOLOGY",
     "golongan": "",
     "prices": {
@@ -105965,7 +105939,7 @@
     "page": 98,
     "section": "LABORATORY",
     "item_code": "DH20240827001",
-    "item_name": "BONE MARROW SMEAR + PERIPHERAL BLOOD SMEAR + ROUTI",
+    "item_name": "BONE MARROW SMEAR + PERIPHERAL BLOOD SMEAR + ROUTINE BLOOD",
     "sales_item_type": "HEMATOLOGY",
     "golongan": "",
     "prices": {
@@ -105986,7 +105960,7 @@
       "SUITE": "2.208.000",
       "PRES. SUITE": "2.355.000"
     },
-    "remarks": ""
+    "remarks": "COUNT (CBC; + DIFF COUNT; + LED)"
   },
   {
     "hospital": "Mayapada Hospital Bandung",
@@ -106052,7 +106026,7 @@
     "page": 98,
     "section": "LABORATORY",
     "item_code": "1801020002",
-    "item_name": "Complete Hemostasis (Routine Hemostasis, TT, Fibrinogen, D-",
+    "item_name": "Complete Hemostasis (Routine Hemostasis, TT, Fibrinogen, D- Dimer)",
     "sales_item_type": "COAGULATION",
     "golongan": "",
     "prices": {
@@ -106081,7 +106055,7 @@
     "page": 98,
     "section": "LABORATORY",
     "item_code": "1801020003",
-    "item_name": "Dimer) COMPLETE HEMOSTASIS PLUS (COMPLETE HEMOSTASIS, AT III, PROTEIN C, PROTEIN S)",
+    "item_name": "COMPLETE HEMOSTASIS PLUS (COMPLETE HEMOSTASIS, AT III, PROTEIN C, PROTEIN S)",
     "sales_item_type": "COAGULATION",
     "golongan": "",
     "prices": {
@@ -106458,7 +106432,7 @@
     "page": 98,
     "section": "LABORATORY",
     "item_code": "DH20240827002",
-    "item_name": "PLATELET AGGREGATION + COMPLETE BLOOD COUNT / CBC (H",
+    "item_name": "PLATELET AGGREGATION + COMPLETE BLOOD COUNT / CBC (HB, HT, ERY, LEU,THROM)",
     "sales_item_type": "COAGULATION",
     "golongan": "",
     "prices": {
@@ -106951,7 +106925,7 @@
     "page": 98,
     "section": "LABORATORY",
     "item_code": "1801040006",
-    "item_name": "SERUM IRON (SI) & TOTAL IRON BINDING CAPACITY (TIBC) & TR",
+    "item_name": "SERUM IRON (SI) & TOTAL IRON BINDING CAPACITY (TIBC) & TRANSFERRIN",
     "sales_item_type": "ANEMIA",
     "golongan": "",
     "prices": {
@@ -106972,7 +106946,7 @@
       "SUITE": "2.440.000",
       "PRES. SUITE": "2.603.000"
     },
-    "remarks": ""
+    "remarks": "SATURATION"
   },
   {
     "hospital": "Mayapada Hospital Bandung",
@@ -108025,7 +107999,7 @@
     "section": "LABORATORY",
     "item_code": "1801130001",
     "item_name": "ELECTROLYTE SERUM (NA, K, CL)",
-    "sales_item_type": "BLOODELECTROLYTE AND BLOOD GAS",
+    "sales_item_type": "BLOOD ELECTROLYTE CHEMISTRY RENAL AND BLOOD FUNCTION GAS",
     "golongan": "",
     "prices": {
       "GENERAL": 415000,
@@ -108054,7 +108028,7 @@
     "section": "LABORATORY",
     "item_code": "DH240917002",
     "item_name": "CALCIUM TOTAL",
-    "sales_item_type": "BLOODELECTROLYTE AND BLOOD GAS",
+    "sales_item_type": "BLOOD ELECTROLYTE CHEMISTRY RENAL AND BLOOD FUNCTION GAS",
     "golongan": "",
     "prices": {
       "GENERAL": 303000,
@@ -108083,7 +108057,7 @@
     "section": "LABORATORY",
     "item_code": "1801130003",
     "item_name": "CALSIUM ION",
-    "sales_item_type": "BLOODELECTROLYTE AND BLOOD GAS",
+    "sales_item_type": "BLOOD ELECTROLYTE CHEMISTRY RENAL AND BLOOD FUNCTION GAS",
     "golongan": "",
     "prices": {
       "GENERAL": 573000,
@@ -108112,7 +108086,7 @@
     "section": "LABORATORY",
     "item_code": "1801130004",
     "item_name": "FOSFAT ANORGANIK",
-    "sales_item_type": "BLOODELECTROLYTE AND BLOOD GAS",
+    "sales_item_type": "BLOOD ELECTROLYTE CHEMISTRY RENAL AND BLOOD FUNCTION GAS",
     "golongan": "",
     "prices": {
       "GENERAL": 317000,
@@ -108141,7 +108115,7 @@
     "section": "LABORATORY",
     "item_code": "1801130005",
     "item_name": "MAGNESIUM",
-    "sales_item_type": "BLOODELECTROLYTE AND BLOOD GAS",
+    "sales_item_type": "BLOOD ELECTROLYTE CHEMISTRY RENAL AND BLOOD FUNCTION GAS",
     "golongan": "",
     "prices": {
       "GENERAL": 342000,
@@ -108170,7 +108144,7 @@
     "section": "LABORATORY",
     "item_code": "1801130006",
     "item_name": "BLOOD GAS ANALYSIS (BGA)",
-    "sales_item_type": "BLOODELECTROLYTE AND BLOOD GAS",
+    "sales_item_type": "BLOOD ELECTROLYTE CHEMISTRY RENAL AND BLOOD FUNCTION GAS",
     "golongan": "",
     "prices": {
       "GENERAL": 578000,
@@ -108199,7 +108173,7 @@
     "section": "LABORATORY",
     "item_code": "1801130007",
     "item_name": "LACTIC ACID",
-    "sales_item_type": "BLOODELECTROLYTE AND BLOOD GAS",
+    "sales_item_type": "BLOOD ELECTROLYTE CHEMISTRY RENAL AND BLOOD FUNCTION GAS",
     "golongan": "",
     "prices": {
       "GENERAL": 1118000,
@@ -108228,7 +108202,7 @@
     "section": "LABORATORY",
     "item_code": "1801130010",
     "item_name": "BICARBONATE (TOTAL CO2)",
-    "sales_item_type": "BLOODELECTROLYTE AND BLOOD GAS",
+    "sales_item_type": "BLOOD ELECTROLYTE CHEMISTRY RENAL AND BLOOD FUNCTION GAS",
     "golongan": "",
     "prices": {
       "GENERAL": 578000,
@@ -108257,7 +108231,7 @@
     "section": "LABORATORY",
     "item_code": "",
     "item_name": "DH202312090005BIKARBONAT/HCO3",
-    "sales_item_type": "BLOODELECTROLYTE AND BLOOD GAS",
+    "sales_item_type": "BLOOD ELECTROLYTE CHEMISTRY RENAL AND BLOOD FUNCTION GAS",
     "golongan": "",
     "prices": {
       "GENERAL": 499000,
@@ -108286,7 +108260,7 @@
     "section": "LABORATORY",
     "item_code": "1801130016",
     "item_name": "BLOOD GAS ANALYSIS ISTAT CHEM 8+",
-    "sales_item_type": "BLOODELECTROLYTE AND BLOOD GAS",
+    "sales_item_type": "BLOOD ELECTROLYTE CHEMISTRY RENAL AND BLOOD FUNCTION GAS",
     "golongan": "",
     "prices": {
       "GENERAL": 460000,
@@ -122292,7 +122266,7 @@
     "page": 107,
     "section": "LABORATORY",
     "item_code": "1806010006",
-    "item_name": "PACKED RED CELL LEUCODEPLETED FILTER",
+    "item_name": "PACKED RED CELL LEUCODEPLETED FILTER (PACK+SCREENING+CROSSMATCH)",
     "sales_item_type": "BLOOD BANK - GENERAL",
     "golongan": "",
     "prices": {
@@ -122321,7 +122295,7 @@
     "page": 107,
     "section": "LABORATORY",
     "item_code": "DH202408200001",
-    "item_name": "(PACK+SCREENING+CROSSMATCH) PACKED RED CELL LEUCODEPLETED PEDIATRIK (PACK+SCREENING+CROSSMATCH)",
+    "item_name": "PACKED RED CELL LEUCODEPLETED PEDIATRIK (PACK+SCREENING+CROSSMATCH)",
     "sales_item_type": "BLOOD BANK - GENERAL",
     "golongan": "",
     "prices": {
@@ -122611,7 +122585,7 @@
     "page": 107,
     "section": "LABORATORY",
     "item_code": "DH202408200002",
-    "item_name": "PACKED RED CELL BUFFY COAT REMOVED (PCR-BCR) NAT",
+    "item_name": "PACKED RED CELL BUFFY COAT REMOVED (PCR-BCR) NAT (PACK+CROSSMATCH)",
     "sales_item_type": "BLOOD BANK - NAT",
     "golongan": "",
     "prices": {
@@ -122640,7 +122614,7 @@
     "page": 107,
     "section": "LABORATORY",
     "item_code": "1806020006",
-    "item_name": "(PACK+CROSSMATCH) PACKED RED CELL LEUCODEPLETED FILTER NAT",
+    "item_name": "PACKED RED CELL LEUCODEPLETED FILTER NAT (PACK+CROSSMATCH)",
     "sales_item_type": "BLOOD BANK - NAT",
     "golongan": "",
     "prices": {
@@ -122669,7 +122643,7 @@
     "page": 107,
     "section": "LABORATORY",
     "item_code": "DH202408200004",
-    "item_name": "(PACK+CROSSMATCH) PACKED RED CELL LEUCODEPLETED PEDIATRIK NAT (PACK+CROSSMATCH)",
+    "item_name": "PACKED RED CELL LEUCODEPLETED PEDIATRIK NAT (PACK+CROSSMATCH)",
     "sales_item_type": "BLOOD BANK - NAT",
     "golongan": "",
     "prices": {
@@ -135922,7 +135896,7 @@
     "page": 114,
     "section": "RADIOLOGY",
     "item_code": "0518040624",
-    "item_name": "OTHERS ANESTESI PENDAMPINGAN RADIOLOGI (NON -",
+    "item_name": "OTHERS ANESTESI PENDAMPINGAN RADIOLOGI (NON - CONTRAS) < 30 MENIT",
     "sales_item_type": "ADMINISTRATION",
     "golongan": "",
     "prices": {
@@ -135951,7 +135925,7 @@
     "page": 114,
     "section": "RADIOLOGY",
     "item_code": "0518040623",
-    "item_name": "CONTRAS) < 30 MENIT ANESTESI PENDAMPINGAN RADIOLOGI (NON - CONTRAS) > 30 MENIT",
+    "item_name": "ANESTESI PENDAMPINGAN RADIOLOGI (NON - CONTRAS) > 30 MENIT",
     "sales_item_type": "ADMINISTRATION",
     "golongan": "",
     "prices": {
@@ -140753,7 +140727,7 @@
     "section": "MM JUICE",
     "item_code": "0804110061000",
     "item_name": "KENTANG (MM JUICE)",
-    "sales_item_type": "SIOMASIOMAY MM",
+    "sales_item_type": "SIOMAY SIOMAY MM MM",
     "golongan": "",
     "prices": {
       "TARIF": 13000
@@ -140770,7 +140744,7 @@
     "section": "MM JUICE",
     "item_code": "0804110061001",
     "item_name": "KOL (MM JUICE)",
-    "sales_item_type": "SIOMASIOMAY MM",
+    "sales_item_type": "SIOMAY SIOMAY MM MM",
     "golongan": "",
     "prices": {
       "TARIF": 13000
@@ -140787,7 +140761,7 @@
     "section": "MM JUICE",
     "item_code": "0804110061002",
     "item_name": "PARE (MM JUICE)",
-    "sales_item_type": "SIOMASIOMAY MM",
+    "sales_item_type": "SIOMAY SIOMAY MM MM",
     "golongan": "",
     "prices": {
       "TARIF": 13000
@@ -140804,7 +140778,7 @@
     "section": "MM JUICE",
     "item_code": "0804110061003",
     "item_name": "TAHU (MM JUICE)",
-    "sales_item_type": "SIOMASIOMAY MM",
+    "sales_item_type": "SIOMAY SIOMAY MM MM",
     "golongan": "",
     "prices": {
       "TARIF": 13000
@@ -140821,7 +140795,7 @@
     "section": "MM JUICE",
     "item_code": "0804110061004",
     "item_name": "TELUR (MM JUICE)",
-    "sales_item_type": "SIOMASIOMAY MM",
+    "sales_item_type": "SIOMAY SIOMAY MM MM",
     "golongan": "",
     "prices": {
       "TARIF": 13000
@@ -140838,7 +140812,7 @@
     "section": "MM JUICE",
     "item_code": "0804110061005",
     "item_name": "SIOMAY (MM JUICE)",
-    "sales_item_type": "SIOMASIOMAY MM",
+    "sales_item_type": "SIOMAY SIOMAY MM MM",
     "golongan": "",
     "prices": {
       "TARIF": 15000
@@ -140855,7 +140829,7 @@
     "section": "MM JUICE",
     "item_code": "0804110061006",
     "item_name": "SIOMAY KEMBANG TAHU (MM JUICE)",
-    "sales_item_type": "SIOMASIOMAY MM",
+    "sales_item_type": "SIOMAY SIOMAY MM MM",
     "golongan": "",
     "prices": {
       "TARIF": 15000
@@ -140872,7 +140846,7 @@
     "section": "MM JUICE",
     "item_code": "0804110061007",
     "item_name": "SIOMAY UDANG (MM JUICE)",
-    "sales_item_type": "SIOMASIOMAY MM",
+    "sales_item_type": "SIOMAY SIOMAY MM MM",
     "golongan": "",
     "prices": {
       "TARIF": 15000
@@ -142299,7 +142273,7 @@
     "page": 122,
     "section": "MM JUICE",
     "item_code": "0804110061244",
-    "item_name": "ORANGE ICE CREAM STRAWBERRY (MM",
+    "item_name": "ORANGE ICE CREAM STRAWBERRY (MM JUICE)",
     "sales_item_type": "SPECIAL JUICE MM",
     "golongan": "",
     "prices": {
@@ -142316,7 +142290,7 @@
     "page": 122,
     "section": "MM JUICE",
     "item_code": "0804110061245",
-    "item_name": "JUICE) AVOCADO ICE CREAM CHOCOLATE (MM JUICE)",
+    "item_name": "AVOCADO ICE CREAM CHOCOLATE (MM JUICE)",
     "sales_item_type": "SPECIAL JUICE MM",
     "golongan": "",
     "prices": {
@@ -143149,7 +143123,7 @@
     "page": 123,
     "section": "MM JUICE",
     "item_code": "0804110061223",
-    "item_name": "HOT COFFEE GULA AREN OAT MILK (MM",
+    "item_name": "HOT COFFEE GULA AREN OAT MILK (MM JUICE)",
     "sales_item_type": "SNACK MM",
     "golongan": "",
     "prices": {
@@ -143166,7 +143140,7 @@
     "page": 123,
     "section": "MM JUICE",
     "item_code": "0804110061224",
-    "item_name": "JUICE) ICE MILK TEA WITH BOBA OAT MILK (MM JUICE)",
+    "item_name": "ICE MILK TEA WITH BOBA OAT MILK (MM JUICE)",
     "sales_item_type": "SNACK MM",
     "golongan": "",
     "prices": {

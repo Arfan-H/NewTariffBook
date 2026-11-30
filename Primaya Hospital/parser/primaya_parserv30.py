@@ -6,6 +6,12 @@ BUG 30A - Judul halaman panjang ter-grup dengan header kelas "III" (hal. 90,
   detect_column_map.
 BUG 30B - Nomor halaman (footer angka tunggal) ikut menempel di item_name
   item terakhir halaman.
+BUG 30C - Blok tanda tangan "<Kota>, 1 Januari 2026 / Mengetahui / Direktur" menempel
+  ke item terakhir halaman.
+BUG 30E - Catatan "KETERANGAN :" di bawah tabel menempel ke item terakhir.
+BUG 30F - Tarif teks ("7 % dari total biaya perawatan", "Sesuai kebutuhan") → remarks.
+BUG 30D - Baris ber-kode tanpa harga terbuang, lanjutan namanya menempel ke item
+  sebelumnya (hal. 86 "Fibroscan Ablation) Aritmia").
 ==============================
 
 primaya_parser.py  (fixed v28 -> v29)
@@ -2169,6 +2175,18 @@ def is_section_header(row: list[Span], col_map: ColMap) -> bool:
     return False
 
 
+def _is_code_row_without_price(row: list[Span], col_map: ColMap) -> bool:
+    """FIX BUG 30D: baris diawali kode item Primaya ("SA162-", "SA162 -") tanpa harga."""
+    if any(is_price_text(s.text) for s in row):
+        return False
+    left = sorted([s for s in row if s.x0 < col_map.name_x_end - 5 and s.text.strip()],
+                  key=lambda s: s.x0)
+    if not left:
+        return False
+    txt = " ".join(s.text.strip() for s in left)
+    return bool(re.match(r"^[A-Za-z]{1,4}\d{2,6}[A-Za-z]?\s*[-–]\s*\S", txt))
+
+
 def is_data_row(row: list[Span], col_map: ColMap) -> bool:
     # FIX BUG 16B: Baris yang hanya berisi "-" di price column tanpa name content
     # di kolom nama, bisa berupa sub-category placeholder (ORTHOPEDI style).
@@ -2696,6 +2714,14 @@ def parse_page(
         if _sig_re.match(_t) and not any(is_price_text(x.text) for x in _r):
             rows = rows[:_ri]
             break
+    # FIX BUG 30E (v30): blok "KETERANGAN :" / "Catatan :" + butir bernomor di bawah tabel
+    # (hal. 4, 5, 7) menempel ke item terakhir. Potong bila tak ada harga sesudahnya.
+    for _ri, _r in enumerate(rows):
+        _t = " ".join(x.text for x in sorted(_r, key=lambda x: x.x0)).strip()
+        if re.match(r"^(KETERANGAN|CATATAN|NOTE)\s*:?\s*$", _t, re.I) and not any(
+                is_price_text(x.text) for r2 in rows[_ri:] for x in r2):
+            rows = rows[:_ri]
+            break
     page_width = page.rect.width
 
     # FIX BUG 17B: Pass y_header ke detect_page_headers agar judul non-bold terdeteksi
@@ -3015,6 +3041,22 @@ def parse_page(
             items.append(item)
             last_item = item
 
+        elif _is_code_row_without_price(row, col_map):
+            # FIX BUG 30D (v30): baris ber-kode TANPA harga (mis. "SA162- PFA (Pulse Field"
+            # hal. 86 Semarang) dulu terbuang dan baris lanjutannya ("Ablation) Aritmia")
+            # menempel ke item SEBELUMNYA ("Fibroscan Ablation) Aritmia"). Sekarang jadi item
+            # tanpa harga (→ [NO TARIFF] saat normalisasi) dan lanjutan nama menempel ke item ini.
+            item_code, item_name = extract_item_name(row, col_map)
+            prices_int = {c[0]: None for c in col_map.cols}
+            item = TariffItem(
+                hospital=hospital, file=filename, page=page_num,
+                section=current_section, sales_item_type=current_type,
+                item_code=item_code, item_name=item_name,
+                prices=prices_int, raw_price_text={c[0]: "" for c in col_map.cols}, remarks="",
+            )
+            items.append(item)
+            last_item = item
+
         elif last_item and is_orphan_continuation(row, col_map):
             cont_spans = [s for s in row if s.x0 < col_map.name_x_end + 10]
             cont_txt = " ".join(s.text for s in cont_spans).strip()
@@ -3090,7 +3132,30 @@ def parse_pdf(pdf_path: str | Path, password: Optional[str] = None) -> list[dict
         )
         all_items.extend(items)
     doc.close()
-    return [asdict(item) for item in all_items]
+    return _move_text_tariff([asdict(item) for item in all_items])
+
+
+# FIX BUG 30F (v30): tarif berupa teks di kolom TARIF ("7 % dari total / biaya perawatan",
+# "Sesuai kebutuhan", hal. 5) ikut masuk item_name → dipindah ke remarks. Sel teks yang
+# terbelah ke item di atasnya (baris tengah sel) disatukan ke item tanpa harga di bawahnya.
+_TEXT_TARIFF_RE = re.compile(r"\s+(\d+\s*%\s*dari total(?:\s+biaya perawatan)?|Sesuai kebutuhan|"
+                             r"biaya perawatan)$", re.IGNORECASE)
+
+
+def _move_text_tariff(items: list[dict]) -> list[dict]:
+    for it in items:
+        m = _TEXT_TARIFF_RE.search(it["item_name"])
+        if m:
+            it["item_name"] = it["item_name"][:m.start()].strip()
+            it["remarks"] = " ".join(x for x in (m.group(1), it.get("remarks", "")) if x).strip()
+    for a, b in zip(items, items[1:]):
+        has_a = any(v for v in a["prices"].values())
+        has_b = any(v for v in b["prices"].values())
+        if has_a and not has_b and a["remarks"] and b["remarks"] and \
+                re.search(r"dari total$", a["remarks"], re.I) and a["page"] == b["page"]:
+            b["remarks"] = f"{a['remarks']} {b['remarks']}"
+            a["remarks"] = ""
+    return items
 
 
 # ─────────────────────────────────────────────

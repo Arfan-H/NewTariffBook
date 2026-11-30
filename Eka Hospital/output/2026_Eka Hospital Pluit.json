@@ -4318,7 +4318,7 @@
     "section": "TARIF LABORATORIUM",
     "sales_item_type": "IMUNOLOGI",
     "item_code": "L030194E",
-    "item_name": "IMMUNOSEROLOGI-VARICELLA ZOOSTER",
+    "item_name": "IMMUNOSEROLOGI-VARICELLA ZOOSTER (IGG) *E",
     "prices": {
       "RAWAT JALAN": 2650000,
       "BASIC": 2650000,
@@ -4344,7 +4344,7 @@
     "section": "TARIF LABORATORIUM",
     "sales_item_type": "IMUNOLOGI",
     "item_code": "L030195E",
-    "item_name": "(IGG) *E IMMUNOSEROLOGI-VARICELLA ZOOSTER (IGM) *E",
+    "item_name": "IMMUNOSEROLOGI-VARICELLA ZOOSTER (IGM) *E",
     "prices": {
       "RAWAT JALAN": 3600000,
       "BASIC": 3600000,
@@ -4500,7 +4500,7 @@
     "section": "TARIF LABORATORIUM",
     "sales_item_type": "IMUNOLOGI",
     "item_code": "L050390E",
-    "item_name": "NIPT (TEST PRENATAL NON-INVASIF) TRISURE",
+    "item_name": "NIPT (TEST PRENATAL NON-INVASIF) TRISURE BASIC *E",
     "prices": {
       "RAWAT JALAN": 5247000,
       "BASIC": 5247000,
@@ -4526,7 +4526,7 @@
     "section": "TARIF LABORATORIUM",
     "sales_item_type": "IMUNOLOGI",
     "item_code": "L050391E",
-    "item_name": "BASIC *E NIPT (TEST PRENATAL NON-INVASIF) TRISURE PREMIUM *E",
+    "item_name": "NIPT (TEST PRENATAL NON-INVASIF) TRISURE PREMIUM *E",
     "prices": {
       "RAWAT JALAN": 9348000,
       "BASIC": 9348000,
@@ -6736,7 +6736,7 @@
     "section": "TARIF LABORATORIUM",
     "sales_item_type": "MIKROBIOLOGI",
     "item_code": "L060120E",
-    "item_name": "KULTUR + RESISTENSI DARAH ENDOKARDITIS",
+    "item_name": "KULTUR + RESISTENSI DARAH ENDOKARDITIS *E",
     "prices": {
       "RAWAT JALAN": 675000,
       "BASIC": 675000,
@@ -6762,7 +6762,7 @@
     "section": "TARIF LABORATORIUM",
     "sales_item_type": "MIKROBIOLOGI",
     "item_code": "L060117E",
-    "item_name": "*E KULTUR + RESISTENSI MYCOBACTERIUM (MGIT) *E",
+    "item_name": "KULTUR + RESISTENSI MYCOBACTERIUM (MGIT) *E",
     "prices": {
       "RAWAT JALAN": 1550000,
       "BASIC": 1550000,
@@ -6864,9 +6864,9 @@
     "file": "2026_Eka Hospital Pluit.pdf",
     "page": 11,
     "section": "TARIF LABORATORIUM",
-    "sales_item_type": "MIKROBIOLOGI",
+    "sales_item_type": "CYTOLOGY",
     "item_code": "L080202E",
-    "item_name": "CYTOLOGY FLUIDS & SPUTUM (ASCITES, PLEURA, URINE ) *E",
+    "item_name": "FLUIDS & SPUTUM (ASCITES, PLEURA, URINE ) *E",
     "prices": {
       "RAWAT JALAN": 1450000,
       "BASIC": 1450000,
@@ -6890,7 +6890,7 @@
     "file": "2026_Eka Hospital Pluit.pdf",
     "page": 11,
     "section": "TARIF LABORATORIUM",
-    "sales_item_type": "MIKROBIOLOGI",
+    "sales_item_type": "CYTOLOGY",
     "item_code": "L080206E",
     "item_name": "PAP SMEAR *E",
     "prices": {
@@ -6916,7 +6916,7 @@
     "file": "2026_Eka Hospital Pluit.pdf",
     "page": 11,
     "section": "TARIF LABORATORIUM",
-    "sales_item_type": "MIKROBIOLOGI",
+    "sales_item_type": "CYTOLOGY",
     "item_code": "L080218D",
     "item_name": "DUPLO THIN PREP (ALAT) - RUJUKAN GF F",
     "prices": {
@@ -6942,7 +6942,7 @@
     "file": "2026_Eka Hospital Pluit.pdf",
     "page": 11,
     "section": "TARIF LABORATORIUM",
-    "sales_item_type": "MIKROBIOLOGI",
+    "sales_item_type": "CYTOLOGY",
     "item_code": "L080218E",
     "item_name": "THIN PREP *E",
     "prices": {
@@ -19620,12 +19620,60 @@
     "section": "TARIF TINDAKAN IGD",
     "sales_item_type": "TINDAKAN IGD",
     "item_code": "P6000006C",
-    "item_name": "WOUND DEBRIDEMENT LARGE DIAMETER LUKA LEBIH DARI 10 CM P5000001AGFF JAHITAN LUKA LEBIH KECIL DARI 5 JAHITAN (GF/F) - DOKTER UMUM P5000001BGFF JAHITAN LUKA 5 - 10 JAHITAN (GF/F) - DOKTER UMUM P5000001CGFF JAHITAN LUKA LEBIH DARI 10 JAHITAN (GF/F) - DOKTER UMUM",
+    "item_name": "WOUND DEBRIDEMENT LARGE DIAMETER LUKA LEBIH DARI 10 CM",
     "prices": {
       "TARIF": 273000
     },
     "raw_price_text": {
       "TARIF": "273,000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Eka Hospital Pluit",
+    "file": "2026_Eka Hospital Pluit.pdf",
+    "page": 31,
+    "section": "TARIF TINDAKAN IGD",
+    "sales_item_type": "TINDAKAN IGD",
+    "item_code": "P5000001AGFF",
+    "item_name": "JAHITAN LUKA LEBIH KECIL DARI 5 JAHITAN (GF/F) - DOKTER UMUM",
+    "prices": {
+      "TARIF": 154000
+    },
+    "raw_price_text": {
+      "TARIF": "154,000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Eka Hospital Pluit",
+    "file": "2026_Eka Hospital Pluit.pdf",
+    "page": 31,
+    "section": "TARIF TINDAKAN IGD",
+    "sales_item_type": "TINDAKAN IGD",
+    "item_code": "P5000001BGFF",
+    "item_name": "JAHITAN LUKA 5 - 10 JAHITAN (GF/F) - DOKTER UMUM",
+    "prices": {
+      "TARIF": 203000
+    },
+    "raw_price_text": {
+      "TARIF": "203,000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Eka Hospital Pluit",
+    "file": "2026_Eka Hospital Pluit.pdf",
+    "page": 31,
+    "section": "TARIF TINDAKAN IGD",
+    "sales_item_type": "TINDAKAN IGD",
+    "item_code": "P5000001CGFF",
+    "item_name": "JAHITAN LUKA LEBIH DARI 10 JAHITAN (GF/F) - DOKTER UMUM",
+    "prices": {
+      "TARIF": 256000
+    },
+    "raw_price_text": {
+      "TARIF": "256,000"
     },
     "remarks": ""
   },
@@ -19668,12 +19716,92 @@
     "section": "TARIF TINDAKAN IGD",
     "sales_item_type": "TINDAKAN IGD",
     "item_code": "P6000007C",
-    "item_name": "WOUND DRESSING LARGE DIAMETER LUKA LEBIH DARI 10 CM P5000002AGFF ANGKAT JAHITAN LEBIH KECIL DARI 5 JAHITAN (GF/F) - DOKTER UMUM P5000002BGFF ANGKAT JAHITAN 5 - 10 JAHITAN (GF/F) - DOKTER UMUM P5000002CGFF ANGKAT JAHITAN LEBIH DARI 10 JAHITAN (GF/F) - DOKTER UMUM P5000005AGFF INCISI ABSES SMALL DIAMETER LEBIH KECIL DARI 5 CM (GF/F) - DOKTER UMUM P5000005BGFF INCISI ABSES MEDIUM DIAMETER 5 - 10 CM (GF/F) - DOKTER UMUM",
+    "item_name": "WOUND DRESSING LARGE DIAMETER LUKA LEBIH DARI 10 CM",
     "prices": {
       "TARIF": 333000
     },
     "raw_price_text": {
       "TARIF": "333,000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Eka Hospital Pluit",
+    "file": "2026_Eka Hospital Pluit.pdf",
+    "page": 31,
+    "section": "TARIF TINDAKAN IGD",
+    "sales_item_type": "TINDAKAN IGD",
+    "item_code": "P5000002AGFF",
+    "item_name": "ANGKAT JAHITAN LEBIH KECIL DARI 5 JAHITAN (GF/F) - DOKTER UMUM",
+    "prices": {
+      "TARIF": 33000
+    },
+    "raw_price_text": {
+      "TARIF": "33,000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Eka Hospital Pluit",
+    "file": "2026_Eka Hospital Pluit.pdf",
+    "page": 31,
+    "section": "TARIF TINDAKAN IGD",
+    "sales_item_type": "TINDAKAN IGD",
+    "item_code": "P5000002BGFF",
+    "item_name": "ANGKAT JAHITAN 5 - 10 JAHITAN (GF/F) - DOKTER UMUM",
+    "prices": {
+      "TARIF": 78000
+    },
+    "raw_price_text": {
+      "TARIF": "78,000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Eka Hospital Pluit",
+    "file": "2026_Eka Hospital Pluit.pdf",
+    "page": 31,
+    "section": "TARIF TINDAKAN IGD",
+    "sales_item_type": "TINDAKAN IGD",
+    "item_code": "P5000002CGFF",
+    "item_name": "ANGKAT JAHITAN LEBIH DARI 10 JAHITAN (GF/F) - DOKTER UMUM",
+    "prices": {
+      "TARIF": 126000
+    },
+    "raw_price_text": {
+      "TARIF": "126,000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Eka Hospital Pluit",
+    "file": "2026_Eka Hospital Pluit.pdf",
+    "page": 31,
+    "section": "TARIF TINDAKAN IGD",
+    "sales_item_type": "TINDAKAN IGD",
+    "item_code": "P5000005AGFF",
+    "item_name": "INCISI ABSES SMALL DIAMETER LEBIH KECIL DARI 5 CM (GF/F) - DOKTER UMUM",
+    "prices": {
+      "TARIF": 171000
+    },
+    "raw_price_text": {
+      "TARIF": "171,000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Eka Hospital Pluit",
+    "file": "2026_Eka Hospital Pluit.pdf",
+    "page": 31,
+    "section": "TARIF TINDAKAN IGD",
+    "sales_item_type": "TINDAKAN IGD",
+    "item_code": "P5000005BGFF",
+    "item_name": "INCISI ABSES MEDIUM DIAMETER 5 - 10 CM (GF/F) - DOKTER UMUM",
+    "prices": {
+      "TARIF": 294000
+    },
+    "raw_price_text": {
+      "TARIF": "294,000"
     },
     "remarks": ""
   },
@@ -21036,7 +21164,7 @@
     "section": "TARIF TINDAKAN RUANG PERAWATAN DAN INTENSIVE CARE",
     "sales_item_type": "",
     "item_code": "UGD077",
-    "item_name": "RAWAT LUKA BAKAR DERAJAT I-II >30%/DERAJAT III (GF/F) - GP WARD P5000006AGFF WOUND DEBRIDEMENT SMALL DIAMETER LUKA KECIL DARI 5 CM - GP WARD (GF/F) P5000006BGFF WOUND DEBRIDEMENT MEDIUM DIAMETER LUKA 5- 10 CM - GP WARD (GF/F) P5000006CGFF WOUND DEBRIDEMENT LARGE DIAMETER LUKA LEBIH DARI 10 CM - GP WARD (GF/F) P5000007AGFF WOUND DRESSING SMALL DIAMETER LUKA KECIL DARI 5 CM - GP WARD (GF/F) P5000007BGFF WOUND DRESSING MEDIUM DIAMETER LUKA 5 -10 CM - GP WARD (GF/F) P5000007CGFF WOUND DRESSING LARGE DIAMETER LUKA LEBIH DARI 10 CM - GP WARD (GF/F)",
+    "item_name": "RAWAT LUKA BAKAR DERAJAT I-II >30%/DERAJAT III (GF/F) - GP WARD",
     "prices": {
       "BASIC": 477000,
       "ODC / STANDARD": 549000,
@@ -21050,6 +21178,150 @@
       "VIP (B)": "644,000",
       "VIP (A)": "740,000",
       "SUITE / PRES. SUITE": "835,000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Eka Hospital Pluit",
+    "file": "2026_Eka Hospital Pluit.pdf",
+    "page": 32,
+    "section": "TARIF TINDAKAN RUANG PERAWATAN DAN INTENSIVE CARE",
+    "sales_item_type": "",
+    "item_code": "P5000006AGFF",
+    "item_name": "WOUND DEBRIDEMENT SMALL DIAMETER LUKA KECIL DARI 5 CM - GP WARD (GF/F)",
+    "prices": {
+      "BASIC": 102000,
+      "ODC / STANDARD": 118000,
+      "VIP (B)": 138000,
+      "VIP (A)": 159000,
+      "SUITE / PRES. SUITE": 179000
+    },
+    "raw_price_text": {
+      "BASIC": "102,000",
+      "ODC / STANDARD": "118,000",
+      "VIP (B)": "138,000",
+      "VIP (A)": "159,000",
+      "SUITE / PRES. SUITE": "179,000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Eka Hospital Pluit",
+    "file": "2026_Eka Hospital Pluit.pdf",
+    "page": 32,
+    "section": "TARIF TINDAKAN RUANG PERAWATAN DAN INTENSIVE CARE",
+    "sales_item_type": "",
+    "item_code": "P5000006BGFF",
+    "item_name": "WOUND DEBRIDEMENT MEDIUM DIAMETER LUKA 5- 10 CM - GP WARD (GF/F)",
+    "prices": {
+      "BASIC": 179000,
+      "ODC / STANDARD": 206000,
+      "VIP (B)": 242000,
+      "VIP (A)": 278000,
+      "SUITE / PRES. SUITE": 314000
+    },
+    "raw_price_text": {
+      "BASIC": "179,000",
+      "ODC / STANDARD": "206,000",
+      "VIP (B)": "242,000",
+      "VIP (A)": "278,000",
+      "SUITE / PRES. SUITE": "314,000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Eka Hospital Pluit",
+    "file": "2026_Eka Hospital Pluit.pdf",
+    "page": 32,
+    "section": "TARIF TINDAKAN RUANG PERAWATAN DAN INTENSIVE CARE",
+    "sales_item_type": "",
+    "item_code": "P5000006CGFF",
+    "item_name": "WOUND DEBRIDEMENT LARGE DIAMETER LUKA LEBIH DARI 10 CM - GP WARD (GF/F)",
+    "prices": {
+      "BASIC": 273000,
+      "ODC / STANDARD": 314000,
+      "VIP (B)": 369000,
+      "VIP (A)": 424000,
+      "SUITE / PRES. SUITE": 478000
+    },
+    "raw_price_text": {
+      "BASIC": "273,000",
+      "ODC / STANDARD": "314,000",
+      "VIP (B)": "369,000",
+      "VIP (A)": "424,000",
+      "SUITE / PRES. SUITE": "478,000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Eka Hospital Pluit",
+    "file": "2026_Eka Hospital Pluit.pdf",
+    "page": 32,
+    "section": "TARIF TINDAKAN RUANG PERAWATAN DAN INTENSIVE CARE",
+    "sales_item_type": "",
+    "item_code": "P5000007AGFF",
+    "item_name": "WOUND DRESSING SMALL DIAMETER LUKA KECIL DARI 5 CM - GP WARD (GF/F)",
+    "prices": {
+      "BASIC": 90000,
+      "ODC / STANDARD": 104000,
+      "VIP (B)": 122000,
+      "VIP (A)": 140000,
+      "SUITE / PRES. SUITE": 158000
+    },
+    "raw_price_text": {
+      "BASIC": "90,000",
+      "ODC / STANDARD": "104,000",
+      "VIP (B)": "122,000",
+      "VIP (A)": "140,000",
+      "SUITE / PRES. SUITE": "158,000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Eka Hospital Pluit",
+    "file": "2026_Eka Hospital Pluit.pdf",
+    "page": 32,
+    "section": "TARIF TINDAKAN RUANG PERAWATAN DAN INTENSIVE CARE",
+    "sales_item_type": "",
+    "item_code": "P5000007BGFF",
+    "item_name": "WOUND DRESSING MEDIUM DIAMETER LUKA 5 -10 CM - GP WARD (GF/F)",
+    "prices": {
+      "BASIC": 333000,
+      "ODC / STANDARD": 383000,
+      "VIP (B)": 450000,
+      "VIP (A)": 517000,
+      "SUITE / PRES. SUITE": 583000
+    },
+    "raw_price_text": {
+      "BASIC": "333,000",
+      "ODC / STANDARD": "383,000",
+      "VIP (B)": "450,000",
+      "VIP (A)": "517,000",
+      "SUITE / PRES. SUITE": "583,000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Eka Hospital Pluit",
+    "file": "2026_Eka Hospital Pluit.pdf",
+    "page": 32,
+    "section": "TARIF TINDAKAN RUANG PERAWATAN DAN INTENSIVE CARE",
+    "sales_item_type": "",
+    "item_code": "P5000007CGFF",
+    "item_name": "WOUND DRESSING LARGE DIAMETER LUKA LEBIH DARI 10 CM - GP WARD (GF/F)",
+    "prices": {
+      "BASIC": 333000,
+      "ODC / STANDARD": 383000,
+      "VIP (B)": 450000,
+      "VIP (A)": 517000,
+      "SUITE / PRES. SUITE": 583000
+    },
+    "raw_price_text": {
+      "BASIC": "333,000",
+      "ODC / STANDARD": "383,000",
+      "VIP (B)": "450,000",
+      "VIP (A)": "517,000",
+      "SUITE / PRES. SUITE": "583,000"
     },
     "remarks": ""
   },
@@ -23332,7 +23604,7 @@
     "section": "TARIF TINDAKAN PERSALINAN",
     "sales_item_type": "",
     "item_code": "OB001",
-    "item_name": "JASA MEDIS DOKTER OPERATOR JASA DOKTER OBSGYN PERSALINAN NORMAL /",
+    "item_name": "JASA MEDIS DOKTER OPERATOR JASA DOKTER OBSGYN PERSALINAN NORMAL / SPONTAN",
     "prices": {
       "BASIC": 3100000,
       "ODC / STANDARD": 3100000,
@@ -23358,7 +23630,7 @@
     "section": "TARIF TINDAKAN PERSALINAN",
     "sales_item_type": "",
     "item_code": "OB003",
-    "item_name": "SPONTAN JASA DOKTER OBSGYN PERSALINAN DENGAN BANTUAN ALAT / PENYULIT / GEMELLI",
+    "item_name": "JASA DOKTER OBSGYN PERSALINAN DENGAN BANTUAN ALAT / PENYULIT / GEMELLI",
     "prices": {
       "BASIC": 3875000,
       "ODC / STANDARD": 3875000,
@@ -23618,7 +23890,7 @@
     "section": "TARIF TINDAKAN PERSALINAN",
     "sales_item_type": "JASA MEDIS DOKTER ANAK PERSALINAN SPONTAN DAN SC",
     "item_code": "OB040",
-    "item_name": "JASA DOKTER ANAK SC ATAU PARTUS - DENGAN",
+    "item_name": "JASA DOKTER ANAK SC ATAU PARTUS - DENGAN PENYULIT",
     "prices": {
       "BASIC": 1760000,
       "ODC / STANDARD": 1760000,
@@ -23644,7 +23916,7 @@
     "section": "TARIF TINDAKAN PERSALINAN",
     "sales_item_type": "JASA MEDIS DOKTER ANAK PERSALINAN SPONTAN DAN SC",
     "item_code": "OB050",
-    "item_name": "PENYULIT JASA DOKTER ANAK SC ATAU PARTUS - PJBL",
+    "item_name": "JASA DOKTER ANAK SC ATAU PARTUS - PJBL WEEKDAY - JAM 07.00-16.59",
     "prices": {
       "BASIC": 1100000,
       "ODC / STANDARD": 1100000,
@@ -23670,7 +23942,7 @@
     "section": "TARIF TINDAKAN PERSALINAN",
     "sales_item_type": "JASA MEDIS DOKTER ANAK PERSALINAN SPONTAN DAN SC",
     "item_code": "OB051",
-    "item_name": "WEEKDAY - JAM 07.00-16.59 JASA DOKTER ANAK SC ATAU PARTUS - PJBL",
+    "item_name": "JASA DOKTER ANAK SC ATAU PARTUS - PJBL WEEKDAY - JAM 17.00-22.59",
     "prices": {
       "BASIC": 1320000,
       "ODC / STANDARD": 1320000,
@@ -23696,7 +23968,7 @@
     "section": "TARIF TINDAKAN PERSALINAN",
     "sales_item_type": "JASA MEDIS DOKTER ANAK PERSALINAN SPONTAN DAN SC",
     "item_code": "OB052",
-    "item_name": "WEEKDAY - JAM 17.00-22.59 JASA DOKTER ANAK SC ATAU PARTUS - PJBL",
+    "item_name": "JASA DOKTER ANAK SC ATAU PARTUS - PJBL WEEKDAY & WEEKEND - JAM 23.00-06.59",
     "prices": {
       "BASIC": 1760000,
       "ODC / STANDARD": 1760000,
@@ -23722,7 +23994,7 @@
     "section": "TARIF TINDAKAN PERSALINAN",
     "sales_item_type": "JASA MEDIS DOKTER ANAK PERSALINAN SPONTAN DAN SC",
     "item_code": "OB053",
-    "item_name": "WEEKDAY & WEEKEND - JAM 23.00-06.59 JASA DOKTER ANAK SC ATAU PARTUS - PJBL WEEKEND - JAM 07.00-22.59",
+    "item_name": "JASA DOKTER ANAK SC ATAU PARTUS - PJBL WEEKEND - JAM 07.00-22.59",
     "prices": {
       "BASIC": 1320000,
       "ODC / STANDARD": 1320000,
@@ -30182,7 +30454,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH ANAK",
     "sales_item_type": "",
     "item_code": "S230400061",
-    "item_name": "EKSISI TUMOR JARINGAN LUNAK KEPALA/LEHER(EXCISION OF HEAD AND NECK SOFT TISSUE TUMOR) JASA ANESTESI EKSISI TUMOR JARINGAN LUNAK",
+    "item_name": "EKSISI TUMOR JARINGAN LUNAK KEPALA/LEHER(EXCISION OF HEAD AND NECK SOFT TISSUE TUMOR)",
     "prices": {
       "BASIC": 3780000,
       "ODC / STANDARD": 4347000,
@@ -31478,7 +31750,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH ANAK",
     "sales_item_type": "",
     "item_code": "S330400068",
-    "item_name": "ASPIRASI/PUNKSI KISTA GINJAL SKLEROTERAPI KISTA GINJAL (ASPIRATION OF RENAL CYST WITH/WITHOUT SCLEROTHERAPY) JASA ANESTESI ASPIRASI/PUNKSI KISTA GINJAL SKLEROTERAPI",
+    "item_name": "ASPIRASI/PUNKSI KISTA GINJAL SKLEROTERAPI KISTA GINJAL (ASPIRATION OF RENAL CYST WITH/WITHOUT SCLEROTHERAPY)",
     "prices": {
       "BASIC": 5310000,
       "ODC / STANDARD": 6107000,
@@ -31982,7 +32254,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH ANAK",
     "sales_item_type": "",
     "item_code": "S330400075",
-    "item_name": "LABIOPLASTI PADA LABIOSCHIZIS BILATERALINKOMPLIT (LABIAPLASTY FOR LABIOSCHIZISBILATERAL INCOMPLETE) JASA ANESTESI LABIOPLASTI PADA LABIOSCHIZIS",
+    "item_name": "LABIOPLASTI PADA LABIOSCHIZIS BILATERALINKOMPLIT (LABIAPLASTY FOR LABIOSCHIZISBILATERAL INCOMPLETE)",
     "prices": {
       "BASIC": 5310000,
       "ODC / STANDARD": 6107000,
@@ -33278,7 +33550,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH ANAK",
     "sales_item_type": "",
     "item_code": "S330400093",
-    "item_name": "LABIOPLASTI PADA LABIOSCHIZIS UNILATERALINKOMPLIT (LABIAPLASTY FOR LABIOSCHIZISUNILATERAL INCOMPLETE) JASA ANESTESI LABIOPLASTI PADA LABIOSCHIZIS",
+    "item_name": "LABIOPLASTI PADA LABIOSCHIZIS UNILATERALINKOMPLIT (LABIAPLASTY FOR LABIOSCHIZISUNILATERAL INCOMPLETE)",
     "prices": {
       "BASIC": 5310000,
       "ODC / STANDARD": 6107000,
@@ -33350,7 +33622,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH ANAK",
     "sales_item_type": "",
     "item_code": "S330400094",
-    "item_name": "LABIOPLASTI PADA LABIOSCHIZIS UNILATERALKOMPLIT (LABIAPLASTY FOR LABIOSCHIZIS UNILATERAL COMPLETE) JASA ANESTESI LABIOPLASTI PADA LABIOSCHIZIS",
+    "item_name": "LABIOPLASTI PADA LABIOSCHIZIS UNILATERALKOMPLIT (LABIAPLASTY FOR LABIOSCHIZIS UNILATERAL COMPLETE)",
     "prices": {
       "BASIC": 5310000,
       "ODC / STANDARD": 6107000,
@@ -34262,19 +34534,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH ANAK",
     "sales_item_type": "",
     "item_code": "S330400106B",
-    "item_name": "JASA ASISTEN LAPAROTOMI REPAIR LASERASI, PERFORASI USUS",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": ""
-  },
-  {
-    "hospital": "Eka Hospital Pluit",
-    "file": "2026_Eka Hospital Pluit.pdf",
-    "page": 49,
-    "section": "TARIF JASA MEDIS OPERASI BEDAH ANAK",
-    "sales_item_type": "",
-    "item_code": "S330400107",
-    "item_name": "HALUS (REPAIR OF SMALL INTESTINE LACERATION, PERFORATION) REPAIR FISTULA USUS HALUS (CLOSURE OF FISTULA OF SMALL INTESTINE)",
+    "item_name": "JASA ASISTEN LAPAROTOMI REPAIR LASERASI, PERFORASI USUS HALUS (REPAIR OF SMALL INTESTINE LACERATION, PERFORATION)",
     "prices": {
       "BASIC": 1593000,
       "ODC / STANDARD": 1833000,
@@ -34289,7 +34549,31 @@
       "VIP (A)": "2,470,000",
       "SUITE / PRES.SUITE": "2,788,000"
     },
-    "remarks": "KAMAR OPERASI: MAJOR; KAMAR OPERASI: MAJOR"
+    "remarks": "KAMAR OPERASI: MAJOR"
+  },
+  {
+    "hospital": "Eka Hospital Pluit",
+    "file": "2026_Eka Hospital Pluit.pdf",
+    "page": 49,
+    "section": "TARIF JASA MEDIS OPERASI BEDAH ANAK",
+    "sales_item_type": "",
+    "item_code": "S330400107",
+    "item_name": "REPAIR FISTULA USUS HALUS (CLOSURE OF FISTULA OF SMALL INTESTINE)",
+    "prices": {
+      "BASIC": 5310000,
+      "ODC / STANDARD": 6107000,
+      "VIP (B)": 7169000,
+      "VIP (A)": 8231000,
+      "SUITE / PRES.SUITE": 9293000
+    },
+    "raw_price_text": {
+      "BASIC": "5,310,000",
+      "ODC / STANDARD": "6,107,000",
+      "VIP (B)": "7,169,000",
+      "VIP (A)": "8,231,000",
+      "SUITE / PRES.SUITE": "9,293,000"
+    },
+    "remarks": "KAMAR OPERASI: MAJOR"
   },
   {
     "hospital": "Eka Hospital Pluit",
@@ -34994,7 +35278,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH ANAK",
     "sales_item_type": "",
     "item_code": "S330400117",
-    "item_name": "EKSTRAKSI KORPUS ALIENUM DARI CAVUM PERITONEUM (REMOVAL OF FOREIGN BODY FROM PERITONEAL CAVITY) JASA ANESTESI EKSTRAKSI KORPUS ALIENUM DARI CAVUM",
+    "item_name": "EKSTRAKSI KORPUS ALIENUM DARI CAVUM PERITONEUM (REMOVAL OF FOREIGN BODY FROM PERITONEAL CAVITY)",
     "prices": {
       "BASIC": 5310000,
       "ODC / STANDARD": 6107000,
@@ -35858,7 +36142,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH ANAK",
     "sales_item_type": "",
     "item_code": "S330400129",
-    "item_name": "LAPARATOMI REPAIR INVAGINASI/INTUSUSEPSI/VOLVULUS TANPA RESEKSI ANASTOMOSIS JASA ANESTESI LAPARATOMI REPAIR",
+    "item_name": "LAPARATOMI REPAIR INVAGINASI/INTUSUSEPSI/VOLVULUS TANPA RESEKSI ANASTOMOSIS",
     "prices": {
       "BASIC": 5310000,
       "ODC / STANDARD": 6107000,
@@ -36266,7 +36550,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH ANAK",
     "sales_item_type": "",
     "item_code": "S330400134B",
-    "item_name": "JASA ASISTEN URETHROPLASTI TANPA GRAFT (URETHROPLASTYNON GRAFT) REPAIR HERNIA ANTERIOR DINDING ABDOMEN DENGAN",
+    "item_name": "JASA ASISTEN URETHROPLASTI TANPA GRAFT (URETHROPLASTYNON GRAFT)",
     "prices": {
       "BASIC": 1593000,
       "ODC / STANDARD": 1833000,
@@ -36290,7 +36574,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH ANAK",
     "sales_item_type": "",
     "item_code": "S330400135",
-    "item_name": "PROTHESIS (REPAIR OF HERNIA OF ANTERIOR ABDOMINAL WALL WITH PROSTHESIS) JASA ANESTESI REPAIR HERNIA ANTERIOR DINDING ABDOMEN",
+    "item_name": "REPAIR HERNIA ANTERIOR DINDING ABDOMEN DENGAN PROTHESIS (REPAIR OF HERNIA OF ANTERIOR ABDOMINAL WALL WITH PROSTHESIS)",
     "prices": {
       "BASIC": 5310000,
       "ODC / STANDARD": 6107000,
@@ -39962,7 +40246,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH ANAK",
     "sales_item_type": "",
     "item_code": "S430400180",
-    "item_name": "LAPARATOMI REPAIR LASERASI, PERFORASI SALURAN EMPEDU (REPAIR OF BILE DUCT LACERATION, PERFORATION) JASA ANESTESI LAPARATOMI REPAIR LASERASI, PERFORASI",
+    "item_name": "LAPARATOMI REPAIR LASERASI, PERFORASI SALURAN EMPEDU (REPAIR OF BILE DUCT LACERATION, PERFORATION)",
     "prices": {
       "BASIC": 7650000,
       "ODC / STANDARD": 8798000,
@@ -42986,7 +43270,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH ANAK",
     "sales_item_type": "",
     "item_code": "S430400211",
-    "item_name": "REPAIR MECKEL'S DIVERTICULUM PER-LAPARASKOPI (LAPAROSCOPY FOR REPAIR MECKEL'S DIVERTICULUM) JASA ANESTESI REPAIR MECKEL'S DIVERTICULUM PER-",
+    "item_name": "REPAIR MECKEL'S DIVERTICULUM PER-LAPARASKOPI (LAPAROSCOPY FOR REPAIR MECKEL'S DIVERTICULUM)",
     "prices": {
       "BASIC": 10530000,
       "ODC / STANDARD": 12110000,
@@ -43034,19 +43318,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH ANAK",
     "sales_item_type": "",
     "item_code": "S430400211B",
-    "item_name": "JASA ASISTEN REPAIR MECKEL'S DIVERTICULUM PER-LAPARASKOPI",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": ""
-  },
-  {
-    "hospital": "Eka Hospital Pluit",
-    "file": "2026_Eka Hospital Pluit.pdf",
-    "page": 57,
-    "section": "TARIF JASA MEDIS OPERASI BEDAH ANAK",
-    "sales_item_type": "",
-    "item_code": "S430400212",
-    "item_name": "(LAPAROSCOPY FOR REPAIR MECKEL'S DIVERTICULUM) LAPARASKOPI DILATASI ESOPHAGUS (LAPAROSCOPIC ESOPHAGEAL DILATATION)",
+    "item_name": "JASA ASISTEN REPAIR MECKEL'S DIVERTICULUM PER-LAPARASKOPI (LAPAROSCOPY FOR REPAIR MECKEL'S DIVERTICULUM)",
     "prices": {
       "BASIC": 3159000,
       "ODC / STANDARD": 3633000,
@@ -43061,7 +43333,31 @@
       "VIP (A)": "4,897,000",
       "SUITE / PRES.SUITE": "5,529,000"
     },
-    "remarks": "KAMAR OPERASI: SPECIAL; KAMAR OPERASI: SPECIAL"
+    "remarks": "KAMAR OPERASI: SPECIAL"
+  },
+  {
+    "hospital": "Eka Hospital Pluit",
+    "file": "2026_Eka Hospital Pluit.pdf",
+    "page": 57,
+    "section": "TARIF JASA MEDIS OPERASI BEDAH ANAK",
+    "sales_item_type": "",
+    "item_code": "S430400212",
+    "item_name": "LAPARASKOPI DILATASI ESOPHAGUS (LAPAROSCOPIC ESOPHAGEAL DILATATION)",
+    "prices": {
+      "BASIC": 10530000,
+      "ODC / STANDARD": 12110000,
+      "VIP (B)": 14216000,
+      "VIP (A)": 16322000,
+      "SUITE / PRES.SUITE": 18428000
+    },
+    "raw_price_text": {
+      "BASIC": "10,530,000",
+      "ODC / STANDARD": "12,110,000",
+      "VIP (B)": "14,216,000",
+      "VIP (A)": "16,322,000",
+      "SUITE / PRES.SUITE": "18,428,000"
+    },
+    "remarks": "KAMAR OPERASI: SPECIAL"
   },
   {
     "hospital": "Eka Hospital Pluit",
@@ -44174,19 +44470,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH ANAK",
     "sales_item_type": "",
     "item_code": "S430400226B",
-    "item_name": "JASA ASISTEN REKONSTRUKSI EKSTROFI BULI DAN",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": ""
-  },
-  {
-    "hospital": "Eka Hospital Pluit",
-    "file": "2026_Eka Hospital Pluit.pdf",
-    "page": 58,
-    "section": "TARIF JASA MEDIS OPERASI BEDAH ANAK",
-    "sales_item_type": "",
-    "item_code": "S430400228",
-    "item_name": "EKSTROFIKLOAKA (RECONSTRUCTION OF BLADDER EXTROPHY) EKSISI HEMANGIOMA/LIMPHANGIOMA + STSG/FTSG (EXCISION OF HEMANGIOMA WITH STSG/FTSG)",
+    "item_name": "JASA ASISTEN REKONSTRUKSI EKSTROFI BULI DAN EKSTROFIKLOAKA (RECONSTRUCTION OF BLADDER EXTROPHY)",
     "prices": {
       "BASIC": 3159000,
       "ODC / STANDARD": 3633000,
@@ -44201,7 +44485,31 @@
       "VIP (A)": "4,897,000",
       "SUITE / PRES.SUITE": "5,529,000"
     },
-    "remarks": "KAMAR OPERASI: SPECIAL; KAMAR OPERASI: SPECIAL"
+    "remarks": "KAMAR OPERASI: SPECIAL"
+  },
+  {
+    "hospital": "Eka Hospital Pluit",
+    "file": "2026_Eka Hospital Pluit.pdf",
+    "page": 58,
+    "section": "TARIF JASA MEDIS OPERASI BEDAH ANAK",
+    "sales_item_type": "",
+    "item_code": "S430400228",
+    "item_name": "EKSISI HEMANGIOMA/LIMPHANGIOMA + STSG/FTSG (EXCISION OF HEMANGIOMA WITH STSG/FTSG)",
+    "prices": {
+      "BASIC": 10530000,
+      "ODC / STANDARD": 12110000,
+      "VIP (B)": 14216000,
+      "VIP (A)": 16322000,
+      "SUITE / PRES.SUITE": 18428000
+    },
+    "raw_price_text": {
+      "BASIC": "10,530,000",
+      "ODC / STANDARD": "12,110,000",
+      "VIP (B)": "14,216,000",
+      "VIP (A)": "16,322,000",
+      "SUITE / PRES.SUITE": "18,428,000"
+    },
+    "remarks": "KAMAR OPERASI: SPECIAL"
   },
   {
     "hospital": "Eka Hospital Pluit",
@@ -45170,19 +45478,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH ANAK",
     "sales_item_type": "",
     "item_code": "S430400241B",
-    "item_name": "JASA ASISTEN LAPARATOMI REPAIR LASERASI, PERFORASI",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": ""
-  },
-  {
-    "hospital": "Eka Hospital Pluit",
-    "file": "2026_Eka Hospital Pluit.pdf",
-    "page": 59,
-    "section": "TARIF JASA MEDIS OPERASI BEDAH ANAK",
-    "sales_item_type": "",
-    "item_code": "S430400242",
-    "item_name": "ESOFAGUS (REPAIR OF ESOPHAGEAL LACERATION,PERFORATION) KOLOSTOMI/ILEOSTOMI/SIGMOIDOSTOMI (COLOSTOMY/ILEOSTOMY/SIGMOIDOSTOMY)",
+    "item_name": "JASA ASISTEN LAPARATOMI REPAIR LASERASI, PERFORASI ESOFAGUS (REPAIR OF ESOPHAGEAL LACERATION,PERFORATION)",
     "prices": {
       "BASIC": 3159000,
       "ODC / STANDARD": 3633000,
@@ -45197,7 +45493,31 @@
       "VIP (A)": "4,897,000",
       "SUITE / PRES.SUITE": "5,529,000"
     },
-    "remarks": "KAMAR OPERASI: SPECIAL; KAMAR OPERASI: SPECIAL"
+    "remarks": "KAMAR OPERASI: SPECIAL"
+  },
+  {
+    "hospital": "Eka Hospital Pluit",
+    "file": "2026_Eka Hospital Pluit.pdf",
+    "page": 59,
+    "section": "TARIF JASA MEDIS OPERASI BEDAH ANAK",
+    "sales_item_type": "",
+    "item_code": "S430400242",
+    "item_name": "KOLOSTOMI/ILEOSTOMI/SIGMOIDOSTOMI (COLOSTOMY/ILEOSTOMY/SIGMOIDOSTOMY)",
+    "prices": {
+      "BASIC": 10530000,
+      "ODC / STANDARD": 12110000,
+      "VIP (B)": 14216000,
+      "VIP (A)": 16322000,
+      "SUITE / PRES.SUITE": 18428000
+    },
+    "raw_price_text": {
+      "BASIC": "10,530,000",
+      "ODC / STANDARD": "12,110,000",
+      "VIP (B)": "14,216,000",
+      "VIP (A)": "16,322,000",
+      "SUITE / PRES.SUITE": "18,428,000"
+    },
+    "remarks": "KAMAR OPERASI: SPECIAL"
   },
   {
     "hospital": "Eka Hospital Pluit",
@@ -45614,7 +45934,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH ANAK",
     "sales_item_type": "",
     "item_code": "S430400248",
-    "item_name": "TIROIDEKTOMI DENGAN PRESERVASI NERVUS RECURENS (THYROIDECTOMY WITH RECURENS NERVE PRESERVATION) JASA ANESTESI TIROIDEKTOMI DENGAN PRESERVASI NERVUS",
+    "item_name": "TIROIDEKTOMI DENGAN PRESERVASI NERVUS RECURENS (THYROIDECTOMY WITH RECURENS NERVE PRESERVATION)",
     "prices": {
       "BASIC": 10530000,
       "ODC / STANDARD": 12110000,
@@ -47966,7 +48286,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH OBGYN",
     "sales_item_type": "",
     "item_code": "S121500003",
-    "item_name": "DRAINASE, INSISI ABSES BARTHOLIN (DRAINAGE OF BARTHOLIN",
+    "item_name": "DRAINASE, INSISI ABSES BARTHOLIN (DRAINAGE OF BARTHOLIN ABSCESS)",
     "prices": {
       "BASIC": 1210000,
       "ODC / STANDARD": 1760000,
@@ -47990,7 +48310,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH OBGYN",
     "sales_item_type": "",
     "item_code": "S121500003A",
-    "item_name": "ABSCESS) JASA ANESTESI DRAINASE, INSISI ABSES BARTHOLIN (DRAINAGE OF",
+    "item_name": "JASA ANESTESI DRAINASE, INSISI ABSES BARTHOLIN (DRAINAGE OF BARTHOLIN ABSCESS)",
     "prices": {
       "BASIC": 430000,
       "ODC / STANDARD": 620000,
@@ -48014,7 +48334,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH OBGYN",
     "sales_item_type": "",
     "item_code": "S121500003B",
-    "item_name": "BARTHOLIN ABSCESS) JASA ASISTEN DRAINASE, INSISI ABSES BARTHOLIN (DRAINAGE OF BARTHOLIN ABSCESS)",
+    "item_name": "JASA ASISTEN DRAINASE, INSISI ABSES BARTHOLIN (DRAINAGE OF BARTHOLIN ABSCESS)",
     "prices": {
       "BASIC": 970000,
       "ODC / STANDARD": 970000,
@@ -48758,7 +49078,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH OBGYN",
     "sales_item_type": "",
     "item_code": "S121500127",
-    "item_name": "EKSISI LESI DI GENITALIA EKSTERNA (EXCISION OF EXTERNAL",
+    "item_name": "EKSISI LESI DI GENITALIA EKSTERNA (EXCISION OF EXTERNAL GENITALIA LESION)",
     "prices": {
       "BASIC": 2200000,
       "ODC / STANDARD": 2530000,
@@ -48782,7 +49102,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH OBGYN",
     "sales_item_type": "",
     "item_code": "S121500127A",
-    "item_name": "GENITALIA LESION) JASA ANESTESI EKSISI LESI DI GENITALIA EKSTERNA (EXCISION OF",
+    "item_name": "JASA ANESTESI EKSISI LESI DI GENITALIA EKSTERNA (EXCISION OF EXTERNAL GENITALIA LESION)",
     "prices": {
       "BASIC": 770000,
       "ODC / STANDARD": 886000,
@@ -48806,7 +49126,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH OBGYN",
     "sales_item_type": "",
     "item_code": "S121500127B",
-    "item_name": "EXTERNAL GENITALIA LESION) JASA ASISTEN EKSISI LESI DI GENITALIA EKSTERNA (EXCISION OF EXTERNAL GENITALIA LESION)",
+    "item_name": "JASA ASISTEN EKSISI LESI DI GENITALIA EKSTERNA (EXCISION OF EXTERNAL GENITALIA LESION)",
     "prices": {
       "BASIC": 660000,
       "ODC / STANDARD": 759000,
@@ -49070,7 +49390,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH OBGYN",
     "sales_item_type": "",
     "item_code": "S221500016A",
-    "item_name": "JASA ANESTESI LAPAROSKOPI DIAGNOSTIK (DIAGNOSTIC",
+    "item_name": "JASA ANESTESI LAPAROSKOPI DIAGNOSTIK (DIAGNOSTIC LAPAROSCOPY)",
     "prices": {
       "BASIC": 820000,
       "ODC / STANDARD": 1120000,
@@ -49094,7 +49414,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH OBGYN",
     "sales_item_type": "",
     "item_code": "S221500016B",
-    "item_name": "LAPAROSCOPY) JASA ASISTEN LAPAROSKOPI DIAGNOSTIK (DIAGNOSTIC LAPAROSCOPY)",
+    "item_name": "JASA ASISTEN LAPAROSKOPI DIAGNOSTIK (DIAGNOSTIC LAPAROSCOPY)",
     "prices": {
       "BASIC": 970000,
       "ODC / STANDARD": 970000,
@@ -50198,7 +50518,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH OBGYN",
     "sales_item_type": "",
     "item_code": "S421500066",
-    "item_name": "HISTEREKTOMI TOTAL TRANSABDOMINAL (TRANSABDOMINAL",
+    "item_name": "HISTEREKTOMI TOTAL TRANSABDOMINAL (TRANSABDOMINAL HYSTERECTOMY) SIMPLE",
     "prices": {
       "BASIC": 4180000,
       "ODC / STANDARD": 6180000,
@@ -50222,7 +50542,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH OBGYN",
     "sales_item_type": "",
     "item_code": "S421500066A",
-    "item_name": "HYSTERECTOMY) SIMPLE JASA ANESTESI HISTEREKTOMI TOTAL TRANSABDOMINAL",
+    "item_name": "JASA ANESTESI HISTEREKTOMI TOTAL TRANSABDOMINAL (TRANSABDOMINAL HYSTERECTOMY) SIMPLE",
     "prices": {
       "BASIC": 1470000,
       "ODC / STANDARD": 2170000,
@@ -50246,7 +50566,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH OBGYN",
     "sales_item_type": "",
     "item_code": "S421500066B",
-    "item_name": "(TRANSABDOMINAL HYSTERECTOMY) SIMPLE JASA ASISTEN HISTEREKTOMI TOTAL TRANSABDOMINAL (TRANSABDOMINAL HYSTERECTOMY) SIMPLE",
+    "item_name": "JASA ASISTEN HISTEREKTOMI TOTAL TRANSABDOMINAL (TRANSABDOMINAL HYSTERECTOMY) SIMPLE",
     "prices": {
       "BASIC": 970000,
       "ODC / STANDARD": 970000,
@@ -62444,7 +62764,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH MATA",
     "sales_item_type": "",
     "item_code": "S420900132",
-    "item_name": "EKSISI TUMOR ADNEKSA DENGAN REKONSTRUKSI(EXCISION OF ADNEXAL TUMOR WITH RECONSTRUCTION) JASA ANESTESI EKSISI TUMOR ADNEKSA DENGAN",
+    "item_name": "EKSISI TUMOR ADNEKSA DENGAN REKONSTRUKSI(EXCISION OF ADNEXAL TUMOR WITH RECONSTRUCTION)",
     "prices": {
       "BASIC": 8421000,
       "ODC / STANDARD": 9685000,
@@ -62468,7 +62788,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH MATA",
     "sales_item_type": "",
     "item_code": "S420900132A",
-    "item_name": "REKONSTRUKSI(EXCISION OF ADNEXAL TUMOR WITH RECONSTRUCTION) JASA ASISTEN EKSISI TUMOR ADNEKSA DENGAN",
+    "item_name": "JASA ANESTESI EKSISI TUMOR ADNEKSA DENGAN REKONSTRUKSI(EXCISION OF ADNEXAL TUMOR WITH RECONSTRUCTION)",
     "prices": {
       "BASIC": 2948000,
       "ODC / STANDARD": 3390000,
@@ -62492,7 +62812,7 @@
     "section": "TARIF JASA MEDIS OPERASI BEDAH MATA",
     "sales_item_type": "",
     "item_code": "S420900132B",
-    "item_name": "REKONSTRUKSI(EXCISION OF ADNEXAL TUMOR WITH RECONSTRUCTION)",
+    "item_name": "JASA ASISTEN EKSISI TUMOR ADNEKSA DENGAN REKONSTRUKSI(EXCISION OF ADNEXAL TUMOR WITH RECONSTRUCTION)",
     "prices": {
       "BASIC": 2527000,
       "ODC / STANDARD": 2906000,

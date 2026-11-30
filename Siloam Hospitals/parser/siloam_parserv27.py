@@ -50,6 +50,8 @@ def make_config(pdf_path: Path) -> te.Config:
         ],
         stop_res=[re.compile(r"^(Catatan|Notes?|Keterangan|Ketentuan)\b\s*:?", re.I)],
         header_inherit=True,
+        text_clip=False,   # teks melewati batas sel Excel tetap utuh
+        split_glued_price=True,
         text_col_re=re.compile(r"^Sales Item Type$", re.I),
         type_col_re=re.compile(r"^Sales Item Type$", re.I),
     )

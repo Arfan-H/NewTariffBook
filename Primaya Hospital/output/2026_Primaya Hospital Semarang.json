@@ -470,7 +470,7 @@
     "section": "TARIF KAMAR",
     "sales_item_type": "",
     "item_code": "KM047",
-    "item_name": "Extra Bed 2. Untuk semua tarif tindakan operasi dan pemeriksaan penunjang medis disesuaikan dengan kelas perawatannya",
+    "item_name": "Extra Bed",
     "prices": {
       "TARIF": 50000
     },
@@ -534,7 +534,7 @@
     "section": "TARIF ADMINISTRASI",
     "sales_item_type": "",
     "item_code": "AD004",
-    "item_name": "Jasa Pengisian Form Asuransi (DS) 7 % dari total biaya perawatan",
+    "item_name": "Jasa Pengisian Form Asuransi (DS)",
     "prices": {
       "TARIF": 250000
     },
@@ -542,6 +542,22 @@
       "TARIF": "250.000"
     },
     "remarks": ""
+  },
+  {
+    "hospital": "2026_Primaya Hospital Semarang",
+    "file": "2026_Primaya Hospital Semarang.pdf",
+    "page": 5,
+    "section": "TARIF ADMINISTRASI",
+    "sales_item_type": "",
+    "item_code": "AD005",
+    "item_name": "Administrasi Rawat Inap",
+    "prices": {
+      "TARIF": null
+    },
+    "raw_price_text": {
+      "TARIF": ""
+    },
+    "remarks": "7 % dari total biaya perawatan"
   },
   {
     "hospital": "2026_Primaya Hospital Semarang",
@@ -630,12 +646,140 @@
     "section": "TARIF ADMINISTRASI",
     "sales_item_type": "",
     "item_code": "AD012",
-    "item_name": "Seleksi Donor Sesuai kebutuhan",
+    "item_name": "Seleksi Donor",
     "prices": {
       "TARIF": 60000
     },
     "raw_price_text": {
       "TARIF": "60.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "2026_Primaya Hospital Semarang",
+    "file": "2026_Primaya Hospital Semarang.pdf",
+    "page": 5,
+    "section": "TARIF ADMINISTRASI",
+    "sales_item_type": "",
+    "item_code": "AD013",
+    "item_name": "Makan Penunggu Pasien (Bronze A)",
+    "prices": {
+      "TARIF": null
+    },
+    "raw_price_text": {
+      "TARIF": ""
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "2026_Primaya Hospital Semarang",
+    "file": "2026_Primaya Hospital Semarang.pdf",
+    "page": 5,
+    "section": "TARIF ADMINISTRASI",
+    "sales_item_type": "",
+    "item_code": "AD014",
+    "item_name": "Makan Penunggu Pasien (Bronze B)",
+    "prices": {
+      "TARIF": null
+    },
+    "raw_price_text": {
+      "TARIF": ""
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "2026_Primaya Hospital Semarang",
+    "file": "2026_Primaya Hospital Semarang.pdf",
+    "page": 5,
+    "section": "TARIF ADMINISTRASI",
+    "sales_item_type": "",
+    "item_code": "AD015",
+    "item_name": "Makan Penunggu Pasien (Silver A)",
+    "prices": {
+      "TARIF": null
+    },
+    "raw_price_text": {
+      "TARIF": ""
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "2026_Primaya Hospital Semarang",
+    "file": "2026_Primaya Hospital Semarang.pdf",
+    "page": 5,
+    "section": "TARIF ADMINISTRASI",
+    "sales_item_type": "",
+    "item_code": "AD016",
+    "item_name": "Makan Penunggu Pasien (Silver B)",
+    "prices": {
+      "TARIF": null
+    },
+    "raw_price_text": {
+      "TARIF": ""
+    },
+    "remarks": "Sesuai kebutuhan"
+  },
+  {
+    "hospital": "2026_Primaya Hospital Semarang",
+    "file": "2026_Primaya Hospital Semarang.pdf",
+    "page": 5,
+    "section": "TARIF ADMINISTRASI",
+    "sales_item_type": "",
+    "item_code": "AD017",
+    "item_name": "Makan Penunggu Pasien (Gold A)",
+    "prices": {
+      "TARIF": null
+    },
+    "raw_price_text": {
+      "TARIF": ""
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "2026_Primaya Hospital Semarang",
+    "file": "2026_Primaya Hospital Semarang.pdf",
+    "page": 5,
+    "section": "TARIF ADMINISTRASI",
+    "sales_item_type": "",
+    "item_code": "AD018",
+    "item_name": "Makan Penunggu Pasien (Gold B)",
+    "prices": {
+      "TARIF": null
+    },
+    "raw_price_text": {
+      "TARIF": ""
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "2026_Primaya Hospital Semarang",
+    "file": "2026_Primaya Hospital Semarang.pdf",
+    "page": 5,
+    "section": "TARIF ADMINISTRASI",
+    "sales_item_type": "",
+    "item_code": "AD019",
+    "item_name": "Makan Penunggu Pasien (Platinum)",
+    "prices": {
+      "TARIF": null
+    },
+    "raw_price_text": {
+      "TARIF": ""
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "2026_Primaya Hospital Semarang",
+    "file": "2026_Primaya Hospital Semarang.pdf",
+    "page": 5,
+    "section": "TARIF ADMINISTRASI",
+    "sales_item_type": "",
+    "item_code": "AD020",
+    "item_name": "Makan Penunggu Pasien (Diamond)",
+    "prices": {
+      "TARIF": null
+    },
+    "raw_price_text": {
+      "TARIF": ""
     },
     "remarks": ""
   },
@@ -654,6 +798,22 @@
       "TARIF": "60.000"
     },
     "remarks": ""
+  },
+  {
+    "hospital": "2026_Primaya Hospital Semarang",
+    "file": "2026_Primaya Hospital Semarang.pdf",
+    "page": 5,
+    "section": "TARIF ADMINISTRASI",
+    "sales_item_type": "",
+    "item_code": "AD022",
+    "item_name": "Foto Bayi",
+    "prices": {
+      "TARIF": null
+    },
+    "raw_price_text": {
+      "TARIF": ""
+    },
+    "remarks": "Sesuai kebutuhan"
   },
   {
     "hospital": "2026_Primaya Hospital Semarang",
@@ -758,7 +918,7 @@
     "section": "TARIF ADMINISTRASI",
     "sales_item_type": "",
     "item_code": "AD029",
-    "item_name": "Senam Yoga Couple 3. Biaya administrasi pasien rawat inap : - Pasien Umum, 7% dari total biaya perawatan rawat inap - Pasien Perusahaan & Asuransi, sesuai ketentuan tarif kerjasama",
+    "item_name": "Senam Yoga Couple",
     "prices": {
       "TARIF": 240000
     },
@@ -1134,7 +1294,7 @@
     "section": "TARIF VISITE DOKTER",
     "sales_item_type": "",
     "item_code": "DR029",
-    "item_name": "Visite Laktasi 3. Untuk Tarif ruangan ICU, ICCU, HCU, NICU, PERINA, ISOLASI Setara dengan kelas",
+    "item_name": "Visite Laktasi",
     "prices": {
       "III": 200000,
       "II": 230000,
@@ -60434,7 +60594,7 @@
     "section": "TARIF PEMAKAIAN ALAT DI RUANG PERAWATAN",
     "sales_item_type": "",
     "item_code": "SA161",
-    "item_name": "Fibroscan Ablation) Aritmia",
+    "item_name": "Fibroscan",
     "prices": {
       "RJ": 7000000,
       "III": 7000000,
@@ -60450,6 +60610,32 @@
       "I": "7.000.000",
       "SUITE": "7.000.000",
       "P SUITE": "7.000.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "2026_Primaya Hospital Semarang",
+    "file": "2026_Primaya Hospital Semarang.pdf",
+    "page": 86,
+    "section": "TARIF PEMAKAIAN ALAT DI RUANG PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "SA162",
+    "item_name": "PFA (Pulse Field Ablation) Aritmia",
+    "prices": {
+      "RJ": null,
+      "III": null,
+      "II": null,
+      "I": null,
+      "SUITE": null,
+      "P SUITE": null
+    },
+    "raw_price_text": {
+      "RJ": "",
+      "III": "",
+      "II": "",
+      "I": "",
+      "SUITE": "",
+      "P SUITE": ""
     },
     "remarks": ""
   },
@@ -68156,7 +68342,7 @@
     "section": "B. JASA DOKTER OPERATOR",
     "sales_item_type": "GOLONGAN OPERASI",
     "item_code": "OK153K",
-    "item_name": "Tambahan Sewa OK - Apabila saat operasi melebihi ketentuan jam yg ditentukan maka akan dikenakan charge tambahan sewa OK per 0.5jam - Sewa OK belum termasuk sewa alat yang dipakai",
+    "item_name": "Tambahan Sewa OK",
     "prices": {
       "III": 1000000,
       "II": 1250000,
@@ -76598,7 +76784,7 @@
     "section": "TARIF ENDOSKOPI (KGEH)",
     "sales_item_type": "",
     "item_code": "EN146K",
-    "item_name": "ERCP - Dusctal Clearance Dengan Anestesi KGEH (RS) Spingterektomi + Pasang",
+    "item_name": "ERCP - Dusctal Clearance Dengan Anestesi KGEH (RS)",
     "prices": {
       "RJ": 7564000,
       "III": 8321000,
@@ -76614,6 +76800,32 @@
       "I": "10.335.000",
       "SUITE": "11.719.000",
       "P SUITE": "12.891.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "2026_Primaya Hospital Semarang",
+    "file": "2026_Primaya Hospital Semarang.pdf",
+    "page": 125,
+    "section": "TARIF ENDOSKOPI (KGEH)",
+    "sales_item_type": "",
+    "item_code": "EN147",
+    "item_name": "ERCP - Papilotomi/ Spingterektomi + Pasang",
+    "prices": {
+      "RJ": null,
+      "III": null,
+      "II": null,
+      "I": null,
+      "SUITE": null,
+      "P SUITE": null
+    },
+    "raw_price_text": {
+      "RJ": "",
+      "III": "",
+      "II": "",
+      "I": "",
+      "SUITE": "",
+      "P SUITE": ""
     },
     "remarks": ""
   },
@@ -78228,7 +78440,7 @@
     "section": "TARIF KEMOTERAPI",
     "sales_item_type": "",
     "item_code": "KO012",
-    "item_name": "Jasa Racik Obat Sitostatika - Sewa Ruang Kemoterapi setara dengan kelas Isolasi",
+    "item_name": "Jasa Racik Obat Sitostatika",
     "prices": {
       "TARIF": 175000
     },
@@ -84665,7 +84877,7 @@
     "hospital": "2026_Primaya Hospital Semarang",
     "file": "2026_Primaya Hospital Semarang.pdf",
     "page": 194,
-    "section": "biaya tambahan per 0.5jam :",
+    "section": "TARIF ANGIO NON JANTUNG",
     "sales_item_type": "SPORT INJURY -",
     "item_code": "",
     "item_name": "ONCOLOGY PEDIATRIK SEDANG II TRAUMA -",
@@ -84689,7 +84901,7 @@
     "hospital": "2026_Primaya Hospital Semarang",
     "file": "2026_Primaya Hospital Semarang.pdf",
     "page": 195,
-    "section": "biaya tambahan per 0.5jam :",
+    "section": "TARIF ANGIO NON JANTUNG",
     "sales_item_type": "SHOULDER AND ELBOW -",
     "item_code": "",
     "item_name": "ONCOLOGY PEDIATRIK 1 SEDANG III TRAUMA - dislocation with general anaesthesia",
@@ -84713,7 +84925,7 @@
     "hospital": "2026_Primaya Hospital Semarang",
     "file": "2026_Primaya Hospital Semarang.pdf",
     "page": 195,
-    "section": "biaya tambahan per 0.5jam :",
+    "section": "TARIF ANGIO NON JANTUNG",
     "sales_item_type": "SHOULDER AND ELBOW -",
     "item_code": "",
     "item_name": "ONCOLOGY PEDIATRIK fixation, external fixation) fixation drainage",

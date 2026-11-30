@@ -36818,7 +36818,7 @@
     "section": "G.1 PATHOLOGY",
     "sales_item_type": "G. 1.26 BODY FLUID",
     "item_code": "",
-    "item_name": "BODY FLUID ROUTINE TEST (TOTAL CELL, DIFF COUNT, RIVALTA",
+    "item_name": "BODY FLUID ROUTINE TEST (TOTAL CELL, DIFF COUNT, RIVALTA)",
     "prices": {
       "OPD": 153000,
       "ED": 205000,
@@ -61694,7 +61694,7 @@
     "section": "I.1 OUTPATIENT & INPATIENT PROCEDURES",
     "sales_item_type": "DENTAL PROCEDURE",
     "item_code": "",
-    "item_name": "SUBSPECIALTY DENTAL DOCTOR- SPECIALIST EXTRACTION, 18 - 28, B",
+    "item_name": "SUBSPECIALTY DENTAL DOCTOR- SPECIALIST_EXTRACTION, 18 - 28, B",
     "prices": {
       "OPD/RJ": 1245000
     },
@@ -61838,7 +61838,7 @@
     "section": "I.1 OUTPATIENT & INPATIENT PROCEDURES",
     "sales_item_type": "DENTAL PROCEDURE",
     "item_code": "",
-    "item_name": "SUBSPECIALTY DENTAL DOCTOR- SPECIALIST EXTRACTION TOPICAL, B",
+    "item_name": "SUBSPECIALTY DENTAL DOCTOR- SPECIALIST_EXTRACTION TOPICAL, B",
     "prices": {
       "OPD/RJ": 399000
     },
@@ -61870,7 +61870,7 @@
     "section": "I.1 OUTPATIENT & INPATIENT PROCEDURES",
     "sales_item_type": "DENTAL PROCEDURE",
     "item_code": "",
-    "item_name": "SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST PRINTING AND MODEL OF TOOTH, TOOTH",
+    "item_name": "SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST_PRINTING AND MODEL OF TOOTH, TOOTH",
     "prices": {
       "OPD/RJ": 504000
     },
@@ -62350,7 +62350,7 @@
     "section": "I.1 OUTPATIENT & INPATIENT PROCEDURES",
     "sales_item_type": "DENTAL PROCEDURE",
     "item_code": "",
-    "item_name": "SUBSPECIALTY DENTAL DOCTOR- SPECIALIST AMALGAM FILLING, A",
+    "item_name": "SUBSPECIALTY DENTAL DOCTOR- SPECIALIST_AMALGAM FILLING, A",
     "prices": {
       "OPD/RJ": 305000
     },
@@ -64334,7 +64334,7 @@
     "section": "I.1 OUTPATIENT & INPATIENT PROCEDURES",
     "sales_item_type": "DENTAL PROCEDURE",
     "item_code": "",
-    "item_name": "SUBSPECIALTY DENTAL DOCTOR- SPECIALIST GINGIVECTOMY, ONE TOOTH, TOOTH",
+    "item_name": "SUBSPECIALTY DENTAL DOCTOR- SPECIALIST_GINGIVECTOMY, ONE TOOTH, TOOTH",
     "prices": {
       "OPD/RJ": 1498000
     },
@@ -64558,7 +64558,7 @@
     "section": "I.1 OUTPATIENT & INPATIENT PROCEDURES",
     "sales_item_type": "DENTAL PROCEDURE",
     "item_code": "",
-    "item_name": "SUBSPECIALTY DENTAL DOCTOR- SPECIALIST INJECTION, CHILD B",
+    "item_name": "SUBSPECIALTY DENTAL DOCTOR- SPECIALIST_INJECTION, CHILD B",
     "prices": {
       "OPD/RJ": 314000
     },
@@ -64750,7 +64750,7 @@
     "section": "I.1 OUTPATIENT & INPATIENT PROCEDURES",
     "sales_item_type": "DENTAL PROCEDURE",
     "item_code": "",
-    "item_name": "SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST OVERDENTURE BALL, 2 BALL, FRAME,",
+    "item_name": "SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST_OVERDENTURE BALL, 2 BALL, FRAME,",
     "prices": {
       "OPD/RJ": 2491000
     },
@@ -64894,7 +64894,7 @@
     "section": "I.1 OUTPATIENT & INPATIENT PROCEDURES",
     "sales_item_type": "DENTAL PROCEDURE",
     "item_code": "",
-    "item_name": "SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST ACRYLIC FULL DENTURE, 1 JAW",
+    "item_name": "SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST_ACRYLIC FULL DENTURE, 1 JAW",
     "prices": {
       "OPD/RJ": 4478000
     },
@@ -64910,7 +64910,7 @@
     "section": "I.1 OUTPATIENT & INPATIENT PROCEDURES",
     "sales_item_type": "DENTAL PROCEDURE",
     "item_code": "",
-    "item_name": "SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST LABIAL VENEER, ACRYLIC",
+    "item_name": "SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST_LABIAL VENEER, ACRYLIC",
     "prices": {
       "OPD/RJ": 1789000
     },
@@ -65022,7 +65022,7 @@
     "section": "I.1 OUTPATIENT & INPATIENT PROCEDURES",
     "sales_item_type": "DENTAL PROCEDURE",
     "item_code": "",
-    "item_name": "SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST ADDITIONAL CLASP, ONE",
+    "item_name": "SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST_ADDITIONAL CLASP, ONE",
     "prices": {
       "OPD/RJ": 269000
     },
@@ -65534,7 +65534,7 @@
     "section": "I.1 OUTPATIENT & INPATIENT PROCEDURES",
     "sales_item_type": "DENTAL PROCEDURE",
     "item_code": "",
-    "item_name": "SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST ACRYLIC CROWN, FULL",
+    "item_name": "SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST_ACRYLIC CROWN, FULL",
     "prices": {
       "OPD/RJ": 1350000
     },
@@ -65550,7 +65550,7 @@
     "section": "I.1 OUTPATIENT & INPATIENT PROCEDURES",
     "sales_item_type": "DENTAL PROCEDURE",
     "item_code": "",
-    "item_name": "SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST METAL CROWN, FULL CAST",
+    "item_name": "SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST_METAL CROWN, FULL CAST",
     "prices": {
       "OPD/RJ": 1789000
     },
@@ -65566,7 +65566,7 @@
     "section": "I.1 OUTPATIENT & INPATIENT PROCEDURES",
     "sales_item_type": "DENTAL PROCEDURE",
     "item_code": "",
-    "item_name": "SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST CERAMIC CROWN, FULL",
+    "item_name": "SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST_CERAMIC CROWN, FULL",
     "prices": {
       "OPD/RJ": 3578000
     },
@@ -65582,7 +65582,7 @@
     "section": "I.1 OUTPATIENT & INPATIENT PROCEDURES",
     "sales_item_type": "DENTAL PROCEDURE",
     "item_code": "",
-    "item_name": "SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST ZIRCONIA CROWN,FULL",
+    "item_name": "SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST_ZIRCONIA CROWN,FULL",
     "prices": {
       "OPD/RJ": 4929000
     },
@@ -65662,7 +65662,7 @@
     "section": "I.1 OUTPATIENT & INPATIENT PROCEDURES",
     "sales_item_type": "DENTAL PROCEDURE",
     "item_code": "",
-    "item_name": "SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST HOME BLEACHING VITAL, 1 JAW, JAW",
+    "item_name": "SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST_HOME BLEACHING VITAL, 1 JAW, JAW",
     "prices": {
       "OPD/RJ": 1988000
     },
@@ -66126,7 +66126,7 @@
     "section": "I.1 OUTPATIENT & INPATIENT PROCEDURES",
     "sales_item_type": "DENTAL PROCEDURE",
     "item_code": "",
-    "item_name": "SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST FLAP I.O",
+    "item_name": "SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST_FLAP I.O",
     "prices": {
       "OPD/RJ": 4477000
     },
@@ -66206,7 +66206,7 @@
     "section": "I.1 OUTPATIENT & INPATIENT PROCEDURES",
     "sales_item_type": "DENTAL PROCEDURE",
     "item_code": "",
-    "item_name": "SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST DENTAL IMPRESSION AND MODEL OF",
+    "item_name": "SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST_DENTAL IMPRESSION AND MODEL OF",
     "prices": {
       "OPD/RJ": 361000
     },
@@ -67166,7 +67166,7 @@
     "section": "I.1 OUTPATIENT & INPATIENT PROCEDURES",
     "sales_item_type": "DENTAL PROCEDURE",
     "item_code": "",
-    "item_name": "SUBSPECIALTY DENTAL DOCTOR- SPECIALIST ODONTECTOMY, A",
+    "item_name": "SUBSPECIALTY DENTAL DOCTOR- SPECIALIST_ODONTECTOMY, A",
     "prices": {
       "OPD/RJ": 3974000
     },
@@ -67470,7 +67470,7 @@
     "section": "I.1 OUTPATIENT & INPATIENT PROCEDURES",
     "sales_item_type": "DENTAL PROCEDURE",
     "item_code": "",
-    "item_name": "SUBSPECIALTY DENTAL DOCTOR- SPECIALIST REPLANTATION",
+    "item_name": "SUBSPECIALTY DENTAL DOCTOR- SPECIALIST_REPLANTATION",
     "prices": {
       "OPD/RJ": 4968000
     },
