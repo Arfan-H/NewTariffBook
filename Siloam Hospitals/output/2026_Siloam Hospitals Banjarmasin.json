@@ -25,13 +25,25 @@
     "item_name": "ADMINISTRATION FEE",
     "prices": {
       "OPD": 32000,
-      "ED": 32000
+      "ED": 32000,
+      "BASIC": null,
+      "STANDARD": null,
+      "DELUXE": null,
+      "VIP": null,
+      "VIP DELUXE": null,
+      "SUITE": null
     },
     "raw_price_text": {
       "OPD": "32.000",
-      "ED": "32.000"
+      "ED": "32.000",
+      "BASIC": "8.5% dari Total Billing (maksimal Rp. 2.000.000)",
+      "STANDARD": "8.5% dari Total Billing (maksimal Rp. 2.000.000)",
+      "DELUXE": "8.5% dari Total Billing (maksimal Rp. 2.000.000)",
+      "VIP": "8.5% dari Total Billing (maksimal Rp. 2.000.000)",
+      "VIP DELUXE": "8.5% dari Total Billing (maksimal Rp. 2.000.000)",
+      "SUITE": "8.5% dari Total Billing (maksimal Rp. 2.000.000)"
     },
-    "remarks": "8.5% dari Total Billing (maksimal Rp. 2.000.000)"
+    "remarks": ""
   },
   {
     "hospital": "2026_Siloam Hospitals Banjarmasin",
@@ -15971,9 +15983,27 @@
     "sales_item_type": "LABORATORY",
     "item_code": "",
     "item_name": "OTHER LAB TEST - OUTCHECK",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": "Manual Input; Manual Input; Manual Input; Manual Input; Manual Input; Manual Input; Manual Input; Manual Input"
+    "prices": {
+      "OPD": null,
+      "ED": null,
+      "BASIC": null,
+      "STANDARD": null,
+      "DELUXE": null,
+      "VIP": null,
+      "VIP DELUXE": null,
+      "SUITE": null
+    },
+    "raw_price_text": {
+      "OPD": "Manual Input",
+      "ED": "Manual Input",
+      "BASIC": "Manual Input",
+      "STANDARD": "Manual Input",
+      "DELUXE": "Manual Input",
+      "VIP": "Manual Input",
+      "VIP DELUXE": "Manual Input",
+      "SUITE": "Manual Input"
+    },
+    "remarks": ""
   },
   {
     "hospital": "2026_Siloam Hospitals Banjarmasin",
@@ -33167,9 +33197,27 @@
     "sales_item_type": "OTHER SERVICE AND CHARGE",
     "item_code": "",
     "item_name": "EXTERNAL DOCTOR ASSISTANT",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": "Manual Input; Manual Input; Manual Input; Manual Input; Manual Input; Manual Input; Manual Input; Manual Input"
+    "prices": {
+      "OPD": null,
+      "ED": null,
+      "BASIC": null,
+      "STANDARD": null,
+      "DELUXE": null,
+      "VIP": null,
+      "VIP DELUXE": null,
+      "SUITE": null
+    },
+    "raw_price_text": {
+      "OPD": "Manual Input",
+      "ED": "Manual Input",
+      "BASIC": "Manual Input",
+      "STANDARD": "Manual Input",
+      "DELUXE": "Manual Input",
+      "VIP": "Manual Input",
+      "VIP DELUXE": "Manual Input",
+      "SUITE": "Manual Input"
+    },
+    "remarks": ""
   },
   {
     "hospital": "2026_Siloam Hospitals Banjarmasin",
@@ -33179,9 +33227,27 @@
     "sales_item_type": "OTHER SERVICE AND CHARGE",
     "item_code": "",
     "item_name": "EXTERNAL NURSE ASSISTANT",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": "Manual Input; Manual Input; Manual Input; Manual Input; Manual Input; Manual Input; Manual Input; Manual Input"
+    "prices": {
+      "OPD": null,
+      "ED": null,
+      "BASIC": null,
+      "STANDARD": null,
+      "DELUXE": null,
+      "VIP": null,
+      "VIP DELUXE": null,
+      "SUITE": null
+    },
+    "raw_price_text": {
+      "OPD": "Manual Input",
+      "ED": "Manual Input",
+      "BASIC": "Manual Input",
+      "STANDARD": "Manual Input",
+      "DELUXE": "Manual Input",
+      "VIP": "Manual Input",
+      "VIP DELUXE": "Manual Input",
+      "SUITE": "Manual Input"
+    },
+    "remarks": ""
   },
   {
     "hospital": "2026_Siloam Hospitals Banjarmasin",
@@ -33251,9 +33317,27 @@
     "sales_item_type": "OTHER SERVICE AND CHARGE",
     "item_code": "",
     "item_name": "FOOD AND BEVERAGE_MCU MEAL",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": "Manual Input; Manual Input; Manual Input; Manual Input; Manual Input; Manual Input; Manual Input; Manual Input"
+    "prices": {
+      "OPD": null,
+      "ED": null,
+      "BASIC": null,
+      "STANDARD": null,
+      "DELUXE": null,
+      "VIP": null,
+      "VIP DELUXE": null,
+      "SUITE": null
+    },
+    "raw_price_text": {
+      "OPD": "Manual Input",
+      "ED": "Manual Input",
+      "BASIC": "Manual Input",
+      "STANDARD": "Manual Input",
+      "DELUXE": "Manual Input",
+      "VIP": "Manual Input",
+      "VIP DELUXE": "Manual Input",
+      "SUITE": "Manual Input"
+    },
+    "remarks": ""
   },
   {
     "hospital": "2026_Siloam Hospitals Banjarmasin",
@@ -33413,9 +33497,27 @@
     "sales_item_type": "OTHER SERVICE AND CHARGE",
     "item_code": "",
     "item_name": "MISCELANEOUS CHARGE-PLASTIC FOOD CONTAINER SET",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": "Manual Input; Manual Input; Manual Input; Manual Input; Manual Input; Manual Input; Manual Input; Manual Input"
+    "prices": {
+      "OPD": null,
+      "ED": null,
+      "BASIC": null,
+      "STANDARD": null,
+      "DELUXE": null,
+      "VIP": null,
+      "VIP DELUXE": null,
+      "SUITE": null
+    },
+    "raw_price_text": {
+      "OPD": "Manual Input",
+      "ED": "Manual Input",
+      "BASIC": "Manual Input",
+      "STANDARD": "Manual Input",
+      "DELUXE": "Manual Input",
+      "VIP": "Manual Input",
+      "VIP DELUXE": "Manual Input",
+      "SUITE": "Manual Input"
+    },
+    "remarks": ""
   },
   {
     "hospital": "2026_Siloam Hospitals Banjarmasin",
@@ -33425,9 +33527,27 @@
     "sales_item_type": "OTHER SERVICE AND CHARGE",
     "item_code": "",
     "item_name": "MISCELLANEOUS CHARGE - OUTCHECK",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": "Manual Input; Manual Input; Manual Input; Manual Input; Manual Input; Manual Input; Manual Input; Manual Input"
+    "prices": {
+      "OPD": null,
+      "ED": null,
+      "BASIC": null,
+      "STANDARD": null,
+      "DELUXE": null,
+      "VIP": null,
+      "VIP DELUXE": null,
+      "SUITE": null
+    },
+    "raw_price_text": {
+      "OPD": "Manual Input",
+      "ED": "Manual Input",
+      "BASIC": "Manual Input",
+      "STANDARD": "Manual Input",
+      "DELUXE": "Manual Input",
+      "VIP": "Manual Input",
+      "VIP DELUXE": "Manual Input",
+      "SUITE": "Manual Input"
+    },
+    "remarks": ""
   },
   {
     "hospital": "2026_Siloam Hospitals Banjarmasin",
@@ -33647,9 +33767,27 @@
     "sales_item_type": "OTHER SERVICE AND CHARGE",
     "item_code": "",
     "item_name": "PEMERIKSAAN DILUAR RUMAH SAKIT",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": "Manual Input; Manual Input; Manual Input; Manual Input; Manual Input; Manual Input; Manual Input; Manual Input"
+    "prices": {
+      "OPD": null,
+      "ED": null,
+      "BASIC": null,
+      "STANDARD": null,
+      "DELUXE": null,
+      "VIP": null,
+      "VIP DELUXE": null,
+      "SUITE": null
+    },
+    "raw_price_text": {
+      "OPD": "Manual Input",
+      "ED": "Manual Input",
+      "BASIC": "Manual Input",
+      "STANDARD": "Manual Input",
+      "DELUXE": "Manual Input",
+      "VIP": "Manual Input",
+      "VIP DELUXE": "Manual Input",
+      "SUITE": "Manual Input"
+    },
+    "remarks": ""
   },
   {
     "hospital": "2026_Siloam Hospitals Banjarmasin",
@@ -64931,9 +65069,27 @@
     "sales_item_type": "RADIOLOGY",
     "item_code": "",
     "item_name": "OTHER RADIOLOGY TEST – OUTCHECKING",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": "Manual Input; Manual Input; Manual Input; Manual Input; Manual Input; Manual Input; Manual Input; Manual Input"
+    "prices": {
+      "OPD": null,
+      "ED": null,
+      "BASIC": null,
+      "STANDARD": null,
+      "DELUXE": null,
+      "VIP": null,
+      "VIP DELUXE": null,
+      "SUITE": null
+    },
+    "raw_price_text": {
+      "OPD": "Manual Input",
+      "ED": "Manual Input",
+      "BASIC": "Manual Input",
+      "STANDARD": "Manual Input",
+      "DELUXE": "Manual Input",
+      "VIP": "Manual Input",
+      "VIP DELUXE": "Manual Input",
+      "SUITE": "Manual Input"
+    },
+    "remarks": ""
   },
   {
     "hospital": "2026_Siloam Hospitals Banjarmasin",

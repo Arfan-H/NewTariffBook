@@ -27,9 +27,29 @@
     "sales_item_type": "",
     "item_code": "",
     "item_name": "ADMINISTRATION FEE IPD",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": "6 % ATAU MAKSIMAL RP.2.000.O00,-"
+    "prices": {
+      "ED": null,
+      "OPD": null,
+      "OPD EXECUTIVE": null,
+      "BASIC (CLASS 3)": null,
+      "STANDARD (CLASS 2)": null,
+      "DELUXE (CLASS 1)": null,
+      "VIP DELUXE": null,
+      "VVIP": null,
+      "SUITE": null
+    },
+    "raw_price_text": {
+      "ED": "6 % ATAU MAKSIMAL RP.2.000.O00,-",
+      "OPD": "6 % ATAU MAKSIMAL RP.2.000.O00,-",
+      "OPD EXECUTIVE": "6 % ATAU MAKSIMAL RP.2.000.O00,-",
+      "BASIC (CLASS 3)": "6 % ATAU MAKSIMAL RP.2.000.O00,-",
+      "STANDARD (CLASS 2)": "6 % ATAU MAKSIMAL RP.2.000.O00,-",
+      "DELUXE (CLASS 1)": "6 % ATAU MAKSIMAL RP.2.000.O00,-",
+      "VIP DELUXE": "6 % ATAU MAKSIMAL RP.2.000.O00,-",
+      "VVIP": "6 % ATAU MAKSIMAL RP.2.000.O00,-",
+      "SUITE": "6 % ATAU MAKSIMAL RP.2.000.O00,-"
+    },
+    "remarks": ""
   },
   {
     "hospital": "2026_Siloam Hospitals Bangka Belitung",

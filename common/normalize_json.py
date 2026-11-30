@@ -17,7 +17,8 @@ format panjang — aturan SAMA dengan normalize_tarifUpdate3.py:
 Bedanya: dibaca langsung dari JSON (bukan dari Excel lebar), sehingga baris
 pemisah section di Excel tidak ikut menjadi baris [NO TARIFF] kosong.
 
-kategori_harga = section; bila section kosong → sales_item_type.
+kategori_harga = section + " - " + sales_item_type (bagian berulang ditulis sekali).
+Tarif persen / rentang / keterangan → "nama (teks)" dengan tarif 0 (lihat tariff_rules.py).
 Item tanpa kolom harga sama sekali (prices = {}, mis. daftar golongan tindakan
 Mayapada) tidak dimasukkan (bukan baris tarif).
 
@@ -39,6 +40,9 @@ NO_TARIFF_TAG = "[NO TARIFF]"
 NO_TARIFF_CLASS = "Harga"
 NO_TARIFF_PATTERN = re.compile(r"no\s*tarif", re.IGNORECASE)
 OUT_HEADERS = ["kategori_harga", "nama_layanan", "kelas_kamar", "tarif"]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import tariff_rules as tr  # noqa: E402
+
 ILLEGAL_CHARS_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f]")
 
 
@@ -47,34 +51,27 @@ def _clean(v) -> str:
 
 
 def normalize_items(items: list[dict]) -> tuple[list[list], dict]:
-    stats = {"items": 0, "no_tariff_rows": 0, "rows": 0, "skipped_no_cols": 0}
+    stats = {"items": 0, "no_tariff_rows": 0, "rows": 0, "skipped_no_cols": 0, "text_tariff_rows": 0}
     out: list[list] = []
     for it in items:
-        prices = it.get("prices") or {}
         name = _clean(it.get("item_name"))
         if not name and not _clean(it.get("item_code")):
             continue
-        if not prices:
+        rows, status = tr.item_rows(it)
+        if status == "skip":
             stats["skipped_no_cols"] += 1
             continue
         stats["items"] += 1
-        kategori = _clean(it.get("section")) or _clean(it.get("sales_item_type"))
-        vals = []
-        for cls, v in prices.items():
-            if isinstance(v, bool) or v is None:
-                vals.append((cls, None))
-            elif isinstance(v, (int, float)):
-                vals.append((cls, int(v) if float(v).is_integer() else v))
-            else:
-                vals.append((cls, None))
-        if all(t is None for _, t in vals):
+        kategori = tr.kategori_harga(it.get("section"), it.get("sales_item_type"))
+        if status == "no_tariff":
             nm = name if NO_TARIFF_PATTERN.search(name) else f"{name} {NO_TARIFF_TAG}".strip()
             out.append([kategori, nm, NO_TARIFF_CLASS, 0])
             stats["no_tariff_rows"] += 1
             continue
-        for cls, t in vals:
-            if t is not None:
-                out.append([kategori, name, _clean(cls), t])
+        for cls, nm, tarif, cat in rows:
+            out.append([kategori, _clean(nm), _clean(cls), tarif])
+            if cat:
+                stats["text_tariff_rows"] += 1
     stats["rows"] = len(out)
     return out, stats
 

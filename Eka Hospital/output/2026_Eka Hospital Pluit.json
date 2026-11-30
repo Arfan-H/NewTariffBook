@@ -71,9 +71,13 @@
     "sales_item_type": "ODC",
     "item_code": "",
     "item_name": "PASIEN UMUM",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": "9.5% Dari Total Tagihan"
+    "prices": {
+      "TARIF": null
+    },
+    "raw_price_text": {
+      "TARIF": "9.5% Dari Total Tagihan"
+    },
+    "remarks": ""
   },
   {
     "hospital": "Eka Hospital Pluit",
@@ -83,9 +87,13 @@
     "sales_item_type": "ODC",
     "item_code": "",
     "item_name": "PASIEN ASURANSI /PERUSAHAAN",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": "9.5% Dari Total Tagihan"
+    "prices": {
+      "TARIF": null
+    },
+    "raw_price_text": {
+      "TARIF": "9.5% Dari Total Tagihan"
+    },
+    "remarks": ""
   },
   {
     "hospital": "Eka Hospital Pluit",

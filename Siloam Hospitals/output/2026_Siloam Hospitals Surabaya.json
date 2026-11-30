@@ -45811,9 +45811,13 @@
     "sales_item_type": "Medical Equipment Rental",
     "item_code": "",
     "item_name": "OTHER MEDICAL EQUIPMENT",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": "OTHER"
+    "prices": {
+      "DELUXE": null
+    },
+    "raw_price_text": {
+      "DELUXE": "OTHER"
+    },
+    "remarks": ""
   },
   {
     "hospital": "2026_Siloam Hospitals Surabaya",
@@ -70863,9 +70867,13 @@
     "sales_item_type": "Radiology",
     "item_code": "",
     "item_name": "OTHER RADIOLOGY TEST – OUTCHECKING",
-    "prices": {},
-    "raw_price_text": {},
-    "remarks": "OTHER"
+    "prices": {
+      "DELUXE": null
+    },
+    "raw_price_text": {
+      "DELUXE": "OTHER"
+    },
+    "remarks": ""
   },
   {
     "hospital": "2026_Siloam Hospitals Surabaya",
