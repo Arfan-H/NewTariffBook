@@ -1,0 +1,2330 @@
+"""
+Mika_parserv6.py
+================
+Parser untuk PDF Buku Tarif RS Mitra Keluarga (MIKA).
+
+Riwayat perubahan dari v1/v2 asli (audit terhadap PDF "Mika - Kemayoran
+2026 (V1)"):
+
+=== v3 ===
+1. FIX kolom "PRESIDENT SUITE" hilang / tertimpa kolom "SUITE" lain.
+   Header 2-kata (mis. "PRESIDENT SUITE") sering dicetak PDF dalam 2 baris
+   terpisah ("PRESIDENT" di atas, "SUITE" di bawah). Kode lama menolak
+   menggabungkan keduanya karena kata pertama ("PRESIDENT") sendirian
+   tidak dikenali sebagai token kelas harga → kolom "PRESIDENT SUITE"
+   hilang total dan harganya nyasar/menimpa kolom "SUITE" asli. Terdampak
+   di 17 halaman. Diperbaiki dengan MIKA_CLASS_PREFIX_TOKENS + merge
+   baris/kolom multi-baris berdasarkan y0 aktual.
+2. FIX section title yang tidak diawali kata "TARIF" tidak pernah
+   dikenali (mis. "POLI SPESIALIS BEDAH UMUM"). Section lama pun
+   "menempel" keliru ke banyak halaman berikutnya. Diperbaiki dengan
+   deteksi posisi: judul MIKA selalu diikuti baris "PER <bulan> <tahun>".
+3. FIX baris "TOTAL" yang jadi item kosong (tanpa kode & nama).
+4. Rapikan label kolom gabungan ICU: "INT,ICU,PERINA,NICU,ISO,KELAS,I"
+   → "INT/ICU/PERINA/NICU/ISO/KELAS I".
+
+=== v4 (perubahan terbaru) ===
+1. FIX BESAR: sales_item_type sebelumnya KOSONG di seluruh item. Sebabnya:
+   deteksi sub-header mengandalkan flag *bold* PDF, padahal flag itu nyaris
+   tidak pernah dipakai di dokumen ini (termasuk baris berkode seperti
+   "CATA010001 Angiografi Koroner"). Diganti berbasis struktur: baris di
+   dalam kolom tabel, boleh punya atau tidak item code, TAPI PASTI TIDAK
+   punya harga sama sekali → sales_item_type. Baris tanpa kode & tanpa
+   bold hanya dianggap sub-header kalau diawali huruf kapital (supaya
+   tidak menelan lanjutan nama item yang wrap / baris footnote).
+2. Item code sekarang "turun" ke item-item di bawah sales_item_type-nya
+   kalau item itu tidak punya kode sendiri (mis. "CATA010001 Angiografi
+   Koroner" → "Jasa dr Operator" & "Ruang Angiografi" di bawahnya sama-
+   sama dapat item_code CATA010001), sampai ketemu kode baru.
+3. Pola "X% ..." (mis. "34% dari Dokter Angiografi") BUKAN sales_item_type,
+   melainkan item tersendiri dengan harga berupa formula persentase.
+   Nama + teks "X% ..."-nya digabung jadi satu item_name, prices null.
+4. Baris "Total" (subtotal, mis. halaman ESWL/Angiografi) dihapus di
+   SEMUA section (bukan cuma yang eksplisit diminta).
+5. Efek samping yang ditemukan & ditangani saat memperlonggar deteksi
+   sub-header:
+   - Baris footnote bernomor ("1. Biaya tersebut...") dikecualikan
+     eksplisit (sempat salah tertangkap jadi item gara-gara memuat "X%").
+   - Halaman "KETENTUAN ..." (aturan bagi hasil dokter) dan "GOLONGAN
+     OPERASI ..." (tabel klasifikasi kecil/sedang/besar) bukan tabel
+     tarif — dikecualikan total dari ekstraksi item (section tetap
+     dilacak), karena strukturnya beda dan bisa "meminjam" col_map tabel
+     tarif sebelumnya sehingga menghasilkan item palsu.
+   - Baris "PER <bulan> <tahun>" berdiri sendiri kini dikecualikan
+     eksplisit dari jalur sales_item_type di loop utama juga (dulu cuma
+     dikecualikan di detect_page_headers), karena bisa lolos jadi
+     sales_item_type palsu "PER 1 JANUARI 2026" di banyak section.
+   - Nomor halaman running header/footer (angka murni di zona x0
+     ~288-295, dekat batas atas halaman) dibuang total di extract_spans,
+     karena kadang ikut ke-gabung ke baris sub-header di dekat batas atas
+     (mis. "MSCT SCAN KONTRAS 103").
+   - Baris di mana nama item + semua harganya menyatu jadi SATU span PDF
+     (gagal ke-split oleh _split_multi_price_span) dikenali lewat pola
+     angka beruntun (2+ kelompok "1,234,000") dan diperlakukan sebagai
+     baris berharga (bukan sub-header), supaya tidak mencemari
+     sales_item_type — item itu sendiri tetap tidak terekstrak (lihat
+     catatan keterbatasan di bawah).
+   - Fallback: kalau item_name hasil ekstraksi kosong tapi sales_item_type
+     tersedia (mis. halaman paket Sleep Clinic di mana judul paket &
+     baris kode+harga terpisah oleh bullet fasilitas), item_name memakai
+     sales_item_type.
+
+Ringkasan dampak v4 pada PDF "Mika - Kemayoran 2026 (V1)":
+  - sales_item_type: 0/4480 item → 4.412/4.454 item terisi
+  - 27 item pola "X% ..." terekstrak dengan benar, tersebar di banyak
+    section (bukan cuma Angiografi Jantung)
+  - Total item: 4.480 → 4.454 (26 baris "Total"/subtotal tambahan dihapus)
+
+=== v5 (audit terhadap PDF "3400 - Sidoarjo 2026 (V1)") ===
+1. FIX BESAR: kolom "Eksekutif" (ejaan Indonesia) tidak dikenali sama
+   sekali (parser lama cuma tahu "EXECUTIVE" versi Inggris) → kolom itu
+   dibuang total saat deteksi header, lalu SEMUA harga di kanannya salah
+   tertempel ke kolom tetangga (mis. harga Suite nyasar ke Eksekutif,
+   dst). Mencemari ribuan item di puluhan halaman. FIX: tambah
+   "EKSEKUTIF" ke MIKA_CLASS_TOKENS.
+2. FIX SANGAT BESAR: 33 halaman "PROSEDUR BEDAH ORTHOPEDI/PLASTIK/SARAF/
+   THORAKS/UMUM/UROLOGI", "PROSEDUR MATA/OBSGYN/THT/GIGI DAN BEDAH MULUT/
+   BEDAH DIGESTIF" (≈1.596 baris kode+nama prosedur) HILANG TOTAL dari
+   hasil ekstraksi. Sebabnya: halaman-halaman ini pakai kolom "GOLONGAN"
+   berisi label klasifikasi teks ("Kecil"/"Sedang 1-3"/"Besar 1-3"/
+   "Khusus 1-3"), BUKAN kolom harga Rupiah, sehingga parser lama sama
+   sekali tidak mengenali strukturnya (tidak ada kolom kelas harga yang
+   cocok → col_map gagal terbentuk → semua baris di-skip). FIX: kenali
+   "GOLONGAN" sebagai kolom sah (ColMap.is_golongan) + fungsi
+   is_golongan_text() yang men-scope pengecekan nilai "Kecil/Sedang/
+   Besar/Khusus" HANYA ke halaman yang col_map-nya memang terdeteksi
+   sebagai tabel golongan satu-kolom (supaya tidak salah tangkap kata
+   yang sama saat muncul sebagai bagian nama item biasa, mis. "Golongan
+   Kecil" di halaman TARIF KAMAR OPERASI). Nilai golongan disimpan di
+   raw_price_text (prices tetap None, karena bukan angka).
+3. FIX BESAR: pada sebagian halaman ber-layout 6 kolom (Suite/Eksekutif/
+   ICU-combo/Kelas II/Kelas III,ODC/Rawat Jalan), PDF menyatukan 2 label
+   header kolom jadi SATU span PDF (mis. "Kelas III, ODC Rawat Jalan"
+   yang seharusnya 2 kolom terpisah) — kolom "Rawat Jalan" pun hilang
+   total dari col_map. FIX: split_merged_header_span() memecah span
+   begini SEBELUM grouping kolom, khusus pola "<label kombo yang sah>
+   RAWAT JALAN" di akhir span (dipersempit ke pola ini saja setelah
+   pendekatan titik-potong generik terbukti merusak kombo ICU lain,
+   mis. "PICU" ikut terpisah sendiri dari "ICU, ICCU, NICU, PICU").
+4. FIX BESAR: assign_prices_mika() diganti dari "cari kolom ber-cx
+   (titik tengah) terdekat" jadi "cari kolom yang rentang [x0_kolom,
+   x0_kolom_berikutnya) memuat cx nilai". Nilai harga MIKA rata-KANAN
+   dalam kolomnya sementara label header sering jauh lebih pendek dari
+   lebar kolom → cx angka (mepet ke tepi kanan kolom) acap kali lebih
+   dekat ke cx HEADER KOLOM SEBELAH KANAN ketimbang cx header kolomnya
+   sendiri, khususnya di tabel 6-kolom yang sempit. Ini bikin
+   nearest-cx lama SISTEMATIS salah taruh nilai Suite ke kolom
+   Eksekutif, dst — bukan cuma di halaman ber-Eksekutif-hilang (poin 1),
+   tapi berpotensi di semua tabel 6-kolom. Pendekatan rentang jauh lebih
+   stabil karena batas kiri kolom tidak terpengaruh rata kanan/kiri isi
+   selnya.
+5. FIX: halaman "ATURAN TINDAKAN MEDIS" (hal. 3, khusus Sidoarjo — tabel
+   aturan bagi hasil dokter operator/anestesi berupa persentase Operasi
+   I/II/III, aturan CITO, dll., BUKAN tabel tarif) sebelumnya tertangkap
+   jadi 16 item palsu berharga null. Dikecualikan total dari ekstraksi
+   item, sama seperti pola KETENTUAN/GOLONGAN yang sudah ada
+   sebelumnya (section tetap dilacak).
+6. FIX: baris sub-header DI DALAM tabel yang kebetulan juga berawalan
+   kata "TARIF" (mis. "TARIF TINDAKAN MEDIS KHUSUS" tepat di bawah tabel
+   "TARIF TINDAKAN MEDIS", hal. 14-15) salah dikira JUDUL SECTION baru
+   (menimpa section asli) alih-alih diisi ke sales_item_type — karena
+   regex judul section ("^TARIF ...") tidak membedakan posisi baris.
+   FIX: baik di detect_page_headers() maupun di loop utama, judul
+   section baru HANYA diterima kalau baris itu posisinya di ATAS baris
+   header kolom (row_y < col_map.y_header); tidak lagi "dilewatkan"
+   hanya karena kebetulan bold. Memperbaiki sales_item_type kosong pada
+   56 item (hal. 14-15).
+7. FIX kecil: pada baris item dengan harga berupa formula persentase
+   (mis. "Administrasi Rawat Inap" hal. 4, harga = "8% dari Total
+   Tagihan Maksimal"), nomor urut baris ("1") ikut bocor jadi awalan
+   item_name → "1 Administrasi Rawat Inap 8% dari...". FIX: buang span
+   angka nomor urut (posisinya di kiri kolom kode) sebelum digabung jadi
+   item_name.
+
+Ringkasan dampak v5 pada PDF "3400 - Sidoarjo 2026 (V1)":
+  - Total item: 2.525 → 4.104 (+1.579, terutama dari 33 halaman
+    PROSEDUR/GOLONGAN yang sebelumnya 0 item sama sekali)
+  - Item dengan harga yang KETUKAR/HILANG akibat bug kolom (poin 1,3,4)
+    dan sekarang terverifikasi cocok dengan angka asli di PDF: ±2.126
+    item berubah nilai harganya dibanding v4
+  - 16 item palsu dari halaman ATURAN TINDAKAN MEDIS dihapus
+  - sales_item_type terisi untuk 56 item tambahan (hal. 14-15)
+
+=== v6 (audit terhadap PDF "Buku Tarif Mitra Keluarga Cibubur Tahun 2026") ===
+1. FIX: nama rumah sakit salah terekstrak "Mitra Keluarga Cibubur TAHUN"
+   (kata "Tahun" ikut kebawa dari nama file "..._Cibubur_Tahun_2026.pdf",
+   beda dari cabang lain yang nama filenya langsung diakhiri angka tahun
+   tanpa kata "Tahun"). FIX: get_hospital_name() sekarang membuang suffix
+   "Tahun <tahun>" MAUPUN "<tahun>" saja di akhir nama file.
+2. FIX PALING BESAR: seluruh dokumen Cibubur TIDAK PERNAH memakai baris
+   "PER <bulan> <tahun>" sebagai baris tanggal berlaku halaman (beda dari
+   Kemayoran/Sidoarjo/Slawi) — selalu "TAHUN <tahun>" berdiri sendiri,
+   terpisah dari baris "MITRA KELUARGA <cabang>". Akibatnya
+   detect_page_headers() (yang deteksi posisinya bergantung total pada pola
+   "PER ...") GAGAL TOTAL mendeteksi section baru untuk semua judul halaman
+   yang tidak diawali kata "TARIF" (mis. "PENGGOLONGAN OPERASI BEDAH UMUM")
+   di SELURUH dokumen — section lama "menempel" keliru puluhan halaman ke
+   depan, dan bahkan tanda tangan direktur di footer ("dr. Sri
+   Widiyaningsih, MARS" / "Direktur") sempat ikut ke-capture jadi
+   sales_item_type di sejumlah item. FIX: tambah _TAHUN_LINE_RE (pola
+   "TAHUN <tahun>" berdiri sendiri) sebagai sinyal posisi alternatif,
+   dipakai di detect_page_headers() maupun di pengecualian baris
+   judul/tanggal pada loop utama. Sebagai efek samping baik, ini juga
+   memperbaiki 262 item di 20 halaman (mis. TARIF LABORATORIUM, TARIF
+   RADIOLOGI, TARIF TINDAKAN POLI GIGI, dll.) yang sales_item_type-nya
+   sebelumnya keliru terisi literal string "TAHUN 2026" (bug v5 yang baru
+   ketahuan lewat audit dokumen ini — baris "TAHUN 2026" belum pernah
+   dikecualikan eksplisit di loop utama sebelum v6).
+3. FIX: pencarian posisi baris tanggal (poin 2) tadinya patah kalau jarak
+   piksel antar-baris judul→"TAHUN ..." > 40px dari baris judul ASLI, atau
+   kalau judul section wrap ke 2 baris (mis. "PENGGOLONGAN OPERASI
+   KEBIDANAN DAN" / "PENYAKIT KANDUNGAN", hal. 122-124). FIX: jarak sekarang
+   dihitung ROLLING (dari baris sebelumnya, bukan dari baris judul asli),
+   dan baris lanjutan judul (huruf kapital semua, tanpa harga/kode/token
+   kelas) ikut digabung ke judul section serta ditandai "sudah dipakai"
+   supaya tidak diproses ulang jadi judul section-nya sendiri yang keliru
+   (cuma potongan baris ke-2, mis. section jadi "PENYAKIT KANDUNGAN" saja).
+4. FIX SANGAT BESAR: 37 halaman "PENGGOLONGAN OPERASI BEDAH <spesialisasi>"
+   (≈1.303 baris kode+nama+golongan prosedur, hal. 105-141) HILANG TOTAL.
+   Sebabnya GANDA:
+   a) Filter pengecualian halaman non-tarif ("KETENTUAN ...", "GOLONGAN
+      ...", "ATURAN ...") di v5 memindai 12 baris pertama halaman (asal
+      y0<250) — ini SALAH menangkap sel header kolom "GOLONGAN" (satu kata
+      saja, bagian dari header 2-baris "GOLONGAN\nOPERASI") sebagai kalau
+      itu JUDUL halaman "GOLONGAN OPERASI ...", padahal judul halaman
+      sesungguhnya adalah "PENGGOLONGAN OPERASI BEDAH ..." (kata BEDA,
+      bukan diawali "GOLONGAN"). FIX: filter sekarang HANYA memeriksa baris
+      PALING PERTAMA halaman (judul asli selalu di situ) DAN mewajibkan
+      lebih dari 1 kata (judul selalu berupa frasa, beda dari label kolom
+      satu-kata).
+   b) Nilai golongan "MINOR" tidak dikenali sama sekali oleh
+      _GOLONGAN_VALUE_RE (cuma kenal Kecil/Sedang N/Besar N/Khusus N), dan
+      "SEDANG" tanpa angka di belakangnya (varian tanpa sub-level) juga
+      gagal cocok karena regex mewajibkan digit. FIX: tambah "Minor", dan
+      digit sub-level jadi opsional untuk Sedang/Besar/Khusus.
+   c) Urutan kolom tabel TERBALIK dari asumsi umum parser MIKA: nilai
+      GOLONGAN dicetak PALING KIRI, baru KODE, baru NAMA prosedur (bukan
+      kode+nama di kiri lalu kelas/harga di kanan seperti tabel MIKA
+      lainnya) — kalau lewat pipeline zona kode/nama/harga standar,
+      name_x_end jadi sangat sempit (mepet ke kolom GOLONGAN) sehingga kode
+      & nama yang sebenarnya ada di sebelah KANAN salah terklasifikasi.
+      FIX: tambah ColMap.golongan_leading (dideteksi lewat
+      _is_golongan_leading()) + jalur ekstraksi khusus di parse_page() yang
+      membaca tiap baris data sebagai [GOLONGAN][KODE][NAMA] berdasarkan
+      urutan x0 kiri-ke-kanan, bukan lewat is_data_row_mika/
+      assign_prices_mika/extract_item_code_and_name generik.
+5. FIX SANGAT BESAR: 3 halaman (92 "TARIF TINDAKAN OBSGYN DI KAMAR
+   BERSALIN", 93 "TARIF TINDAKAN INSEMINASI", 142 "TARIF TINDAKAN OPERASI
+   BEDAH PLASTIK (ESTETIKA)") memakai header kolom "DOKTER OPERATOR"/
+   "DOKTER ANESTESI"/"KAMAR OPERASI"/"KAMAR BERSALIN" — BUKAN kolom kelas
+   kamar (VIP/SUITE/dst) seperti tabel MIKA pada umumnya, melainkan
+   komponen jasa tindakan (jasa dokter operator, jasa dokter anestesi, sewa
+   kamar). Karena tidak satupun token ini dikenali MIKA_CLASS_TOKENS,
+   detect_column_map() GAGAL TOTAL membentuk col_map lokal di 3 halaman ini
+   → parser meng-inherit col_map dari halaman TARIF KAMAR sebelumnya yang
+   SAMA SEKALI TIDAK RELEVAN → 66-81 nilai harga per halaman SALAH
+   TERTEMPEL ke label kelas kamar yang salah (mis. harga "Dokter Operator"
+   tertulis seolah harga kelas kamar "II", harga "Dokter Anestesi" tertulis
+   seolah "EKSEKUTIF", dst — bukan cuma hilang, tapi SALAH LABEL) atau
+   hilang total (hal. 93: 0 item, padahal ada 1 item "Inseminasi" dengan 2
+   komponen harga). FIX:
+   a) Tambah token "DOKTER OPERATOR", "DOKTER ANESTESI", "KAMAR OPERASI",
+      "KAMAR BERSALIN" ke MIKA_CLASS_TOKENS.
+   b) Header kolom ini dicetak 2-baris ("DOKTER" di atas, "OPERATOR" di
+      bawah) di mana TIDAK SATUPUN dari kedua baris itu adalah token kelas
+      berdiri sendiri (beda dari pola lama "PRESIDENT SUITE" yang baris
+      keduanya, "SUITE", sudah token sah sendiri) — mekanisme deteksi &
+      merge header lama sama sekali tidak bisa mengenali pola ini. FIX:
+      tambah MIKA_CLASS_SUFFIX_TOKENS (kata TERAKHIR token kelas 2-kata,
+      dibatasi >=4 huruf supaya tidak menangkap suffix pendek generik
+      seperti "A"/"B" dari "DELUXE A/B") dan pakai di _tokens_match_mika()
+      supaya baris kandidat header & proses merge multi-baris bisa
+      mengenali BAIK kata pertama (prefix) MAUPUN kata kedua (suffix).
+   c) Efek samping dari (b): token suffix baru ("OPERASI" dari "KAMAR
+      OPERASI") sempat ikut ke-merge secara salah ke kolom "GOLONGAN" di
+      tabel golongan (poin 4) lewat header 2-baris "GOLONGAN\nOPERASI" yang
+      TIDAK terkait sama sekali — menghasilkan label kolom gabungan
+      "GOLONGAN OPERASI" yang gagal lolos filter token kelas (jadi kolom
+      GOLONGAN ikut hilang). FIX: normalisasi label "GOLONGAN OPERASI" ke
+      "GOLONGAN" saja di detect_column_map().
+   d) Efek samping lain dari (b): token suffix generik ("OPERASI",
+      "BERSALIN") sempat ikut menyeret baris SUB-HEADER DATA yang kebetulan
+      berada dekat header asli (mis. "RUAB010001 KAMAR BERSALIN" di hal.
+      94, 22px dari header kolom kelas kamar yang sudah benar) jadi ikut
+      ter-merge sebagai kolom harga PALSU (selalu kosong). FIX: baris yang
+      mengandung kode item MIKA asli (is_mika_item_code) TIDAK PERNAH
+      diproses sebagai bagian header saat merge (kode item cuma pernah
+      muncul di baris data/sub-header, tidak pernah di baris header kolom).
+
+=== v6 lanjutan (audit ulang setelah laporan user: hal. 7 "TARIF KONSULTASI
+    DOKTER RAWAT JALAN DAN RAWAT INAP") ===
+1. FIX BESAR: hal. 7 memuat DUA tabel independen bertumpuk vertikal dalam
+   SATU halaman — "Konsultasi Rawat Jalan" (1 kolom "TARIF" saja) diikuti
+   "Konsultasi Rawat Inap" (9 kolom kelas kamar) di bawahnya. Arsitektur
+   parser lama HANYA membentuk SATU col_map per halaman (skor tertinggi =
+   jumlah token kelas persis di seluruh halaman), sehingga header 9-kolom
+   yang skornya jauh lebih tinggi "menimpa" tabel 1-kolom di atasnya —
+   harga TARIF tunggal salah tertempel ke kolom kelas kamar PERTAMA (mis.
+   "III/ODC"), kolom kelas lain kosong. FIX: tambah detect_column_map_
+   zones() yang memindai SEMUA baris kandidat header (bukan cuma satu
+   "terbaik") dan membangun BEBERAPA ColMap sekaligus untuk satu halaman,
+   masing-masing dengan jendela pencarian TERBATAS (bukan seluruh sisa
+   halaman, supaya tidak "melompat" ke tabel lain yang skornya lebih
+   tinggi jauh di bawah). parse_page() sekarang berpindah col_map begitu
+   baris yang diproses melewati y_header tabel berikutnya, dan me-reset
+   sales_item_type di titik pergantian tabel.
+2. FIX BESAR: label kelas "UTAMA A" dan "UTAMA B" (kelas kamar khas Mitra
+   Keluarga Cibubur, di antara Eksekutif dan Kelas I — lihat hal. 5 "Ruang
+   Rawat - Utama A/B") TIDAK ADA di MIKA_CLASS_TOKENS. Akibatnya, di HAMPIR
+   SELURUH tabel 9-kolom di dokumen ini (975+ item terdampak), label kolom
+   gabungan 2-baris yang menyertakan "UTAMA A"/"UTAMA B" (mis. header
+   "UTAMA A,\nEKSEKUTIF" atau "I, UTAMA B ,\nISOLASI") kehilangan bagian
+   "UTAMA A/B"-nya SECARA DIAM-DIAM — nama kolom akhir cuma "EKSEKUTIF"/
+   "ISOLASI" saja, padahal kolom itu berlaku untuk 2 kelas kamar sekaligus.
+   Efek sampingnya JAUH lebih parah dari sekadar nama kolom terpotong: pada
+   tabel yang juga punya kolom "RJ/III/ODC" terpisah (mis. hal. 15), span
+   "UTAMA B ,"/"UTAMA A," yang gagal dikenali menyeret proses grouping
+   kolom lain jadi kacau, membuat kolom "II" yang sah HILANG TOTAL dan
+   nilai "RJ/III/ODC" salah tertempel ke kolom "II" — 3.079 item di ~100
+   halaman terdampak kombinasi kedua efek ini. FIX: tambah "UTAMA A"/
+   "UTAMA B" ke MIKA_CLASS_TOKENS, plus penanganan khusus supaya keduanya
+   tetap satu kesatuan saat digabung dengan token lain (mis. "I, UTAMA B ,
+   ISOLASI" → label kolom lengkap "I/UTAMA B/ISOLASI", BUKAN dipersingkat
+   jadi "ISOLASI" saja atau terpecah jadi "I/UTAMA/B/ISOLASI").
+3. FIX: kata "KELAS" yang dipakai sebagai judul PAYUNG di ATAS satu blok
+   9-kolom (bukan bagian dari kelas manapun — lihat header hal. 7: "KELAS"
+   membentang di atas III/ODC...NICU) kebetulan posisinya (cx) sangat dekat
+   dengan kolom SUITE pada tabel ini, sehingga ikut ke-gabung ke grup kolom
+   SUITE dan mengotori labelnya jadi "KELAS SUITE" — gagal lolos filter
+   token kelas → SELURUH kolom SUITE hilang total dari col_map (bukan cuma
+   nama salah, harganya juga hilang). FIX: tambah "KELAS" (kata tunggal
+   saja, bukan "KELAS I/II/III") ke NON_CLASS_TOKENS supaya selalu diabaikan
+   saat membentuk label kolom, sama seperti "SERVICE"/"TINDAKAN".
+4. FIX: kolom kode (code_x_end) SELALU jatuh ke nilai fallback default
+   80px karena kode header di dokumen ini konsisten memakai kata "KODE"/
+   "KODE LAYAN" (bukan literal "SERVICE" yang jadi satu-satunya trigger di
+   kode lama). Pada tabel yang kolom kodenya mulai lebih jauh ke kanan dari
+   80px (mis. hal. 7: kode "KONA000001" mulai di x0=153.7), ini bikin
+   ekstraksi nama item gagal total (item_name kosong / balik ke sales_item_
+   type). FIX: "KODE" dan "KODE LAYAN" sekarang juga jadi trigger code_x_end,
+   sama seperti "SERVICE".
+5. FIX: sejumlah tabel (mis. hal. 7 tabel Konsultasi Rawat Jalan) mengawali
+   SETIAP nama item dengan "-  " (bullet dash + 2 spasi) — pola ini
+   leksikal identik dengan filter bullet footnote yang sudah ada
+   (_looks_like_facility_note), sehingga nama item ikut ter-filter habis
+   jadi kosong. FIX: kalau filter facility-note membuat name_spans kosong
+   total padahal ada kandidat span, tetap pakai kandidat tsb (lebih baik
+   nama ber-"-" daripada kosong sama sekali); dan buang prefix "- "/"• "
+   dari item_name final untuk kerapian.
+6. FIX: baris kelanjutan header multi-baris yang isinya cuma label non-
+   kelas (mis. "KODE" + "KONSULTASI RAWAT INAP :" tercetak sendirian di
+   baris ATAS baris kolom kelas kamarnya) lolos dari header-zone-skip dan
+   salah tertangkap jadi sales_item_type ("KODE KONSULTASI RAWAT INAP :").
+   FIX: baris di zona header yang mengandung LABEL NON_CLASS_TOKENS apapun
+   (KODE, KODE LAYAN, SERVICE, TINDAKAN, dst.) sekarang selalu di-skip juga,
+   bukan cuma yang mengandung token kelas/harga/ICU.
+
+Ringkasan TAMBAHAN dampak audit lanjutan (di atas ringkasan v6 sebelumnya):
+  - 3.079 item di ~100 halaman: kolom "UTAMA A"/"UTAMA B" yang sebelumnya
+    hilang diam-diam kini muncul lengkap di label kolom; sejumlah kolom
+    "II" yang sebelumnya HILANG TOTAL (nilainya salah tertempel ke kolom
+    lain) kini muncul dengan nilai benar (lihat contoh hal. 15)
+  - Kolom SUITE di hal. 7 yang sebelumnya hilang total kini muncul
+  - 19 item di hal. 7 (tabel Konsultasi Rawat Jalan & Rawat Inap): kolom
+    harga & nama item yang sebelumnya salah/rusak total kini benar,
+    terverifikasi cocok manual dengan PDF sumber
+  - Total item tetap 4.434 (fix ini murni tentang KETEPATAN label kolom &
+    nilai harga yang sudah terekstrak, bukan menambah/mengurangi item)
+
+Ringkasan dampak v6 pada PDF "Buku Tarif Mitra Keluarga Cibubur Tahun 2026":
+  - Total item: 3.129 → 4.434 (+1.305)
+  - 1.303 item (37 halaman "PENGGOLONGAN OPERASI BEDAH ...") yang
+    sebelumnya 0 total kini terekstrak lengkap dengan section per
+    spesialisasi bedah yang benar
+  - Harga di hal. 92 (22 item), 93 (1 item), 142 (27 item) yang sebelumnya
+    salah label total (atau hilang) kini berlabel benar (DOKTER OPERATOR/
+    DOKTER ANESTESI/KAMAR OPERASI/KAMAR BERSALIN)
+  - 262 item di 20 halaman lain: sales_item_type yang sebelumnya keliru
+    berisi literal "TAHUN 2026" kini benar (kosong, sesuai data asli)
+  - Semua 3.081 item di halaman yang tidak terdampak bug di atas
+    diverifikasi identik 100% dengan hasil v5.1 (regression-check penuh,
+    tanpa perubahan)
+  - Nama rumah sakit: "Mitra Keluarga Cibubur Tahun" → "Mitra Keluarga
+    Cibubur"
+
+CATATAN KETERBATASAN YANG BELUM DIPERBAIKI (di luar scope audit ini):
+  - Sejumlah kecil baris di mana PDF menyatukan nama item + SEMUA
+    harganya jadi satu span teks tunggal (fungsi pemisah multi-harga
+    gagal memecahnya). Baris ini sudah TIDAK LAGI mencemari
+    sales_item_type (v4), tapi datanya sendiri masih belum ikut
+    terekstrak sebagai item (silently dropped, sama seperti sebelumnya).
+    Contoh: "Reposisi Tertutup Dislokasi Jari Tangan" di halaman 49.
+    Perbaikan penuh butuh logika pemisahan multi-harga yang lebih pintar.
+"""
+
+import re
+import json
+from pathlib import Path
+from dataclasses import dataclass, field, asdict
+from typing import Optional
+
+import pymupdf as fitz  # pymupdf ≥ 1.24
+
+# ─────────────────────────────────────────────────────────────
+# KONSTANTA MIKA
+# ─────────────────────────────────────────────────────────────
+
+# Token kelas harga yang dikenali di header kolom MIKA
+MIKA_CLASS_TOKENS = {
+    # Kelas kamar standar
+    "VIP", "VVIP",
+    "I", "II", "III",
+    "KELAS I", "KELAS II", "KELAS III",
+    "KELAS 1", "KELAS 2", "KELAS 3",
+    # ICU / ruang khusus
+    "ICU", "ICCU", "NICU", "PICU", "HCU", "IMC", "INT",
+    "PERINA", "ISOLASI", "ODC", "UGD", "IGD", "OPD",
+    # Rawat jalan
+    "RJ", "RAWAT JALAN",
+    # Suite / executive
+    "SUITE", "PRESIDENT SUITE", "PRESIDENTIAL SUITE",
+    "EXECUTIVE", "EXECUTIVE SUITE", "EKSEKUTIF",
+    "DELUXE", "DELUXE A", "DELUXE B",
+    "BASIC", "STANDARD", "STANDAR",
+    # Kelas "Utama A"/"Utama B" (khas Mitra Keluarga Cibubur, di antara
+    # Eksekutif dan Kelas I — lihat hal. 5 "Ruang Rawat - Utama A/B").
+    # Tanpa token ini, label kolom gabungan 2-baris yang menyertakan
+    # "UTAMA A"/"UTAMA B" (mis. header "UTAMA A,\nEKSEKUTIF" atau "I, UTAMA
+    # B ,\nISOLASI") kehilangan bagian "UTAMA A/B"-nya — bukan cuma
+    # dipersingkat, TAPI DIBUANG DIAM-DIAM — nama kolom akhir jadi cuma
+    # "EKSEKUTIF"/"ISOLASI" saja, padahal kolom itu sebenarnya berlaku untuk
+    # 2 kelas sekaligus.
+    "UTAMA A", "UTAMA B",
+    # Kolom harga tunggal
+    "TARIF", "HARGA", "BIAYA",
+    # Kolom klasifikasi golongan operasi/prosedur (non-uang, mis. halaman
+    # "PROSEDUR BEDAH ..." di Sidoarjo: nilai selnya bukan Rp melainkan
+    # label "Kecil"/"Sedang 1"/"Besar 2"/"Khusus 3", lihat is_golongan_text())
+    "GOLONGAN",
+    # Kolom komponen jasa tindakan/operasi (bukan kelas kamar) — dipakai di
+    # halaman "TARIF TINDAKAN <X> DI KAMAR BERSALIN/OPERASI" Cibubur, mis.
+    # hal. 92 ("DOKTER OPERATOR"/"DOKTER ANESTESI"/"KAMAR BERSALIN") & hal.
+    # 142 ("DOKTER OPERATOR"/"KAMAR OPERASI"/"DOKTER ANESTESI"). Tanpa token
+    # ini, halaman begini TIDAK PUNYA satupun token kelas yang dikenali →
+    # detect_column_map() gagal total membentuk col_map lokal → col_map
+    # ke-inherit dari halaman TARIF KAMAR sebelumnya yang sama sekali tidak
+    # relevan → harga salah tertempel ke label kelas kamar yang salah
+    # (mis. "Dokter Operator" tertulis sebagai "II") atau hilang total.
+    "DOKTER OPERATOR", "DOKTER ANESTESI", "KAMAR OPERASI", "KAMAR BERSALIN",
+    # Label kolom kode / nama (NON-harga, digunakan untuk skip)
+    # (tidak dimasukkan ke MIKA_CLASS_TOKENS, cukup di NON_CLASS)
+}
+
+# Prefix kata pertama dari token kelas multi-kata (mis. "PRESIDENT SUITE" →
+# "PRESIDENT"). Header PDF MIKA sering mencetak label kelas 2-kata dalam DUA
+# baris terpisah ("PRESIDENT" di baris atas, "SUITE" di baris bawah). Tanpa
+# ini, kata pertama ("PRESIDENT") tidak dikenali sebagai token kelas sehingga
+# proses grouping menolak menggabungkannya dengan "SUITE" di bawahnya →
+# kolom "PRESIDENT SUITE" hilang / harganya nyasar ke kolom "SUITE" lain.
+MIKA_CLASS_PREFIX_TOKENS = {
+    tok.split()[0] for tok in MIKA_CLASS_TOKENS if " " in tok
+}
+
+# Kata TERAKHIR dari token kelas multi-kata (mis. "DOKTER OPERATOR" →
+# "OPERATOR", "KAMAR BERSALIN" → "BERSALIN"). Beberapa header 2-kata MIKA
+# tidak punya kata pertama ATAU kata kedua yang berdiri sendiri sebagai
+# token kelas yang sudah dikenal (beda dengan "PRESIDENT SUITE" yang kata
+# keduanya, "SUITE", sudah valid sendiri) — mis. "DOKTER OPERATOR" dicetak
+# 2 baris terpisah ("DOKTER" atas, "OPERATOR" bawah) dan TIDAK SATUPUN dari
+# "DOKTER" atau "OPERATOR" adalah token kelas berdiri sendiri. Tanpa
+# suffix-set ini, baris kedua ("OPERATOR"/"ANESTESI"/"BERSALIN"/"OPERASI")
+# tidak pernah dikenali sebagai bagian header saat proses merge multi-baris.
+# Dibatasi ke kata >=4 huruf supaya tidak menangkap suffix pendek & generik
+# (mis. "A"/"B" dari "DELUXE A"/"DELUXE B") yang berisiko salah tangkap di
+# banyak halaman lain.
+MIKA_CLASS_SUFFIX_TOKENS = {
+    tok.split()[-1] for tok in MIKA_CLASS_TOKENS
+    if " " in tok and len(tok.split()[-1]) >= 4
+}
+
+NON_CLASS_TOKENS = {
+    "SERVICE", "TINDAKAN", "KETERANGAN", "DESCRIPTION",
+    "NAMA ITEM", "ITEM", "CODE", "KODE", "KODE LAYAN", "NO", "NO.",
+    "PELAYANAN", "JENIS", "JENIS LAYANAN", "SERVICE RUANG  PERAWATAN TARIF",
+    "MITRA", "KELUARGA", "KELAS",
+}
+
+# Baris "MITRA KELUARGA <cabang> PER <bulan> <tahun>" (dan variasi cabang/bulan apa pun)
+# adalah baris ke-2 dari judul halaman (bukan section, bukan sales_item_type).
+# Dicocokkan secara generik agar tidak perlu hardcode tiap cabang/bulan.
+_MITRA_KELUARGA_LINE_RE = re.compile(
+    r"^MITRA\s+KELUARGA\b.*(\bPER\s+\S+.*\d{4}\s*)?$",
+    re.IGNORECASE,
+)
+
+# Regex kode item MIKA: prefix huruf 2–8 char, diikuti campuran huruf/digit
+# sepanjang 5–10 karakter yang WAJIB mengandung setidaknya satu digit.
+# Contoh: PDMJ000003, ADMJ000001, RBMJ000001, OK000001, EN109O,
+#         LABA342200, LABA34A000 (kode lab dengan huruf di tengah angka),
+#         LABA3A1100.
+_MIKA_CODE_RE = re.compile(r"^[A-Za-z]{2,8}(?=[A-Za-z0-9]*\d)[A-Za-z0-9]{5,10}$")
+
+_PRICE_RE = re.compile(
+    r"^-?[\d]{1,3}(?:[.,]\d{3})+(?:[.,]\d{1,2})?$"
+    r"|^\d{4,10}$"
+    r"|^\d{1,3}[.,]\d{3}$"
+)
+_YEAR_RE    = re.compile(r"^20[012]\d$")
+_SHORT_RE   = re.compile(r"^\d{1,3}$")
+_PERCENT_RE = re.compile(r"^\d+%")
+_ZERO_RE    = re.compile(r"^0[.,]?$")
+_YEAR_HEADER_RE = re.compile(r"^20[2-3]\d$")
+
+# Section title MIKA: "TARIF ... MITRA KELUARGA ..." atau "TARIF ..." saja
+_PAGE_HEADER_RE = re.compile(
+    r"^TARIF\s+.{2,}",
+    re.IGNORECASE,
+)
+# Sub-pattern untuk menghapus suffix lokasi dari section title
+# "TARIF TINDAKAN POLI PENYAKIT DALAM MITRA KELUARGA SLAWI PER JANUARI 2026"
+# → "TARIF TINDAKAN POLI PENYAKIT DALAM"
+_MIKA_SUFFIX_RE = re.compile(
+    r"\s+MITRA\s+KELUARGA\b.*$",
+    re.IGNORECASE,
+)
+_PER_DATE_RE = re.compile(r"\s+PER\s+\S.*$", re.IGNORECASE)
+
+# Baris tanggal berlaku yang berdiri sendiri, mis. "PER 1 JANUARI 2026" atau
+# "PER JANUARI 2026". Selalu muncul TEPAT di bawah judul halaman MIKA, dengan
+# atau tanpa "TARIF" di depan judulnya. Dipakai sebagai sinyal posisi untuk
+# mendeteksi baris judul halaman yang TIDAK diawali kata "TARIF" (mis.
+# "POLI SPESIALIS BEDAH UMUM", "SEWA ALAT MEDIS & GAS MEDIS", dll.) — banyak
+# halaman MIKA memakai judul tanpa prefix "TARIF" ini.
+_PER_DATE_LINE_RE = re.compile(r"^PER\s+\S.*\d{4}\s*$", re.IGNORECASE)
+
+# Sebagian varian PDF MIKA (mis. Cibubur) TIDAK PERNAH memakai baris
+# "PER <bulan> <tahun>" sama sekali sebagai baris tanggal berlaku — baris
+# ke-3 judul halamannya selalu "TAHUN <tahun>" saja (berdiri sendiri,
+# terpisah dari baris ke-2 "MITRA KELUARGA <cabang>"). Tanpa pola ini,
+# is_title_by_position() di detect_page_headers() TIDAK PERNAH menemukan
+# sinyal posisi apapun di seluruh dokumen Cibubur → judul halaman yang tidak
+# diawali kata "TARIF" (mis. "PENGGOLONGAN OPERASI BEDAH UMUM") tidak pernah
+# dikenali sebagai section baru → section lama dari halaman jauh sebelumnya
+# "menempel" keliru ke puluhan halaman berikutnya.
+_TAHUN_LINE_RE = re.compile(r"^TAHUN\s+\d{4}\s*$", re.IGNORECASE)
+
+# Pola "X% ..." (mis. "34% dari Dokter Angiografi") — baris begini BUKAN
+# sales_item_type, melainkan item tersendiri yang harganya berupa formula
+# persentase (bukan nilai kelas kamar). Teks "X% ..."-nya digabung jadi
+# satu kesatuan dengan item_name.
+_PERCENT_TEXT_RE = re.compile(r"\d+\s*%")
+
+# Nilai kolom "GOLONGAN" (khusus halaman "PROSEDUR BEDAH ..." / "PROSEDUR
+# MATA/OBSGYN/THT/GIGI/DIGESTIF" di Sidoarjo): bukan harga Rupiah, melainkan
+# label klasifikasi golongan tindakan. Dicocokkan secara EXACT (fullmatch ke
+# seluruh teks span) supaya TIDAK pernah salah tangkap kata "Kecil"/"Sedang"/
+# "Besar"/"Khusus" yang muncul sebagai bagian nama item biasa di halaman lain
+# (mis. "Golongan Kecil" di halaman TARIF KAMAR OPERASI, hal. 9-10 — di sana
+# kata itu SELALU muncul sebagai satu span utuh "Golongan Kecil"/"KECIL" di
+# kolom NAMA, bukan kolom harga, dan penggunaannya di-scope lewat
+# ColMap.is_golongan sehingga hanya aktif di halaman yang col_map-nya memang
+# terdeteksi sebagai tabel golongan satu-kolom).
+_GOLONGAN_VALUE_RE = re.compile(
+    r"^(Minor|Kecil|Sedang(?:\s*[123])?|Besar(?:\s*[123])?|Khusus(?:\s*[123])?)$",
+    re.IGNORECASE,
+)
+
+
+def is_golongan_text(text: str) -> bool:
+    return bool(_GOLONGAN_VALUE_RE.match(text.strip()))
+
+
+# ─────────────────────────────────────────────────────────────
+# HELPERS
+# ─────────────────────────────────────────────────────────────
+
+def is_price_text(text: str) -> bool:
+    raw = text.strip()
+    if not raw or raw == "-":
+        return False
+    if _ZERO_RE.match(raw) and raw != "0":
+        return True
+    t = raw.rstrip(".,").replace(" ", "")
+    if not t:
+        return False
+    if _YEAR_RE.match(t):
+        return False
+    if _SHORT_RE.match(t):
+        return False
+    if _PERCENT_RE.match(t):
+        return False
+    if t == "0":
+        return False
+    return bool(_PRICE_RE.match(t))
+
+
+def parse_price(text: str) -> Optional[int]:
+    t = text.strip().rstrip(".,").replace(" ", "")
+    if not t or t == "-":
+        return None
+    if _ZERO_RE.match(t):
+        return 0
+    clean = t.replace(".", "").replace(",", "")
+    try:
+        return int(clean)
+    except ValueError:
+        return None
+
+
+def is_bold(span: dict) -> bool:
+    return bool(span.get("flags", 0) & 16) or "Bold" in span.get("font", "")
+
+
+def is_mika_item_code(text: str) -> bool:
+    return bool(_MIKA_CODE_RE.match(text.strip()))
+
+
+def normalize_col_name_mika(raw: str) -> str:
+    """
+    Normalisasi nama kolom MIKA.
+
+    Aturan utama:
+    - Buang suffix "(Rp)" / "(RP.)"
+    - Gabungkan multi-token ICU menjadi satu label canonical:
+      "I, ICU, INT, NICU, PICU, PERINA, ISOLASI" → label aslinya dipertahankan
+      (karena PDF mencetaknya sebagai SATU kolom gabungan)
+    - Strip whitespace / normalisasi spasi
+    """
+    u = raw.strip().upper()
+    # Buang suffix "(Rp)"
+    u = re.sub(r"\(\s*RP\.?\s*\)", "", u).strip()
+    u = re.sub(r"\s+", " ", u).strip()
+    if not u:
+        return raw.strip().upper()
+
+    # Nomor kelas
+    m = re.match(r"^KELAS\s+([123])$", u)
+    if m:
+        return {"1": "I", "2": "II", "3": "III"}[m.group(1)]
+
+    # DELUXE variant
+    if re.match(r"^DELUXE", u) or u.startswith("DELIX"):
+        return "DELUXE"
+
+    return u
+
+
+def _is_icu_related(text: str) -> bool:
+    """True jika token (atau kumpulan token) mengandung kata ICU-family."""
+    _ICU_EXACT = {"ICU", "ICCU", "HCU", "NICU", "PICU", "IMC", "INT",
+                  "PERINA", "ISOLASI"}
+    words = re.split(r"[\s,./&\-]+", text.strip().upper())
+    return any(w in _ICU_EXACT for w in words if w)
+
+
+def _is_class_combo(text: str) -> bool:
+    """
+    True jika teks adalah gabungan 2+ token kelas dalam satu span,
+    dipisah koma/slash. Mis: "I, ICU, INT, NICU, PICU, PERINA, ISOLASI"
+    """
+    parts = [p.strip() for p in re.split(r"[,/]", text.strip()) if p.strip()]
+    if len(parts) < 2:
+        return False
+    return all(
+        p.upper() in MIKA_CLASS_TOKENS
+        or normalize_col_name_mika(p) in MIKA_CLASS_TOKENS
+        or _is_icu_related(p)
+        for p in parts
+    )
+
+
+def _tokens_match_mika(texts: list[str], min_hits: int = 1) -> bool:
+    hits = sum(
+        1 for t in texts
+        if (t.upper() in MIKA_CLASS_TOKENS
+            or normalize_col_name_mika(t) in MIKA_CLASS_TOKENS
+            or _is_icu_related(t)
+            or _is_class_combo(t)
+            or t.upper().rstrip(",") in MIKA_CLASS_PREFIX_TOKENS
+            or t.upper().rstrip(",") in MIKA_CLASS_SUFFIX_TOKENS)
+    )
+    return hits >= min_hits
+
+
+def get_hospital_name(filename: str) -> str:
+    name = Path(filename).stem
+    # Mis: "Buku_Tarif_Mitra_Keluarga_Slawi_2026" → "Mitra Keluarga Slawi"
+    name = re.sub(r"(?i)buku[_\s]tarif[_\s-]+", "", name).strip("_- ")
+    name = re.sub(r"[_]+", " ", name)
+    # Buang suffix "Tahun <tahun>" atau "<tahun>" saja di akhir nama file.
+    # Sebagian file MIKA (mis. "..._Cibubur_Tahun_2026.pdf") menyisipkan kata
+    # "Tahun" sebelum angka tahun, sementara file lain langsung diakhiri
+    # angka tahun saja (mis. "...Kemayoran 2026.pdf"). Tanpa varian "Tahun"
+    # ini, kata itu ikut tertinggal di nama RS (mis. "Mitra Keluarga Cibubur
+    # Tahun" alih-alih "Mitra Keluarga Cibubur").
+    name = re.sub(r"(?i)\s*(?:tahun\s+)?\d{4}$", "", name).strip()
+    return name
+
+
+def clean_section_title(raw: str) -> str:
+    """Hapus suffix lokasi/tanggal dari judul section MIKA."""
+    s = _MIKA_SUFFIX_RE.sub("", raw).strip()
+    s = _PER_DATE_RE.sub("", s).strip()
+    return s
+
+
+# ─────────────────────────────────────────────────────────────
+# SPAN & ROW EXTRACTION
+# ─────────────────────────────────────────────────────────────
+
+@dataclass
+class Span:
+    text: str
+    x0:   float
+    y0:   float
+    x1:   float
+    y1:   float
+    bold: bool
+    font: str
+    size: float
+
+    @property
+    def cx(self) -> float:
+        return (self.x0 + self.x1) / 2
+
+
+def _split_multi_price_span(sp_dict: dict) -> list[dict]:
+    """Pecah span yang berisi beberapa harga (dipisah 2+ spasi atau 1 spasi)."""
+    txt = sp_dict.get("text", "")
+    # Coba split 2+ spasi
+    tokens = [t.strip() for t in re.split(r"\s{2,}", txt.strip()) if t.strip()]
+    if len(tokens) >= 2:
+        # Cek: apakah semua token adalah harga/kelas?
+        all_prices = all(is_price_text(t) or t == "-" for t in tokens)
+        if all_prices:
+            return _split_by_tokens(sp_dict, txt, tokens)
+        # Cek: apakah semua token adalah kelas kamar (merged header)?
+        all_class = sum(
+            1 for t in tokens
+            if t.upper() in MIKA_CLASS_TOKENS or normalize_col_name_mika(t) in MIKA_CLASS_TOKENS
+        ) >= 2
+        if all_class:
+            return _split_by_tokens(sp_dict, txt, tokens)
+
+        # Kasus lain: nama item PANJANG "menabrak" nilai harga kolom
+        # pertama jadi SATU span PDF (jarak antar keduanya, walau berupa
+        # banyak spasi, tidak cukup lebar utk ke-split alami oleh
+        # extractor PDF) — mis. "Laparoskopi Cholesistektomi/ Obgyn (2
+        # Foto...)                              13.422.000". Token
+        # TERAKHIR adalah harga sah, token sebelumnya BUKAN harga (nama
+        # item) → pisah jadi 2 span: [nama, harga]. Tanpa split ini nilai
+        # harga di kolom pertama (biasanya Suite) hilang total karena
+        # is_price_text() gagal pada teks gabungan nama+harga.
+        if (is_price_text(tokens[-1]) or tokens[-1] == "-") and len(tokens) >= 2:
+            lead = " ".join(tokens[:-1])
+            if not (is_price_text(lead) or lead == "-"):
+                return _split_by_tokens(sp_dict, txt, [lead, tokens[-1]])
+
+    # Coba split 1 spasi (semua harga)
+    tokens1 = [t.strip() for t in txt.strip().split() if t.strip()]
+    if len(tokens1) >= 2:
+        all_prices = all(is_price_text(t) or t == "-" for t in tokens1)
+        if all_prices:
+            return _split_by_tokens(sp_dict, txt, tokens1)
+
+    return [sp_dict]
+
+
+def _split_by_tokens(sp_dict: dict, txt: str, tokens: list[str]) -> list[dict]:
+    x0t = sp_dict["bbox"][0]
+    x1t = sp_dict["bbox"][2]
+    w   = x1t - x0t
+    n   = len(txt)
+    if n == 0 or w <= 0:
+        return [sp_dict]
+    result = []
+    search = 0
+    for tok in tokens:
+        pos = txt.find(tok, search)
+        if pos < 0:
+            return [sp_dict]
+        r0 = pos / n
+        r1 = (pos + len(tok)) / n
+        ns = dict(sp_dict)
+        ns["text"] = tok
+        ns["bbox"] = (x0t + r0 * w, sp_dict["bbox"][1],
+                      x0t + r1 * w, sp_dict["bbox"][3])
+        result.append(ns)
+        search = pos + len(tok)
+    return result
+
+
+_PAGE_NUMBER_RE = re.compile(r"^\d{1,4}$")
+
+
+def extract_spans(page: fitz.Page) -> list[Span]:
+    spans = []
+    try:
+        dict_blocks = page.get_text("dict")["blocks"]
+    except Exception:
+        return spans
+    for block in dict_blocks:
+        if block.get("type") != 0:
+            continue
+        for line in block.get("lines", []):
+            for sp in line.get("spans", []):
+                txt = sp.get("text", "").strip()
+                if not txt:
+                    continue
+                # Nomor halaman running header/footer MIKA: selalu berupa
+                # angka murni, di zona x0 sempit ~288-295, dekat batas atas
+                # halaman (y0 < 50). Buang di sini supaya tidak pernah
+                # mencemari teks section/sales_item_type/nama item di baris
+                # manapun ia kebetulan ter-gabung (mis. "MSCT SCAN KONTRAS
+                # 103" akibat nomor halaman "103" ikut tergabung ke baris
+                # sub-header yang posisinya kebetulan dekat batas atas).
+                bbox = sp["bbox"]
+                if (bbox[1] < 50 and 285 <= bbox[0] <= 298
+                        and _PAGE_NUMBER_RE.match(txt)):
+                    continue
+                sub_sps = _split_multi_price_span(sp)
+                for sub_sp in sub_sps:
+                    sub_txt = sub_sp.get("text", "").strip()
+                    if not sub_txt:
+                        continue
+                    spans.append(Span(
+                        text=sub_txt,
+                        x0=round(sub_sp["bbox"][0], 1),
+                        y0=round(sub_sp["bbox"][1], 1),
+                        x1=round(sub_sp["bbox"][2], 1),
+                        y1=round(sub_sp["bbox"][3], 1),
+                        bold=is_bold(sp),
+                        font=sp.get("font", ""),
+                        size=round(sp.get("size", 0), 1),
+                    ))
+    return spans
+
+
+def group_into_rows(spans: list[Span], y_tol: float = 4.0) -> list[list[Span]]:
+    if not spans:
+        return []
+    srt = sorted(spans, key=lambda s: (round(s.y0 / y_tol), s.x0))
+    rows: list[list[Span]] = []
+    cur: list[Span] = [srt[0]]
+    cy = srt[0].y0
+    for sp in srt[1:]:
+        if abs(sp.y0 - cy) <= y_tol:
+            cur.append(sp)
+        else:
+            rows.append(sorted(cur, key=lambda s: s.x0))
+            cur = [sp]
+            cy = sp.y0
+    rows.append(sorted(cur, key=lambda s: s.x0))
+    return rows
+
+
+# ─────────────────────────────────────────────────────────────
+# COLUMN MAP DETECTION
+# ─────────────────────────────────────────────────────────────
+
+@dataclass
+class ColMap:
+    """
+    Peta kolom MIKA.
+
+    MIKA memiliki dua kolom teks DI KIRI (SERVICE + TINDAKAN) sebelum kolom harga.
+    - code_x_end  : batas kanan kolom SERVICE (kode item)
+    - name_x_end  : batas kanan kolom TINDAKAN (nama item / kolom nama)
+    - cols        : list (label, x0, x1) untuk kolom harga
+    - y_header    : y0 baris header kolom
+    - y_header_last_row : y0 baris header paling bawah (kalau multi-baris)
+    """
+    cols:               list[tuple[str, float, float]]
+    code_x_end:         float   # batas kanan kolom SERVICE
+    name_x_end:         float   # batas kanan kolom TINDAKAN (= x0 kolom harga pertama - gap)
+    y_header:           float = 0.0
+    y_header_last_row:  float = 0.0
+    y_header_end:       float = 0.0
+    is_golongan:        bool = False  # True jika satu-satunya kolom "harga" adalah GOLONGAN (teks klasifikasi, bukan Rp)
+    golongan_leading:   bool = False  # True jika kolom GOLONGAN dicetak PALING KIRI (sebelum kode & nama),
+                                       # bukan di kanan seperti kolom harga biasa — lihat detect_column_map()
+
+    @property
+    def col_cx(self) -> list[float]:
+        return [(x0 + x1) / 2 for _, x0, x1 in self.cols]
+
+
+def _split_span_by_tokens(sp: Span, tokens: list[str]) -> list[Span]:
+    """Pecah SATU objek Span jadi beberapa Span baru sesuai `tokens`
+    (substring-substring dari sp.text, urut), dengan x0/x1 baru dihitung
+    proporsional dari posisi karakter tiap token di teks asli."""
+    txt = sp.text
+    n = len(txt)
+    w = sp.x1 - sp.x0
+    if n == 0 or w <= 0:
+        return [sp]
+    result: list[Span] = []
+    search = 0
+    for tok in tokens:
+        pos = txt.find(tok, search)
+        if pos < 0:
+            return [sp]
+        r0 = pos / n
+        r1 = (pos + len(tok)) / n
+        result.append(Span(
+            text=tok,
+            x0=round(sp.x0 + r0 * w, 1),
+            y0=sp.y0,
+            x1=round(sp.x0 + r1 * w, 1),
+            y1=sp.y1,
+            bold=sp.bold,
+            font=sp.font,
+            size=sp.size,
+        ))
+        search = pos + len(tok)
+    return result
+
+
+def _is_recognized_class_label(text: str) -> bool:
+    t = text.strip().strip(",")
+    if not t:
+        return False
+    u = t.upper()
+    return (u in MIKA_CLASS_TOKENS
+            or normalize_col_name_mika(t) in MIKA_CLASS_TOKENS
+            or _is_icu_related(t)
+            or _is_class_combo(t))
+
+
+def split_merged_header_span(sp: Span) -> list[Span]:
+    """
+    Pecah SATU span header kolom yang menyatukan 2 label kolom kelas harga
+    tanpa jarak yang cukup untuk ke-split alami oleh PDF (mis. header
+    'Kelas III, ODC Rawat Jalan' yang SEHARUSNYA jadi 2 kolom terpisah:
+    'Kelas III, ODC' dan 'Rawat Jalan' — kejadian ini teramati di sebagian
+    halaman PDF Sidoarjo, kemungkinan krn lebar kolom NAMA LAYANAN
+    bervariasi antar halaman sehingga kerning PDF kadang menyatukan 2
+    header yang berdekatan jadi satu span PDF).
+
+    Tanpa split ini, salah satu kolom kelas harga hilang total dari
+    col_map, yang lalu bikin SEMUA kolom di kanannya salah tertempel
+    (nearest-cx matching di assign_prices_mika jadi kacau).
+
+    Strategi SENGAJA SANGAT SEMPIT (bukan pencarian titik potong generik):
+    hanya pecah kalau span diakhiri persis dengan "RAWAT JALAN" DAN sisa
+    teks di depannya sendiri sudah dikenali sebagai label kelas kombinasi
+    yang sah (mis. "Kelas III, ODC"). "RAWAT JALAN" dipilih sebagai satu-
+    satunya pemicu split karena ia SELALU kolom paling kanan/terakhir di
+    tabel MIKA (bukan bagian tengah dari kombinasi kolom ICU/ICCU/NICU/
+    PICU/dst yang harus tetap menyatu jadi SATU kolom). Pendekatan titik-
+    potong generik sempat dicoba dan JUSTRU merusak kombo ICU (mis. token
+    "PICU" ikut kepisah sendiri dari "ICU, ICCU, NICU, PICU" krn "PICU"
+    kebetulan juga token kelas yang sah) — makanya scope-nya dipersempit
+    ke pola spesifik ini saja.
+    """
+    txt = sp.text.strip()
+    m = re.match(r"^(.*\S)\s+(RAWAT\s+JALAN)$", txt, re.IGNORECASE)
+    if not m:
+        return [sp]
+    left, right = m.group(1).strip().rstrip(","), m.group(2).strip()
+    if left and _is_recognized_class_label(left):
+        return _split_span_by_tokens(sp, [left, right])
+    return [sp]
+
+
+def _find_service_col(rows: list[list[Span]]) -> Optional[float]:
+    """
+    Cari x1 (batas kanan) kolom SERVICE dari baris header.
+    Mencari span berteks "SERVICE" yang boleh bold atau tidak.
+    """
+    for row in rows:
+        for sp in row:
+            if sp.text.strip().upper() == "SERVICE":
+                return sp.x1
+    return None
+
+
+def _is_golongan_leading(rows: list[list[Span]], golongan_col_x0: float) -> bool:
+    """
+    True jika kolom GOLONGAN dicetak PALING KIRI (sebelum kode & nama item),
+    bukan di kanan seperti kolom kelas harga biasa.
+
+    Pola ini ditemukan di halaman "PENGGOLONGAN OPERASI BEDAH ..." (Cibubur):
+    tiap baris data berbentuk [nilai GOLONGAN] [kode item] [nama item],
+    urutan kiri-ke-kanan — TERBALIK dari asumsi umum parser MIKA (kode+nama
+    di kiri, kolom kelas/harga di kanan). Dideteksi dengan mencari baris di
+    mana span PALING KIRI adalah nilai golongan (mis. "MINOR"/"KECIL") DAN
+    ada span kode item MIKA yang valid di sebelah KANANNYA pada baris yang
+    sama.
+    """
+    for row in rows:
+        if len(row) < 2:
+            continue
+        row_sorted = sorted(row, key=lambda s: s.x0)
+        first = row_sorted[0]
+        if not is_golongan_text(first.text):
+            continue
+        if abs(first.x0 - golongan_col_x0) > 40:
+            continue
+        rest = row_sorted[1:]
+        if any(is_mika_item_code(s.text.strip()) for s in rest):
+            return True
+    return False
+
+
+def detect_column_map_zones(rows: list[list[Span]]) -> list["ColMap"]:
+    """
+    Deteksi SEMUA tabel harga berbeda di SATU halaman, masing-masing dengan
+    struktur kolom sendiri, diurutkan dari atas ke bawah.
+
+    Sebagian halaman MIKA (mis. hal. 7 "TARIF KONSULTASI DOKTER RAWAT JALAN
+    DAN RAWAT INAP") memuat DUA tabel independen bertumpuk vertikal: tabel
+    "Konsultasi Rawat Jalan" (1 kolom "TARIF" saja) diikuti tabel
+    "Konsultasi Rawat Inap" (9 kolom kelas kamar) di bawahnya. detect_
+    column_map() versi lama hanya memilih SATU header terbaik untuk seluruh
+    halaman (skor tertinggi = jumlah token kelas persis) — pada halaman
+    begini header tabel KEDUA (9 kolom) selalu menang skor dibanding
+    header tabel PERTAMA (1 kolom), sehingga struktur 9-kolomnya "menimpa"
+    baris-baris tabel PERTAMA juga: harga TARIF tunggal salah tertempel ke
+    kolom kelas kamar pertama (mis. "III/ODC"), sementara kolom kelas kamar
+    lainnya kosong.
+
+    Fungsi ini memindai SEMUA baris kandidat header (bukan cuma satu
+    "terbaik"), memanggil detect_column_map() ulang mulai dari tiap
+    kandidat (fungsi itu sendiri sudah relatif terhadap list yang
+    diterima), lalu melompat ke baris setelah header tsb selesai sebelum
+    melanjutkan pencarian kandidat berikutnya — supaya baris header
+    multi-baris yang sama tidak terhitung dua kali sebagai 2 tabel
+    terpisah.
+
+    PENTING: baris yang punya kode item MIKA asli (is_mika_item_code) TIDAK
+    PERNAH dianggap awal tabel baru — baris sub-header/data yang kebetulan
+    memuat token kelas baru yang generik (mis. "OPRD990007 DOKTER
+    OPERATOR", sah sebagai sales_item_type di DALAM satu tabel yang sama,
+    bukan tabel baru) jangan sampai memicu pemisahan zona palsu.
+    """
+    zones: list[ColMap] = []
+    n = len(rows)
+    idx = 0
+    while idx < n:
+        row = rows[idx]
+        texts = [s.text.strip().upper() for s in row]
+        is_candidate = (
+            not any(is_price_text(s.text) for s in row)
+            and not any(is_mika_item_code(s.text.strip()) for s in row)
+            and (_tokens_match_mika(texts, 1) or any(_is_icu_related(t) for t in texts))
+        )
+        if not is_candidate:
+            idx += 1
+            continue
+        # PENTING: batasi jendela pencarian ke beberapa baris SETELAH idx
+        # saja (bukan seluruh sisa halaman) — detect_column_map() memilih
+        # best_row berdasarkan SKOR TERTINGGI (jumlah token kelas persis) di
+        # seluruh list yang diberikan. Kalau di-pass seluruh sisa halaman,
+        # dan ada tabel LAIN yang skornya lebih tinggi jauh di bawah (mis.
+        # tabel RAWAT INAP 9-kolom vs tabel RAWAT JALAN 1-kolom "TARIF" di
+        # atasnya), pencarian akan "melompat" ke tabel yang skornya lebih
+        # tinggi itu dan diam-diam MELEWATI kandidat idx yang sedang
+        # diperiksa — tabel pertama tidak pernah ke-deteksi sebagai zona
+        # sendiri. Header MIKA (termasuk yang multi-baris) tidak pernah
+        # lebih dari beberapa baris, jadi jendela kecil ini cukup.
+        cmap = detect_column_map(rows[idx: idx + 15])
+        if cmap is None:
+            idx += 1
+            continue
+        zones.append(cmap)
+        # Lompat ke baris pertama SETELAH header tabel ini selesai, supaya
+        # baris-baris header yang sudah ke-merge ke tabel ini tidak lagi
+        # dianggap kandidat tabel baru.
+        next_idx = n
+        for j in range(idx + 1, n):
+            if rows[j][0].y0 > cmap.y_header_last_row:
+                next_idx = j
+                break
+        idx = max(next_idx, idx + 1)
+    return zones
+
+
+def detect_column_map(rows: list[list[Span]]) -> Optional["ColMap"]:
+    """
+    Deteksi peta kolom MIKA dari baris header.
+
+    Strategi:
+    1. Cari baris yang mengandung >= 1 token kelas harga MIKA (VIP, II, III, RJ, dst.)
+       DAN tidak mengandung harga angka.
+    2. Di antara kandidat tersebut, pilih yang paling banyak class token (best_row).
+    3. Lakukan upward/downward merge untuk header multi-baris
+       (mis. "I, ICU, INT,\nNICU, PICU,\nPERINA,\nISOLASI" tersebar 4 baris).
+    4. Group span per kolom dengan toleransi cx.
+    5. Deteksi kolom SERVICE (kode) dari header "SERVICE".
+    6. Deteksi kolom TINDAKAN (nama) → name_x_end = x0 kolom harga pertama - gap.
+    """
+    candidates: list[tuple[int, list[Span]]] = []
+
+    for idx, row in enumerate(rows):
+        texts  = [s.text.strip().upper() for s in row]
+        if any(is_price_text(s.text) for s in row):
+            continue
+        if _tokens_match_mika(texts, min_hits=1) or any(_is_icu_related(t) for t in texts):
+            candidates.append((idx, row))
+
+    if not candidates:
+        return None
+
+    best_idx, best_row = max(
+        candidates,
+        key=lambda x: sum(
+            1 for s in x[1]
+            if s.text.strip().upper() in MIKA_CLASS_TOKENS
+        ),
+    )
+
+    # ── Merge header multi-baris ──
+    all_header_spans: list[Span] = list(best_row)
+    header_y0        = best_row[0].y0
+    header_y_end     = max(s.y1 for s in best_row)
+    y_header_last    = header_y0
+    best_row_y0      = header_y0
+
+    # Upward
+    for look_idx in range(best_idx - 1, max(best_idx - 8, -1), -1):
+        look_row = rows[look_idx]
+        look_y0  = look_row[0].y0
+        y_gap    = header_y0 - look_y0
+        if y_gap > 40:
+            break
+        if any(is_price_text(s.text) for s in look_row):
+            break
+        # Baris berisi kode item MIKA asli (mis. "RUAB010001") BUKAN PERNAH
+        # bagian dari header kolom — selalu baris data/sub-header. Tanpa
+        # guard ini, token kelas baru yang generik (mis. "KAMAR BERSALIN",
+        # lihat MIKA_CLASS_TOKENS) bisa ikut ke-merge ke header hanya
+        # karena posisinya kebetulan dekat (<40px), padahal ia teks
+        # sub-header biasa (mis. "RUAB010001 KAMAR BERSALIN"), bukan label
+        # kolom — menambah kolom harga palsu yang selalu kosong.
+        if any(is_mika_item_code(s.text.strip()) for s in look_row):
+            break
+        look_texts = [s.text.strip().upper() for s in look_row]
+        combined_up = " ".join(s.text for s in look_row).strip()
+        is_class   = (_tokens_match_mika(look_texts, 1)
+                      or any(_is_icu_related(t) for t in look_texts)
+                      or any(t in MIKA_CLASS_PREFIX_TOKENS for t in look_texts))
+        all_bold   = all(s.bold for s in look_row)
+        # Skip noise: baris yang berisi HANYA token NON_CLASS
+        all_non_class = all(t in NON_CLASS_TOKENS for t in look_texts if t)
+        if all_non_class:
+            continue
+        # Skip baris judul section/page header (mis. "TARIF JASA KONSULTASI & ADMINISTRASI"
+        # atau "MITRA KELUARGA SLAWI PER JANUARI 2026") — JANGAN pernah ikut di-merge
+        # ke dalam header kolom kelas harga, walau ia bold.
+        if _PAGE_HEADER_RE.match(combined_up) or re.search(r"MITRA\s+KELUARGA", combined_up, re.IGNORECASE):
+            continue
+        if not is_class and len(combined_up) > 25:
+            # Baris bold panjang tanpa token kelas → kemungkinan besar judul, bukan header kolom
+            continue
+        if is_class or all_bold:
+            all_header_spans.extend(look_row)
+            header_y0  = min(header_y0, look_y0)
+            header_y_end = max(header_y_end, max(s.y1 for s in look_row))
+        else:
+            break
+
+    # Downward
+    for look_idx in range(best_idx + 1, min(best_idx + 8, len(rows))):
+        look_row = rows[look_idx]
+        look_y0  = look_row[0].y0
+        y_gap    = look_y0 - best_row_y0
+        if y_gap > 40:
+            break
+        if any(is_price_text(s.text) for s in look_row):
+            break
+        # Lihat catatan guard yang sama di loop upward di atas.
+        if any(is_mika_item_code(s.text.strip()) for s in look_row):
+            break
+        look_texts = [s.text.strip().upper() for s in look_row]
+        is_class   = (_tokens_match_mika(look_texts, 1)
+                      or any(_is_icu_related(t) for t in look_texts)
+                      or any(t in MIKA_CLASS_PREFIX_TOKENS for t in look_texts))
+        all_bold   = all(s.bold for s in look_row)
+        # Jangan masukkan baris section panjang
+        combined = " ".join(s.text for s in look_row).strip()
+        if len(combined) > 60 and not is_class:
+            break
+        if is_class or all_bold:
+            all_header_spans.extend(look_row)
+            header_y_end  = max(header_y_end, max(s.y1 for s in look_row))
+            y_header_last = look_y0
+        else:
+            break
+
+    # Pecah span header yang kebetulan menyatukan 2 label kolom kelas harga
+    # (lihat docstring split_merged_header_span) SEBELUM grouping, supaya
+    # tidak ada kolom yang hilang gara-gara 1 span PDF membawa 2 label.
+    all_header_spans = [
+        ns for s in all_header_spans for ns in split_merged_header_span(s)
+    ]
+
+    all_header_spans.sort(key=lambda s: s.x0)
+
+    # ── Grouping span header berdasarkan cx ──
+    # Kolom ICU multi-baris bisa punya cx berbeda; pakai toleransi lebih longgar: 35px
+    _GROUP_TOL = 35.0
+    # Tapi jika ada banyak kelas di best_row dengan gap kecil, adaptif
+    _best_class_cxs = sorted(
+        s.cx for s in best_row
+        if s.text.strip().upper() in MIKA_CLASS_TOKENS or _is_icu_related(s.text)
+    )
+    if len(_best_class_cxs) >= 2:
+        _min_gap = min(
+            _best_class_cxs[i+1] - _best_class_cxs[i]
+            for i in range(len(_best_class_cxs) - 1)
+        )
+        if _min_gap < _GROUP_TOL:
+            _GROUP_TOL = max(5.0, _min_gap * 0.45)
+
+    def _is_class_token_span(sp: Span) -> bool:
+        # PENTING: rstrip(",") dulu — di header multi-baris, kata pertama
+        # suatu kombo sering dicetak dengan koma trailing (mis. "Kelas
+        # III," di baris tersendiri sebelum "ODC" di baris berikutnya,
+        # atau "ICU, ICCU, NICU, PICU," sebelum baris "UTAMA, ..."). Tanpa
+        # rstrip ini, "KELAS III," (dengan koma) tidak match token
+        # "KELAS III" (tanpa koma) di MIKA_CLASS_TOKENS → span itu
+        # dianggap BUKAN token kelas → grouping menolak menggabungkannya
+        # dengan grup kelas asli di sebelahnya (lihat guard
+        # `_grp_is_class != _sp_is_class` di bawah) → kolom "Kelas III,
+        # ODC" pecah jadi cuma "ODC" saja, "Kelas III" hilang dari label
+        # (walau x0/x1 kolom tetap benar karena itu cuma soal PENAMAAN).
+        u = sp.text.strip().upper().rstrip(",")
+        return (u in MIKA_CLASS_TOKENS or normalize_col_name_mika(u) in MIKA_CLASS_TOKENS
+                or _is_icu_related(u) or u in MIKA_CLASS_PREFIX_TOKENS
+                or u in MIKA_CLASS_SUFFIX_TOKENS or _is_class_combo(u))
+
+    groups: list[list[Span]] = []
+    for sp in all_header_spans:
+        placed = False
+        for grp in groups:
+            grp_cx = sum(s.cx for s in grp) / len(grp)
+            # Dua span dari BARIS FISIK (y0) yang sama pasti kolom berbeda —
+            # jangan pernah digabung, walau cx-nya kebetulan berdekatan.
+            # Catatan: ini dicek lewat y0 aktual span, BUKAN lewat
+            # "sama-sama berasal dari best_row", karena baris header 2-baris
+            # (mis. "PRESIDENT" / "SUITE" di bawahnya) kadang ikut terkelompok
+            # ke satu "row" yang sama oleh group_into_rows (y_tol), padahal
+            # y0 keduanya tetap berbeda dan justru HARUS digabung menjadi satu
+            # kolom ("PRESIDENT SUITE").
+            _same_line = any(abs(sp.y0 - s.y0) <= 1.5 for s in grp)
+            if _same_line:
+                continue  # baris fisik sama → pasti kolom berbeda, jangan merge
+            # Jangan gabungkan span non-kelas (mis. judul section) ke grup yang
+            # sudah berisi token kelas murni (mis. VIP) — ini penyebab kolom
+            # kelas "tertelan" oleh judul section yang kebetulan berdekatan.
+            _grp_is_class = any(_is_class_token_span(s) for s in grp)
+            _sp_is_class  = _is_class_token_span(sp)
+            if _grp_is_class != _sp_is_class:
+                continue
+            if abs(sp.cx - grp_cx) <= _GROUP_TOL:
+                grp.append(sp)
+                placed = True
+                break
+        if not placed:
+            groups.append([sp])
+
+    # ── Konversi grup → kolom harga ──
+    raw_cols: list[tuple[str, float, float]] = []
+    code_x_end = 0.0   # batas kanan kolom SERVICE
+    name_x_end_raw = 0.0  # batas kanan kolom TINDAKAN (heuristik dari span header)
+
+    for grp in groups:
+        grp_sorted = sorted(grp, key=lambda s: (s.y0, s.x0))
+        parts = []
+        for sp in grp_sorted:
+            u = sp.text.strip().upper()
+            # Skip NON_CLASS: SERVICE, TINDAKAN, dll.
+            if u in NON_CLASS_TOKENS:
+                if u in ("SERVICE", "KODE", "KODE LAYAN"):
+                    code_x_end = max(code_x_end, sp.x1)
+                elif u == "TINDAKAN":
+                    name_x_end_raw = max(name_x_end_raw, sp.x1)
+                continue
+            # Skip year
+            if _YEAR_HEADER_RE.match(u):
+                continue
+            if u and u not in parts:
+                parts.append(u)
+
+        if not parts:
+            continue
+
+        col_name_raw = " ".join(parts).strip()
+        # Normalkan — untuk ICU combo, gabungkan semua sub-token ICU
+        if _is_icu_related(col_name_raw) or _is_class_combo(col_name_raw):
+            # Buat label canonical dari semua sub-token. Gabungkan "KELAS"
+            # dengan angka romawi setelahnya (mis. "KELAS", "I" → "KELAS I")
+            # supaya tidak terpecah jadi dua token terpisah, dan pakai "/"
+            # sebagai pemisah (mengikuti gaya penulisan label MIKA di PDF).
+            raw_tokens = [p.strip() for p in re.split(r"[\s,./&\-]+", col_name_raw) if p.strip()]
+            sub_tokens: list[str] = []
+            i = 0
+            while i < len(raw_tokens):
+                t = raw_tokens[i].upper()
+                if t == "KELAS" and i + 1 < len(raw_tokens):
+                    sub_tokens.append(f"KELAS {raw_tokens[i + 1].upper()}")
+                    i += 2
+                elif (t == "UTAMA" and i + 1 < len(raw_tokens)
+                      and raw_tokens[i + 1].upper() in ("A", "B")):
+                    sub_tokens.append(f"UTAMA {raw_tokens[i + 1].upper()}")
+                    i += 2
+                else:
+                    sub_tokens.append(t)
+                    i += 1
+            # Dedup sambil mempertahankan urutan
+            seen_tok = set()
+            dedup_tokens = []
+            for t in sub_tokens:
+                if t not in seen_tok:
+                    seen_tok.add(t)
+                    dedup_tokens.append(t)
+            col_name = "/".join(dedup_tokens)
+        else:
+            col_name = normalize_col_name_mika(col_name_raw)
+            # Header 2-baris "GOLONGAN\nOPERASI" (label lengkap "Golongan
+            # Operasi") ke-merge jadi "GOLONGAN OPERASI" di sini — normalkan
+            # balik ke "GOLONGAN" saja supaya nama kolom output tetap
+            # konsisten dengan varian PDF lain yang cuma cetak "GOLONGAN"
+            # satu baris (mis. Sidoarjo), dan supaya lolos filter token
+            # kelas di bawah (yang mengenal "GOLONGAN", bukan "GOLONGAN
+            # OPERASI").
+            if col_name.startswith("GOLONGAN"):
+                col_name = "GOLONGAN"
+
+        x0_grp = min(s.x0 for s in grp)
+        x1_grp = max(s.x1 for s in grp)
+
+        # Hanya masukkan kolom yang dikenali sebagai kelas harga
+        if (col_name in MIKA_CLASS_TOKENS
+                or _is_icu_related(col_name)
+                or _is_class_combo(col_name_raw)
+                or col_name in {"TARIF", "HARGA", "BIAYA"}):
+            raw_cols.append((col_name, x0_grp, x1_grp))
+
+    if not raw_cols:
+        return None
+
+    raw_cols.sort(key=lambda c: c[1])
+
+    # Deduplikasi
+    deduped: list[tuple[str, float, float]] = []
+    seen: dict[str, float] = {}
+    for name, x0, x1 in raw_cols:
+        if name in seen and abs(x0 - seen[name]) < 35:
+            continue
+        seen[name] = x0
+        deduped.append((name, x0, x1))
+
+    if not deduped:
+        return None
+
+    # Perlu >= 1 kolom harga (boleh single-tarif)
+    first_price_x = deduped[0][1]
+
+    # Heuristik name_x_end:
+    # Jika TINDAKAN ada di header → gunakan x1 TINDAKAN
+    # Else: gunakan x0 kolom harga pertama - gap kecil
+    if name_x_end_raw > 0:
+        name_x_end = name_x_end_raw
+    else:
+        name_x_end = first_price_x - 5.0
+
+    # Heuristik code_x_end:
+    # Jika SERVICE header ditemukan, code_x_end sudah ter-set.
+    # Jika tidak, coba deteksi dari data: kolom kode MIKA biasanya x0 < 80
+    # dan kolom nama x0 ~ 80-200. Kita set default kecil.
+    if code_x_end == 0.0:
+        code_x_end = 80.0  # default fallback
+
+    is_golongan = len(deduped) == 1 and deduped[0][0] == "GOLONGAN"
+    golongan_leading = (
+        is_golongan and _is_golongan_leading(rows, deduped[0][1])
+    )
+
+    return ColMap(
+        cols=deduped,
+        code_x_end=code_x_end,
+        name_x_end=name_x_end,
+        y_header=header_y0,
+        y_header_last_row=y_header_last,
+        y_header_end=header_y_end,
+        is_golongan=is_golongan,
+        golongan_leading=golongan_leading,
+    )
+
+
+# ─────────────────────────────────────────────────────────────
+# PAGE HEADER DETECTION
+# ─────────────────────────────────────────────────────────────
+
+def detect_page_headers(
+    rows: list[list[Span]],
+    col_map_y_header: float = 9999.0,
+) -> list[tuple[float, str]]:
+    """
+    Deteksi baris judul section (header halaman MIKA).
+    Format: "TARIF TINDAKAN POLI PENYAKIT DALAM MITRA KELUARGA SLAWI PER JANUARI 2026"
+    → section = "TARIF TINDAKAN POLI PENYAKIT DALAM"
+
+    Banyak halaman MIKA memakai judul TANPA kata "TARIF" di depan (mis.
+    "POLI SPESIALIS BEDAH UMUM", "SEWA ALAT MEDIS & GAS MEDIS"). Judul-judul
+    ini tidak bisa dikenali lewat regex prefix "TARIF" saja, sehingga section
+    lama (dari halaman sebelumnya) tidak pernah ter-update dan "menempel"
+    keliru ke banyak halaman berikutnya. Sinyal yang jauh lebih andal: baris
+    judul MIKA SELALU diikuti tepat oleh baris "PER <bulan> <tahun>" (boleh
+    diselingi baris "MITRA KELUARGA <cabang>") tak lama di bawahnya. Dipakai
+    di sini sebagai pengecekan posisi tambahan di luar pengecekan prefix.
+    """
+    n = len(rows)
+    headers: list[tuple[float, str]] = []
+    consumed_wrap_idxs: set[int] = set()
+    for idx, row in enumerate(rows):
+        if idx in consumed_wrap_idxs:
+            # Baris ini sudah "dipakai" sebagai lanjutan judul 2-baris milik
+            # baris judul SEBELUMNYA (mis. baris ke-2 "PENYAKIT KANDUNGAN"
+            # dari judul "PENGGOLONGAN OPERASI KEBIDANAN DAN"). Tanpa skip
+            # ini, baris lanjutan tsb ikut diproses lagi sebagai judul
+            # section-nya SENDIRI (karena ia sendiri juga diikuti "MITRA
+            # KELUARGA .../TAHUN ..." tak lama di bawahnya) → event section
+            # baru yang lebih rendah row_y-nya (dan karena itu lebih
+            # belakangan diproses di parse_page) MENIMPA judul gabungan yang
+            # sudah benar dengan cuma potongan baris ke-2-nya saja.
+            continue
+        combined = " ".join(s.text.strip() for s in row).strip()
+        if not combined:
+            continue
+        if any(is_price_text(s.text) for s in row):
+            continue
+        is_bold_row = any(s.bold for s in row)
+        row_y = row[0].y0
+
+        # Skip header kolom
+        texts_up = [s.text.strip().upper() for s in row]
+        if sum(1 for t in texts_up if t in MIKA_CLASS_TOKENS) >= 2:
+            continue
+
+        # Baris ini sendiri adalah baris "MITRA KELUARGA ..." atau "PER ...
+        # <tahun>" → bukan judul, jangan pernah diproses sebagai section.
+        if is_mitra_keluarga_title_line(combined) or _PER_DATE_LINE_RE.match(combined) or _TAHUN_LINE_RE.match(combined):
+            continue
+
+        is_title_by_prefix = bool(_PAGE_HEADER_RE.match(combined))
+
+        is_title_by_position = False
+        title_wrap_parts: list[str] = []
+        if row_y < col_map_y_header:
+            prev_y = row_y
+            for nxt in range(idx + 1, min(idx + 6, n)):
+                nrow = rows[nxt]
+                ncombined = " ".join(s.text.strip() for s in nrow).strip()
+                ny = nrow[0].y0
+                # Gap dihitung dari BARIS SEBELUMNYA (rolling), bukan dari
+                # baris judul asli — supaya judul 2-baris (mis. "PENGGOLONGAN
+                # OPERASI KEBIDANAN DAN" / "PENYAKIT KANDUNGAN") atau variasi
+                # jarak antar-baris antar-template halaman (ukuran font beda
+                # per section) tidak memutus pencarian sebelum sempat sampai
+                # ke baris tanggal/"TAHUN <tahun>"-nya.
+                if ny - prev_y > 25:
+                    break
+                prev_y = ny
+                if _PER_DATE_LINE_RE.match(ncombined) or _TAHUN_LINE_RE.match(ncombined):
+                    is_title_by_position = True
+                    break
+                if is_mitra_keluarga_title_line(ncombined):
+                    # baris "MITRA KELUARGA <cabang>" di antara judul dan
+                    # baris tanggal → lanjut cari baris tanggalnya
+                    continue
+                # Baris judul yang wrap ke baris ke-2 (mis. "PENGGOLONGAN
+                # OPERASI KEBIDANAN DAN" → "PENYAKIT KANDUNGAN"): tetap
+                # lanjutkan pencarian selama baris ini sendiri BUKAN header
+                # kolom/harga (baris judul wrap selalu huruf kapital semua,
+                # pendek, tanpa kode item/harga).
+                ntexts_up = [s.text.strip().upper() for s in nrow]
+                if (ncombined and ncombined.isupper()
+                        and not any(is_price_text(s.text) for s in nrow)
+                        and not any(t in MIKA_CLASS_TOKENS for t in ntexts_up)
+                        and not any(is_mika_item_code(s.text.strip()) for s in nrow)):
+                    title_wrap_parts.append(ncombined)
+                    consumed_wrap_idxs.add(nxt)
+                    continue
+                # Baris lain yang tak terkait → hentikan pencarian
+                break
+
+        if is_title_by_prefix or is_title_by_position:
+            # PENTING: syarat posisi (row_y < col_map_y_header) WAJIB di
+            # sini, tidak boleh "dilewati" hanya karena baris bold
+            # (is_bold_row). Sebelumnya "is_bold_row OR row_y <
+            # col_map_y_header" membuat sub-header DI DALAM tabel yang
+            # kebetulan bold DAN kebetulan berawalan "TARIF" (mis. "TARIF
+            # TINDAKAN MEDIS KHUSUS" tepat di bawah tabel "TARIF TINDAKAN
+            # MEDIS", hal. 14 PDF Sidoarjo) ikut lolos jadi section baru
+            # walau posisinya jelas di BAWAH baris header kolom — menimpa
+            # section asli halaman dan bikin sales_item_type item-item di
+            # bawahnya kosong. Judul section MIKA yang sah SELALU tercetak
+            # di atas tabel (di atas col_map_y_header); kalau ada baris
+            # bold berawalan "TARIF" tapi posisinya di bawah itu, ia adalah
+            # sub-header di dalam tabel, bukan judul section baru.
+            if row_y < col_map_y_header:
+                full_title = " ".join([combined] + title_wrap_parts).strip()
+                cleaned = clean_section_title(full_title)
+                headers.append((row_y, cleaned))
+
+    return headers
+
+
+# ─────────────────────────────────────────────────────────────
+# ROW CLASSIFICATION
+# ─────────────────────────────────────────────────────────────
+
+def is_section_header_mika(row: list[Span], col_map: ColMap) -> bool:
+    """
+    Baris section/sub-header (sales_item_type) MIKA.
+
+    Catatan penting: flag bold PDF pada dokumen ini TIDAK konsisten dipakai
+    (banyak baris sub-header, termasuk yang berkode seperti
+    "CATA010001 Angiografi Koroner", ternyata tidak ber-flag bold sama
+    sekali). Jadi ciri utamanya BUKAN bold, melainkan: berada di dalam
+    kolom tabel, boleh punya atau tidak item code, TAPI PASTI TIDAK
+    punya nilai kelas harga (harga) sama sekali.
+
+    Supaya baris ini tidak "menelan" baris lanjutan nama item yang wrap
+    ke baris berikutnya (mis. lanjutan nama yang diawali huruf kecil,
+    "(", atau "-"), maupun baris footnote/catatan di bawah tabel, baris
+    tanpa kode & tanpa bold HANYA dianggap sub-header jika terlihat
+    seperti label kategori baru (diawali huruf kapital).
+    """
+    if any(is_price_text(s.text) for s in row):
+        return False
+    # Halaman tabel GOLONGAN (lihat ColMap.is_golongan): nilai selnya berupa
+    # label teks ("Kecil"/"Sedang 1"/dst), bukan Rp, jadi tidak lolos
+    # is_price_text di atas — perlakukan baris begini sebagai baris data juga
+    # (bukan sub-header), sama seperti baris berharga Rp biasa.
+    if col_map.is_golongan and any(is_golongan_text(s.text) for s in row):
+        return False
+    # Baris yang harga-nya gagal ter-pecah jadi span terpisah (mis. nama
+    # item panjang menyatu dengan semua angka harga dalam SATU span PDF,
+    # sehingga tidak lolos is_price_text di atas) tetap mengandung 2+ pola
+    # angka beruntun (mis. "1,267,000") — anggap sebagai baris berharga
+    # juga supaya tidak salah tertangkap jadi sales_item_type.
+    if any(len(re.findall(r"\d{1,3}(?:[.,]\d{3})+", s.text)) >= 2 for s in row):
+        return False
+    # Baris hanya berisi kelas kamar token (= baris header kolom) → skip
+    texts_up = [s.text.strip().upper() for s in row]
+    if sum(1 for t in texts_up if t in MIKA_CLASS_TOKENS) >= 2:
+        return False
+
+    combined = " ".join(s.text.strip() for s in sorted(row, key=lambda s: s.x0)).strip()
+    if not combined:
+        return False
+    # Footnote / catatan kaki / bullet fasilitas → bukan sub-header
+    if _looks_like_facility_note(combined):
+        return False
+    if _LETTERED_NOTE_RE.match(combined) or _FOOTNOTE_KEYWORD_RE.match(combined):
+        return False
+    # Watermark "CONTROLLED COPY" atau nomor halaman berdiri sendiri
+    if "CONTROLLED COPY" in combined.upper():
+        return False
+    if re.fullmatch(r"\d{1,4}", combined):
+        return False
+
+    has_code = any(
+        s.x0 < col_map.code_x_end + 10 and is_mika_item_code(s.text.strip())
+        for s in row
+    )
+    is_bold_row = any(s.bold for s in row)
+    if has_code or is_bold_row:
+        return True
+
+    # Tanpa kode & tanpa bold: hanya anggap sub-header jika diawali huruf
+    # kapital (bukan lanjutan nama item yang wrap, yang biasanya diawali
+    # huruf kecil / "(" / "-").
+    first_c = combined[0]
+    if first_c.islower() or first_c in "(-":
+        return False
+    return True
+
+
+def is_mitra_keluarga_title_line(combined: str) -> bool:
+    """True jika baris adalah baris ke-2 judul halaman: 'MITRA KELUARGA ... PER ... 2026'."""
+    return bool(_MITRA_KELUARGA_LINE_RE.match(combined.strip()))
+
+
+def is_sales_item_type_with_code(row: list[Span], col_map: ColMap) -> tuple[bool, str, str]:
+    """
+    Deteksi pola sales_item_type paling umum di MIKA:
+    baris punya kode item (di kolom SERVICE), TIDAK ada harga di kolom
+    kelas manapun. Ini BUKAN data row (data row berkode selalu disertai
+    harga), melainkan sub-header/kategori seperti:
+      "IGDJ000000  Tindakan Igd"
+      "CATA010001  Angiografi Koroner"
+    Mengembalikan (True, nama_type, kode_item) jika cocok. Kode item ini
+    juga jadi item_code default untuk baris-baris data di bawahnya yang
+    tidak punya kode sendiri (mis. "Jasa dr Operator", "Ruang Angiografi").
+    """
+    if any(is_price_text(s.text) for s in row):
+        return False, "", ""
+    if col_map.is_golongan and any(is_golongan_text(s.text) for s in row):
+        return False, "", ""
+    code_spans = [
+        s for s in row
+        if s.x0 < col_map.code_x_end + 10 and is_mika_item_code(s.text.strip())
+    ]
+    if not code_spans:
+        return False, "", ""
+    code_str = code_spans[0].text.strip().upper()
+    # Ambil semua teks selain si kode sebagai nama type
+    code_texts = {s.text.strip() for s in code_spans}
+    name_parts = [
+        s.text.strip() for s in sorted(row, key=lambda s: s.x0)
+        if s.text.strip() and s.text.strip() not in code_texts
+    ]
+    type_name = " ".join(name_parts).strip()
+    return bool(type_name), type_name, code_str
+
+
+def is_data_row_mika(row: list[Span], col_map: ColMap) -> bool:
+    """
+    Baris data MIKA: ada harga di kolom kanan DAN ada teks di kolom nama/kode.
+    """
+    has_price = any(
+        (is_price_text(s.text)
+         or s.text.strip() == "-"
+         or (col_map.is_golongan and is_golongan_text(s.text)))
+        # Margin diperbesar dari 25→60: nilai harga MIKA rata-kanan, jadi
+        # angka BESAR (mis. "1.363.000", 9 karakter) dirender jauh lebih
+        # LEBAR dari label header kolom pertama ("Suite", 5 karakter) —
+        # sisi kiri (x0) angka besar itu bisa nongol lebih ke kiri dari
+        # name_x_end-25, khususnya utk kolom harga PALING KIRI (Suite)
+        # yang cuma berjarak tipis dari name_x_end. Margin 25 kadang
+        # motong span-nya duluan sebelum sempat dicek is_price_text(),
+        # bikin nilai Suite hilang/kosong padahal kolomnya sendiri sudah
+        # benar terdeteksi. is_price_text() di atas tetap jadi penyaring
+        # utama (bukan cuma posisi) jadi margin lebih longgar di sini aman.
+        and s.x0 >= col_map.name_x_end - 60
+        for s in row
+    )
+    has_name = any(
+        s.x0 < col_map.name_x_end + 10
+        and not is_price_text(s.text)
+        and s.text.strip()
+        and s.text.strip() != "-"
+        for s in row
+    )
+    return has_price and has_name
+
+
+# ─────────────────────────────────────────────────────────────
+# PRICE & NAME EXTRACTION
+# ─────────────────────────────────────────────────────────────
+
+def assign_prices_mika(
+    row: list[Span],
+    col_map: ColMap,
+    x_tol: float = 45.0,
+) -> tuple[dict[str, Optional[int]], dict[str, str]]:
+    col_names = [c[0] for c in col_map.cols]
+    col_cxs   = col_map.col_cx
+    col_x0s   = [c[1] for c in col_map.cols]
+    prices_int: dict[str, Optional[int]] = {c: None for c in col_names}
+    prices_raw: dict[str, str]           = {c: ""   for c in col_names}
+
+    n = len(col_names)
+
+    for sp in row:
+        # Margin 60 (lihat catatan panjang di is_data_row_mika di atas):
+        # jangan buang span harga rata-kanan yang lebar (angka besar) hanya
+        # krn x0-nya nongol sedikit ke kiri dari name_x_end.
+        if sp.x0 < col_map.name_x_end - 60:
+            continue
+        txt = sp.text.strip()
+        if not txt:
+            continue
+        is_golongan_val = col_map.is_golongan and is_golongan_text(txt)
+        if not (is_price_text(txt) or txt == "-" or is_golongan_val):
+            continue
+
+        sp_cx = sp.cx
+
+        # Penentuan kolom: berbasis RENTANG batas kiri kolom (col.x0), BUKAN
+        # jarak-terdekat-ke-titik-tengah (cx) header. Kenapa: nilai harga di
+        # MIKA rata-KANAN dalam kolomnya, sedangkan label header (mis.
+        # "Suite") sering jauh lebih pendek dari lebar kolom dan cenderung
+        # rata-kiri/tengah — akibatnya cx ANGKA (yang mepet ke tepi kanan
+        # kolom) bisa lebih dekat ke cx HEADER KOLOM SEBELAH KANANNYA
+        # ketimbang ke cx header kolomnya sendiri, khususnya di tabel
+        # berkolom sempit (mis. tabel 6-kolom Suite/Eksekutif/ICU-combo/
+        # Kelas II/Kelas III,ODC/Rawat Jalan). Nearest-cx yang lama sempat
+        # salah menempatkan nilai "Suite" ke kolom "Eksekutif" dsb secara
+        # sistematis di halaman-halaman begini. Rentang [x0[i], x0[i+1])
+        # jauh lebih stabil karena batas kiri kolom relatif konsisten
+        # (selalu di kiri, mengikuti mulai teks header), tidak terpengaruh
+        # rata kanan-vs-kiri dari isi selnya.
+        best_col = None
+        for i in range(n):
+            lo = col_x0s[i] - 10.0
+            hi = col_x0s[i + 1] if i + 1 < n else float("inf")
+            if lo <= sp_cx < hi:
+                best_col = i
+                break
+
+        if best_col is None:
+            # Fallback nearest-cx (jaga-jaga: nilai di luar rentang kolom
+            # manapun, mis. numerik nyasar jauh ke kiri/kanan tabel).
+            best_dist = float("inf")
+            for i, ccx in enumerate(col_cxs):
+                d = abs(sp_cx - ccx)
+                if d < best_dist:
+                    best_dist = d
+                    best_col  = i
+            if best_col is None or best_dist > x_tol:
+                continue
+
+        name = col_names[best_col]
+        if prices_raw[name]:
+            continue
+        if txt == "-":
+            prices_raw[name] = txt
+            prices_int[name] = None
+        elif is_golongan_val:
+            # Kolom GOLONGAN: nilainya label teks (mis. "Khusus 2"), bukan
+            # Rupiah — simpan apa adanya di raw_price_text, prices_int
+            # tetap None (bukan angka).
+            prices_raw[name] = txt
+            prices_int[name] = None
+        elif is_price_text(txt):
+            prices_raw[name] = txt
+            prices_int[name] = parse_price(txt)
+
+    return prices_int, prices_raw
+
+
+_BULLET_NOTE_RE = re.compile(r"^[•·▪●\-–−]\s*")
+# Poin berlabel huruf kecil: "a. ...", "b. ..." — pola umum untuk catatan/syarat
+# di bawah tabel MIKA (mis. "a. Biaya Administrasi RS..."). HANYA huruf KECIL,
+# karena huruf besar + titik dipakai juga sebagai singkatan nama item yang sah
+# (mis. "V. Cervical AP" = singkatan "Vertebrae Cervical AP").
+_LETTERED_NOTE_RE = re.compile(r"^[a-z]\.\s+\S")
+# Poin bernomor: "1. ...", "2. ..." — pola umum lain untuk catatan/footnote
+# di bawah tabel MIKA (mis. "1. Biaya tersebut belum termasuk ...",
+# "3. Untuk pasien dengan indikasi CITO ... + 30%"). Baris begini BUKAN
+# sales_item_type maupun item, walau kebetulan memuat pola "X% ...".
+_NUMBERED_NOTE_RE = re.compile(r"^\d+\.\s+\S")
+_FOOTNOTE_KEYWORD_RE = re.compile(
+    r"^(catatan\s*:?|keterangan\s*:?|note|tarif\s+diatas|tarif\s+tindakan\s+belum|"
+    r"rev\.?\s*\d|berlaku\s+efektif|harga\s+dapat\s+berubah|"
+    r"biaya\s+administrasi|jasa\s+konsultasi|biaya\s+alkes)",
+    re.IGNORECASE,
+)
+
+
+def _looks_like_facility_note(text: str) -> bool:
+    """
+    True jika teks adalah baris catatan/fasilitas/footnote, bukan nama item.
+    Mencakup pola-pola MIKA:
+    1. Kolom FASILITAS di halaman kamar: daftar '• ...' di antara kolom nama
+       dan kolom harga.
+    2. Footnote di bawah tabel: '− Tarif diatas belum termasuk ...',
+       '− Tarif diatas dapat berubah ...', 'Rev. 00', dll. (memakai bullet
+       minus U+2212 atau dash biasa, dan/atau memuat kata kunci footnote).
+    3. Poin berlabel huruf ("a. ...") atau angka ("1. ...").
+    Baik satu maupun keduanya TIDAK boleh ikut masuk ke item_name.
+    """
+    t = text.strip()
+    if _BULLET_NOTE_RE.match(t):
+        return True
+    if _LETTERED_NOTE_RE.match(t):
+        return True
+    if _NUMBERED_NOTE_RE.match(t):
+        return True
+    if _FOOTNOTE_KEYWORD_RE.match(t):
+        return True
+    return False
+
+
+def extract_item_code_and_name(row: list[Span], col_map: ColMap) -> tuple[str, str]:
+    """
+    Ekstrak kode item (dari kolom SERVICE, x0 kecil) dan
+    nama item (dari kolom TINDAKAN, x0 setelah kolom SERVICE).
+
+    MIKA: Kolom SERVICE adalah kolom paling kiri (x0 < code_x_end).
+          Kolom TINDAKAN adalah kolom kedua dari kiri (x0 antara code_x_end dan name_x_end).
+    """
+    code_spans = [
+        s for s in row
+        if s.x0 < col_map.code_x_end + 10
+        and not is_price_text(s.text)
+        and s.text.strip()
+    ]
+    name_spans_raw = [
+        s for s in row
+        if s.x0 >= col_map.code_x_end - 5
+        and s.x0 < col_map.name_x_end + 10
+        and not is_price_text(s.text)
+        and not (col_map.is_golongan and is_golongan_text(s.text))
+        and s.text.strip()
+    ]
+    name_spans = [s for s in name_spans_raw if not _looks_like_facility_note(s.text)]
+    if not name_spans and name_spans_raw:
+        # Semua kandidat nama kebetulan kena filter facility-note (mis.
+        # tabel yang MEMANG mengawali SETIAP nama item dengan "- ", secara
+        # leksikal identik dengan bullet footnote biasa, mis. hal. 7 "-
+        # Konsultasi Spesialis") — pakai tetap daripada nama kosong.
+        name_spans = name_spans_raw
+
+    # Buang span kode yang ikut masuk ke name_spans
+    code_texts = {s.text.strip() for s in code_spans}
+    name_spans = [s for s in name_spans if s.text.strip() not in code_texts
+                  or s.x0 >= col_map.code_x_end]
+
+    # Kode: cari span yang match pola kode MIKA di kolom kiri
+    item_code = ""
+    for sp in code_spans:
+        if is_mika_item_code(sp.text.strip()):
+            item_code = sp.text.strip().upper()
+            break
+
+    # Jika tidak ada di code_spans, cek name_spans (beberapa PDF taruh kode di awal nama)
+    if not item_code:
+        for sp in sorted(name_spans, key=lambda s: s.x0):
+            if is_mika_item_code(sp.text.strip()):
+                item_code = sp.text.strip().upper()
+                # Hapus dari name_spans agar tidak masuk ke nama
+                name_spans = [s for s in name_spans if s is not sp]
+                break
+
+    # Nama: semua span di kolom nama, diurutkan kiri-kanan
+    name_spans_sorted = sorted(name_spans, key=lambda s: s.x0)
+    name_parts = [s.text.strip() for s in name_spans_sorted
+                  if s.text.strip() and not is_price_text(s.text)]
+
+    # Buang kode dari nama jika terseret
+    if item_code and name_parts and name_parts[0].upper() == item_code:
+        name_parts = name_parts[1:]
+
+    item_name = " ".join(name_parts).strip()
+    # Buang bullet dash di awal nama (mis. "-  Konsultasi Spesialis" →
+    # "Konsultasi Spesialis") — beberapa tabel MIKA mengawali SETIAP nama
+    # item dengan "- " sebagai bullet dekoratif semata, bukan bagian nama.
+    item_name = re.sub(r"^[•·▪●\-–−]\s*", "", item_name).strip()
+
+    # Fallback: jika nama masih mengandung kode di awal (format "CODE - Nama")
+    m = re.match(r"^([A-Za-z]{2,8}\d{3,9}[A-Za-z]?)\s*[-–]\s*(.+)$", item_name.strip())
+    if m and not item_code:
+        item_code = m.group(1).upper()
+        item_name = m.group(2).strip()
+
+    return item_code, item_name
+
+
+# ─────────────────────────────────────────────────────────────
+# DATA STRUCTURES
+# ─────────────────────────────────────────────────────────────
+
+@dataclass
+class TariffItem:
+    hospital:        str
+    file:            str
+    page:            int
+    section:         str
+    sales_item_type: str
+    item_code:       str
+    item_name:       str
+    prices:          dict = field(default_factory=dict)
+    raw_price_text:  dict = field(default_factory=dict)
+
+
+# ─────────────────────────────────────────────────────────────
+# PAGE PARSER
+# ─────────────────────────────────────────────────────────────
+
+def parse_page(
+    page:              fitz.Page,
+    page_num:          int,
+    hospital:          str,
+    filename:          str,
+    inherited_col_map: Optional[ColMap] = None,
+    inherited_section: str = "",
+    inherited_type:    str = "",
+    inherited_item_code: str = "",
+) -> tuple[list[TariffItem], Optional[ColMap], str, str, str]:
+
+    spans = extract_spans(page)
+    if not spans:
+        return [], inherited_col_map, inherited_section, inherited_type, inherited_item_code
+
+    rows = group_into_rows(spans)
+
+    # Halaman "KETENTUAN ..." (mis. "KETENTUAN TINDAKAN MEDIS KAMAR
+    # OPERASI", "KETENTUAN TINDAKAN MEDIS TINDAKAN DI RUANG LAIN...") dan
+    # "GOLONGAN OPERASI ..." (tabel klasifikasi golongan operasi
+    # kecil/sedang/besar/khusus, bukan tabel harga) bukan tabel tarif biasa.
+    # "ATURAN TINDAKAN MEDIS" (khusus Sidoarjo, hal. 3: aturan bagi hasil
+    # dokter operator/anestesi berupa tabel persentase Operasi I/II/III,
+    # aturan CITO, dll.) sama sekali bukan tabel tarif juga — baris di
+    # dalamnya ("Operasi I 100% 100%", "Anak ke-1 = 10% dari...") kalau
+    # tidak dikecualikan akan tertangkap jadi item palsu berharga null.
+    # Kolomnya tidak terstruktur seperti SERVICE/TINDAKAN/kelas-harga, jadi
+    # kalau dideteksi lewat col_map yang ter-inherit dari halaman tarif
+    # sebelumnya, isinya bisa salah tertangkap sebagai item palsu. Deteksi
+    # dari teks di area judul (dekat atas halaman) dan lewati seluruh
+    # ekstraksi item untuk halaman ini — section tetap dilacak.
+    # PENTING: hanya cek baris JUDUL HALAMAN sesungguhnya, yaitu baris
+    # PALING ATAS (rows[0]) — bukan sembarang baris di 250px pertama.
+    # v5 memindai rows[:12] dengan syarat y0<250, yang secara tidak sengaja
+    # ikut mencocokkan sel header kolom "GOLONGAN" (satu kata saja, bagian
+    # dari header 2-baris "GOLONGAN\nOPERASI") pada tabel data absah
+    # "PENGGOLONGAN OPERASI BEDAH ..." (beda dari "GOLONGAN OPERASI ..."
+    # sebagai JUDUL halaman) → seluruh tabel golongan/kode/nama prosedur di
+    # 37 halaman ikut terbuang. Judul halaman MIKA sesungguhnya SELALU baris
+    # pertama pada halaman (diverifikasi di semua varian: "ATURAN TINDAKAN
+    # OPERASI", "KETENTUAN ...", dst.), dan selalu berupa FRASA (>1 kata) —
+    # beda dari label kolom satu-kata seperti "GOLONGAN" saja.
+    if rows:
+        row0 = rows[0]
+        combined_top = " ".join(s.text.strip() for s in row0).strip()
+        combined_top_up = combined_top.strip().upper()
+        if (len(combined_top_up.split()) > 1
+                and (combined_top_up.startswith("KETENTUAN")
+                     or combined_top_up.startswith("GOLONGAN")
+                     or combined_top_up.startswith("ATURAN"))):
+            return [], inherited_col_map, combined_top, "", ""
+
+    # Deteksi col_map — bisa LEBIH DARI SATU tabel per halaman (lihat
+    # detect_column_map_zones()). zones diurutkan dari atas ke bawah;
+    # col_map yang aktif untuk suatu baris berganti begitu row_y melewati
+    # y_header tabel berikutnya.
+    zones = detect_column_map_zones(rows)
+    if not zones:
+        col_map = inherited_col_map
+        if col_map is None:
+            return [], None, inherited_section, inherited_type, inherited_item_code
+        zones = [col_map]
+    col_map = zones[0]
+    next_zone_idx = 1
+
+    # Deteksi section titles — batas atas judul section adalah y_header
+    # tabel PERTAMA di halaman (judul halaman selalu di atas tabel manapun).
+    page_headers = detect_page_headers(rows, col_map_y_header=zones[0].y_header)
+
+    items: list[TariffItem] = []
+    current_section = inherited_section
+    current_type    = inherited_type
+    current_item_code = inherited_item_code
+    next_hdr_idx    = 0
+    last_item: Optional[TariffItem] = None
+    last_header_y: float = -999.0
+
+    for row in rows:
+        row_y = row[0].y0
+
+        # Pindah ke col_map tabel berikutnya begitu baris ini sudah berada
+        # di y_header tabel selanjutnya (multi-tabel per halaman, mis. hal.
+        # 7: "Konsultasi Rawat Jalan" 1-kolom diikuti "Konsultasi Rawat
+        # Inap" 9-kolom). current_type direset supaya sales_item_type dari
+        # tabel sebelumnya tidak "menempel" keliru ke tabel baru.
+        while next_zone_idx < len(zones) and zones[next_zone_idx].y_header <= row_y:
+            col_map = zones[next_zone_idx]
+            current_type = ""
+            current_item_code = ""
+            next_zone_idx += 1
+
+        # Proses section title events
+        while (next_hdr_idx < len(page_headers)
+               and page_headers[next_hdr_idx][0] <= row_y):
+            new_section = page_headers[next_hdr_idx][1]
+            if new_section != current_section:
+                current_type = ""
+                current_item_code = ""
+            current_section = new_section
+            next_hdr_idx += 1
+
+        # Halaman "KETENTUAN ..." (mis. "KETENTUAN TINDAKAN MEDIS KAMAR
+        # OPERASI") bukan tabel tarif, melainkan halaman penjelasan aturan
+        # (mis. persentase bagi hasil dokter operator/anestesi per skenario).
+        # Kolom di halaman ini kebetulan tumpang tindih posisi dengan
+        # col_map tabel tarif sebelumnya (yang ter-inherit), jadi jangan
+        # diekstrak sebagai item — cukup lacak section-nya saja.
+        if (current_section.strip().upper().startswith("KETENTUAN")
+                or current_section.strip().upper().startswith("GOLONGAN")):
+            continue
+
+        # Skip zona header kolom
+        if col_map.y_header <= row_y <= col_map.y_header_last_row + 2:
+            texts_up = [s.text.strip().upper() for s in row]
+            combined_zone = " ".join(s.text for s in sorted(row, key=lambda s: s.x0)).strip()
+            # Baris berkode item (mis. "IGDJ000000 Tindakan Igd") yang nyasar ke
+            # zona header → tetap proses sebagai sales_item_type, jangan di-skip.
+            has_item_code = any(
+                s.x0 < col_map.code_x_end + 10 and is_mika_item_code(s.text.strip())
+                for s in row
+            )
+            if has_item_code and not is_mitra_keluarga_title_line(combined_zone):
+                pass  # lanjut diproses di bawah sebagai section/sub-header row
+            else:
+                # Jika baris ini adalah sub-header (bold, bukan class token) → proses
+                has_class = sum(1 for t in texts_up if t in MIKA_CLASS_TOKENS) >= 1
+                has_price = any(is_price_text(s.text) for s in row)
+                has_icu   = any(_is_icu_related(t) for t in texts_up)
+                has_non_class_label = any(
+                    t.rstrip(":").strip() in NON_CLASS_TOKENS for t in texts_up
+                )
+                if has_class or has_price or has_icu or has_non_class_label:
+                    continue  # ini baris header kolom → skip
+                # else: bold sub-header di zona header → proses sebagai type
+
+        # Tabel "PENGGOLONGAN OPERASI ..." (GOLONGAN di kolom PALING KIRI,
+        # diikuti KODE lalu NAMA — urutan terbalik dari asumsi umum parser
+        # MIKA). Ditangani lewat jalur khusus di sini karena zona
+        # kode/nama/harga standar (code_x_end/name_x_end) tidak berlaku:
+        # GOLONGAN sendiri yang menentukan name_x_end (jadi sangat sempit),
+        # sehingga kode & nama yang sebenarnya ada di KANAN GOLONGAN akan
+        # salah terklasifikasi kalau lewat is_data_row_mika/assign_prices_mika
+        # biasa. Setiap baris data cukup 3 span: [GOLONGAN][KODE][NAMA].
+        if col_map.is_golongan and col_map.golongan_leading:
+            row_sorted = sorted(row, key=lambda s: s.x0)
+            gol_span = next((s for s in row_sorted if is_golongan_text(s.text)), None)
+            if gol_span is not None:
+                rest = [s for s in row_sorted if s is not gol_span]
+                code_span = next(
+                    (s for s in rest if is_mika_item_code(s.text.strip())), None
+                )
+                if code_span is not None:
+                    name_spans = [s for s in rest if s is not code_span]
+                    item_name = " ".join(
+                        s.text.strip() for s in name_spans if s.text.strip()
+                    ).strip()
+                    if item_name:
+                        item = TariffItem(
+                            hospital=hospital,
+                            file=filename,
+                            page=page_num,
+                            section=current_section,
+                            sales_item_type=current_type,
+                            item_code=code_span.text.strip().upper(),
+                            item_name=item_name,
+                            prices={"GOLONGAN": None},
+                            raw_price_text={"GOLONGAN": gol_span.text.strip()},
+                        )
+                        items.append(item)
+                        last_item = item
+                        continue
+            # Baris tanpa pola [GOLONGAN][KODE][NAMA] lengkap: mungkin
+            # lanjutan nama item yang wrap ke baris berikutnya, footnote,
+            # atau baris judul/header — bukan item baru.
+            combined_txt = " ".join(s.text.strip() for s in row_sorted).strip()
+            if (row_y > col_map.y_header_last_row and last_item is not None
+                    and combined_txt
+                    and not _looks_like_facility_note(combined_txt)
+                    and not _FOOTNOTE_KEYWORD_RE.match(combined_txt)
+                    and not is_mitra_keluarga_title_line(combined_txt)
+                    and not _PAGE_HEADER_RE.match(combined_txt)
+                    and not re.fullmatch(r"\d{1,4}", combined_txt)):
+                first_c = combined_txt[0]
+                if (first_c.islower() or first_c in "(-"
+                        or (len(combined_txt) <= 60 and not combined_txt.isupper())):
+                    last_item.item_name = (last_item.item_name + " " + combined_txt).strip()
+            continue
+
+        # Section / sub-header?
+        if is_section_header_mika(row, col_map):
+            combined_full = " ".join(s.text for s in sorted(row, key=lambda s: s.x0)).strip()
+            combined = " ".join(s.text for s in row
+                                if s.x0 < col_map.name_x_end + 40).strip()
+
+            # Baris judul halaman ke-2/ke-3: "MITRA KELUARGA ... PER ...
+            # 2026" atau baris tanggal "PER 1 JANUARI 2026" berdiri
+            # sendiri → SKIP total, jangan pernah masuk ke section maupun
+            # sales_item_type.
+            if is_mitra_keluarga_title_line(combined_full) or _PER_DATE_LINE_RE.match(combined_full) or _TAHUN_LINE_RE.match(combined_full):
+                continue
+
+            if combined and not is_price_text(combined):
+                texts_up = combined.strip().upper()
+                if texts_up in NON_CLASS_TOKENS:
+                    pass  # skip label kolom
+                elif row_y < col_map.y_header and _PAGE_HEADER_RE.match(combined):
+                    # PENTING: hanya terima sebagai JUDUL SECTION baru kalau
+                    # baris ini secara posisi berada DI ATAS baris header
+                    # kolom (row_y < col_map.y_header) — persis judul halaman
+                    # MIKA yang selalu tercetak sebelum tabel kelas harga.
+                    # Tanpa syarat posisi ini, sub-header DI DALAM tabel yang
+                    # kebetulan juga berawalan "TARIF" (mis. "TARIF TINDAKAN
+                    # MEDIS KHUSUS" di bawah tabel "TARIF TINDAKAN MEDIS",
+                    # hal. 14 PDF Sidoarjo) salah dikira judul section baru
+                    # dan MENIMPA section asli — padahal seharusnya jadi
+                    # sales_item_type (lihat cabang else di bawah). Section
+                    # judul halaman yang genuinely di atas tabel sudah
+                    # ditangani lebih dulu oleh detect_page_headers() /
+                    # page_headers event loop di atas; cabang ini cuma
+                    # fallback untuk kasus yang lolos dari situ.
+                    current_section = clean_section_title(combined)
+                    current_type    = ""
+                    current_item_code = ""
+                elif _PERCENT_TEXT_RE.search(combined_full):
+                    # Pola "X% ..." (mis. "34% dari Dokter Angiografi") →
+                    # BUKAN sales_item_type, tapi item tersendiri dengan
+                    # harga berupa formula persentase. Gabungkan nama +
+                    # teks "X% ..." jadi satu item_name, jangan ubah
+                    # current_type / current_item_code.
+                    code_spans_pct = [
+                        s for s in row
+                        if s.x0 < col_map.code_x_end + 10 and is_mika_item_code(s.text.strip())
+                    ]
+                    code_texts_pct = {s.text.strip() for s in code_spans_pct}
+                    # Buang span nomor urut baris (kolom "NO", mis. "1") yang
+                    # posisinya di sebelah kiri kolom kode — kalau tidak,
+                    # angkanya ikut nyasar jadi awalan item_name (mis. "1
+                    # Administrasi Rawat Inap 8% dari Total Tagihan
+                    # Maksimal" alih-alih "Administrasi Rawat Inap 8% dari
+                    # Total Tagihan Maksimal").
+                    row_num_x_cutoff = (min(s.x0 for s in code_spans_pct)
+                                        if code_spans_pct else col_map.code_x_end)
+                    name_parts_pct = [
+                        s.text.strip() for s in sorted(row, key=lambda s: s.x0)
+                        if s.text.strip() and s.text.strip() not in code_texts_pct
+                        and not (re.fullmatch(r"\d{1,3}", s.text.strip())
+                                 and s.x0 < row_num_x_cutoff)
+                    ]
+                    pct_item_code = (code_spans_pct[0].text.strip().upper()
+                                      if code_spans_pct else current_item_code)
+                    pct_item_name = " ".join(name_parts_pct).strip()
+                    price_cols = [c[0] for c in col_map.cols]
+                    item = TariffItem(
+                        hospital=hospital,
+                        file=filename,
+                        page=page_num,
+                        section=current_section,
+                        sales_item_type=current_type,
+                        item_code=pct_item_code,
+                        item_name=pct_item_name,
+                        prices={c: None for c in price_cols},
+                        raw_price_text={c: "" for c in price_cols},
+                    )
+                    items.append(item)
+                    last_item = item
+                else:
+                    # Sub-header dalam tabel → sales_item_type. Kalau baris
+                    # ini punya kode sendiri (mis. "CATA010001 Angiografi
+                    # Koroner"), kode itu jadi item_code default untuk
+                    # baris-baris data di bawahnya yang tidak punya kode
+                    # sendiri (mis. "Jasa dr Operator", "Ruang Angiografi").
+                    has_code, type_from_code, code_from_type = is_sales_item_type_with_code(row, col_map)
+                    type_text = type_from_code if has_code else combined
+                    y_gap = row_y - last_header_y
+                    if y_gap <= 20 and current_type and not has_code:
+                        # Lanjutan type sebelumnya (multi-baris, tanpa kode)
+                        current_type = (current_type + " " + type_text).strip()
+                    else:
+                        current_type = type_text
+                        current_item_code = code_from_type if has_code else ""
+                last_header_y = row_y
+            continue
+
+        # Data row?
+        if is_data_row_mika(row, col_map):
+            item_code, item_name = extract_item_code_and_name(row, col_map)
+            prices_int, prices_raw = assign_prices_mika(row, col_map)
+
+            # Baris tanpa kode DAN tanpa nama (mis. baris "TOTAL"/subtotal
+            # paket tindakan yang kebetulan sejajar kolom harga) bukan item
+            # tersendiri — lewati supaya tidak jadi baris kosong di output.
+            if not item_code and not item_name:
+                continue
+
+            # Baris "Total" (subtotal penjumlahan baris-baris di atasnya
+            # dalam satu paket tindakan) bukan item tersendiri — lewati.
+            if item_name.strip().lower() == "total":
+                continue
+
+            # Bawa turun item_code dari sales_item_type di atasnya kalau
+            # baris data ini tidak punya kode sendiri.
+            if not item_code and current_item_code:
+                item_code = current_item_code
+
+            # Kasus PDF tertentu (mis. halaman paket Sleep Clinic): judul
+            # paket ("Paket Sleep Test OSA") tertangkap sebagai
+            # sales_item_type, sementara baris kode+harganya sendiri tidak
+            # punya teks nama sama sekali (nama & kode+harga tidak sejajar
+            # baris karena diselingi bullet fasilitas). Kalau item_name
+            # kosong, pakai sales_item_type sebagai nama item.
+            if not item_name and current_type:
+                item_name = current_type
+
+            item = TariffItem(
+                hospital=hospital,
+                file=filename,
+                page=page_num,
+                section=current_section,
+                sales_item_type=current_type,
+                item_code=item_code,
+                item_name=item_name,
+                prices=prices_int,
+                raw_price_text=prices_raw,
+            )
+            items.append(item)
+            last_item = item
+            continue
+
+        # Orphan continuation (lanjutan nama item yang wrap ke baris berikutnya)
+        if last_item is not None:
+            left_spans = [
+                s for s in row
+                if s.x0 < col_map.name_x_end + 10
+                and not _looks_like_facility_note(s.text)
+            ]
+            has_price  = any(is_price_text(s.text) for s in row)
+            has_code   = any(is_mika_item_code(s.text.strip()) for s in left_spans)
+            # Jangan gabung apapun jika baris ini mengandung catatan/fasilitas bullet
+            has_note   = any(_looks_like_facility_note(s.text) for s in row if s.x0 < col_map.name_x_end + 10)
+            if not has_price and not has_code and not has_note and left_spans:
+                cont_txt = " ".join(s.text.strip() for s in left_spans
+                                    if not is_price_text(s.text)).strip()
+                # Jangan gabung jika ini baris section header panjang
+                # Buang nomor halaman footer (baris pendek berisi hanya digit)
+                is_page_number = bool(re.fullmatch(r"\d{1,4}", cont_txt))
+                if (cont_txt and len(cont_txt) <= 100 and not is_page_number
+                        and not _PAGE_HEADER_RE.match(cont_txt)):
+                    # Hanya jika terlihat seperti lanjutan (huruf kecil, tanda kurung, dll.)
+                    first_c = cont_txt[0] if cont_txt else ""
+                    if (first_c.islower() or first_c in "(-"
+                            or (len(cont_txt) <= 50 and not cont_txt.isupper())):
+                        last_item.item_name = (last_item.item_name + " " + cont_txt).strip()
+
+    return items, col_map, current_section, current_type, current_item_code
+
+
+# ─────────────────────────────────────────────────────────────
+# PDF PARSER
+# ─────────────────────────────────────────────────────────────
+
+def parse_pdf(pdf_path: str | Path, password: Optional[str] = None) -> list[dict]:
+    pdf_path = Path(pdf_path)
+    hospital = get_hospital_name(pdf_path.name)
+    doc = fitz.open(str(pdf_path))
+
+    if doc.is_encrypted:
+        if password:
+            if not doc.authenticate(password):
+                doc.close()
+                raise ValueError(f"Password salah untuk '{pdf_path.name}'")
+        else:
+            doc.close()
+            raise ValueError(
+                f"PDF '{pdf_path.name}' terenkripsi. Gunakan parse_pdf(path, password='...')"
+            )
+
+    all_items: list[TariffItem] = []
+    col_map: Optional[ColMap] = None
+    section    = ""
+    sales_type = ""
+    item_code_state = ""
+
+    for page_num in range(len(doc)):
+        page = doc[page_num]
+        items, col_map, section, sales_type, item_code_state = parse_page(
+            page=page,
+            page_num=page_num + 1,
+            hospital=hospital,
+            filename=pdf_path.name,
+            inherited_col_map=col_map,
+            inherited_section=section,
+            inherited_type=sales_type,
+            inherited_item_code=item_code_state,
+        )
+        all_items.extend(items)
+
+    doc.close()
+    return [asdict(item) for item in all_items]
+
+
+# ─────────────────────────────────────────────────────────────
+# BATCH PARSER
+# ─────────────────────────────────────────────────────────────
+
+def parse_folder(
+    folder: str | Path,
+    output_json: Optional[str | Path] = None,
+    verbose: bool = True,
+    passwords: Optional[dict[str, str]] = None,
+) -> list[dict]:
+    folder = Path(folder)
+    pdf_files = sorted(folder.rglob("*.pdf"))
+    if verbose:
+        print(f"Ditemukan {len(pdf_files)} PDF di {folder}")
+    all_results: list[dict] = []
+    stats: dict[str, int] = {}
+    for pdf_path in pdf_files:
+        if verbose:
+            print(f"  Parsing: {pdf_path.name} ... ", end="", flush=True)
+        try:
+            pwd = (passwords or {}).get(pdf_path.name)
+            items = parse_pdf(pdf_path, password=pwd)
+            all_results.extend(items)
+            stats[pdf_path.name] = len(items)
+            if verbose:
+                print(f"{len(items)} item")
+        except Exception as e:
+            stats[pdf_path.name] = -1
+            if verbose:
+                print(f"ERROR: {e}")
+
+    if output_json:
+        output_json = Path(output_json)
+        with open(output_json, "w", encoding="utf-8") as f:
+            json.dump(all_results, f, ensure_ascii=False, indent=2)
+        if verbose:
+            size_kb = output_json.stat().st_size / 1024
+            print(f"\nSaved {len(all_results)} item → {output_json} ({size_kb:.1f} KB)")
+
+    if verbose:
+        print("\n── Ringkasan ──")
+        for fname, count in stats.items():
+            status = f"{count} item" if count >= 0 else "GAGAL"
+            print(f"  {fname}: {status}")
+        print(f"\nTotal: {len(all_results)} item dari {len(pdf_files)} PDF")
+
+    return all_results
+
+
+# ─────────────────────────────────────────────────────────────
+# CLI
+# ─────────────────────────────────────────────────────────────
+
+if __name__ == "__main__":
+    import sys
+    import argparse
+
+    ap = argparse.ArgumentParser(description="Parser tarif MIKA (RS Mitra Keluarga) PDF")
+    ap.add_argument("input",  help="Path ke folder PDF atau satu file PDF")
+    ap.add_argument("-o", "--output", default=None,
+                    help="Path output JSON (default: mika_tariff.json di folder input)")
+    ap.add_argument("-p", "--password", default=None,
+                    help="Password PDF jika terenkripsi")
+    ap.add_argument("-q", "--quiet", action="store_true", help="Minimal output")
+    args = ap.parse_args()
+
+    input_path = Path(args.input)
+    if input_path.is_dir():
+        out = args.output or input_path / "mika_tariff.json"
+        parse_folder(input_path, output_json=out, verbose=not args.quiet,
+                     passwords={} if not args.password else None)
+    elif input_path.is_file() and input_path.suffix.lower() == ".pdf":
+        items = parse_pdf(input_path, password=args.password)
+        if args.output:
+            with open(args.output, "w", encoding="utf-8") as f:
+                json.dump(items, f, ensure_ascii=False, indent=2)
+            print(f"Saved {len(items)} item → {args.output}")
+        else:
+            print(f"Total {len(items)} item. Preview 5 pertama:\n")
+            for item in items[:5]:
+                print(json.dumps(item, ensure_ascii=False, indent=2))
+                print()
+    else:
+        print(f"ERROR: {input_path} bukan folder atau file PDF yang valid")
+        sys.exit(1)
