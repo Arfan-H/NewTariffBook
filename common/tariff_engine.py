@@ -50,6 +50,8 @@ DASH_SET = {"-", "–", "—", "--", "- ", "-,-", "-.-"}
 
 
 def parse_price_text(t: str, allow_plain: bool = True) -> Optional[int]:
+    if t.strip().lower() in ("free", "gratis", "free of charge"):
+        return 0
     t = t.strip().rstrip(",-").strip()
     t = re.sub(r"(?i)^rp\.?\s*", "", t)
     if re.fullmatch(r"\d{1,3}(\.\d{3})+,\d{1,2}", t):
@@ -63,8 +65,13 @@ def parse_price_text(t: str, allow_plain: bool = True) -> Optional[int]:
     return None
 
 
+FREE_WORDS = {"free", "gratis", "free of charge"}
+
+
 def is_price_tok(t: str, allow_plain: bool = True) -> bool:
     t = t.strip()
+    if t.lower() in FREE_WORDS:
+        return True
     if PRICE_SEP_RE.match(t):
         return True
     if allow_plain and (PRICE_PLAIN_RE.match(t) or t == "0"):
@@ -190,7 +197,12 @@ class Config:
     group_to_section_re: Optional[re.Pattern] = None    # judul grup yang jadi section
     group_needs_bold: bool = False
     dash_bold_is_group: bool = True  # baris semua "-" + nama bold → judul grup
+    price_rows_are_items: bool = True  # (mode seq/code) baris harga + nama tanpa nomor = item
+    parent_prefix: bool = True       # item bernomor tanpa harga diikuti sub-item → prefix nama
     header_inherit: bool = True
+    header_color_strict: bool = False   # baris pita header harus sewarna (mis. teks putih)
+    drop_header_re: re.Pattern = re.compile(r"$^")   # super-header yg dibuang (mis. KELAS PERAWATAN)
+    header_colors: Optional[set] = None  # warna teks header (mis. {0xffffff}) → skor min. 2 cukup
     page_filter: Optional[Callable[[int, list[Line]], bool]] = None
     section_hook: Optional[Callable] = None   # (page_no, lines, state) -> section | None
     postprocess: Optional[Callable[[dict], Optional[dict]]] = None
@@ -258,10 +270,10 @@ def phrases(line: Line, allow_plain: bool) -> list[Tok]:
     """Gabungkan kata berdekatan menjadi frasa. Token harga/dash selalu berdiri sendiri."""
     out: list[Tok] = []
     for t in line.toks:
-        tp = is_price_tok(t.text, allow_plain) or is_dash(t.text)
+        tp = is_price_tok(t.text, allow_plain)
         if out:
             p = out[-1]
-            pp = is_price_tok(p.text, allow_plain) or is_dash(p.text)
+            pp = is_price_tok(p.text, allow_plain)
             gap = t.x0 - p.x1
             if not tp and not pp and gap < 0.9 * max(t.size, p.size):
                 out[-1] = Tok(p.text + " " + t.text, p.x0, min(p.y0, t.y0), t.x1,
@@ -301,6 +313,8 @@ def build_layout(band: list[Line], cfg: Config, data_lines: list[Line]) -> Optio
     seq_x1 = None
     code_x = None
     rest: list[Tok] = []
+    frags = [f for f in frags if not cfg.drop_header_re.search(_norm(f.text))
+             and not re.fullmatch(r"[\d.,:]+", f.text.strip())]
     for f in frags:
         t = _norm(f.text)
         if cfg.seq_label_re.match(t) and f.x0 < 120:
@@ -318,6 +332,15 @@ def build_layout(band: list[Line], cfg: Config, data_lines: list[Line]) -> Optio
     # (mis. "DESCRIPTION", "EQUIPMENTS", "Sales Item") bila label baku tak ditemukan
     cls_frags = [f for f in rest if cfg.class_re.search(_norm(f.text)) or cfg.text_col_re.search(_norm(f.text))]
     name_label = ""
+    # kolom teks paling kiri (mis. "KETERANGAN" di tabel endoskopi) tanpa label nama
+    # di kirinya = label kolom nama
+    if cls_frags and name_x0 is None:
+        lm = min(cls_frags, key=lambda f: f.x0)
+        if cfg.text_col_re.search(_norm(lm.text)) and not cfg.class_re.search(_norm(lm.text)) \
+                and not any(f.x1 < lm.x0 for f in rest):
+            name_x0, name_lab_x1, name_label = lm.x0, lm.x1, _norm(lm.text)
+            rest = [f for f in rest if f is not lm]
+            cls_frags = [f for f in cls_frags if f is not lm]
     if cls_frags:
         first_cls = min(f.x0 for f in cls_frags)
         lefts = [f for f in rest if f.x1 < first_cls - 2 and f not in cls_frags]
@@ -358,9 +381,17 @@ def build_layout(band: list[Line], cfg: Config, data_lines: list[Line]) -> Optio
     for c in clusters:
         c_sorted = sorted(c, key=lambda f: (round(f.cy), f.x0))
         label = _norm(" ".join(f.text for f in c_sorted))
+        label = re.sub(r"(\s+[\d.,]+)+$", "", label)   # buang angka nyasar (no. halaman)
         kind = "text" if cfg.text_col_re.search(label) else "price"
         cols.append(Column(label, min(f.x0 for f in c), max(f.x1 for f in c), kind))
     cols.sort(key=lambda c: c.x0)
+    seen_lab: dict[str, int] = {}
+    for c in cols:
+        if c.label in seen_lab:
+            seen_lab[c.label] += 1
+            c.label = f"{c.label} ({seen_lab[c.label]})"
+        else:
+            seen_lab[c.label] = 1
     # buang kolom yang bukan kelas/harga sama sekali (mis. judul nyasar) bila ada kolom kelas lain
     good = [c for c in cols if c.kind == "text" or cfg.class_re.search(c.label)]
     if good and len(good) < len(cols):
@@ -448,11 +479,28 @@ class RowInfo:
     dash_only: bool = False
     type_text: str = ""
     name_bold: bool = False
+    ranges: list = field(default_factory=list)
 
 
 def analyse_line(ln: Line, lay: Layout, cfg: Config) -> RowInfo:
     ri = RowInfo(ln)
     ph = phrases(ln, cfg.allow_plain_price)
+    # tarif rentang "450.000 - 700.000" / "450.000 s/d 700.000" dalam satu sel → 1 token
+    merged: list[Tok] = []
+    k = 0
+    while k < len(ph):
+        if k + 2 < len(ph) and is_price_tok(ph[k].text, False) and is_price_tok(ph[k + 2].text, False) \
+                and ph[k + 1].text.strip().lower() in ("-", "–", "s/d", "s.d", "sd", "s/d.", "hingga") \
+                and ph[k + 2].x0 - ph[k].x1 < 60 and ph[k].x1 > lay.name_end \
+                and (len(lay.price_cols) == 1 or assign_col(lay, ph[k]) == assign_col(lay, ph[k + 2])):
+            a, b = ph[k], ph[k + 2]
+            merged.append(Tok(f"{a.text} s/d {b.text}", a.x0, min(a.y0, b.y0), b.x1, max(a.y1, b.y1),
+                              a.size, a.bold, a.color))
+            k += 3
+            continue
+        merged.append(ph[k])
+        k += 1
+    ph = merged
     left: list[Tok] = []
     pcs = lay.price_cols
     tcols_all = [c for c in lay.cols if c.kind == "text"]
@@ -470,6 +518,12 @@ def analyse_line(ln: Line, lay: Layout, cfg: Config) -> RowInfo:
         in_price_area = p.x0 >= lay.name_end - 1 or (p.x1 > lay.name_end + 4 and
                                                       (is_price_tok(p.text) or is_dash(p.text)))
         if not in_price_area:
+            # teks yang jauh dari nama & melewati batas area harga (mis. "9.5% Dari Total
+            # Tagihan" di kolom TARIF) → teks kolom harga
+            if left and p.x1 > lay.name_end + 5 and p.x0 - left[-1].x1 > 3 * p.size \
+                    and not is_price_tok(p.text, cfg.allow_plain_price):
+                ri.texts.append(("", p.text))
+                continue
             left.append(p)
             continue
         # kolom teks (mis. KAMAR OPERASI)?
@@ -479,6 +533,12 @@ def analyse_line(ln: Line, lay: Layout, cfg: Config) -> RowInfo:
                 ri.type_text = (ri.type_text + " " + p.text).strip()
             else:
                 ri.texts.append((tcols[0].label, p.text))
+            continue
+        if " s/d " in p.text:
+            i = _nearest_by_header(pcs, Tok(p.text, p.x1 - 30, p.y0, p.x1, p.y1, p.size, p.bold)) if pcs else None
+            if i is not None:
+                ri.prices[pcs[i].label] = p.text
+                ri.ranges.append(p.text)
             continue
         if is_price_tok(p.text, cfg.allow_plain_price) or is_dash(p.text):
             i = assign_col(lay, p)
@@ -497,7 +557,7 @@ def analyse_line(ln: Line, lay: Layout, cfg: Config) -> RowInfo:
         else:
             ri.texts.append(("", p.text))
     vals = list(ri.prices.values())
-    ri.has_price = any(is_price_tok(v, cfg.allow_plain_price) for v in vals)
+    ri.has_price = any(is_price_tok(v, cfg.allow_plain_price) or " s/d " in v for v in vals)
     ri.dash_only = bool(vals) and all(is_dash(v) for v in vals)
     # kiri: seq, kode, nama
     left.sort(key=lambda t: t.x0)
@@ -531,13 +591,19 @@ def _matches_any(res, s):
 def find_header_band(lines: list[Line], start: int, cfg: Config) -> Optional[tuple[int, int]]:
     """Cari pita header mulai dari index start. Return (i0, i1) inklusif."""
     for i in range(start, len(lines)):
-        if header_score(lines[i], cfg) >= 4:
+        hs = header_score(lines[i], cfg)
+        if hs >= 4 or (cfg.header_colors and hs >= 2
+                       and all(t.color in cfg.header_colors for t in lines[i].toks)):
             i0 = i1 = i
+            hcolors = {t.color for t in lines[i].toks}
+
+            def same_color(l):
+                return not cfg.header_color_strict or all(t.color in hcolors for t in l.toks)
             # perluas ke atas (fragmen header multi-baris)
             while i0 - 1 >= start:
                 pl = lines[i0 - 1]
                 gap = lines[i0].cy - pl.cy
-                if gap < 2.2 * lines[i0].size and header_score(pl, cfg) > 0 \
+                if gap < 2.2 * lines[i0].size and header_score(pl, cfg) > 0 and same_color(pl) \
                         and not _matches_any(cfg.skip_line_res, pl.text):
                     i0 -= 1
                 else:
@@ -547,7 +613,7 @@ def find_header_band(lines: list[Line], start: int, cfg: Config) -> Optional[tup
                 pl = lines[i0 - 1]
                 gap = lines[i0].cy - pl.cy
                 ph = phrases(pl, cfg.allow_plain_price)
-                if gap < 1.6 * lines[i0].size and len(pl.text) < 40 and \
+                if gap < 1.6 * lines[i0].size and len(pl.text) < 40 and same_color(pl) and \
                         not any(is_price_tok(p.text, False) for p in ph) and \
                         pl.x0 > 0.3 * (lines[i0].toks[-1].x1) and not pl.bold is None:
                     i0 -= 1
@@ -557,9 +623,10 @@ def find_header_band(lines: list[Line], start: int, cfg: Config) -> Optional[tup
                 nl = lines[i1 + 1]
                 gap = nl.cy - lines[i1].cy
                 ph = phrases(nl, cfg.allow_plain_price)
-                if gap < 2.0 * lines[i1].size and not any(
+                if gap < 2.0 * lines[i1].size and same_color(nl) and not any(
                         is_price_tok(p.text, cfg.allow_plain_price) or is_dash(p.text) for p in ph) \
-                        and (header_score(nl, cfg) > 0 or (len(nl.text) < 40 and nl.x0 > 120)):
+                        and (header_score(nl, cfg) > 0 or (len(nl.text) < 40 and nl.x0 > 120)
+                             or cfg.header_color_strict):
                     i1 += 1
                 else:
                     break
@@ -642,7 +709,7 @@ def parse_page(page: fitz.Page, page_no: int, cfg: Config, st: State, filename: 
 def _handle_titles(seg_lines: list[Line], cfg: Config, st: State, before_table: bool):
     for ln in seg_lines:
         t = _norm(ln.text)
-        if not t or _matches_any(cfg.stop_res, t):
+        if not t or _matches_any(cfg.stop_res, t) or t == st.section:
             continue
         if ln.size >= cfg.title_min_size and cfg.section_from_title:
             if t != st.section:
@@ -686,13 +753,34 @@ def _parse_table(lines: list[Line], lay: Layout, cfg: Config, st: State,
     def is_anchor(r: RowInfo) -> bool:
         if r.dash_only and cfg.dash_bold_is_group and r.name_bold and not r.seq and not r.code:
             return False
-        if cfg.mode == "seq":
-            return bool(r.seq) or ((r.has_price or r.dash_only) and not r.name and not r.seq and False)
-        if cfg.mode == "code":
-            return bool(r.code)
+        if cfg.mode in ("seq", "code"):
+            if r.seq or r.code:
+                return True
+            # baris ber-harga dengan nama sendiri (sub-item tanpa nomor/kode) = item baru
+            if cfg.price_rows_are_items and (r.has_price or r.dash_only) and bool(r.name):
+                return True
+            # baris nama + teks di kolom harga (mis. "PASIEN UMUM | 9.5% Dari Total Tagihan")
+            return bool(r.texts) and bool(r.name) and not r.name_bold and not r.has_price
         return r.has_price or r.dash_only or bool(r.texts and r.name) or bool(r.type_text and r.name)
 
-    anchors = [k for k, r in enumerate(rows) if is_anchor(r)]
+    def tight0(a: int, b: int) -> bool:
+        ra, rb = rows[a].line, rows[b].line
+        return abs(rb.cy - ra.cy) <= cfg.tight * max(ra.size, rb.size)
+
+    anchors = []
+    for k, r in enumerate(rows):
+        if not is_anchor(r):
+            continue
+        # kode/nomor sendirian (tanpa nama & harga) tepat di atas baris nama+harga → satu item
+        if anchors and not (r.seq or r.code):
+            pa = anchors[-1]
+            pr = rows[pa]
+            if (pr.seq or pr.code) and not pr.name and not pr.has_price and pa == k - 1 and tight0(pa, k):
+                continue
+            if (pr.seq or pr.code) and not pr.has_price and not pr.dash_only and pa == k - 1 \
+                    and tight0(pa, k) and cfg.valign != "top":
+                continue
+        anchors.append(k)
     owner: dict[int, int] = {}   # row index -> anchor index
     for a in anchors:
         owner[a] = a
@@ -704,6 +792,7 @@ def _parse_table(lines: list[Line], lay: Layout, cfg: Config, st: State,
 
     # baris non-anchor yang membawa harga (mode seq/code) → tempel ke anchor terdekat yg rapat
     n = len(rows)
+    blocked: set = set()
     for k in range(n):
         if k in owner:
             continue
@@ -715,11 +804,18 @@ def _parse_table(lines: list[Line], lay: Layout, cfg: Config, st: State,
         # kandidat via rantai rapat
         cand = []
         if prev_a is not None and all(tight(x, x + 1) for x in range(prev_a, k)) \
-                and all(x not in owner or owner[x] == prev_a for x in range(prev_a, k)):
+                and all(x not in owner or owner[x] == prev_a for x in range(prev_a, k)) \
+                and not any(x in blocked for x in range(prev_a, k)):
             cand.append(prev_a)
-        if next_a is not None and all(tight(x, x + 1) for x in range(k, next_a)):
+        if next_a is not None and all(tight(x, x + 1) for x in range(k, next_a)) \
+                and not any(x in blocked for x in range(k + 1, next_a)):
             cand.append(next_a)
         if not cand:
+            continue
+        # anchor nomor/kode TANPA nama (nama dicetak rata tengah: di atas & bawah nomor)
+        if next_a in cand and not rows[next_a].name and (rows[next_a].seq or rows[next_a].code) \
+                and not r.has_price and all(x not in owner for x in range(k, next_a)):
+            owner[k] = next_a
             continue
         if cfg.valign == "top":
             choice = prev_a if prev_a in cand else None
@@ -746,6 +842,10 @@ def _parse_table(lines: list[Line], lay: Layout, cfg: Config, st: State,
                         choice = a
                     elif below < 1:
                         choice = None
+        if choice is not None and r.name and r.name_bold and not rows[choice].name_bold \
+                and not r.has_price and not r.dash_only and not r.code and not r.seq:
+            choice = None          # baris tebal di antara item biasa = judul grup
+            blocked.add(k)
         if choice is not None:
             # nama dari baris teks harus sejajar kolom nama (bukan judul tengah)
             if r.name and not r.has_price and cfg.mode != "cluster" and rows[choice].name \
@@ -805,7 +905,13 @@ def _parse_table(lines: list[Line], lay: Layout, cfg: Config, st: State,
             v = raw.get(c.label)
             if v is None:
                 continue
+            if " s/d " in v:
+                prices[c.label] = 0      # konvensi Siloam 25c: rentang → 0, teks di nama
+                continue
             prices[c.label] = parse_price_text(v, cfg.allow_plain_price) if not is_dash(v) else None
+        rngs = [r for rr in rs for r in rr.ranges]
+        if rngs:
+            name = f"{name} ({'; '.join(dict.fromkeys(rngs))})"
         remarks = "; ".join((f"{lab}: {v}" if lab else v) for lab, v in texts)
         rec = {
             "hospital": cfg.hospital,
@@ -819,14 +925,55 @@ def _parse_table(lines: list[Line], lay: Layout, cfg: Config, st: State,
             "raw_price_text": {k: v for k, v in raw.items()},
             "remarks": remarks,
         }
-        if cfg.mode == "seq":
-            rec["_seq"] = seq
+        rec["_key"] = bool(seq or code)
+        rec["_noprice"] = not raw
         if cfg.postprocess:
             rec = cfg.postprocess(rec)
             if rec is None:
                 continue
-        rec.pop("_seq", None)
         out.append(rec)
+    # parent: item bernomor/berkode TANPA harga yang diikuti sub-item → jadi prefix nama
+    # sub-item (bertingkat: huruf A/B > romawi I/II > angka 1/2). Disimpan di State agar
+    # berlanjut ke halaman berikutnya selama judul tabel sama.
+    if cfg.parent_prefix and cfg.mode in ("seq", "code"):
+        ctx = (st.section, st.table_title)
+        if st.extra.get("parent_ctx") != ctx:
+            st.extra["parents"] = []
+            st.extra["parent_ctx"] = ctx
+        stack: list = st.extra["parents"]
+
+        def rank(key: str) -> int:
+            k = key.strip().rstrip(".)")
+            if k in ("I", "V", "X") and any(rk == 0 for rk, _ in stack):
+                return 1           # "I" di bawah induk huruf (A, B) = romawi
+            if re.fullmatch(r"[A-Z]", k):
+                return 0
+            if re.fullmatch(r"[IVX]{1,5}", k):
+                return 1
+            return 2
+
+        res = []
+        for k, rec in enumerate(out):
+            nxt = out[k + 1] if k + 1 < len(out) else None
+            if rec["_key"]:
+                r = rank(rec["item_code"]) if cfg.mode == "seq" else 2
+                while stack and stack[-1][0] >= r:
+                    stack.pop()
+                nr = rank(nxt["item_code"]) if nxt is not None and nxt["_key"] else 9
+                if nxt is not None and r == 0 and nxt["item_code"].strip(".)") in ("I", "V", "X"):
+                    nr = 1
+                if rec["_noprice"] and (nxt is None or not nxt["_key"] or
+                                        (nxt["_noprice"] and nr > r)):
+                    stack.append((r, rec["item_name"]))
+                    continue           # baris induk bukan item tarif
+            if stack:
+                child = re.sub(r"^[-–]\s*", "", rec["item_name"])
+                rec["item_name"] = " - ".join([n for _, n in stack] + [child])
+            res.append(rec)
+        out = res
+    for rec in out:
+        rec.pop("_key", None)
+        rec.pop("_noprice", None)
     return out
 
 
