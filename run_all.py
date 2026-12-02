@@ -8,7 +8,8 @@ Menjalankan pipeline lengkap untuk semua PDF tarif yang ada di repo:
         ──common/normalize_json.py──> <RS>/output/<nama>_normalized.xlsx           (format panjang)
         ──common/db_ready.py (pipeline_buku_tarif)──> <RS>/output/db ready/<nama>_normalized_notDuplicate.xlsx
     lalu alert.txt (flag mencurigakan & perubahan besar per RS) + solved.txt (keputusan user &
-    hasil yang sudah diselesaikan) di root (common/build_alert.py)
+    hasil yang sudah diselesaikan) di root (common/build_alert.py), lalu semua file db ready
+    disalin (copy) ke folder "db ready" di root
 
 Tidak dikerjakan (sesuai permintaan): folder "Mitra Keluarga", "Siloam Hospitals/gambar",
 dan PDF yang butuh OCR / ekstraksi gambar.
@@ -22,6 +23,7 @@ from __future__ import annotations
 import importlib.util
 import tempfile
 import json
+import shutil
 import os
 import sys
 import types
@@ -105,6 +107,22 @@ def main(filters: list[str]):
     for f, n, p, r in summary:
         print(f"  {f}: {n:,} item, {p:,} harga, {r:,} baris normalized")
     print(f"\nAlert  : {build_alert.build().relative_to(ROOT)}, {build_alert.SOLVED_OUT.relative_to(ROOT)}")
+    n = collect_db_ready()
+    print(f"DB all : {n} file disalin ke {COLLECT_DIR.relative_to(ROOT)}/")
+
+
+COLLECT_DIR = ROOT / "db ready"
+
+
+def collect_db_ready() -> int:
+    """Salin (bukan pindah) semua <RS>/output/db ready/*.xlsx ke folder 'db ready' di root
+    (permintaan user). File asli di folder tiap RS tetap ada."""
+    COLLECT_DIR.mkdir(exist_ok=True)
+    n = 0
+    for src in sorted(ROOT.glob(f"*/output/{db_ready.DB_DIRNAME}/*.xlsx")):
+        shutil.copy2(src, COLLECT_DIR / src.name)
+        n += 1
+    return n
 
 
 if __name__ == "__main__":

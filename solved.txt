@@ -17,6 +17,7 @@ KEPUTUSAN USER (urutan waktu):
   12. Tindakan yang sama tercatat di 2 golongan berbeda dalam satu daftar penggolongan → BIARKAN, jadi baris berbeda (tidak duplikat karena golongannya beda). Dianggap solved, tidak lagi di alert.txt; daftarnya di bawah.
   13. Kolom 'service_code' (kode item) di _normalized.xlsx & db ready, kolom PALING KIRI. Nomor urut (1-4 digit, romawi, huruf tunggal) → kosong. service_code ikut kunci hapus-duplikat; baris hanya dihapus bila SEMUA kolom sama persis; baris '- duplikat N' tetap dipertahankan.
   14. Kolom 'flag_nan' dihapus dari db ready (tidak dipakai; semua baris sudah OK). Cek nilai kosong tetap ada di laporan _laporan_db_ready_*.xlsx (sheet Baris_Flag_NaN).
+  15. Semua file db ready disalin (copy, bukan cut) ke satu folder 'db ready' di root; file asli di folder tiap RS tetap ada.
 
 ########################################################################
 # Eka Hospital Pluit  (Eka Hospital/output/2026_Eka Hospital Pluit.json)
