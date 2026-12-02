@@ -8,10 +8,11 @@ Membuat ``alert.txt`` di root repo: daftar per rumah sakit berisi
   B. FLAG MENCURIGAKAN — dibiarkan sesuai PDF, tetapi perlu diketahui:
        1. harga janggal dalam satu item (< 20% atau > 5× median kelas lain),
        2. konflik tarif di file db ready (kategori + nama + golongan + kelas sama, tarif beda),
-       3. tindakan yang sama tercatat di >1 golongan dalam satu daftar penggolongan,
-       4. kode item sama dipakai untuk nama berbeda di halaman yang sama,
-       5. item tanpa tarif sama sekali ([NO TARIFF]),
-       6. catatan hasil pengecekan manual.
+       3. kode item sama dipakai untuk nama berbeda di halaman yang sama,
+       4. item tanpa tarif sama sekali ([NO TARIFF]),
+       5. catatan hasil pengecekan manual.
+Juga membuat ``solved.txt``: keputusan user + hasil yang sudah diselesaikan (perubahan atas
+arahan user, nama yang dibedakan karena konflik, tindakan di >1 golongan).
 
 Bagian otomatis dihitung ulang dari output (JSON + db ready) setiap kali dijalankan.
 
@@ -21,6 +22,7 @@ from __future__ import annotations
 
 import collections
 import json
+import re
 import statistics
 import sys
 from pathlib import Path
@@ -41,14 +43,49 @@ UMUM = [
     "Tarif berupa teks (persen, rentang, 'Sesuai kebutuhan', 'Manual Input', dst.) → nama_layanan = "
     "'nama (teks)', tarif 0, per kelas kamar (aturan db ready).",
     "Awalan penomoran (A. / I. / 1. / a. / II.2 ...) di kategori & nama dibuang (db ready).",
-    "Penggolongan: tiap tindakan di halaman penggolongan operasi = 1 baris baru, kelas "
-    "UMUM/NON-KELAS, tarif 0, kolom 'golongan' = label golongan apa adanya. Baris tarif "
-    "golongan yang memang bertarif (mis. Sewa OK Gol Kecil, Operasi Gol 1) TIDAK diubah, "
-    "kolom golongan-nya kosong.",
-    "Konflik tarif (kategori + nama + golongan + kelas sama, tarif beda) diberi pembeda nama "
-    "(arahan user): (1) penanda di PDF dulu (judul/pita sub-tabel, kolom KAMAR OPERASI); "
-    "(2) bila tidak ada, kode item → 'nama - <kode>'; (3) tanpa kode → 'nama - duplikat 1', "
-    "'nama - duplikat 2', ... (urutan PDF). Daftarnya ada di bagian A tiap RS.",
+    "Perubahan & keputusan yang sudah disetujui user (penggolongan, pembeda nama konflik, "
+    "service_code, OCR, dll.) dipindah ke solved.txt.",
+]
+
+SOLVED_OUT = ROOT / "solved.txt"
+_USER_RE = re.compile(r"arahan user|disetujui user", re.I)
+
+# Keputusan user (urutan waktu). Ditulis di solved.txt.
+KEPUTUSAN = [
+    "Cakupan: folder 'Mitra Keluarga', 'Siloam Hospitals/gambar' (Mampang) dan PDF yang perlu OCR "
+    "penuh tidak dikerjakan.",
+    "db ready: awalan penomoran (A. / I. / 1. / a. / II.2 ...) di kategori & nama dibuang (hanya "
+    "awalannya); tarif teks (persen, rentang, 'Sesuai kebutuhan', 'Manual Input') → "
+    "'nama (teks)' tarif 0 per kelas; kategori_harga = section - sales_item_type (bagian berulang "
+    "ditulis sekali); 'TARIF (RP)', 'TARIF (RP) PERHARI', 'JUMLAH (RP)', 'HARGA (RP)', 'FEES' → "
+    "UMUM/NON-KELAS; rumah_sakit mengikuti daftar master; tahun 2026.",
+    "Mayapada Bandung: 23 nama item yang hurufnya tidak terbaca (font tanpa Unicode) → dibaca "
+    "dengan OCR dari gambar halaman.",
+    "Siloam Bangka Belitung hal. 2: 15 item tanpa kategori → disamakan dengan Siloam lain "
+    "(ADMINISTRATIVE AND BED RENTAL).",
+    "Premier Endoskopi hal. 101: urutan sub-judul (GASTROSKOPI - TERAPI, CLIPS TERAPI) disetujui.",
+    "Harga yang tampak salah ketik di PDF → DIBIARKAN sesuai PDF; setiap flag mencurigakan & "
+    "perubahan besar ditulis di alert.txt (satu file di root).",
+    "Penggolongan operasi masuk tarif: tiap tindakan di halaman penggolongan = 1 baris baru, "
+    "kelas UMUM/NON-KELAS, tarif 0, tanpa tag [NO TARIFF]; kolom 'golongan' (setelah "
+    "nama_layanan) = label golongan apa adanya. Tabel bertarif yang menyebut golongan (Premier "
+    "Bedah Saraf / Digestif) tetap bertarif + golongan diisi. Baris tarif golongan (Sewa OK Gol "
+    "Kecil, Operasi Gol 1, ...) tidak diubah, golongan kosong. Golongan ikut kunci dedup.",
+    "Konflik tarif (kategori + nama + golongan + kelas sama, tarif beda) → nama diberi pembeda: "
+    "(1) penanda di PDF (header/pita sub-tabel, kolom KAMAR OPERASI, pola blok saudara); "
+    "(2) bila tidak ada → 'nama - <kode item>'; (3) tanpa kode → 'nama - duplikat 1', "
+    "'nama - duplikat 2', ... Nomor urut (Premier hal. 25 No. 24/25) bukan kode → duplikat.",
+    "Eka: kolom KAMAR OPERASI jadi akhiran nama untuk SEMUA item ('SKINTAG / SKINTAG BAYI - MINOR').",
+    "Mayapada Bandung hal. 86: 'PLASTIC SURGERY MINOR' kedua = 'OT ROOM PLASTIC SURGERY MINOR' "
+    "(mengikuti blok di bawahnya).",
+    "Premier hal. 39 'Angkat cerumen 1/2 telinga' (tarif '-') = induk dari sub-baris "
+    "Ringan/Sedang/Berat → 'Angkat cerumen 1 telinga - Ringan' dst.; induknya tidak jadi baris.",
+    "Tindakan yang sama tercatat di 2 golongan berbeda dalam satu daftar penggolongan → BIARKAN, "
+    "jadi baris berbeda (tidak duplikat karena golongannya beda). Dianggap solved, tidak lagi di "
+    "alert.txt; daftarnya di bawah.",
+    "Kolom 'service_code' (kode item) di _normalized.xlsx & db ready, kolom PALING KIRI. Nomor urut "
+    "(1-4 digit, romawi, huruf tunggal) → kosong. service_code ikut kunci hapus-duplikat; baris "
+    "hanya dihapus bila SEMUA kolom sama persis; baris '- duplikat N' tetap dipertahankan.",
 ]
 
 PERUBAHAN = {
@@ -78,7 +115,7 @@ PERUBAHAN = {
     "2026_Siloam Sriwijaya Palembang": [],
     "2026_Mayapada Hospital Bandung": [
         "23 nama item (hal. 62, 68, 70, 98, 100, 103) memakai font tanpa pemetaan Unicode → nama "
-        "dibaca dari gambar halaman (OCR visual), remarks 'NAMA DARI OCR ...'. Mohon dicek ejaannya.",
+        "dibaca dari gambar halaman (OCR visual, arahan user), remarks 'NAMA DARI OCR ...'.",
         "Baris 'TOTAL' tanpa kode di blok paket (Cath Lab, Broncos-Endos, ESWL, OT ROOM) → "
         "'<nama blok> - TOTAL'; anggota blok yang namanya generik tapi harganya beda antar blok "
         "diberi awalan '<nama blok> - '.",
@@ -136,12 +173,17 @@ PERUBAHAN = {
         "Bedah Saraf hal. 116-117: pita sub-judul di tengah tabel ('1. NEOPLASMA BASIS KRANIUM', "
         "'2. AVM / ANEURISMA', '1. FUSI KORPUS VERTEBRA', '2. LAMINEKTOMI', '3. TUMOR SPINAL', "
         "'1. BEDAH MIKRO', '1. NEOPLASMA / PROSES DESAK RUANG') disisipkan ke nama baris a./b./c. "
-        "di bawahnya (sebelumnya 'a. Lama operasi > 4 jam' muncul 2x dengan tarif beda).",
+        "di bawahnya (sebelumnya 'a. Lama operasi > 4 jam' muncul 2x dengan tarif beda; arahan user: "
+        "pakai penanda/header di PDF).",
     ],
 }
 
 # ── B6. catatan hasil pengecekan manual (dibiarkan sesuai PDF) ───────────────
 MANUAL = {
+    "2026_Mayapada Hospital Bandung": [
+        "23 nama hasil OCR (hal. 62, 68, 70, 98, 100, 103; remarks 'NAMA DARI OCR') — mohon dicek "
+        "ejaannya.",
+    ],
     "2026_Primaya Hospital Semarang": [
         "Hal. 27 DX056 USG Fetomaternal + Foto: SUITE 5.965.000 jauh di atas P SUITE 1.396.000 "
         "(tertulis begitu di PDF, kemungkinan salah ketik).",
@@ -207,6 +249,8 @@ def _konflik(db_path: Path):
     key = [pl.COL_KATEGORI, pl.COL_NAMA, pl.COL_GOLONGAN, pl.COL_KELAS]
     out = []
     for k, g in df[df.duplicated(subset=key, keep=False)].groupby(key, sort=False):
+        if g[pl.COL_TARIF].nunique() < 2:
+            continue                       # kode berbeda, tarif sama → bukan konflik
         tar = ", ".join(f"{t:,.0f}".replace(",", ".") for t in g[pl.COL_TARIF])
         gol = f" [golongan {k[2]}]" if k[2] else ""
         out.append(f"{k[0]} | {k[1]}{gol} | {k[3]}: {tar}")
@@ -266,6 +310,11 @@ def build() -> Path:
          "Harga yang tampak janggal DIBIARKAN SESUAI PDF; daftar di bawah untuk dicek manusia.",
          "",
          "Berlaku untuk semua RS:"] + [f"  * {x}" for x in UMUM] + [""]
+    S = ["SOLVED — keputusan user & hasil yang sudah diselesaikan",
+         "=" * 72,
+         "File ini dibuat otomatis oleh common/build_alert.py (bersama alert.txt).",
+         "",
+         "KEPUTUSAN USER (urutan waktu):"] + [f"  {i}. {x}" for i, x in enumerate(KEPUTUSAN, 1)] + [""]
     for js in jsons:
         stem = js.stem
         items = json.loads(js.read_text(encoding="utf-8"))
@@ -273,20 +322,23 @@ def build() -> Path:
         L += ["#" * 72, f"# {_rs_name(stem)}  ({js.relative_to(ROOT)})", "#" * 72,
               "A. PERUBAHAN BESAR TERHADAP PDF"]
         _, renamed = tr.disambiguate(items, pl.normalize_kelas)
-        chg = list(PERUBAHAN.get(stem, []))
-        if renamed:
-            chg.append(f"Nama dibedakan karena konflik tarif ({len(renamed)} item): " + "; ".join(renamed))
+        chg = [x for x in PERUBAHAN.get(stem, []) if not _USER_RE.search(x)]
         L += [f"  - {x}" for x in chg] or ["  -"]
+        S += ["#" * 72, f"# {_rs_name(stem)}  ({js.relative_to(ROOT)})", "#" * 72]
+        S += _block("1. Perubahan sesuai arahan user", [x for x in PERUBAHAN.get(stem, []) if _USER_RE.search(x)])
+        S += _block("2. Konflik tarif → nama dibedakan (kode item / duplikat N)", renamed)
+        S += _block("3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda", _multi_golongan(items))
+        S.append("")
         L += ["B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)"]
         L += _block("1. Harga janggal dalam satu item (<20% / >5x median kelas lain)", _outliers(items))
         L += _block("2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda)",
                     _konflik(db))
-        L += _block("3. Tindakan sama di >1 golongan dalam satu daftar penggolongan", _multi_golongan(items))
-        L += _block("4. Kode item sama untuk nama berbeda (halaman sama)", _dup_codes(items))
-        L += _block("5. Item tanpa tarif sama sekali ([NO TARIFF])", _no_tariff(items), limit=40)
-        L += _block("6. Catatan pengecekan manual", MANUAL.get(stem, []))
+        L += _block("3. Kode item sama untuk nama berbeda (halaman sama)", _dup_codes(items))
+        L += _block("4. Item tanpa tarif sama sekali ([NO TARIFF])", _no_tariff(items), limit=40)
+        L += _block("5. Catatan pengecekan manual", MANUAL.get(stem, []))
         L.append("")
     OUT.write_text("\n".join(L) + "\n", encoding="utf-8")
+    SOLVED_OUT.write_text("\n".join(S) + "\n", encoding="utf-8")
     return OUT
 
 

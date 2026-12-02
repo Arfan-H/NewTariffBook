@@ -88,13 +88,16 @@ COL_FLAG = "flag_nan"
 # Tambahan (permintaan user): golongan tindakan dari halaman penggolongan operasi
 # (kosong untuk baris tarif biasa). Ikut kunci dedup & konflik.
 COL_GOLONGAN = "golongan"
+# Tambahan (permintaan user): kode item dari buku tarif, kolom paling kiri. Nomor urut
+# (1-4 digit, romawi, huruf tunggal) bukan kode → kosong. Ikut kunci dedup.
+COL_KODE = "service_code"
 
 OUT_COLUMNS = [
-    "kategori_harga", "nama_layanan", COL_GOLONGAN, "kelas_kamar", "tarif",
+    COL_KODE, "kategori_harga", "nama_layanan", COL_GOLONGAN, "kelas_kamar", "tarif",
     "group_non_group", "nama_group", "rumah_sakit", "pct_increase", "tahun",
     COL_FLAG,
 ]
-DEDUP_KEYS = [COL_KATEGORI, COL_NAMA, COL_GOLONGAN, COL_KELAS, COL_TARIF]
+DEDUP_KEYS = [COL_KODE, COL_KATEGORI, COL_NAMA, COL_GOLONGAN, COL_KELAS, COL_TARIF]
 # Kolom yang dicek kosong/tidak. pct_increase sengaja TIDAK dicek (memang kosong).
 NAN_CHECK_COLUMNS = [COL_KATEGORI, COL_NAMA, COL_KELAS, COL_TARIF, "rumah_sakit", "tahun"]
 FLAG_OK = "OK"
@@ -371,9 +374,10 @@ def build_flag(row):
 
 
 def transform(records, nama_group, rumah_sakit, tahun, stats, kelas_log):
-    df = pd.DataFrame(records, columns=[COL_KATEGORI, COL_NAMA, COL_GOLONGAN, COL_KELAS, COL_TARIF,
-                                        "_catatan"])
+    df = pd.DataFrame(records, columns=[COL_KODE, COL_KATEGORI, COL_NAMA, COL_GOLONGAN, COL_KELAS,
+                                        COL_TARIF, "_catatan"])
     df[COL_GOLONGAN] = df[COL_GOLONGAN].map(clean_text)
+    df[COL_KODE] = df[COL_KODE].map(clean_text)
 
     # --- kelas_kamar ---
     asli = df[COL_KELAS].copy()
@@ -407,7 +411,9 @@ def transform(records, nama_group, rumah_sakit, tahun, stats, kelas_log):
 
     # --- konflik: kombinasi sama tapi tarif beda (TIDAK dihapus, cuma dilaporkan) ---
     key3 = [COL_KATEGORI, COL_NAMA, COL_GOLONGAN, COL_KELAS]
-    konflik = df[df.duplicated(subset=key3, keep=False)].sort_values(key3)
+    # (baris kembar dengan service_code berbeda tetapi tarif SAMA bukan konflik)
+    n_tarif = df.groupby(key3, dropna=False)[COL_TARIF].transform("nunique")
+    konflik = df[n_tarif > 1].sort_values(key3)
     stats["baris_konflik_tarif"] = len(konflik)
 
     stats["baris_hasil"] = len(df)
@@ -433,7 +439,7 @@ def write_output(dst, df):
         for cell in row:
             cell.font = font
         row[tarif_idx].number_format = "#,##0"
-    widths = [45, 60, 24, 22, 14, 16, 14, 38, 13, 8, 30]
+    widths = [16, 45, 60, 24, 22, 14, 16, 14, 38, 13, 8, 30]
     for i, w in enumerate(widths, start=1):
         ws.column_dimensions[get_column_letter(i)].width = w
     ws.freeze_panes = "A2"

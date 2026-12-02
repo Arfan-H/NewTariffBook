@@ -6,46 +6,40 @@ Harga yang tampak janggal DIBIARKAN SESUAI PDF; daftar di bawah untuk dicek manu
 Berlaku untuk semua RS:
   * Tarif berupa teks (persen, rentang, 'Sesuai kebutuhan', 'Manual Input', dst.) → nama_layanan = 'nama (teks)', tarif 0, per kelas kamar (aturan db ready).
   * Awalan penomoran (A. / I. / 1. / a. / II.2 ...) di kategori & nama dibuang (db ready).
-  * Penggolongan: tiap tindakan di halaman penggolongan operasi = 1 baris baru, kelas UMUM/NON-KELAS, tarif 0, kolom 'golongan' = label golongan apa adanya. Baris tarif golongan yang memang bertarif (mis. Sewa OK Gol Kecil, Operasi Gol 1) TIDAK diubah, kolom golongan-nya kosong.
-  * Konflik tarif (kategori + nama + golongan + kelas sama, tarif beda) diberi pembeda nama (arahan user): (1) penanda di PDF dulu (judul/pita sub-tabel, kolom KAMAR OPERASI); (2) bila tidak ada, kode item → 'nama - <kode>'; (3) tanpa kode → 'nama - duplikat 1', 'nama - duplikat 2', ... (urutan PDF). Daftarnya ada di bagian A tiap RS.
+  * Perubahan & keputusan yang sudah disetujui user (penggolongan, pembeda nama konflik, service_code, OCR, dll.) dipindah ke solved.txt.
 
 ########################################################################
 # Eka Hospital Pluit  (Eka Hospital/output/2026_Eka Hospital Pluit.json)
 ########################################################################
 A. PERUBAHAN BESAR TERHADAP PDF
-  - Kolom KAMAR OPERASI (MINOR/MODERATE/MAJOR/SPECIAL, 1.616 item) → akhiran nama (arahan user): 'SKINTAG / SKINTAG BAYI' → 'SKINTAG / SKINTAG BAYI - MINOR'. Appendiktomi Per hal. 47 (MAJOR) & hal. 54 (SPECIAL) kini terbedakan.
-  - Nama dibedakan karena konflik tarif (6 item): hal. 72 TONSIL/PERITONSIL/PARAFARING/RETROFARING - SPECIAL - S430800201; hal. 72 TONSIL/PERITONSIL/PARAFARING/RETROFARING - SPECIAL - S430800201A; hal. 72 TONSIL/PERITONSIL/PARAFARING/RETROFARING - SPECIAL - S430800201B; hal. 72 ARTERIETMOID/SFENOPALATINA - SPECIAL - S430800225; hal. 72 ARTERIETMOID/SFENOPALATINA - SPECIAL - S430800225A; hal. 72 ARTERIETMOID/SFENOPALATINA - SPECIAL - S430800225B
+  -
 B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   1. Harga janggal dalam satu item (<20% / >5x median kelas lain) (1):
     - hal. 40 S430100209 RE LAPARATOMI DENGAN PENYULIT - SPECIAL | VIP (B) = 1.320.000 (median kelas lain 10.780.000)
   2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
-  3. Tindakan sama di >1 golongan dalam satu daftar penggolongan: -
-  4. Kode item sama untuk nama berbeda (halaman sama) (2):
+  3. Kode item sama untuk nama berbeda (halaman sama) (2):
     - hal. 62 kode S121500092A: JASA ANESTESI BIOPSI - MINOR / JASA ANESTESI COUTER CONDILOMA - MINOR
     - hal. 62 kode S121500092B: JASA ASISTEN BIOPSI - MINOR / JASA ASISTEN COUTER CONDILOMA - MINOR
-  5. Item tanpa tarif sama sekali ([NO TARIFF]): -
-  6. Catatan pengecekan manual (1):
+  4. Item tanpa tarif sama sekali ([NO TARIFF]): -
+  5. Catatan pengecekan manual (1):
     - Hal. 40 S430100209 RE LAPARATOMI DENGAN PENYULIT: VIP (B) 1.320.000 (kelas lain ~10 juta, sesuai PDF).
 
 ########################################################################
 # Mayapada Hospital Bandung  (Mayapada Hospital/output/2026_Mayapada Hospital Bandung.json)
 ########################################################################
 A. PERUBAHAN BESAR TERHADAP PDF
-  - 23 nama item (hal. 62, 68, 70, 98, 100, 103) memakai font tanpa pemetaan Unicode → nama dibaca dari gambar halaman (OCR visual), remarks 'NAMA DARI OCR ...'. Mohon dicek ejaannya.
   - Baris 'TOTAL' tanpa kode di blok paket (Cath Lab, Broncos-Endos, ESWL, OT ROOM) → '<nama blok> - TOTAL'; anggota blok yang namanya generik tapi harganya beda antar blok diberi awalan '<nama blok> - '.
   - Daftar golongan: penanda '(lanjutan' dibuang dari label golongan, kurung yang terpotong ditutup ('SPECIAL IV ( SPECIALIST GYNECOLOGY ONCOLOGY' → 'SPECIAL IV (SPECIALIST GYNECOLOGY ONCOLOGY)').
   - Baris yang namanya hanya tanda '-' (tanpa kode & harga) dibuang.
-  - OT hal. 86 PLASTIC SURGERY blok MINOR: 'PLASTIC SURGERY MINOR' tertulis 2x (5.040.000 & 2.730.000); yang kedua → 'OT ROOM PLASTIC SURGERY MINOR' mengikuti pola blok MODERATE/MAJOR di bawahnya (arahan user).
   - Daftar golongan dua kolom: hal. 67 & 85 (tanpa baris judul 'NO KODE') kini dibelah kiri/kanan seperti halaman sebelumnya, golongan tiap kolom melanjutkan kolomnya (hal. 85 kiri SPECIAL I, kanan JANTUNG II; hal. 67 kiri SPECIAL, kanan SPECIAL I). Sebelumnya 2 tindakan menyatu dalam 1 nama ('... OPEN 25 0402042081024 PEMASANGAN ...'). Hal. 58 'LUDWIG' yang meluber ke kolom kanan dikembalikan ke kiri (no. 41 PALATOPLASTY tidak lagi hilang). Label 'JANTUNG I/II' (hal. 84-85) & 'MAYOR' (hal. 91) kini dikenali.
   - Daftar golongan hal. 77-79 (Neuro Surgery): nama 2 baris yang baris atasnya TERPOTONG/tersembunyi di PDF (sel rata-bawah yang meluber) kini dipasang ke item yang benar, mis. 0402041741002 'ANTERIOR CERVICAL DECOMPRESSION STABILIZATION (ACDF ACCF) 1 LEVEL' (sebelumnya '1 LEVEL'), 0402041741010 'EDAMS (ENCEPHALODUROARTERIOMYOSYNANGIOSIS) PROCEDURES', 0402041761017 'POSTERIOR CERVICAL DECOMPRESSION + LATERAL MESH >1 LEVEL'. Teks yang tersembunyi itu tidak terlihat saat PDF dibuka — mohon dicek.
 B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   1. Harga janggal dalam satu item (<20% / >5x median kelas lain): -
   2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
-  3. Tindakan sama di >1 golongan dalam satu daftar penggolongan (1):
-    - PENGGOLONGAN UROLOGY SURGERY | radical nephrectomy → SPECIAL II, SPECIAL III (hal. 74, 75)
-  4. Kode item sama untuk nama berbeda (halaman sama): -
-  5. Item tanpa tarif sama sekali ([NO TARIFF]): -
-  6. Catatan pengecekan manual: -
+  3. Kode item sama untuk nama berbeda (halaman sama): -
+  4. Item tanpa tarif sama sekali ([NO TARIFF]): -
+  5. Catatan pengecekan manual (1):
+    - 23 nama hasil OCR (hal. 62, 68, 70, 98, 100, 103; remarks 'NAMA DARI OCR') — mohon dicek ejaannya.
 
 ########################################################################
 # Mayapada Hospital Surabaya  (Mayapada Hospital/output/2026_Mayapada Hospital Surabaya.json)
@@ -56,10 +50,9 @@ A. PERUBAHAN BESAR TERHADAP PDF
 B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   1. Harga janggal dalam satu item (<20% / >5x median kelas lain): -
   2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
-  3. Tindakan sama di >1 golongan dalam satu daftar penggolongan: -
-  4. Kode item sama untuk nama berbeda (halaman sama): -
-  5. Item tanpa tarif sama sekali ([NO TARIFF]): -
-  6. Catatan pengecekan manual: -
+  3. Kode item sama untuk nama berbeda (halaman sama): -
+  4. Item tanpa tarif sama sekali ([NO TARIFF]): -
+  5. Catatan pengecekan manual: -
 
 ########################################################################
 # RS Premier Jatinegara  (Premier/output/2026_RS Premier Jatinegara.json)
@@ -67,12 +60,8 @@ B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
 A. PERUBAHAN BESAR TERHADAP PDF
   - Halaman PENGGOLONGAN (hal. 137-138, 140-162; tanpa tarif) kini dibaca: matriks SEDERHANA | GOLONGAN I-III | GOLONGAN KHUSUS (Kebidanan, Mata, Tumor Mata, THT, Tumor, Umum, Urologi), daftar Vaskuler & Endovaskuler (SEDANG (TANPA PEMBIUSAN), BESAR 1, ..., KHUSUS III) dan Orthopedi & Traumatologi (GOLONGAN KECIL ... KHUSUS III, kategori + '- <jenis penyakit>'). Satu sel matriks = satu tindakan; baris terbungkus disambung spasi.
   - Bedah Saraf hal. 116-118 & Bedah Digestif hal. 120-121 (bertarif): tarif & nama tetap, kolom golongan diisi (OPERASI BESAR KHUSUS / OPERASI BESAR / OPERASI SEDANG / TINDAKAN LAIN; OPERASI KHUSUS I-III). Baris judul 'D. TINDAKAN LAIN' (tanpa tarif) tidak lagi menjadi baris [NO TARIFF]. Kode 'XVIII' yang menempel ke nama dipisah.
-  - Endoskopi hal. 101-103 (disetujui user): item setelah 'Diagnostik' masuk '<GASTROSKOPI/KOLONOSKOPI/ERCP> - TERAPI'; 'CLIPS TERAPI' hanya 2 baris; Dilatasi Esofagus s/d Mukosektomie + Skleroterapi → 'GASTROSKOPI - TERAPI'; Rectosigmoidoskopi, ENDOSONOGRAPHIE dan item berbintang = tindakan sendiri; kata terpotong disambung ('ENDOSONOGR APHIE' → 'ENDOSONOGRAPHIE', 'Rectosigmodei skopi' → 'Rectosigmodeiskopi').
   - Baris tingkat B/C tanpa nama (mis. Klinik Orthopedi hal. 30) → '<nama induk> B' / '<nama induk> C'; sub-baris '- Ringan' dsb. di bawah induk tanpa harga → '<induk> - Ringan'.
   - Hemodialisa hal. 105: sub-judul baris ('HD Standar', 'Dengan SLED') jadi awalan nama.
-  - Hal. 39 'Angkat cerumen 1 telinga :' / '2 telinga ;' (tarif '-') tidak lagi jadi baris [NO TARIFF]; tarifnya ada di sub-baris 'Angkat cerumen 1 telinga - Ringan/Sedang/Berat' (arahan user).
-  - Bedah Saraf hal. 116-117: pita sub-judul di tengah tabel ('1. NEOPLASMA BASIS KRANIUM', '2. AVM / ANEURISMA', '1. FUSI KORPUS VERTEBRA', '2. LAMINEKTOMI', '3. TUMOR SPINAL', '1. BEDAH MIKRO', '1. NEOPLASMA / PROSES DESAK RUANG') disisipkan ke nama baris a./b./c. di bawahnya (sebelumnya 'a. Lama operasi > 4 jam' muncul 2x dengan tarif beda).
-  - Nama dibedakan karena konflik tarif (2 item): hal. 25 Ekstirpasi / Incisi / Eksisi / Biopsi Eksisi B - duplikat 1; hal. 25 Ekstirpasi / Incisi / Eksisi / Biopsi Eksisi B - duplikat 2
 B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   1. Harga janggal dalam satu item (<20% / >5x median kelas lain) (4):
     - hal. 102 - *LIGASI HEMORRHOID (PENGIKATAN WASIR) | KELAS III - Sewa Alat = 520.000 (median kelas lain 2.935.000)
@@ -80,12 +69,10 @@ B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
     - hal. 102 - *PTBD (Percutanuos Trans Bile Drainage) | KELAS III - Sewa Alat = 520.000 (median kelas lain 2.820.000)
     - hal. 102 - *Pemasangan PEG (Percutaneuos Endoscopic Gastrostomy) | KELAS III - Sewa Alat = 520.000 (median kelas lain 2.935.000)
   2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
-  3. Tindakan sama di >1 golongan dalam satu daftar penggolongan (1):
-    - PENGGOLONGAN BEDAH OPERASI VASKULER DAN ENDOVASKULER | trombektomi 1 ekstremitas → KHUSUS 1, KHUSUS II (hal. 142)
-  4. Kode item sama untuk nama berbeda (halaman sama) (1):
+  3. Kode item sama untuk nama berbeda (halaman sama) (1):
     - hal. 118 kode XXI: Aspirasi Hematom / Blok Saraf Perifer
-  5. Item tanpa tarif sama sekali ([NO TARIFF]): -
-  6. Catatan pengecekan manual (5):
+  4. Item tanpa tarif sama sekali ([NO TARIFF]): -
+  5. Catatan pengecekan manual (5):
     - Hal. 101-103 Endoskopi: kolom Sewa Alat & Operator berselang-seling memang begitu di PDF; hal. 103 RFA kolom Sewa Alat kosong di PDF.
     - Hal. 102 item berbintang (*LIGASI HEMORRHOID, *PTBD, ...): Sewa Alat KELAS III 520.000 jauh di bawah kolom lain (sesuai PDF).
     - Bedah Saraf hal. 118: kode XXI dipakai 2x ('Blok Saraf Perifer' dan 'Aspirasi Hematom') di PDF.
@@ -101,25 +88,13 @@ A. PERUBAHAN BESAR TERHADAP PDF
   - Hal. 82 OX001-OX005 kolom RJ tertulis '127.000,00' (desimal ,00) → dibaca 127.000 (sebelumnya salah terbaca 12.700.000).
   - Hal. 5 AD013-AD020: sel tarif teks gabungan 'Sesuai kebutuhan' diberlakukan ke semua item di sel gabungan tsb.
   - Teks tarif di kolom TARIF ('7 % dari total biaya perawatan', 'Sesuai kebutuhan') dipindah dari nama item ke remarks → jadi 'nama (teks)' tarif 0.
-  - Nama dibedakan karena konflik tarif (7 item): hal. 15 Aff Kateter Kandung Kencing - DS113; hal. 23 Aff Kateter Kandung Kencing - DS626; hal. 31 Insisi Abses Peritonsil - TH029; hal. 33 Insisi Abses Peritonsil - TH093; hal. 140 DSA Cerebral Embolisasi + Coiling - AG713; hal. 140 DSA Cerebral Embolisasi + Coiling - AG713O; hal. 140 DSA Cerebral Embolisasi + Coiling - AG713K
 B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   1. Harga janggal dalam satu item (<20% / >5x median kelas lain) (1):
     - hal. 27 DX056 USG Fetomaternal + Foto | SUITE = 5.965.000 (median kelas lain 1.077.500)
   2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
-  3. Tindakan sama di >1 golongan dalam satu daftar penggolongan (10):
-    - UROLOGI | biopsi penis → Kecil, Sedang (hal. 159)
-    - THT | adenoidektomi → Besar I, Sedang (hal. 171)
-    - THT | faringotomi → Besar I, Khusus III (hal. 172, 174)
-    - THT | regional flap → Besar I, Khusus III (hal. 172, 176)
-    - THT | parotidektomi superfisial → Besar II, Khusus III (hal. 172, 176)
-    - THT | glosektomi total → Khusus I, Khusus III (hal. 173, 175)
-    - THT | maksilektomi parsial → Khusus I, Khusus III (hal. 173, 175)
-    - THT | osikuloplasti → Khusus I, Khusus III (hal. 173, 176)
-    - THT | repair atresia koana → Khusus I, Khusus III (hal. 173, 177)
-    - THT | maksilektomi total → Khusus II, Khusus III (hal. 173, 175)
-  4. Kode item sama untuk nama berbeda (halaman sama) (1):
+  3. Kode item sama untuk nama berbeda (halaman sama) (1):
     - hal. 114 kode EN077O: FEES (Fiberoptic Endoscopic Evaluation of Swallow) (Jasa Dokter Operator KFR) / FEES (Fiberoptic Endoscopic Evaluation of Swallow) (Jasa Dokter Operator THT)
-  5. Item tanpa tarif sama sekali ([NO TARIFF]) (10):
+  4. Item tanpa tarif sama sekali ([NO TARIFF]) (10):
     - hal. 40 GB029 Maryland Bridge per-Gigi (Sp. Pros)
     - hal. 40 GB035 Overdenture per-Gigi (Sp. Pros)
     - hal. 41 GB244 Crown Sementara Inderect per-Gigi (Sp. Pros)
@@ -130,7 +105,7 @@ B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
     - hal. 85 SA110 Pemakaian Alat
     - hal. 86 SA162 PFA (Pulse Field Ablation) Aritmia
     - hal. 137 AG525A Jasa Anestesi Onsite Cathlab
-  6. Catatan pengecekan manual (5):
+  5. Catatan pengecekan manual (5):
     - Hal. 27 DX056 USG Fetomaternal + Foto: SUITE 5.965.000 jauh di atas P SUITE 1.396.000 (tertulis begitu di PDF, kemungkinan salah ketik).
     - Penggolongan THT hal. 174-177: beberapa tindakan tertulis 2x dengan huruf besar/kecil berbeda (mis. 'Graft saraf kranial / perifer', 'Revisi operasi saraf kranial / perifer') → di db ready jadi satu (dedup Title Case).
     - Penggolongan THT hal. 175 'Kontrol Epistaksis dengan Ligasi Arteri etmoid /' dan hal. 174 'Eksisi lesi maxillary ... (excition lesion of maxillary sinus with other approach' memang terpotong di PDF.
@@ -141,8 +116,7 @@ B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
 # RS Siloam Bangka Belitung  (Siloam Hospitals/output/2026_Siloam Hospitals Bangka Belitung.json)
 ########################################################################
 A. PERUBAHAN BESAR TERHADAP PDF
-  - Hal. 2: 15 item tanpa judul tabel diberi kategori 'ADMINISTRATIVE AND BED RENTAL' (disamakan dengan Siloam lain, sesuai arahan user; remarks ditandai).
-  - Nama dibedakan karena konflik tarif (4 item): hal. 44 SL-ADDITIONAL CLASP - duplikat 1; hal. 44 SL-ADDITIONAL CLASP - duplikat 2; hal. 45 SL-NIGHT GUARD - duplikat 1; hal. 45 SL-NIGHT GUARD - duplikat 2
+  -
 B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   1. Harga janggal dalam satu item (<20% / >5x median kelas lain) (13):
     - hal. 18 - HBV DNA QUALITATIVE | DELUXE (CLASS 1) = 3.910.500 (median kelas lain 296.000)
@@ -159,36 +133,32 @@ B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
     - hal. 33 - SAFETY GEAR (PPE) | OPD = 10.927 (median kelas lain 54.636)
     - hal. 33 - SAFETY GEAR (PPE) | OPD EXECUTIVE = 10.927 (median kelas lain 54.636)
   2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
-  3. Tindakan sama di >1 golongan dalam satu daftar penggolongan: -
-  4. Kode item sama untuk nama berbeda (halaman sama): -
-  5. Item tanpa tarif sama sekali ([NO TARIFF]): -
-  6. Catatan pengecekan manual: -
+  3. Kode item sama untuk nama berbeda (halaman sama): -
+  4. Item tanpa tarif sama sekali ([NO TARIFF]): -
+  5. Catatan pengecekan manual: -
 
 ########################################################################
 # RS Siloam Banjarmasin  (Siloam Hospitals/output/2026_Siloam Hospitals Banjarmasin.json)
 ########################################################################
 A. PERUBAHAN BESAR TERHADAP PDF
   - Hal. 31-44 harga tertulis tanpa titik ribuan (mis. 150000) → dibaca sebagai angka biasa.
-  - Nama dibedakan karena konflik tarif (2 item): hal. 38 SL-NIGHT GUARD - duplikat 1; hal. 38 SL-NIGHT GUARD - duplikat 2
 B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   1. Harga janggal dalam satu item (<20% / >5x median kelas lain) (1):
     - hal. 28 - FOOD AND BEVERAGE FOR MEDICAL PACKAGE | OPD = 103.000 (median kelas lain 16.000)
   2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
-  3. Tindakan sama di >1 golongan dalam satu daftar penggolongan: -
-  4. Kode item sama untuk nama berbeda (halaman sama): -
-  5. Item tanpa tarif sama sekali ([NO TARIFF]) (4):
+  3. Kode item sama untuk nama berbeda (halaman sama): -
+  4. Item tanpa tarif sama sekali ([NO TARIFF]) (4):
     - hal. 3 - CONSULTATION ED _ FREE OF CHARGE (FOC)
     - hal. 3 - CONSULTATION IPD _ FREE OF CHARGE (FOC)
     - hal. 3 - CONSULTATION OPD _ FREE OF CHARGE (FOC)
     - hal. 28 - FREE AMBULANCE (PROMO)
-  6. Catatan pengecekan manual: -
+  5. Catatan pengecekan manual: -
 
 ########################################################################
 # RS Siloam Surabaya  (Siloam Hospitals/output/2026_Siloam Hospitals Surabaya.json)
 ########################################################################
 A. PERUBAHAN BESAR TERHADAP PDF
   - Hal. 70 = halaman ketentuan (bukan tabel tarif) → dilewati.
-  - Nama dibedakan karena konflik tarif (12 item): hal. 13 DOKTER ANESTHESI OBSGYN - KECIL - duplikat 1; hal. 14 DOKTER ANESTHESI OBSGYN - KECIL - duplikat 2; hal. 25 FROZEN SECTION OR VRIES COUPE (VC) (DIAGNOSTIC) - duplikat 1; hal. 25 FROZEN SECTION OR VRIES COUPE (VC) (DIAGNOSTIC) - duplikat 2; hal. 25 FROZEN SECTION OR VRIES COUPE (VC) (FREE MARGIN) - duplikat 1; hal. 25 FROZEN SECTION OR VRIES COUPE (VC) (FREE MARGIN) - duplikat 2; hal. 25 FROZEN SECTION OR VRIES COUPE (VC) DAY OFF (DIAGNOSTIC) - duplikat 1; hal. 25 FROZEN SECTION OR VRIES COUPE (VC) DAY OFF (DIAGNOSTIC) - duplikat 2; hal. 25 FROZEN SECTION OR VRIES COUPE (VC) DAY OFF (FREE MARGIN) - duplikat 1; hal. 25 FROZEN SECTION OR VRIES COUPE (VC) DAY OFF (FREE MARGIN) - duplikat 2; hal. 49 TEMPORARY FILLING - duplikat 1; hal. 49 TEMPORARY FILLING - duplikat 2
 B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   1. Harga janggal dalam satu item (<20% / >5x median kelas lain) (8):
     - hal. 20 - ANTI LEPTOSPIRA ANTIBODY | VVIP = 178.000 (median kelas lain 1.777.000)
@@ -200,24 +170,22 @@ B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
     - hal. 38 - CROSS INCISION | OPD = 245.000 (median kelas lain 1.702.000)
     - hal. 43 - NUR-WOUND CARE. A | OPD = 50.000 (median kelas lain 260.000)
   2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
-  3. Tindakan sama di >1 golongan dalam satu daftar penggolongan: -
-  4. Kode item sama untuk nama berbeda (halaman sama): -
-  5. Item tanpa tarif sama sekali ([NO TARIFF]): -
-  6. Catatan pengecekan manual (1):
+  3. Kode item sama untuk nama berbeda (halaman sama): -
+  4. Item tanpa tarif sama sekali ([NO TARIFF]): -
+  5. Catatan pengecekan manual (1):
     - Hal. 36 MEDICAL EVACUATION NURSE: BASIC & STANDARD 25.000 sedangkan kelas lain 2.865.000 (sesuai PDF).
 
 ########################################################################
 # RS Siloam Sriwijaya Palembang  (Siloam Hospitals/output/2026_Siloam Sriwijaya Palembang.json)
 ########################################################################
 A. PERUBAHAN BESAR TERHADAP PDF
-  - Nama dibedakan karena konflik tarif (17 item): hal. 31 BLEACHING GEL - duplikat 1; hal. 33 BLEACHING GEL - duplikat 2; hal. 33 BLEACHING GEL - duplikat 3; hal. 32 SUBSPECIALTY DENTAL DOCTOR-SPECIALIST-FLUOR APPLICATION - duplikat 1; hal. 35 SUBSPECIALTY DENTAL DOCTOR-SPECIALIST-FLUOR APPLICATION - duplikat 2; hal. 32 SUBSPECIALTY DENTAL DOCTOR-SPECIALIST- EXTRACTION INJECTION, B - duplikat 1; hal. 32 SUBSPECIALTY DENTAL DOCTOR-SPECIALIST- EXTRACTION INJECTION, B - duplikat 2; hal. 35 LOCAL-SPECIALIST_ADDITIONAL CLASP - duplikat 1; hal. 35 LOCAL-SPECIALIST_ADDITIONAL CLASP - duplikat 2; hal. 36 SUBSPECIALTY DENTAL DOCTOR-LOCAL-SPECIALIST_E MAX CROWN, B - duplikat 1; hal. 37 SUBSPECIALTY DENTAL DOCTOR-LOCAL-SPECIALIST_E MAX CROWN, B - duplikat 2; hal. 37 SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST_SPACE MAINTAINER OR REGAINER REMOVABLE - duplikat 1; hal. 37 SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST_SPACE MAINTAINER OR REGAINER REMOVABLE - duplikat 2; hal. 39 DENTAL DOCTOR-LOCAL-GENERAL_INLAY OR UPLAY, METAL - duplikat 1; hal. 39 DENTAL DOCTOR-LOCAL-GENERAL_INLAY OR UPLAY, METAL - duplikat 2; hal. 42 ELECTROPHYSIOLOGY STUDY - duplikat 1; hal. 42 ELECTROPHYSIOLOGY STUDY - duplikat 2
+  -
 B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   1. Harga janggal dalam satu item (<20% / >5x median kelas lain) (2):
     - hal. 4 - BAYI | KELAS 3 = 135.000 (median kelas lain 745.000)
     - hal. 16 - AMPHETAMINE AND METHAMPHETAMINE. BLOOD | PRESIDENTIAL SUITE = 9.540.000 (median kelas lain 888.000)
   2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
-  3. Tindakan sama di >1 golongan dalam satu daftar penggolongan: -
-  4. Kode item sama untuk nama berbeda (halaman sama): -
-  5. Item tanpa tarif sama sekali ([NO TARIFF]): -
-  6. Catatan pengecekan manual: -
+  3. Kode item sama untuk nama berbeda (halaman sama): -
+  4. Item tanpa tarif sama sekali ([NO TARIFF]): -
+  5. Catatan pengecekan manual: -
 

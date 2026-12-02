@@ -147,10 +147,18 @@ def item_rows(item: dict, strip: bool = False) -> tuple[list[tuple], str]:
     return rows, "ok"
 
 
+# ── service_code (kode item) ────────────────────────────────────────────────────────────
+_SEQ_RE = re.compile(r"^(\d{1,4}|[IVXLC]+|[A-Za-z])\.?$")
+
+
+def service_code(item: dict) -> str:
+    """Kode item buku tarif untuk kolom service_code. Nomor urut (Premier '24', 'XII',
+    nomor di daftar golongan Mayapada/Premier) bukan kode → kosong (arahan user)."""
+    c = clean(item.get("item_code")).lstrip("'")
+    return "" if not c or _SEQ_RE.match(c) else c
+
+
 # ── pembeda nama untuk konflik tarif (arahan user) ───────────────────────────────────────
-_ROWNUM_RE = re.compile(r"^\d{1,4}$")
-
-
 def disambiguate(items: list[dict], kelas_fn=None) -> tuple[list[dict], list[str]]:
     """Item berbeda yang di file db ready jatuh ke kunci yang sama (kategori + nama + golongan
     + kelas_kamar) dengan tarif berbeda → nama diberi pembeda (arahan user):
@@ -186,8 +194,8 @@ def disambiguate(items: list[dict], kelas_fn=None) -> tuple[list[dict], list[str
         idx = sorted(i for i in idx if i not in done)
         if len(idx) < 2:
             continue
-        codes = [clean(items[i].get("item_code")) for i in idx]
-        use_code = all(c and not _ROWNUM_RE.match(c) for c in codes) and len(set(codes)) == len(codes)
+        codes = [service_code(items[i]) for i in idx]
+        use_code = all(codes) and len(set(codes)) == len(codes)
         for n, i in enumerate(idx, start=1):
             it = dict(items[i])
             suf = codes[n - 1] if use_code else f"duplikat {n}"

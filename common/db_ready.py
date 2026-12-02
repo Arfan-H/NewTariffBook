@@ -27,7 +27,8 @@ Langkah:
          "UMUM/NON-KELAS", tarif 0, kolom golongan = label golongan (permintaan user)
   2-6. pipeline_buku_tarif.transform(): mapping kelas_kamar, UPPERCASE/Title Case,
        kolom group (group_non_group, nama_group, rumah_sakit, pct_increase, tahun),
-       dedup (kategori_harga, nama_layanan, golongan, kelas_kamar, tarif), flag_nan.
+       dedup (service_code, kategori_harga, nama_layanan, golongan, kelas_kamar, tarif), flag_nan.
+     service_code (kolom paling kiri) = kode item; nomor urut → kosong (lihat tariff_rules).
 """
 from __future__ import annotations
 
@@ -93,8 +94,10 @@ def json_to_records(items: list[dict], stats: dict, warnings: list) -> list[dict
         kategori = tr.kategori_harga(it.get("section"), it.get("sales_item_type"), strip=True)
         nama = tr.strip_prefix_segments(name)
         gol = pl.clean_text(it.get("golongan"))
+        kode = tr.service_code(it)
         if status == "no_tariff":
-            out.append({pl.COL_KATEGORI: kategori, pl.COL_NAMA: f"{nama} {pl.NO_TARIFF_TAG}".strip(),
+            out.append({pl.COL_KODE: kode, pl.COL_KATEGORI: kategori,
+                        pl.COL_NAMA: f"{nama} {pl.NO_TARIFF_TAG}".strip(),
                         pl.COL_GOLONGAN: gol, pl.COL_KELAS: pl.NO_TARIFF_CLASS, pl.COL_TARIF: 0,
                         "_catatan": ""})
             stats["baris_no_tariff"] += 1
@@ -104,7 +107,7 @@ def json_to_records(items: list[dict], stats: dict, warnings: list) -> list[dict
         for cls, nm, tarif, cat in rows:
             if cat:
                 stats["sel_tarif_teks"] += 1
-            out.append({pl.COL_KATEGORI: kategori, pl.COL_NAMA: nm, pl.COL_GOLONGAN: gol,
+            out.append({pl.COL_KODE: kode, pl.COL_KATEGORI: kategori, pl.COL_NAMA: nm, pl.COL_GOLONGAN: gol,
                         pl.COL_KELAS: cls, pl.COL_TARIF: tarif, "_catatan": ""})
     return out
 
