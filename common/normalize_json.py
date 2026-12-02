@@ -4,7 +4,7 @@ normalize_json.py
 Normalisasi output JSON parser (format lebar: satu kolom per kelas kamar) menjadi
 format panjang — aturan SAMA dengan normalize_tarifUpdate3.py:
 
-    kategori_harga | nama_layanan | golongan | kelas_kamar | tarif
+    service_code | kategori_harga | nama_layanan | golongan | kelas_kamar | tarif
 
   1. Semua kolom harga (prices) dianggap kelas harga; nama kolom = label header PDF.
   2. Sel "-" / kosong di-skip.
@@ -42,7 +42,7 @@ from openpyxl.utils import get_column_letter
 NO_TARIFF_TAG = "[NO TARIFF]"
 NO_TARIFF_CLASS = "Harga"
 NO_TARIFF_PATTERN = re.compile(r"no\s*tarif", re.IGNORECASE)
-OUT_HEADERS = ["kategori_harga", "nama_layanan", "golongan", "kelas_kamar", "tarif"]
+OUT_HEADERS = ["service_code", "kategori_harga", "nama_layanan", "golongan", "kelas_kamar", "tarif"]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import tariff_rules as tr  # noqa: E402
 
@@ -70,15 +70,16 @@ def normalize_items(items: list[dict]) -> tuple[list[list], dict]:
         stats["items"] += 1
         kategori = tr.kategori_harga(it.get("section"), it.get("sales_item_type"))
         gol = _clean(it.get("golongan"))
+        kode = tr.service_code(it)
         if status == "no_tariff":
             nm = name if NO_TARIFF_PATTERN.search(name) else f"{name} {NO_TARIFF_TAG}".strip()
-            out.append([kategori, nm, gol, NO_TARIFF_CLASS, 0])
+            out.append([kode, kategori, nm, gol, NO_TARIFF_CLASS, 0])
             stats["no_tariff_rows"] += 1
             continue
         if status == "golongan":
             stats["golongan_rows"] += 1
         for cls, nm, tarif, cat in rows:
-            out.append([kategori, _clean(nm), gol, _clean(cls), tarif])
+            out.append([kode, kategori, _clean(nm), gol, _clean(cls), tarif])
             if cat:
                 stats["text_tariff_rows"] += 1
     stats["rows"] = len(out)
@@ -100,11 +101,11 @@ def write_xlsx(rows: list[list], dst: Path):
     for row in ws.iter_rows(min_row=2):
         for c in row:
             c.font = font
-        row[4].number_format = "#,##0"
-    for i, w in enumerate([45, 60, 24, 18, 14], start=1):
+        row[5].number_format = "#,##0"
+    for i, w in enumerate([16, 45, 60, 24, 18, 14], start=1):
         ws.column_dimensions[get_column_letter(i)].width = w
     ws.freeze_panes = "A2"
-    ws.auto_filter.ref = f"A1:E{ws.max_row}"
+    ws.auto_filter.ref = f"A1:F{ws.max_row}"
     dst.parent.mkdir(parents=True, exist_ok=True)
     wb.save(dst)
 

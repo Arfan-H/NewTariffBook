@@ -1,0 +1,151 @@
+SOLVED — keputusan user & hasil yang sudah diselesaikan
+========================================================================
+File ini dibuat otomatis oleh common/build_alert.py (bersama alert.txt).
+
+KEPUTUSAN USER (urutan waktu):
+  1. Cakupan: folder 'Mitra Keluarga', 'Siloam Hospitals/gambar' (Mampang) dan PDF yang perlu OCR penuh tidak dikerjakan.
+  2. db ready: awalan penomoran (A. / I. / 1. / a. / II.2 ...) di kategori & nama dibuang (hanya awalannya); tarif teks (persen, rentang, 'Sesuai kebutuhan', 'Manual Input') → 'nama (teks)' tarif 0 per kelas; kategori_harga = section - sales_item_type (bagian berulang ditulis sekali); 'TARIF (RP)', 'TARIF (RP) PERHARI', 'JUMLAH (RP)', 'HARGA (RP)', 'FEES' → UMUM/NON-KELAS; rumah_sakit mengikuti daftar master; tahun 2026.
+  3. Mayapada Bandung: 23 nama item yang hurufnya tidak terbaca (font tanpa Unicode) → dibaca dengan OCR dari gambar halaman.
+  4. Siloam Bangka Belitung hal. 2: 15 item tanpa kategori → disamakan dengan Siloam lain (ADMINISTRATIVE AND BED RENTAL).
+  5. Premier Endoskopi hal. 101: urutan sub-judul (GASTROSKOPI - TERAPI, CLIPS TERAPI) disetujui.
+  6. Harga yang tampak salah ketik di PDF → DIBIARKAN sesuai PDF; setiap flag mencurigakan & perubahan besar ditulis di alert.txt (satu file di root).
+  7. Penggolongan operasi masuk tarif: tiap tindakan di halaman penggolongan = 1 baris baru, kelas UMUM/NON-KELAS, tarif 0, tanpa tag [NO TARIFF]; kolom 'golongan' (setelah nama_layanan) = label golongan apa adanya. Tabel bertarif yang menyebut golongan (Premier Bedah Saraf / Digestif) tetap bertarif + golongan diisi. Baris tarif golongan (Sewa OK Gol Kecil, Operasi Gol 1, ...) tidak diubah, golongan kosong. Golongan ikut kunci dedup.
+  8. Konflik tarif (kategori + nama + golongan + kelas sama, tarif beda) → nama diberi pembeda: (1) penanda di PDF (header/pita sub-tabel, kolom KAMAR OPERASI, pola blok saudara); (2) bila tidak ada → 'nama - <kode item>'; (3) tanpa kode → 'nama - duplikat 1', 'nama - duplikat 2', ... Nomor urut (Premier hal. 25 No. 24/25) bukan kode → duplikat.
+  9. Eka: kolom KAMAR OPERASI jadi akhiran nama untuk SEMUA item ('SKINTAG / SKINTAG BAYI - MINOR').
+  10. Mayapada Bandung hal. 86: 'PLASTIC SURGERY MINOR' kedua = 'OT ROOM PLASTIC SURGERY MINOR' (mengikuti blok di bawahnya).
+  11. Premier hal. 39 'Angkat cerumen 1/2 telinga' (tarif '-') = induk dari sub-baris Ringan/Sedang/Berat → 'Angkat cerumen 1 telinga - Ringan' dst.; induknya tidak jadi baris.
+  12. Tindakan yang sama tercatat di 2 golongan berbeda dalam satu daftar penggolongan → BIARKAN, jadi baris berbeda (tidak duplikat karena golongannya beda). Dianggap solved, tidak lagi di alert.txt; daftarnya di bawah.
+  13. Kolom 'service_code' (kode item) di _normalized.xlsx & db ready, kolom PALING KIRI. Nomor urut (1-4 digit, romawi, huruf tunggal) → kosong. service_code ikut kunci hapus-duplikat; baris hanya dihapus bila SEMUA kolom sama persis; baris '- duplikat N' tetap dipertahankan.
+
+########################################################################
+# Eka Hospital Pluit  (Eka Hospital/output/2026_Eka Hospital Pluit.json)
+########################################################################
+  1. Perubahan sesuai arahan user (1):
+    - Kolom KAMAR OPERASI (MINOR/MODERATE/MAJOR/SPECIAL, 1.616 item) → akhiran nama (arahan user): 'SKINTAG / SKINTAG BAYI' → 'SKINTAG / SKINTAG BAYI - MINOR'. Appendiktomi Per hal. 47 (MAJOR) & hal. 54 (SPECIAL) kini terbedakan.
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N) (6):
+    - hal. 72 TONSIL/PERITONSIL/PARAFARING/RETROFARING - SPECIAL - S430800201
+    - hal. 72 TONSIL/PERITONSIL/PARAFARING/RETROFARING - SPECIAL - S430800201A
+    - hal. 72 TONSIL/PERITONSIL/PARAFARING/RETROFARING - SPECIAL - S430800201B
+    - hal. 72 ARTERIETMOID/SFENOPALATINA - SPECIAL - S430800225
+    - hal. 72 ARTERIETMOID/SFENOPALATINA - SPECIAL - S430800225A
+    - hal. 72 ARTERIETMOID/SFENOPALATINA - SPECIAL - S430800225B
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda: -
+
+########################################################################
+# Mayapada Hospital Bandung  (Mayapada Hospital/output/2026_Mayapada Hospital Bandung.json)
+########################################################################
+  1. Perubahan sesuai arahan user (2):
+    - 23 nama item (hal. 62, 68, 70, 98, 100, 103) memakai font tanpa pemetaan Unicode → nama dibaca dari gambar halaman (OCR visual, arahan user), remarks 'NAMA DARI OCR ...'.
+    - OT hal. 86 PLASTIC SURGERY blok MINOR: 'PLASTIC SURGERY MINOR' tertulis 2x (5.040.000 & 2.730.000); yang kedua → 'OT ROOM PLASTIC SURGERY MINOR' mengikuti pola blok MODERATE/MAJOR di bawahnya (arahan user).
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N): -
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda (1):
+    - PENGGOLONGAN UROLOGY SURGERY | radical nephrectomy → SPECIAL II, SPECIAL III (hal. 74, 75)
+
+########################################################################
+# Mayapada Hospital Surabaya  (Mayapada Hospital/output/2026_Mayapada Hospital Surabaya.json)
+########################################################################
+  1. Perubahan sesuai arahan user: -
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N): -
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda: -
+
+########################################################################
+# RS Premier Jatinegara  (Premier/output/2026_RS Premier Jatinegara.json)
+########################################################################
+  1. Perubahan sesuai arahan user (3):
+    - Endoskopi hal. 101-103 (disetujui user): item setelah 'Diagnostik' masuk '<GASTROSKOPI/KOLONOSKOPI/ERCP> - TERAPI'; 'CLIPS TERAPI' hanya 2 baris; Dilatasi Esofagus s/d Mukosektomie + Skleroterapi → 'GASTROSKOPI - TERAPI'; Rectosigmoidoskopi, ENDOSONOGRAPHIE dan item berbintang = tindakan sendiri; kata terpotong disambung ('ENDOSONOGR APHIE' → 'ENDOSONOGRAPHIE', 'Rectosigmodei skopi' → 'Rectosigmodeiskopi').
+    - Hal. 39 'Angkat cerumen 1 telinga :' / '2 telinga ;' (tarif '-') tidak lagi jadi baris [NO TARIFF]; tarifnya ada di sub-baris 'Angkat cerumen 1 telinga - Ringan/Sedang/Berat' (arahan user).
+    - Bedah Saraf hal. 116-117: pita sub-judul di tengah tabel ('1. NEOPLASMA BASIS KRANIUM', '2. AVM / ANEURISMA', '1. FUSI KORPUS VERTEBRA', '2. LAMINEKTOMI', '3. TUMOR SPINAL', '1. BEDAH MIKRO', '1. NEOPLASMA / PROSES DESAK RUANG') disisipkan ke nama baris a./b./c. di bawahnya (sebelumnya 'a. Lama operasi > 4 jam' muncul 2x dengan tarif beda; arahan user: pakai penanda/header di PDF).
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N) (2):
+    - hal. 25 Ekstirpasi / Incisi / Eksisi / Biopsi Eksisi B - duplikat 1
+    - hal. 25 Ekstirpasi / Incisi / Eksisi / Biopsi Eksisi B - duplikat 2
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda (1):
+    - PENGGOLONGAN BEDAH OPERASI VASKULER DAN ENDOVASKULER | trombektomi 1 ekstremitas → KHUSUS 1, KHUSUS II (hal. 142)
+
+########################################################################
+# Primaya Hospital Semarang  (Primaya Hospital/output/2026_Primaya Hospital Semarang.json)
+########################################################################
+  1. Perubahan sesuai arahan user: -
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N) (7):
+    - hal. 15 Aff Kateter Kandung Kencing - DS113
+    - hal. 23 Aff Kateter Kandung Kencing - DS626
+    - hal. 31 Insisi Abses Peritonsil - TH029
+    - hal. 33 Insisi Abses Peritonsil - TH093
+    - hal. 140 DSA Cerebral Embolisasi + Coiling - AG713
+    - hal. 140 DSA Cerebral Embolisasi + Coiling - AG713O
+    - hal. 140 DSA Cerebral Embolisasi + Coiling - AG713K
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda (10):
+    - UROLOGI | biopsi penis → Kecil, Sedang (hal. 159)
+    - THT | adenoidektomi → Besar I, Sedang (hal. 171)
+    - THT | faringotomi → Besar I, Khusus III (hal. 172, 174)
+    - THT | regional flap → Besar I, Khusus III (hal. 172, 176)
+    - THT | parotidektomi superfisial → Besar II, Khusus III (hal. 172, 176)
+    - THT | glosektomi total → Khusus I, Khusus III (hal. 173, 175)
+    - THT | maksilektomi parsial → Khusus I, Khusus III (hal. 173, 175)
+    - THT | osikuloplasti → Khusus I, Khusus III (hal. 173, 176)
+    - THT | repair atresia koana → Khusus I, Khusus III (hal. 173, 177)
+    - THT | maksilektomi total → Khusus II, Khusus III (hal. 173, 175)
+
+########################################################################
+# RS Siloam Bangka Belitung  (Siloam Hospitals/output/2026_Siloam Hospitals Bangka Belitung.json)
+########################################################################
+  1. Perubahan sesuai arahan user (1):
+    - Hal. 2: 15 item tanpa judul tabel diberi kategori 'ADMINISTRATIVE AND BED RENTAL' (disamakan dengan Siloam lain, sesuai arahan user; remarks ditandai).
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N) (4):
+    - hal. 44 SL-ADDITIONAL CLASP - duplikat 1
+    - hal. 44 SL-ADDITIONAL CLASP - duplikat 2
+    - hal. 45 SL-NIGHT GUARD - duplikat 1
+    - hal. 45 SL-NIGHT GUARD - duplikat 2
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda: -
+
+########################################################################
+# RS Siloam Banjarmasin  (Siloam Hospitals/output/2026_Siloam Hospitals Banjarmasin.json)
+########################################################################
+  1. Perubahan sesuai arahan user: -
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N) (2):
+    - hal. 38 SL-NIGHT GUARD - duplikat 1
+    - hal. 38 SL-NIGHT GUARD - duplikat 2
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda: -
+
+########################################################################
+# RS Siloam Surabaya  (Siloam Hospitals/output/2026_Siloam Hospitals Surabaya.json)
+########################################################################
+  1. Perubahan sesuai arahan user: -
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N) (12):
+    - hal. 13 DOKTER ANESTHESI OBSGYN - KECIL - duplikat 1
+    - hal. 14 DOKTER ANESTHESI OBSGYN - KECIL - duplikat 2
+    - hal. 25 FROZEN SECTION OR VRIES COUPE (VC) (DIAGNOSTIC) - duplikat 1
+    - hal. 25 FROZEN SECTION OR VRIES COUPE (VC) (DIAGNOSTIC) - duplikat 2
+    - hal. 25 FROZEN SECTION OR VRIES COUPE (VC) (FREE MARGIN) - duplikat 1
+    - hal. 25 FROZEN SECTION OR VRIES COUPE (VC) (FREE MARGIN) - duplikat 2
+    - hal. 25 FROZEN SECTION OR VRIES COUPE (VC) DAY OFF (DIAGNOSTIC) - duplikat 1
+    - hal. 25 FROZEN SECTION OR VRIES COUPE (VC) DAY OFF (DIAGNOSTIC) - duplikat 2
+    - hal. 25 FROZEN SECTION OR VRIES COUPE (VC) DAY OFF (FREE MARGIN) - duplikat 1
+    - hal. 25 FROZEN SECTION OR VRIES COUPE (VC) DAY OFF (FREE MARGIN) - duplikat 2
+    - hal. 49 TEMPORARY FILLING - duplikat 1
+    - hal. 49 TEMPORARY FILLING - duplikat 2
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda: -
+
+########################################################################
+# RS Siloam Sriwijaya Palembang  (Siloam Hospitals/output/2026_Siloam Sriwijaya Palembang.json)
+########################################################################
+  1. Perubahan sesuai arahan user: -
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N) (17):
+    - hal. 31 BLEACHING GEL - duplikat 1
+    - hal. 33 BLEACHING GEL - duplikat 2
+    - hal. 33 BLEACHING GEL - duplikat 3
+    - hal. 32 SUBSPECIALTY DENTAL DOCTOR-SPECIALIST-FLUOR APPLICATION - duplikat 1
+    - hal. 35 SUBSPECIALTY DENTAL DOCTOR-SPECIALIST-FLUOR APPLICATION - duplikat 2
+    - hal. 32 SUBSPECIALTY DENTAL DOCTOR-SPECIALIST- EXTRACTION INJECTION, B - duplikat 1
+    - hal. 32 SUBSPECIALTY DENTAL DOCTOR-SPECIALIST- EXTRACTION INJECTION, B - duplikat 2
+    - hal. 35 LOCAL-SPECIALIST_ADDITIONAL CLASP - duplikat 1
+    - hal. 35 LOCAL-SPECIALIST_ADDITIONAL CLASP - duplikat 2
+    - hal. 36 SUBSPECIALTY DENTAL DOCTOR-LOCAL-SPECIALIST_E MAX CROWN, B - duplikat 1
+    - hal. 37 SUBSPECIALTY DENTAL DOCTOR-LOCAL-SPECIALIST_E MAX CROWN, B - duplikat 2
+    - hal. 37 SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST_SPACE MAINTAINER OR REGAINER REMOVABLE - duplikat 1
+    - hal. 37 SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST_SPACE MAINTAINER OR REGAINER REMOVABLE - duplikat 2
+    - hal. 39 DENTAL DOCTOR-LOCAL-GENERAL_INLAY OR UPLAY, METAL - duplikat 1
+    - hal. 39 DENTAL DOCTOR-LOCAL-GENERAL_INLAY OR UPLAY, METAL - duplikat 2
+    - hal. 42 ELECTROPHYSIOLOGY STUDY - duplikat 1
+    - hal. 42 ELECTROPHYSIOLOGY STUDY - duplikat 2
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda: -
+
