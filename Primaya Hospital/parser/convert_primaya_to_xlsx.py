@@ -121,6 +121,10 @@ def write_hospital_sheet(wb, hospital_name, items):
 
     # Kolom: No. | File | Page | Section | Item Code | Item Name | Sales Item Type | [harga…] | Remarks
     meta_cols = ["No.", "File", "Page", "Section", "Item Code", "Item Name", "Sales Item Type"]
+    # kolom Golongan (halaman PENGGOLONGAN OK) hanya bila ada item ber-golongan
+    has_gol = any(str(i.get("golongan", "")).strip() for i in items)
+    if has_gol:
+        meta_cols.append("Golongan")
     all_cols  = meta_cols + price_cols + ["Remarks"]
     n_cols    = len(all_cols)
 
@@ -173,7 +177,7 @@ def write_hospital_sheet(wb, hospital_name, items):
             item.get("item_code", ""),
             item.get("item_name", ""),
             item.get("sales_item_type", ""),
-        ]
+        ] + ([item.get("golongan", "")] if has_gol else [])
         for ci, val in enumerate(meta_values, start=1):
             cell = ws.cell(row=row_num, column=ci, value=val)
             cell.font   = DATA_FONT

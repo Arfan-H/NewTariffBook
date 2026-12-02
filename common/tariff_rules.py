@@ -98,22 +98,32 @@ def _with_text(name: str, text: str) -> str:
 def is_tariff_text(remarks: str) -> bool:
     """Remarks yang merupakan isi kolom harga (bukan catatan berlabel 'KOLOM: isi')."""
     r = clean(remarks)
-    if not r or "TIDAK TERBACA" in r.upper():
+    if not r or re.search(r"TIDAK TERBACA|NAMA DARI OCR|DISAMAKAN DGN", r.upper()):   # catatan parser
         return False
     if re.match(r"^[A-Z][A-Za-z ./]{1,30}:\s", r):     # "KAMAR OPERASI: MAJOR", "Keterangan: ..."
         return False
     return True
 
 
+GOLONGAN_CLASS = "UMUM/NON-KELAS"
+
+
 def item_rows(item: dict, strip: bool = False) -> tuple[list[tuple], str]:
     """Return ([(kelas, nama, tarif, catatan)], status) untuk satu item JSON.
-    status: 'ok' | 'no_tariff' | 'skip' (item tanpa kolom harga, mis. daftar golongan)."""
+    status: 'ok' | 'no_tariff' | 'golongan' (item daftar penggolongan tanpa tarif →
+    satu baris tarif 0) | 'skip' (item tanpa kolom harga & bukan penggolongan)."""
     name = clean(item.get("item_name"))
     if strip:
         name = strip_prefix_segments(name)
     prices = item.get("prices") or {}
     raw = item.get("raw_price_text") or {}
     remarks = clean(item.get("remarks"))
+    gol = clean(item.get("golongan"))
+    if gol and not any(isinstance(v, (int, float)) and not isinstance(v, bool)
+                       for v in prices.values()) and not any(clean(v) for v in raw.values()):
+        # daftar penggolongan tindakan (tanpa tarif) → 1 baris baru tarif 0, kelas umum;
+        # golongannya masuk kolom "golongan" (permintaan user)
+        return [(GOLONGAN_CLASS, name, 0, "")], "golongan"
     if str(item.get("section", "")).startswith("DAFTAR GOLONGAN"):
         return [], "skip"
     rows = []

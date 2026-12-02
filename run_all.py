@@ -7,6 +7,7 @@ Menjalankan pipeline lengkap untuk semua PDF tarif yang ada di repo:
         ──converter (script convert_* milik RS tsb)──> <RS>/output/<nama>.xlsx   (format lebar)
         ──common/normalize_json.py──> <RS>/output/<nama>_normalized.xlsx           (format panjang)
         ──common/db_ready.py (pipeline_buku_tarif)──> <RS>/output/db ready/<nama>_normalized_notDuplicate.xlsx
+    lalu alert.txt (root) = flag mencurigakan & perubahan besar per RS (common/build_alert.py)
 
 Tidak dikerjakan (sesuai permintaan): folder "Mitra Keluarga", "Siloam Hospitals/gambar",
 dan PDF yang butuh OCR / ekstraksi gambar.
@@ -29,6 +30,7 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "common"))
 import normalize_json  # noqa: E402
 import db_ready  # noqa: E402
+import build_alert  # noqa: E402
 
 
 def load_module(path: Path, argv: list[str] | None = None) -> types.ModuleType:
@@ -101,6 +103,7 @@ def main(filters: list[str]):
     print("\n── Ringkasan ──")
     for f, n, p, r in summary:
         print(f"  {f}: {n:,} item, {p:,} harga, {r:,} baris normalized")
+    print(f"\nAlert  : {build_alert.build().relative_to(ROOT)}")
 
 
 if __name__ == "__main__":

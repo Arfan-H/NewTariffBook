@@ -689,6 +689,8 @@ from dataclasses import dataclass, field, asdict
 from typing import Optional
 import fitz  # PyMuPDF
 
+import primaya_penggolongan
+
 # ─────────────────────────────────────────────
 # KONSTANTA
 # ─────────────────────────────────────────────
@@ -912,6 +914,9 @@ def parse_price(text: str) -> Optional[int]:
         return None
     if _ZERO_RE.match(t):
         return 0
+    # FIX 30N: desimal format Indonesia "127.000,00" (hal. 82 OX001–OX005) → buang ",00"
+    # (sebelumnya terbaca 12.700.000)
+    t = re.sub(r"^(\d{1,3}(?:\.\d{3})+),\d{2}$", r"\1", t)
     clean = t.replace(".", "").replace(",", "")
     try:
         return int(clean)
@@ -3179,12 +3184,19 @@ def parse_pdf(pdf_path: str | Path, password: Optional[str] = None) -> list[dict
             inherited_last_item=all_items[-1] if all_items else None,
         )
         all_items.extend(items)
+    # FIX 30M: halaman "PENGGOLONGAN OK" (daftar tindakan per golongan, tanpa harga) dibaca
+    # modul tersendiri → item dengan field "golongan" (lihat primaya_penggolongan.py).
+    gol_items = primaya_penggolongan.parse(doc, hospital, pdf_path.name)
+    gol_start = min((it["page"] for it in gol_items), default=None)
     doc.close()
     out = _move_text_tariff([asdict(item) for item in all_items])
     # FIX BUG 30L (v30): potongan teks halaman penggolongan operasi (hal. 194-195: "ONCOLOGY
     # PEDIATRIK SEDANG II TRAUMA -") tanpa kode, tanpa harga & tanpa keterangan bukan item tarif
-    return [it for it in out if it["item_code"] or any(v for v in it["prices"].values())
-            or it.get("remarks")]
+    out = [it for it in out if it["item_code"] or any(v for v in it["prices"].values())
+           or it.get("remarks")]
+    if gol_start is not None:
+        out = [it for it in out if it["page"] < gol_start]
+    return out + gol_items
 
 
 # FIX BUG 30F (v30): tarif berupa teks di kolom TARIF ("7 % dari total / biaya perawatan",

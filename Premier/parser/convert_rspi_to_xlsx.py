@@ -97,6 +97,7 @@ FIXED_WIDTHS = {
     "Sales Item Type": 30,
     "Item Code": 10,
     "Item Name": 55,
+    "Golongan": 22,
     "Remarks": 30,
 }
 
@@ -187,6 +188,9 @@ def write_hospital_sheet(wb, hospital_name, items, used_names):
 
     # Kolom: No. | File | Page | Section | Sales Item Type | Item Code | Item Name | [Remarks] | harga…
     meta_cols = ["No.", "File", "Page", "Section", "Sales Item Type", "Item Code", "Item Name"]
+    # kolom Golongan (halaman PENGGOLONGAN …) hanya bila ada item ber-golongan
+    if any(str(i.get("golongan", "")).strip() for i in items):
+        meta_cols.append("Golongan")
     if has_remarks:
         meta_cols.append("Remarks")
     all_cols = meta_cols + price_cols
@@ -264,6 +268,7 @@ def write_hospital_sheet(wb, hospital_name, items, used_names):
             "Item Code": as_code(item.get("item_code", "")),
             "Item Name": item_name,
             "Remarks": item.get("remarks", ""),
+            "Golongan": item.get("golongan", ""),
         }
 
         for cname in meta_cols:

@@ -14,14 +14,25 @@ Hasil per PDF ada di folder `output/` milik masing-masing RS:
 
 | File | Isi |
 |---|---|
-| `<nama>.json` | output parser (skema: `hospital, file, page, section, sales_item_type, item_code, item_name, prices, raw_price_text, remarks`; Mayapada + `golongan`) |
+| `<nama>.json` | output parser (skema: `hospital, file, page, section, sales_item_type, item_code, item_name, prices, raw_price_text, remarks`; item penggolongan + `golongan`) |
 | `<nama>.xlsx` | format lebar (1 kolom per kelas kamar), dibuat oleh converter milik RS (`convert_*_to_xlsx.py` / `jsontoexcel.py`) |
-| `<nama>_normalized.xlsx` | format panjang `kategori_harga | nama_layanan | kelas_kamar | tarif`, aturan sama dengan `normalize_tarifUpdate3.py` |
+| `<nama>_normalized.xlsx` | format panjang `kategori_harga | nama_layanan | golongan | kelas_kamar | tarif`, aturan sama dengan `normalize_tarifUpdate3.py` |
 | `db ready/<nama>_normalized_notDuplicate.xlsx` | **siap database**: hasil `common/db_ready.py` = cleaning awalan penomoran + `pipeline_buku_tarif.py` (mapping kelas, UPPERCASE/Title Case, kolom group, dedup, flag_nan) |
 | `_laporan_db_ready_<nama>.xlsx` | laporan cek kualitas pipeline (sengaja di luar folder `db ready`) |
 
+Di root: **`alert.txt`** — per RS: (A) perubahan besar yang sengaja dibuat berbeda dari PDF,
+(B) flag mencurigakan yang dibiarkan sesuai PDF (harga janggal, konflik tarif, tindakan di >1
+golongan, kode ganda, [NO TARIFF], catatan cek manual). Dibuat ulang otomatis oleh
+`common/build_alert.py` di akhir `run_all.py`.
+
 ### Folder `db ready`
-Kolom: `kategori_harga | nama_layanan | kelas_kamar | tarif | group_non_group | nama_group | rumah_sakit | pct_increase | tahun | flag_nan`.
+Kolom: `kategori_harga | nama_layanan | golongan | kelas_kamar | tarif | group_non_group | nama_group | rumah_sakit | pct_increase | tahun | flag_nan`.
+- **golongan**: tindakan di halaman penggolongan operasi (Primaya hal. 148-207, Premier hal.
+  137-162, Mayapada daftar golongan) = baris baru, `kelas_kamar` UMUM/NON-KELAS, `tarif` 0,
+  `golongan` = label apa adanya (`Kecil`, `Besar I`, `GOLONGAN II`, `SPECIAL I`, ...). Tabel bertarif
+  yang juga menyebut golongan (Premier Bedah Saraf / Digestif) tetap bertarif + diisi golongannya.
+  Baris tarif golongan itu sendiri (Sewa OK Gol Kecil, Operasi Gol 1, ...) tidak diubah, golongan kosong.
+  Kunci dedup & konflik: `kategori_harga, nama_layanan, golongan, kelas_kamar, tarif`.
 - Awalan penomoran dihapus (hanya awalannya): `A. SEWA KAMAR` → `SEWA KAMAR`, `G. 1.2 HEMATOLOGY` → `HEMATOLOGY`,
   `... - a. Lama operasi` → `... - Lama operasi`. Pengecualian nama organisme (`H. Pylori`).
 - **Tarif bukan angka** → `nama_layanan` = `nama (teks harga)`, `tarif` = 0, per kelas kamar:
@@ -40,15 +51,15 @@ Kolom: `kategori_harga | nama_layanan | kelas_kamar | tarif | group_non_group | 
 
 | RS | PDF | Parser | Harga terbaca / harga terlihat di PDF |
 |---|---|---|---|
-| Primaya | Semarang | `Primaya Hospital/parser/primaya_parserv30.py` | 17.815 / 17.815 |
+| Primaya | Semarang | `Primaya Hospital/parser/primaya_parserv30.py` (+ `primaya_penggolongan.py`) | 17.815 / 17.815 (+2.208 tindakan penggolongan) |
 | Siloam | Bangka Belitung | `Siloam Hospitals/parser/siloam_parserv27.py` | 29.318 / 29.319 |
 | Siloam | Banjarmasin | 〃 | 25.307 (hal. 31-44 angka tanpa titik ribuan) |
-| Siloam | Surabaya | 〃 | 25.608 / 25.640 (hal. 70 = halaman ketentuan, dilewati) |
+| Siloam | Surabaya | 〃 | 25.615 / 25.640 (hal. 70 = halaman ketentuan, dilewati) |
 | Siloam | Sriwijaya Palembang | 〃 | 31.618 / 31.619 |
-| Mayapada | Bandung | `Mayapada Hospital/parser/mayapada_parserv7.py` | 26.061 / 26.061 (+2.111 tindakan daftar golongan) |
-| Mayapada | Surabaya | 〃 | 18.443 / 18.443 (+1.838 tindakan daftar golongan) |
+| Mayapada | Bandung | `Mayapada Hospital/parser/mayapada_parserv7.py` | 26.061 / 26.061 (+2.109 tindakan daftar golongan) |
+| Mayapada | Surabaya | 〃 | 18.443 / 18.443 (+1.829 tindakan daftar golongan) |
 | Eka | Pluit | `Eka Hospital/eka/eka_parser_v9.py` | 11.526 / 11.526 (v8: 954) |
-| Premier | Jatinegara | `Premier/parser/premier_jatinegara_parserv1.py` | 5.132 / 5.153 (sisanya tarif rentang & catatan) |
+| Premier | Jatinegara | `Premier/parser/premier_jatinegara_parserv1.py` (+ `premier_penggolongan.py`) | 5.131 / 5.153 (sisanya tarif rentang & catatan; +958 tindakan penggolongan) |
 
 - `primaya_parserv30.py` = v29 + 3 perbaikan (judul panjang menelan kolom "III", nomor halaman
   & blok tanda tangan "Semarang, 1 Januari 2026 … Direktur" menempel ke nama item).
@@ -70,5 +81,4 @@ Eka S430100209 VIP (B) 1.320.000).
 
 Folder `Mitra Keluarga`, `Siloam Hospitals/gambar` (Mampang), dan PDF yang perlu OCR.
 Catatan: 23 nama item di Mayapada Bandung (hal. 62, 68, 70, 98, 100, 103) memakai font tanpa
-pemetaan Unicode sehingga teksnya rusak — ditandai di `remarks` ("NAMA TIDAK TERBACA … perlu OCR"),
-harganya tetap terbaca.
+pemetaan Unicode; namanya dibaca dari gambar halaman (remarks "NAMA DARI OCR …"), harganya dari teks PDF.

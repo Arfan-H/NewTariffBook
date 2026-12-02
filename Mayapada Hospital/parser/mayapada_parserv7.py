@@ -52,8 +52,45 @@ def hospital_name(pdf_path: Path) -> str:
     return re.sub(r"^\d{4}[_ ]", "", pdf_path.stem).strip()
 
 
+# Nama yang fontnya tanpa ToUnicode (teks keluar acak) — dibaca manual dari gambar halaman
+# (OCR visual), dicocokkan lewat KODE item. Mayapada Bandung hal. 62, 68, 70, 98, 100, 103.
+OCR_NAMES = {
+    "0402041401003": "EXTIRPATION GRANULOMA",
+    "0402041401005": "INCISION/EXCOCHLEATION HORDEOLUM/KHALAZION",
+    "0402041411002": "INCISION/EXCOCHLEATION HORDEOLUM/KHALAZION MULTIPLE",
+    "0402041421021": "EXTIRPATION CYST ≤ 1 CM KONJUNGTIVA",
+    "0402041421025": "FLAP KONJUNGTIVA",
+    "0402041421028": "KRIO KOAGULASI & SUNTIKAN STEROID INTRA TUMOR ≤ 1 CM",
+    "0402041431031": "EXTIRPATION TUMOR GANAS KONJUNGTIVA / BOWN TUMOR ≤ 1 KUADRAN",
+    "0402041431039": "SIMBLEFAREKTOMI ≤ 1 KUADRAN + AMT",
+    "0402041561007": "LAMINECTOMY, DISCECTOMY ( ≥ 2 PROCEDURES)",
+    "0402041561015": "LAMINOPLASTY ( ≥ 2 PROCEDURES)",
+    "0402041571001": "TUMOR EXCISION ≤ 3CM",
+    "0402041581015": "HEMANGIOMA EXCISION ≤ 3CM",
+    "0402041581017": "EKSISI GYNECOMASTIA ≤ 5 CM",
+    "0402041581019": "BIOPSI EKSISI TUMOR ≤ 5CM",
+    "1801030012": "ANTI-B2 GP 1 IGG & IGM",
+    "1801090006": "B-CROSS LAP (CTX)",
+    "1801180014": "B-HCG",
+    "1801180018": "ANTI EBV VCA – IGG",
+    "1801180019": "ANTI EBV EA – IGG",
+    "1801180020": "ANTI EBV VCA – IGM",
+    "1801180021": "ANTI EBV EA – IGM",
+    "1801180015": "ANTI EBV VCA – IGA",
+    "1801250011": "PREGNANCY TEST B-HCG (RAPID TEST)",
+}
+OCR_NOTE = "NAMA DARI OCR (font PDF tanpa ToUnicode, dibaca dari gambar halaman)"
+
+
 def _flag_unreadable(rec):
-    """Font PDF tanpa ToUnicode → teks nama tidak terbaca (butuh OCR, di luar cakupan v7)."""
+    """Font PDF tanpa ToUnicode → teks nama tidak terbaca. Bila kodenya ada di OCR_NAMES,
+    nama diganti hasil baca gambar; selain itu ditandai perlu OCR."""
+    code = (rec.get("item_code") or "").lstrip("'")
+    if code in OCR_NAMES and re.search(r"[^\x20-\x7e\u00a0-\u00ff\u2010-\u2027\u2264\u2265\u03b2]|[\^;][A-Z]",
+                                        rec["item_name"]):
+        rec["item_name"] = OCR_NAMES[code]
+        rec["remarks"] = "; ".join(x for x in (rec.get("remarks", ""), OCR_NOTE) if x)
+        return rec
     if re.search(r"[^\x20-\x7e\u00a0-\u00ff\u2010-\u2027\u2264\u2265\u03b2]", rec["item_name"]) \
             or re.search(r"[\^;]{1}[A-Z]", rec["item_name"]):
         rec["remarks"] = "; ".join(x for x in (rec.get("remarks", ""),
@@ -147,6 +184,17 @@ def _is_golongan_page(lines) -> bool:
     return n_price == 0 and n_gol >= 1 and n_seq >= 5
 
 
+def _clean_gol(g: str) -> str:
+    """Label golongan apa adanya, kecuali: penanda "(lanjutan" dibuang dan kurung yang
+    terpotong strip() ditutup lagi ("SPECIAL IV ( SPECIALIST GYNECOLOGY ONCOLOGY" →
+    "SPECIAL IV (SPECIALIST GYNECOLOGY ONCOLOGY)")."""
+    g = re.sub(r"\s*\(\s*lanjutan\s*\)?\s*$", "", g, flags=re.I)
+    g = re.sub(r"\(\s+", "(", g)
+    if g.count("(") > g.count(")"):
+        g += ")"
+    return re.sub(r"\s{2,}", " ", g).strip()
+
+
 def _parse_golongan_page(page, page_no, cfg, st, filename) -> list[dict]:
     toks = te.extract_tokens(page, cfg)
     lines = [l for l in te.group_lines(toks) if l.text.strip()]
@@ -170,12 +218,52 @@ def _parse_golongan_page(page, page_no, cfg, st, filename) -> list[dict]:
     if len(no_x) >= 2 and no_x[-1] - no_x[0] > 150:
         splits = [no_x[-1] - 5]
     bounds = [(-1, splits[0]), (splits[0], 1e9)] if splits else [(-1, 1e9)]
+    hsegs = []                      # garis horizontal tabel: (x0, x1, y)
+    for dr in page.get_drawings():
+        for g in dr["items"]:
+            if g[0] == "l" and abs(g[1].y - g[2].y) < 0.5:
+                hsegs.append((min(g[1].x, g[2].x), max(g[1].x, g[2].x), g[1].y))
+            elif g[0] == "re" and g[1].height < 1.5 and g[1].width > 5:
+                hsegs.append((g[1].x0, g[1].x1, (g[1].y0 + g[1].y1) / 2))
+    # karakter yang benar-benar tampak (ekstraksi default memotong teks yang tersembunyi di
+    # luar sel); teks sel rata-bawah yang meluber ke atas sel hanya ada di ekstraksi tanpa clip
+    vis = collections.defaultdict(list)
+    for b in page.get_text("rawdict")["blocks"]:
+        for ln in b.get("lines", []):
+            for sp in ln["spans"]:
+                for c in sp["chars"]:
+                    if c["c"].strip():
+                        cy = (c["bbox"][1] + c["bbox"][3]) / 2
+                        vis[round(cy)].append((c["bbox"][0], cy))
+
+    def _tok_hidden(t) -> bool:
+        """Token dianggap tersembunyi bila < separuh karakternya tampak."""
+        n = sum(1 for k in (round(t.cy) - 1, round(t.cy), round(t.cy) + 1)
+                for x, cy in vis.get(k, []) if t.x0 - 0.2 <= x < t.x1 and abs(cy - t.cy) < 1.0)
+        return n * 2 < len(t.text.strip())
+
+    def _hidden(line) -> bool:
+        tk = [t for t in line.toks if t.text.strip()]
+        miss = sum(len(t.text) for t in tk if _tok_hidden(t))
+        return bool(tk) and miss * 2 > sum(len(t.text) for t in tk)
+
     out = []
     for (bx0, bx1) in bounds:
         sub = []
         for l in lines:
             tk = [t for t in l.toks if bx0 <= t.x0 < bx1]
-            if tk:
+            # baris yang menggabungkan token dari 2 ketinggian berbeda (teks tersembunyi yang
+            # meluber + teks baris itu sendiri, hal. 78 "BALLOONING ..." + "EDAMS (...)") dipisah
+            groups: list[list] = []
+            for t in sorted(tk, key=lambda t: t.cy):
+                if groups and t.cy - groups[-1][-1].cy <= 1.5:
+                    groups[-1].append(t)
+                else:
+                    groups.append([t])
+            if len(groups) > 1 and any(_hidden(te.Line(g)) for g in groups):
+                for g in groups:
+                    sub.append(te.Line(sorted(g, key=lambda t: t.x0)))
+            elif tk:
                 sub.append(te.Line(tk))
         gol = st.extra.get("gol_label", "")
         items = []
@@ -202,13 +290,32 @@ def _parse_golongan_page(page, page_no, cfg, st, filename) -> list[dict]:
                               "name": [(l.cy, te._norm(" ".join(x.text for x in rest)))],
                               "gol": gol, "size": l.size})
             else:
-                items.append({"text": t, "cy": l.cy, "size": l.size})
-        # sambung baris teks ke item bernomor terdekat (nama wrap di atas/bawah nomor)
+                items.append({"text": t, "cy": l.cy, "size": l.size, "y0": l.y0, "y1": l.y1,
+                              "x0": l.x0, "hidden": _hidden(l)})
+        # sambung baris teks ke item bernomor: utamakan sel tabel (batas = garis horizontal di
+        # kolom nama) tempat titik tengah baris. Baris yang TERPOTONG (tak tampak) dan melintasi
+        # garis = teks sel rata-bawah yang meluber ke atas (hal. 78 "ANTERIOR CERVICAL ...
+        # (ACDF ACCF)" di atas "1 LEVEL") → milik sel di bawah garis. Tanpa garis → item
+        # bernomor terdekat (nama wrap di atas/bawah nomor).
         anchors = [it for it in items if "seq" in it]
         for it in items:
             if "seq" in it or not anchors:
                 continue
-            a = min(anchors, key=lambda a: abs(a["cy"] - it["cy"]))
+            ys = sorted({round(y, 1) for x0, x1, y in hsegs
+                         if x0 <= it["x0"] + 2 and x1 >= it["x0"] + 10})
+            a = None
+            if len(ys) >= 2:
+                cross = [y for y in ys if it["y0"] < y - 1 and it["y1"] > y + 1] \
+                    if it["hidden"] else []
+                ref = cross[0] + 0.5 if cross else it["cy"]
+                lo = max([y for y in ys if y <= ref], default=None)
+                hi = min([y for y in ys if y > ref], default=None)
+                if lo is not None and hi is not None:
+                    inside = [x for x in anchors if lo <= x["cy"] <= hi]
+                    if len(inside) == 1:
+                        a = inside[0]
+            if a is None:
+                a = min(anchors, key=lambda a: abs(a["cy"] - it["cy"]))
             if abs(a["cy"] - it["cy"]) <= 2.2 * it["size"]:
                 a["name"].append((it["cy"], it["text"]))
             elif not it["text"].endswith(":"):
@@ -219,7 +326,7 @@ def _parse_golongan_page(page, page_no, cfg, st, filename) -> list[dict]:
                 "hospital": cfg.hospital, "file": filename, "page": page_no,
                 "section": "DAFTAR GOLONGAN TINDAKAN OPERASI",
                 "item_code": a["code"] or a["seq"], "item_name": name,
-                "sales_item_type": title, "golongan": a["gol"],
+                "sales_item_type": title, "golongan": _clean_gol(a["gol"]),
                 "prices": {}, "raw_price_text": {}, "remarks": "",
             }))
         if anchors:
