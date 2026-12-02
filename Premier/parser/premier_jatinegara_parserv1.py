@@ -31,6 +31,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "common"))
 import tariff_engine as te  # noqa: E402
+import fitz  # noqa: E402
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import premier_penggolongan  # noqa: E402
 
 CLASS_RE = re.compile(r"\b(TARIF|Premier|Suite|Kelas|Rawat\s*Jalan|ODC|RJ|VIP|ICU|HCU|NICU|UMUM|PERUSAHAAN|JUMLAH|Inap|"
                       r"PICU|Harga|Biaya)\b", re.I)
@@ -115,9 +119,98 @@ def _fill_level_names(items: list[dict]) -> list[dict]:
     return items
 
 
+_ENDO_BASE = "TARIF TINDAKAN ENDOSKOPI"
+_WORD_FIX = {"ENDOSONOGR APHIE": "ENDOSONOGRAPHIE", "Rectosigmodei skopi": "Rectosigmodeiskopi"}
+
+
+def _fix_endoskopi(items: list[dict]) -> list[dict]:
+    """Tarif Tindakan Endoskopi hal. 101-103 (disetujui user):
+    - sub-judul "TERAPI :" di bawah GASTROSKOPI / KOLONOSKOPI / ERCP → item setelah
+      "Diagnostik" masuk "<X> - TERAPI";
+    - "CLIPS TERAPI" hanya 2 baris (Sederhana / Single, Sulit / Multiple) → "GASTROSKOPI -
+      TERAPI - CLIPS TERAPI"; Dilatasi Esofagus s/d Mukosektomie + Skleroterapi kembali ke
+      "GASTROSKOPI - TERAPI" (sewa alat sama 3.300.000);
+    - Rectosigmoidoskopi, ENDOSONOGRAPHIE dan item berbintang (*) = tindakan tersendiri;
+    - kata terpotong sel sempit disambung ("ENDOSONOGR APHIE" → "ENDOSONOGRAPHIE")."""
+    grp, after_diag = None, False
+    for it in items:
+        t = it.get("sales_item_type") or ""
+        if not t.startswith(_ENDO_BASE):
+            continue
+        nm = it["item_name"]
+        for a, b in _WORD_FIX.items():
+            nm = nm.replace(a, b)
+        it["item_name"] = nm
+        sub = t[len(_ENDO_BASE):].strip(" -")
+        if sub in ("GASTROSKOPI", "KOLONOSKOPI", "ERCP") and sub != grp:
+            grp, after_diag = sub, False
+        elif sub == "CLIPS TERAPI":
+            grp = grp or "GASTROSKOPI"
+        standalone = nm.startswith("*") or nm.upper().startswith(("ENDOSONOGRAPHIE", "RECTOSIGMOD"))
+        if standalone:
+            it["sales_item_type"] = _ENDO_BASE
+            grp, after_diag = None, False
+            continue
+        if grp is None:
+            continue
+        if nm.strip().lower() == "diagnostik":
+            it["sales_item_type"] = f"{_ENDO_BASE} - {grp}"
+            after_diag = True
+        elif sub == "CLIPS TERAPI" and not nm.startswith("-") and nm != "Skleroterapi":
+            it["sales_item_type"] = f"{_ENDO_BASE} - {grp} - TERAPI - CLIPS TERAPI"
+        elif after_diag:
+            it["sales_item_type"] = f"{_ENDO_BASE} - {grp} - TERAPI"
+    return items
+
+
+_GOL_PREFIX_RE = re.compile(r"^\s*(OPERASI (?:BESAR KHUSUS|BESAR|SEDANG|KECIL))\s+-\s+")
+_DIGESTIF_RE = re.compile(r"^TARIF OPERASI DOKTER BEDAH DIGESTIF - (OPERASI .+)$")
+
+
+def _golongan_priced(items: list[dict]) -> list[dict]:
+    """Tabel bertarif yang juga menyebut golongan (Bedah Saraf "… DAN PENGGOLONGANNYA",
+    Bedah Digestif) → isi field golongan; nama & tarif tetap seperti buku tarif."""
+    out = []
+    gol = ""
+    for it in items:
+        typ = it.get("sales_item_type", "")
+        if typ == "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA":
+            it["item_name"] = it["item_name"].strip()
+            # kode romawi yang menempel ke nama ("XVIIIPemasangan Traksi Vertikal")
+            m = re.match(r"^(.*? - )?((?:X{0,3})(?:IX|IV|V?I{0,3}))([A-Z][a-z].*)$", it["item_name"])
+            if m and m.group(2) and not it.get("item_code"):
+                it["item_code"] = m.group(2)
+                it["item_name"] = (m.group(1) or "") + m.group(3)
+            m = _GOL_PREFIX_RE.match(it["item_name"])
+            has_price = any(isinstance(v, (int, float)) for v in (it.get("prices") or {}).values())
+            if m:
+                gol = m.group(1)
+            elif not has_price and re.fullmatch(r"TINDAKAN LAIN", it["item_name"].strip(), re.I):
+                gol = it["item_name"].strip()           # baris judul golongan "D. TINDAKAN LAIN"
+                continue
+            if has_price and gol:
+                it["golongan"] = gol
+        else:
+            gol = ""
+            m = _DIGESTIF_RE.match(typ)
+            if m:
+                it["golongan"] = m.group(1)
+        out.append(it)
+    return out
+
+
 def parse_pdf(pdf_path) -> list[dict]:
     pdf_path = Path(pdf_path)
-    return _fill_level_names(te.parse_pdf(pdf_path, make_config(pdf_path)))
+    items = _fix_endoskopi(_fill_level_names(te.parse_pdf(pdf_path, make_config(pdf_path))))
+    items = _golongan_priced(items)
+    # halaman "PENGGOLONGAN …" (tanpa harga) → modul tersendiri, item ber-field golongan
+    with fitz.open(pdf_path) as doc:
+        gol_items = premier_penggolongan.parse(doc, items[0]["hospital"] if items else "",
+                                               pdf_path.name)
+    gol_pages = {it["page"] for it in gol_items}
+    items = [it for it in items if it["page"] not in gol_pages] + gol_items
+    items.sort(key=lambda it: it["page"])               # sort stabil: urutan dalam halaman tetap
+    return items
 
 
 if __name__ == "__main__":

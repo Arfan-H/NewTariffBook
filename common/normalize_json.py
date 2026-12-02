@@ -4,7 +4,7 @@ normalize_json.py
 Normalisasi output JSON parser (format lebar: satu kolom per kelas kamar) menjadi
 format panjang — aturan SAMA dengan normalize_tarifUpdate3.py:
 
-    kategori_harga | nama_layanan | kelas_kamar | tarif
+    kategori_harga | nama_layanan | golongan | kelas_kamar | tarif
 
   1. Semua kolom harga (prices) dianggap kelas harga; nama kolom = label header PDF.
   2. Sel "-" / kosong di-skip.
@@ -19,8 +19,11 @@ pemisah section di Excel tidak ikut menjadi baris [NO TARIFF] kosong.
 
 kategori_harga = section + " - " + sales_item_type (bagian berulang ditulis sekali).
 Tarif persen / rentang / keterangan → "nama (teks)" dengan tarif 0 (lihat tariff_rules.py).
-Item tanpa kolom harga sama sekali (prices = {}, mis. daftar golongan tindakan
-Mayapada) tidak dimasukkan (bukan baris tarif).
+Kolom golongan (permintaan user): item dari halaman penggolongan operasi (daftar
+tindakan per golongan, tanpa tarif) → 1 baris, kelas_kamar "UMUM/NON-KELAS", tarif 0,
+golongan = label golongan apa adanya ("Kecil", "GOLONGAN II", "SPECIAL I", …). Baris tarif
+yang tabelnya menyebut golongan (Premier Bedah Saraf / Digestif) tetap bertarif dan ikut
+diisi golongannya. Baris tarif lain: golongan kosong.
 
 Pemakaian:
     python normalize_json.py input.json [-o output.xlsx]
@@ -39,7 +42,7 @@ from openpyxl.utils import get_column_letter
 NO_TARIFF_TAG = "[NO TARIFF]"
 NO_TARIFF_CLASS = "Harga"
 NO_TARIFF_PATTERN = re.compile(r"no\s*tarif", re.IGNORECASE)
-OUT_HEADERS = ["kategori_harga", "nama_layanan", "kelas_kamar", "tarif"]
+OUT_HEADERS = ["kategori_harga", "nama_layanan", "golongan", "kelas_kamar", "tarif"]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import tariff_rules as tr  # noqa: E402
 
@@ -51,7 +54,8 @@ def _clean(v) -> str:
 
 
 def normalize_items(items: list[dict]) -> tuple[list[list], dict]:
-    stats = {"items": 0, "no_tariff_rows": 0, "rows": 0, "skipped_no_cols": 0, "text_tariff_rows": 0}
+    stats = {"items": 0, "no_tariff_rows": 0, "rows": 0, "skipped_no_cols": 0, "text_tariff_rows": 0,
+             "golongan_rows": 0}
     out: list[list] = []
     for it in items:
         name = _clean(it.get("item_name"))
@@ -63,13 +67,16 @@ def normalize_items(items: list[dict]) -> tuple[list[list], dict]:
             continue
         stats["items"] += 1
         kategori = tr.kategori_harga(it.get("section"), it.get("sales_item_type"))
+        gol = _clean(it.get("golongan"))
         if status == "no_tariff":
             nm = name if NO_TARIFF_PATTERN.search(name) else f"{name} {NO_TARIFF_TAG}".strip()
-            out.append([kategori, nm, NO_TARIFF_CLASS, 0])
+            out.append([kategori, nm, gol, NO_TARIFF_CLASS, 0])
             stats["no_tariff_rows"] += 1
             continue
+        if status == "golongan":
+            stats["golongan_rows"] += 1
         for cls, nm, tarif, cat in rows:
-            out.append([kategori, _clean(nm), _clean(cls), tarif])
+            out.append([kategori, _clean(nm), gol, _clean(cls), tarif])
             if cat:
                 stats["text_tariff_rows"] += 1
     stats["rows"] = len(out)
@@ -91,11 +98,11 @@ def write_xlsx(rows: list[list], dst: Path):
     for row in ws.iter_rows(min_row=2):
         for c in row:
             c.font = font
-        row[3].number_format = "#,##0"
-    for i, w in enumerate([45, 60, 18, 14], start=1):
+        row[4].number_format = "#,##0"
+    for i, w in enumerate([45, 60, 24, 18, 14], start=1):
         ws.column_dimensions[get_column_letter(i)].width = w
     ws.freeze_panes = "A2"
-    ws.auto_filter.ref = f"A1:D{ws.max_row}"
+    ws.auto_filter.ref = f"A1:E{ws.max_row}"
     dst.parent.mkdir(parents=True, exist_ok=True)
     wb.save(dst)
 

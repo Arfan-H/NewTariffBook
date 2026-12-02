@@ -42832,7 +42832,7 @@
     "item_code": "16",
     "item_name": "Excision of benign tumor",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -42845,7 +42845,7 @@
     "item_code": "17",
     "item_name": "Open reduction & internal fixation ( ORIF ) with wires ( eg. patella, olecranon ) and screws ( eg. Tibial plateau, condylar fracture )",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -42858,7 +42858,7 @@
     "item_code": "18",
     "item_name": "Operation on the clavicle, acromion, acromioclavicular joint ( fracture & dislocation )",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -42871,7 +42871,7 @@
     "item_code": "19",
     "item_name": "ORIF (open reduction internal fixation) of long bone simple fracture",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -42884,7 +42884,7 @@
     "item_code": "20",
     "item_name": "OREF (open reduction external fixation)",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -42897,7 +42897,7 @@
     "item_code": "21",
     "item_name": "Repair of multiple extensor tendon",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -42910,7 +42910,7 @@
     "item_code": "22",
     "item_name": "Skin graft, > 10 x 10 cm",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -42923,7 +42923,7 @@
     "item_code": "23",
     "item_name": "Synovectomy of large joints",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -42936,7 +42936,7 @@
     "item_code": "24",
     "item_name": "Simple MIPO (minimally invasive plate osteosynthesis)",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -42949,7 +42949,7 @@
     "item_code": "25",
     "item_name": "Multiple flexor tendon repair",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -42962,7 +42962,7 @@
     "item_code": "26",
     "item_name": "Neglection achiles tendon repair",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -42975,7 +42975,7 @@
     "item_code": "27",
     "item_name": "ORIF (open reduction internal fixation) long bone complete fracture",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -42988,7 +42988,7 @@
     "item_code": "28",
     "item_name": "Removal of implants in hemerus/ acetabulum",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -43001,7 +43001,7 @@
     "item_code": "29",
     "item_name": "Ligament tissue repair",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -43014,7 +43014,7 @@
     "item_code": "30",
     "item_name": "Repair of large vessel including : grafting",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -43027,7 +43027,7 @@
     "item_code": "31",
     "item_name": "Repair of single major nerve ( eg median, ulnar, radial, or multiple digital nerve )",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -43040,7 +43040,7 @@
     "item_code": "32",
     "item_name": "Multiple tendon repair + blood vessels + nerves",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -43053,7 +43053,7 @@
     "item_code": "33",
     "item_name": "Syme's amputation",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -43066,7 +43066,7 @@
     "item_code": "34",
     "item_name": "Arthrodesis of large joints",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -43079,7 +43079,7 @@
     "item_code": "35",
     "item_name": "Congenital talipes equinovarus(CTEV) repair",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -43092,7 +43092,7 @@
     "item_code": "36",
     "item_name": "Corrective surgery for bone & joint deformities and contractures (malunion/delayed union/non union/high tibial osteotomy,low femoral ostoetomy)",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -43105,7 +43105,7 @@
     "item_code": "37",
     "item_name": "Haglund osteotomy",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -43118,7 +43118,7 @@
     "item_code": "38",
     "item_name": "Interposition arthoplasty",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -43131,7 +43131,7 @@
     "item_code": "39",
     "item_name": "Complex MIPO (minimally invasive plate osteosynthesis)",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -43144,7 +43144,7 @@
     "item_code": "40",
     "item_name": "Operation of hallux valgus",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -43157,7 +43157,7 @@
     "item_code": "41",
     "item_name": "ORIF ulna and radius fracture",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -43170,7 +43170,7 @@
     "item_code": "42",
     "item_name": "ORIF fracture bimaleolar",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -43183,7 +43183,7 @@
     "item_code": "43",
     "item_name": "ORIF fracture simple of intra articular",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -43196,7 +43196,7 @@
     "item_code": "44",
     "item_name": "ORIF locking compression plate",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -43209,7 +43209,7 @@
     "item_code": "45",
     "item_name": "Osteotomy",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -43222,7 +43222,7 @@
     "item_code": "46",
     "item_name": "Resection arthoplasty ( Girdlestone )",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -43235,7 +43235,7 @@
     "item_code": "47",
     "item_name": "Single flexor tendon grafting",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -43248,7 +43248,7 @@
     "item_code": "48",
     "item_name": "Single tendon transfer",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -43261,7 +43261,7 @@
     "item_code": "49",
     "item_name": "Removal of implant radius",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -43274,7 +43274,7 @@
     "item_code": "50",
     "item_name": "Femur implant removal",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -43287,7 +43287,7 @@
     "item_code": "51",
     "item_name": "Removal of Implant Ulna",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -45668,7 +45668,7 @@
     "item_code": "16",
     "item_name": "Excision of benign tumor",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -45681,7 +45681,7 @@
     "item_code": "17",
     "item_name": "Open reduction & internal fixation ( ORIF ) with wires ( eg. patella, olecranon ) and screws ( eg. Tibial plateau, condylar fracture )",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -45694,7 +45694,7 @@
     "item_code": "18",
     "item_name": "Operation on the clavicle, acromion, acromioclavicular joint ( fracture & dislocation )",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -45707,7 +45707,7 @@
     "item_code": "19",
     "item_name": "ORIF (open reduction internal fixation) of long bone simple fracture",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -45720,7 +45720,7 @@
     "item_code": "20",
     "item_name": "OREF (open reduction external fixation)",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -45733,7 +45733,7 @@
     "item_code": "21",
     "item_name": "Repair of multiple extensor tendon",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -45746,7 +45746,7 @@
     "item_code": "22",
     "item_name": "Skin graft, > 10 x 10 cm",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -45759,7 +45759,7 @@
     "item_code": "23",
     "item_name": "Synovectomy of large joints",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -45772,7 +45772,7 @@
     "item_code": "24",
     "item_name": "Simple MIPO (minimally invasive plate osteosynthesis)",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -45785,7 +45785,7 @@
     "item_code": "25",
     "item_name": "Multiple flexor tendon repair",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -45798,7 +45798,7 @@
     "item_code": "26",
     "item_name": "Neglection achiles tendon repair",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -45811,7 +45811,7 @@
     "item_code": "27",
     "item_name": "ORIF (open reduction internal fixation) long bone complete fracture",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -45824,7 +45824,7 @@
     "item_code": "28",
     "item_name": "Removal of implants in hemerus/ acetabulum",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -45837,7 +45837,7 @@
     "item_code": "29",
     "item_name": "Ligament tissue repair",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -45850,7 +45850,7 @@
     "item_code": "30",
     "item_name": "Repair of large vessel including : grafting",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -45863,7 +45863,7 @@
     "item_code": "31",
     "item_name": "Repair of single major nerve ( eg median, ulnar, radial, or multiple digital nerve )",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -45876,7 +45876,7 @@
     "item_code": "32",
     "item_name": "Multiple tendon repair + blood vessels + nerves",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -45889,7 +45889,7 @@
     "item_code": "33",
     "item_name": "Syme's amputation",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -45902,7 +45902,7 @@
     "item_code": "34",
     "item_name": "Arthrodesis of large joints",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -45915,7 +45915,7 @@
     "item_code": "35",
     "item_name": "Congenital talipes equinovarus(CTEV) repair",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -45928,7 +45928,7 @@
     "item_code": "36",
     "item_name": "Corrective surgery for bone & joint deformities and contractures (malunion/delayed union/non union/high tibial osteotomy,low femoral ostoetomy)",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -45941,7 +45941,7 @@
     "item_code": "37",
     "item_name": "Haglund osteotomy",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -45954,7 +45954,7 @@
     "item_code": "38",
     "item_name": "Interposition arthoplasty",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -45967,7 +45967,7 @@
     "item_code": "39",
     "item_name": "Complex MIPO (minimally invasive plate osteosynthesis)",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -45980,7 +45980,7 @@
     "item_code": "40",
     "item_name": "Operation of hallux valgus",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -45993,7 +45993,7 @@
     "item_code": "41",
     "item_name": "ORIF ulna and radius fracture",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -46006,7 +46006,7 @@
     "item_code": "42",
     "item_name": "ORIF fracture bimaleolar",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -46019,7 +46019,7 @@
     "item_code": "43",
     "item_name": "ORIF fracture simple of intra articular",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -46032,7 +46032,7 @@
     "item_code": "44",
     "item_name": "ORIF locking compression plate",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -46045,7 +46045,7 @@
     "item_code": "45",
     "item_name": "Osteotomy",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -46058,7 +46058,7 @@
     "item_code": "46",
     "item_name": "Resection arthoplasty ( Girdlestone )",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -46071,7 +46071,7 @@
     "item_code": "47",
     "item_name": "Single flexor tendon grafting",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -46084,7 +46084,7 @@
     "item_code": "48",
     "item_name": "Single tendon transfer",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -46097,7 +46097,7 @@
     "item_code": "49",
     "item_name": "Removal of implant radius",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -46110,7 +46110,7 @@
     "item_code": "50",
     "item_name": "Bursectomy",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -46123,7 +46123,7 @@
     "item_code": "51",
     "item_name": "Femur implant removal",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -46136,7 +46136,7 @@
     "item_code": "52",
     "item_name": "Removal of Implant Ulna",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Sub specialist",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48556,7 +48556,7 @@
     "item_code": "16",
     "item_name": "Excision of benign tumor",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48569,7 +48569,7 @@
     "item_code": "17",
     "item_name": "Open reduction & internal fixation ( ORIF ) with wires ( eg. patella, olecranon ) and screws ( eg. Tibial plateau, condylar fracture )",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48582,7 +48582,7 @@
     "item_code": "18",
     "item_name": "Operation on the clavicle, acromion, acromioclavicular joint ( fracture & dislocation )",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48595,7 +48595,7 @@
     "item_code": "19",
     "item_name": "ORIF (open reduction internal fixation) of long bone simple fracture",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48608,7 +48608,7 @@
     "item_code": "20",
     "item_name": "OREF (open reduction external fixation)",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48621,7 +48621,7 @@
     "item_code": "21",
     "item_name": "Repair of multiple extensor tendon",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48634,7 +48634,7 @@
     "item_code": "22",
     "item_name": "Skin graft, > 10 x 10 cm",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48647,7 +48647,7 @@
     "item_code": "23",
     "item_name": "Synovectomy of large joints",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48660,7 +48660,7 @@
     "item_code": "24",
     "item_name": "Simple MIPO (minimally invasive plate osteosynthesis)",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48673,7 +48673,7 @@
     "item_code": "25",
     "item_name": "Multiple flexor tendon repair",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48686,7 +48686,7 @@
     "item_code": "26",
     "item_name": "Neglection achiles tendon repair",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48699,7 +48699,7 @@
     "item_code": "27",
     "item_name": "ORIF (open reduction internal fixation) long bone complete fracture",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48712,7 +48712,7 @@
     "item_code": "28",
     "item_name": "Removal of implants in hemerus/ acetabulum",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48725,7 +48725,7 @@
     "item_code": "29",
     "item_name": "Ligament tissue repair",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48738,7 +48738,7 @@
     "item_code": "30",
     "item_name": "Repair of large vessel including : grafting",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48751,7 +48751,7 @@
     "item_code": "31",
     "item_name": "Repair of single major nerve ( eg median, ulnar, radial, or multiple digital nerve )",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48764,7 +48764,7 @@
     "item_code": "32",
     "item_name": "Multiple tendon repair + blood vessels + nerves",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48777,7 +48777,7 @@
     "item_code": "33",
     "item_name": "Syme's amputation",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48790,7 +48790,7 @@
     "item_code": "34",
     "item_name": "Arthrodesis of large joints",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48803,7 +48803,7 @@
     "item_code": "35",
     "item_name": "Congenital talipes equinovarus(CTEV) repair",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48816,7 +48816,7 @@
     "item_code": "36",
     "item_name": "Corrective surgery for bone & joint deformities and contractures (malunion/delayed union/non union/high tibial osteotomy,low femoral ostoetomy)",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48829,7 +48829,7 @@
     "item_code": "37",
     "item_name": "Haglund osteotomy",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48842,7 +48842,7 @@
     "item_code": "38",
     "item_name": "Interposition arthoplasty",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48855,7 +48855,7 @@
     "item_code": "39",
     "item_name": "Complex MIPO (minimally invasive plate osteosynthesis)",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48868,7 +48868,7 @@
     "item_code": "40",
     "item_name": "Operation of hallux valgus",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48881,7 +48881,7 @@
     "item_code": "41",
     "item_name": "ORIF ulna and radius fracture",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48894,7 +48894,7 @@
     "item_code": "42",
     "item_name": "ORIF fracture bimaleolar",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48907,7 +48907,7 @@
     "item_code": "43",
     "item_name": "ORIF fracture simple of intra articular",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48920,7 +48920,7 @@
     "item_code": "44",
     "item_name": "ORIF locking compression plate",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48933,7 +48933,7 @@
     "item_code": "45",
     "item_name": "Osteotomy",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48946,7 +48946,7 @@
     "item_code": "46",
     "item_name": "Resection arthoplasty ( Girdlestone )",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48959,7 +48959,7 @@
     "item_code": "47",
     "item_name": "Single flexor tendon grafting",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48972,7 +48972,7 @@
     "item_code": "48",
     "item_name": "Single tendon transfer",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48985,7 +48985,7 @@
     "item_code": "49",
     "item_name": "Removal of implant radius",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -48998,7 +48998,7 @@
     "item_code": "50",
     "item_name": "Bursectomy",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -49011,7 +49011,7 @@
     "item_code": "51",
     "item_name": "Femur implant removal",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""
@@ -49024,7 +49024,7 @@
     "item_code": "52",
     "item_name": "Removal of Implant Ulna",
     "sales_item_type": "OPERATING THEATRE (OT) - ORTHOPEDIC SURGERY - Professor",
-    "golongan": "Major (lanjutan",
+    "golongan": "Major",
     "prices": {},
     "raw_price_text": {},
     "remarks": ""

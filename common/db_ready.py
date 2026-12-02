@@ -23,10 +23,11 @@ Langkah:
        - tiap kolom harga = kelas_kamar; sel "-"/kosong di-skip
        - semua kelas kosong → 1 baris "[NO TARIFF]", kelas "Harga", tarif 0
        - sel tarif berupa TEKS tidak dibuang: lihat aturan tambahan di atas (tarif 0)
-       - item tanpa kolom harga sama sekali (daftar golongan tindakan Mayapada) dilewati
+       - item daftar penggolongan tindakan (tanpa tarif) → 1 baris baru, kelas
+         "UMUM/NON-KELAS", tarif 0, kolom golongan = label golongan (permintaan user)
   2-6. pipeline_buku_tarif.transform(): mapping kelas_kamar, UPPERCASE/Title Case,
        kolom group (group_non_group, nama_group, rumah_sakit, pct_increase, tahun),
-       dedup (kategori_harga, nama_layanan, kelas_kamar, tarif), flag_nan.
+       dedup (kategori_harga, nama_layanan, golongan, kelas_kamar, tarif), flag_nan.
 """
 from __future__ import annotations
 
@@ -89,16 +90,20 @@ def json_to_records(items: list[dict], stats: dict, warnings: list) -> list[dict
         stats["baris_sumber"] += 1
         kategori = tr.kategori_harga(it.get("section"), it.get("sales_item_type"), strip=True)
         nama = tr.strip_prefix_segments(name)
+        gol = pl.clean_text(it.get("golongan"))
         if status == "no_tariff":
             out.append({pl.COL_KATEGORI: kategori, pl.COL_NAMA: f"{nama} {pl.NO_TARIFF_TAG}".strip(),
-                        pl.COL_KELAS: pl.NO_TARIFF_CLASS, pl.COL_TARIF: 0, "_catatan": ""})
+                        pl.COL_GOLONGAN: gol, pl.COL_KELAS: pl.NO_TARIFF_CLASS, pl.COL_TARIF: 0,
+                        "_catatan": ""})
             stats["baris_no_tariff"] += 1
             continue
+        if status == "golongan":
+            stats["baris_penggolongan"] += 1
         for cls, nm, tarif, cat in rows:
             if cat:
                 stats["sel_tarif_teks"] += 1
-            out.append({pl.COL_KATEGORI: kategori, pl.COL_NAMA: nm, pl.COL_KELAS: cls,
-                        pl.COL_TARIF: tarif, "_catatan": ""})
+            out.append({pl.COL_KATEGORI: kategori, pl.COL_NAMA: nm, pl.COL_GOLONGAN: gol,
+                        pl.COL_KELAS: cls, pl.COL_TARIF: tarif, "_catatan": ""})
     return out
 
 
@@ -109,7 +114,7 @@ def build(json_path: Path) -> dict:
     items = json.loads(json_path.read_text(encoding="utf-8"))
     stats = {"group": nama_group, "file": json_path.name, "rumah_sakit": rumah_sakit,
              "baris_sumber": 0, "baris_no_tariff": 0, "sel_tarif_teks": 0,
-             "item_tanpa_kolom_harga": 0}
+             "item_tanpa_kolom_harga": 0, "baris_penggolongan": 0}
     warnings: list[str] = []
     records = json_to_records(items, stats, warnings)
     kelas_log: dict = {}

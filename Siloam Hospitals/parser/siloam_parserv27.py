@@ -67,6 +67,12 @@ def make_config(pdf_path: Path) -> te.Config:
         for d in (rec["prices"], rec["raw_price_text"]):
             if "KELAS" in d and "VVIP" not in d and "VIP" in d:
                 d["VVIP"] = d.pop("KELAS")
+        # tabel pertama (hal. 2) tanpa judul di Bangka Belitung; tabel yang sama di Siloam
+        # lain (Banjarmasin hal. 2) berjudul "ADMINISTRATIVE AND BED RENTAL" (keputusan user)
+        if rec["page"] <= 2 and not rec["section"] and not rec["sales_item_type"]:
+            rec["sales_item_type"] = "ADMINISTRATIVE AND BED RENTAL"
+            rec["remarks"] = "; ".join(x for x in (rec.get("remarks", ""),
+                                       "kategori disamakan dgn Siloam lain (judul tabel tidak ada di PDF)") if x)
         return rec
     cfg.postprocess = _post
     low = stem.lower()
