@@ -9,7 +9,7 @@ Menjalankan pipeline lengkap untuk semua PDF tarif yang ada di repo:
         ──common/db_ready.py (pipeline_buku_tarif)──> <RS>/output/db ready/<nama>_normalized_notDuplicate.xlsx
     lalu alert.txt (flag mencurigakan & perubahan besar per RS) + solved.txt (keputusan user &
     hasil yang sudah diselesaikan) di root (common/build_alert.py), lalu semua file db ready
-    disalin (copy) ke folder "db ready" di root
+    disalin (copy) ke folder "db ready - ALL" di root
 
 Tidak dikerjakan (sesuai permintaan): folder "Mitra Keluarga", "Siloam Hospitals/gambar",
 dan PDF yang butuh OCR / ekstraksi gambar.
@@ -111,7 +111,7 @@ def main(filters: list[str]):
     print(f"DB all : {n} file disalin ke {COLLECT_DIR.relative_to(ROOT)}/")
 
 
-COLLECT_DIR = ROOT / "db ready"
+COLLECT_DIR = ROOT / "db ready - ALL"      # nama folder dari user (dulu "db ready")
 
 
 def collect_db_ready() -> int:

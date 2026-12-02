@@ -88,8 +88,14 @@ KEPUTUSAN = [
     "hanya dihapus bila SEMUA kolom sama persis; baris '- duplikat N' tetap dipertahankan.",
     "Kolom 'flag_nan' dihapus dari db ready (tidak dipakai; semua baris sudah OK). Cek nilai "
     "kosong tetap ada di laporan _laporan_db_ready_*.xlsx (sheet Baris_Flag_NaN).",
-    "Semua file db ready disalin (copy, bukan cut) ke satu folder 'db ready' di root; file asli di "
-    "folder tiap RS tetap ada.",
+    "Semua file db ready disalin (copy, bukan cut) ke satu folder di root (oleh user diberi nama "
+    "'db ready - ALL'); file asli di folder tiap RS tetap ada.",
+    "User memisah db ready jadi 'db ready - Tarif' (9 RS) dan 'db ready - Golongan' (Mayapada "
+    "Bandung & Surabaya, Primaya, Premier; Eka & Siloam memang tanpa halaman penggolongan). Acuan "
+    "header: tarif_semua.csv (rumah_sakit, group_non_group, nama_group, kategori_harga, "
+    "nama_layanan, kelas_kamar, tahun, tarif) dan golongan.csv (rumah_sakit, tahun, specialty, "
+    "golongan, service_code, nama_layanan). Kolom 'shard' tidak penting; 'pct_increase' memang ada "
+    "di Tarif, dibiarkan. Hasil cek: semua file Tarif & Golongan sesuai acuan (nama & jumlah kolom).",
 ]
 
 PERUBAHAN = {

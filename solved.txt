@@ -17,7 +17,8 @@ KEPUTUSAN USER (urutan waktu):
   12. Tindakan yang sama tercatat di 2 golongan berbeda dalam satu daftar penggolongan → BIARKAN, jadi baris berbeda (tidak duplikat karena golongannya beda). Dianggap solved, tidak lagi di alert.txt; daftarnya di bawah.
   13. Kolom 'service_code' (kode item) di _normalized.xlsx & db ready, kolom PALING KIRI. Nomor urut (1-4 digit, romawi, huruf tunggal) → kosong. service_code ikut kunci hapus-duplikat; baris hanya dihapus bila SEMUA kolom sama persis; baris '- duplikat N' tetap dipertahankan.
   14. Kolom 'flag_nan' dihapus dari db ready (tidak dipakai; semua baris sudah OK). Cek nilai kosong tetap ada di laporan _laporan_db_ready_*.xlsx (sheet Baris_Flag_NaN).
-  15. Semua file db ready disalin (copy, bukan cut) ke satu folder 'db ready' di root; file asli di folder tiap RS tetap ada.
+  15. Semua file db ready disalin (copy, bukan cut) ke satu folder di root (oleh user diberi nama 'db ready - ALL'); file asli di folder tiap RS tetap ada.
+  16. User memisah db ready jadi 'db ready - Tarif' (9 RS) dan 'db ready - Golongan' (Mayapada Bandung & Surabaya, Primaya, Premier; Eka & Siloam memang tanpa halaman penggolongan). Acuan header: tarif_semua.csv (rumah_sakit, group_non_group, nama_group, kategori_harga, nama_layanan, kelas_kamar, tahun, tarif) dan golongan.csv (rumah_sakit, tahun, specialty, golongan, service_code, nama_layanan). Kolom 'shard' tidak penting; 'pct_increase' memang ada di Tarif, dibiarkan. Hasil cek: semua file Tarif & Golongan sesuai acuan (nama & jumlah kolom).
 
 ########################################################################
 # Eka Hospital Pluit  (Eka Hospital/output/2026_Eka Hospital Pluit.json)

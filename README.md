@@ -20,9 +20,10 @@ Hasil per PDF ada di folder `output/` milik masing-masing RS:
 | `db ready/<nama>_normalized_notDuplicate.xlsx` | **siap database**: hasil `common/db_ready.py` = cleaning awalan penomoran + `pipeline_buku_tarif.py` (mapping kelas, UPPERCASE/Title Case, kolom group, dedup; cek nilai kosong hanya di laporan) |
 | `_laporan_db_ready_<nama>.xlsx` | laporan cek kualitas pipeline (sengaja di luar folder `db ready`) |
 
-Di root: folder **`db ready/`** — salinan (bukan pindahan) semua file
+Di root: folder **`db ready - ALL/`** — salinan (bukan pindahan) semua file
 `<RS>/output/db ready/*_normalized_notDuplicate.xlsx` dalam satu folder, diperbarui otomatis di
-akhir `run_all.py`.
+akhir `run_all.py`. Folder **`db ready - Tarif/`** (header acuan `tarif_semua.csv` + `pct_increase`)
+dan **`db ready - Golongan/`** (header acuan `golongan.csv`) dipisah oleh user.
 
 Di root juga: **`alert.txt`** — per RS: (A) perubahan besar yang sengaja dibuat berbeda dari PDF,
 (B) flag mencurigakan yang dibiarkan sesuai PDF (harga janggal, konflik tarif, kode ganda, [NO TARIFF], catatan cek manual). **`solved.txt`** — semua keputusan user
