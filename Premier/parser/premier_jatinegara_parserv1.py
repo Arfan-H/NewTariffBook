@@ -25,6 +25,7 @@ KEPUTUSAN DESAIN (mengikuti rspi_bintaro_parserv1.py)
 8. page = nomor halaman fisik PDF.
 """
 import json
+import collections
 import re
 import sys
 from pathlib import Path
@@ -108,15 +109,16 @@ def _fill_level_names(items: list[dict]) -> list[dict]:
         if nm.startswith("- ") and not it.get("item_code") and parent \
                 and parent[0] == (it["page"], it["section"], it["sales_item_type"]):
             it["item_name"] = f"{parent[1]} {nm}"
+            parent[2]["_drop"] = True          # induk "-" tanpa tarif sudah diwakili sub-barisnya
         elif not nm.startswith("- "):
-            parent = ((it["page"], it["section"], it["sales_item_type"]), nm.rstrip(" :;")) \
+            parent = ((it["page"], it["section"], it["sales_item_type"]), nm.rstrip(" :;"), it) \
                 if (not has_num and it.get("item_code") and nm) else None
         if re.fullmatch(r"[A-E]", nm) and base and base[0] == (it["page"], it["section"], it["sales_item_type"]):
             it["item_name"] = f"{base[1]} {nm}"
             continue
         m = _LEVEL_RE.match(nm)
         base = ((it["page"], it["section"], it["sales_item_type"]), m.group(1)) if m else None
-    return items
+    return [it for it in items if not it.pop("_drop", False)]
 
 
 _ENDO_BASE = "TARIF TINDAKAN ENDOSKOPI"
@@ -199,12 +201,68 @@ def _golongan_priced(items: list[dict]) -> list[dict]:
     return out
 
 
+_SARAF = "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA"
+
+
+def _saraf_bands(items: list[dict], doc) -> list[dict]:
+    """Bedah Saraf hal. 116-117: pita sub-judul di tengah tabel ("1. NEOPLASMA BASIS KRANIUM",
+    "2. AVM / ANEURISMA", "1. FUSI KORPUS VERTEBRA", ...) membedakan baris a./b. yang namanya
+    sama ("a. Lama operasi > 4 jam"). Pita berlaku untuk baris berhuruf di bawahnya sampai baris
+    bernomor berikutnya / induk romawi → disisipkan ke nama: "... - 1. NEOPLASMA BASIS
+    KRANIUM - a. Lama operasi > 4 jam"."""
+    by_page = collections.defaultdict(list)
+    for it in items:
+        if it.get("sales_item_type") == _SARAF:
+            by_page[it["page"]].append(it)
+    for pno, its in by_page.items():
+        page = doc[pno - 1]
+        mid = page.rect.width / 2
+        rows = []                                   # (y, jenis, teks)
+        for b in page.get_text("dict")["blocks"]:
+            for l in b.get("lines", []):
+                t = re.sub(r"\s+", " ", "".join(sp["text"] for sp in l["spans"])).strip()
+                if not t:
+                    continue
+                x0, y0, x1, y1 = l["bbox"]
+                bold = bool(l["spans"][0]["flags"] & 16)
+                if bold and x0 > 150 and abs((x0 + x1) / 2 - mid) < 60 and re.match(r"^\d+\.\s", t):
+                    rows.append((y0, "band", t))
+                elif x0 < 62 and re.fullmatch(r"[IVXL]+|[A-E]", t):
+                    rows.append((y0, "parent", t))
+                elif 62 <= x0 < 240:
+                    rows.append((y0, "jenis", t))
+        if not any(k == "band" for _, k, _ in rows):
+            continue
+        rows.sort()
+        ptr, band = 0, None
+        for it in its:
+            seg = it["item_name"].rsplit(" - ", 1)[-1].strip()
+            while ptr < len(rows):
+                y, kind, t = rows[ptr]
+                ptr += 1
+                if kind == "band":
+                    band = t
+                elif kind == "parent" or re.match(r"^\d+\.\s", t) and not seg.startswith(t):
+                    band = None
+                elif kind == "jenis" and seg.startswith(t):
+                    if re.match(r"^\d+\.\s", t):
+                        band = None
+                    break
+            else:
+                raise ValueError(f"Premier bedah saraf hal. {pno}: baris {seg!r} tidak ditemukan")
+            if band and re.match(r"^[a-z]\.\s", seg):
+                head = it["item_name"].rsplit(" - ", 1)[0]
+                it["item_name"] = f"{head} - {band} - {seg}"
+    return items
+
+
 def parse_pdf(pdf_path) -> list[dict]:
     pdf_path = Path(pdf_path)
     items = _fix_endoskopi(_fill_level_names(te.parse_pdf(pdf_path, make_config(pdf_path))))
     items = _golongan_priced(items)
     # halaman "PENGGOLONGAN …" (tanpa harga) → modul tersendiri, item ber-field golongan
     with fitz.open(pdf_path) as doc:
+        items = _saraf_bands(items, doc)
         gol_items = premier_penggolongan.parse(doc, items[0]["hospital"] if items else "",
                                                pdf_path.name)
     gol_pages = {it["page"] for it in gol_items}

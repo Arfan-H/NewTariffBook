@@ -19,7 +19,7 @@ Pemetaan field dari v8:
   item_code      = KODE ITEM (mis. "L060203E", "S330800129A")
   kolom harga    = label header kelas apa adanya ("RAWAT JALAN", "ODC / STANDARD",
                    "SUITE / PRES. SUITE", "TARIF", ...). Super-header "KELAS PERAWATAN" dibuang.
-  Kolom teks "KAMAR OPERASI" (MAJOR/SPECIAL/...) → remarks.
+  Kolom teks "KAMAR OPERASI" (MAJOR/SPECIAL/...) → remarks + akhiran nama " - MAJOR".
   Teks di kolom harga (mis. "9.5% Dari Total Tagihan") → remarks.
 """
 import json
@@ -78,7 +78,15 @@ def parse_pdf(pdf_path) -> list[dict]:
     # halaman 1 = sampul + daftar isi (bukan tabel tarif)
     cfg.page_filter = lambda pno, lines: not any(
         re.match(r"^(DAFTAR ISI|BUKU TARIF)$", l.text.strip(), re.I) for l in lines[:12])
-    return te.parse_pdf(pdf_path, cfg)
+    items = te.parse_pdf(pdf_path, cfg)
+    # kolom KAMAR OPERASI (MINOR/MODERATE/MAJOR/SPECIAL) → akhiran nama (arahan user):
+    # "SKINTAG / SKINTAG BAYI" + MINOR → "SKINTAG / SKINTAG BAYI - MINOR". Tindakan yang sama
+    # tertulis di 2 kelas kamar operasi (Appendiktomi Per MAJOR vs SPECIAL) jadi terbedakan.
+    for it in items:
+        m = re.match(r"^KAMAR OPERASI:\s*(.+?)\s*$", it.get("remarks") or "", re.I)
+        if m and not it["item_name"].upper().endswith(" - " + m.group(1).upper()):
+            it["item_name"] = f"{it['item_name'].rstrip()} - {m.group(1)}"
+    return items
 
 
 if __name__ == "__main__":

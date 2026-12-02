@@ -98,7 +98,7 @@ def _with_text(name: str, text: str) -> str:
 def is_tariff_text(remarks: str) -> bool:
     """Remarks yang merupakan isi kolom harga (bukan catatan berlabel 'KOLOM: isi')."""
     r = clean(remarks)
-    if not r or re.search(r"TIDAK TERBACA|NAMA DARI OCR|DISAMAKAN DGN", r.upper()):   # catatan parser
+    if not r or re.search(r"TIDAK TERBACA|NAMA DARI OCR|DISAMAKAN DGN|NAMA MENGIKUTI|PEMBEDA", r.upper()):   # catatan parser
         return False
     if re.match(r"^[A-Z][A-Za-z ./]{1,30}:\s", r):     # "KAMAR OPERASI: MAJOR", "Keterangan: ..."
         return False
@@ -145,3 +145,54 @@ def item_rows(item: dict, strip: bool = False) -> tuple[list[tuple], str]:
             return [], "skip"
         return [], "no_tariff"
     return rows, "ok"
+
+
+# ── pembeda nama untuk konflik tarif (arahan user) ───────────────────────────────────────
+_ROWNUM_RE = re.compile(r"^\d{1,4}$")
+
+
+def disambiguate(items: list[dict], kelas_fn=None) -> tuple[list[dict], list[str]]:
+    """Item berbeda yang di file db ready jatuh ke kunci yang sama (kategori + nama + golongan
+    + kelas_kamar) dengan tarif berbeda → nama diberi pembeda (arahan user):
+      - semua item di kelompok itu punya kode item unik (bukan nomor urut) → "nama - <kode>"
+        (Primaya DS113 / DS626, Eka S430800201 / A / B);
+      - tidak ada pembeda → "nama - duplikat 1", "nama - duplikat 2", ... (urutan PDF).
+    Penanda yang terlihat di PDF (judul/pita sub-tabel, kolom KAMAR OPERASI) sudah dipakai
+    parser sebelum langkah ini. Return (salinan item, log perubahan)."""
+    if kelas_fn is None:
+        import db_ready                                       # noqa: E402 (mapping kelas db ready)
+        kelas_fn = db_ready.pl.normalize_kelas
+    groups: dict = {}
+    for i, it in enumerate(items):
+        rows, status = item_rows(it, strip=True)
+        if status not in ("ok", "golongan"):
+            continue
+        kat = kategori_harga(it.get("section"), it.get("sales_item_type"), strip=True).upper()
+        gol = clean(it.get("golongan")).casefold()
+        for cls, nm, tarif, _ in rows:
+            k = (clean(kat), clean(nm).casefold(), gol, kelas_fn(cls))
+            groups.setdefault(k, {}).setdefault(i, set()).add(tarif)
+    bad: dict = {}                                            # (kat, nama, gol) → {idx}
+    for (kat, nm, gol, _), per in groups.items():
+        if len(per) > 1 and len({t for ts in per.values() for t in ts}) > 1:
+            bad.setdefault((kat, nm, gol), set()).update(per)
+    if not bad:
+        return items, []
+    # satu item bisa masuk >1 kelompok (nama tarif teks per kelas) → kelompok per item gabung
+    out = list(items)
+    log = []
+    done: set = set()
+    for key, idx in sorted(bad.items(), key=lambda kv: min(kv[1])):
+        idx = sorted(i for i in idx if i not in done)
+        if len(idx) < 2:
+            continue
+        codes = [clean(items[i].get("item_code")) for i in idx]
+        use_code = all(c and not _ROWNUM_RE.match(c) for c in codes) and len(set(codes)) == len(codes)
+        for n, i in enumerate(idx, start=1):
+            it = dict(items[i])
+            suf = codes[n - 1] if use_code else f"duplikat {n}"
+            it["item_name"] = f"{clean(it.get('item_name'))} - {suf}"
+            out[i] = it
+            done.add(i)
+            log.append(f"hal. {it.get('page')} {it['item_name']}")
+    return out, log

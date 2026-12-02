@@ -44,8 +44,8 @@ import tariff_engine as te  # noqa: E402
 CLASS_RE = re.compile(r"\b(OPD|ODC|GENERAL|SUPERIOR|DELUXE|EXECUTIVE|JR\.?|SUITE|P\.|PRES\.?|"
                       r"TARIF\w*|Tarif\w*|PRICE|ICU|ICCU|HCU|NICU|PICU|IMC|REGULAR|VIP|GP|"
                       r"Specialist|KELAS|CLASS)\b", re.I)
-GOL_RE = re.compile(r"^(MINOR|MODERATE|MAJOR|SPECIAL|SPESIAL|KECIL|SEDANG|BESAR|KHUSUS|"
-                    r"GOLONGAN)\b(\s+[IVX0-9]+[AB]?)?", re.I)
+GOL_RE = re.compile(r"^(MINOR|MODERATE|MAJOR|MAYOR|SPECIAL|SPESIAL|KECIL|SEDANG|BESAR|KHUSUS|"
+                    r"GOLONGAN|JANTUNG)\b(\s+[IVX0-9]+[AB]?)?", re.I)
 
 
 def hospital_name(pdf_path: Path) -> str:
@@ -217,6 +217,14 @@ def _parse_golongan_page(page, page_no, cfg, st, filename) -> list[dict]:
     splits = []
     if len(no_x) >= 2 and no_x[-1] - no_x[0] > 150:
         splits = [no_x[-1] - 5]
+        st.extra["gol_split"] = splits[0]
+    elif not no_x and st.extra.get("gol_split"):
+        # halaman lanjutan dua kolom tanpa baris judul "NO KODE ..." (hal. 67, 85) → pakai
+        # batas kolom halaman sebelumnya bila kedua sisi berisi nomor + kode
+        sp = st.extra["gol_split"]
+        codes = [t.x0 for l in lines for t in l.toks if re.fullmatch(r"'?\d{10,15}", t.text)]
+        if any(x < sp for x in codes) and any(x > sp for x in codes):
+            splits = [sp]
     bounds = [(-1, splits[0]), (splits[0], 1e9)] if splits else [(-1, 1e9)]
     hsegs = []                      # garis horizontal tabel: (x0, x1, y)
     for dr in page.get_drawings():
@@ -247,11 +255,24 @@ def _parse_golongan_page(page, page_no, cfg, st, filename) -> list[dict]:
         miss = sum(len(t.text) for t in tk if _tok_hidden(t))
         return bool(tk) and miss * 2 > sum(len(t.text) for t in tk)
 
+    def _col_x(line, t) -> float:
+        """x penentu kolom. Teks kolom kiri yang meluber (terpotong) ke kolom kanan dan
+        menimpa nomor urut kolom kanan (hal. 58 '... ANGINA LUDWIG' di atas '41') tetap milik
+        kolom kiri."""
+        if splits and t.x0 >= splits[0] and any(
+                o is not t and o.x0 < t.x1 and o.x1 > t.x0 and re.fullmatch(r"\d{1,3}", o.text)
+                for o in line.toks):
+            return splits[0] - 1
+        return t.x0
+
     out = []
-    for (bx0, bx1) in bounds:
+    col_gol = {}
+    for ci, (bx0, bx1) in enumerate(bounds):
         sub = []
         for l in lines:
-            tk = [t for t in l.toks if bx0 <= t.x0 < bx1]
+            if te._norm(l.text) in title_lines or re.search(r"PENGGOLONGAN", l.text, re.I):
+                continue                      # judul selebar halaman jangan ikut terbelah
+            tk = [t for t in l.toks if bx0 <= _col_x(l, t) < bx1]
             # baris yang menggabungkan token dari 2 ketinggian berbeda (teks tersembunyi yang
             # meluber + teks baris itu sendiri, hal. 78 "BALLOONING ..." + "EDAMS (...)") dipisah
             groups: list[list] = []
@@ -266,6 +287,9 @@ def _parse_golongan_page(page, page_no, cfg, st, filename) -> list[dict]:
             elif tk:
                 sub.append(te.Line(tk))
         gol = st.extra.get("gol_label", "")
+        prev_title, prev_cols = st.extra.get("gol_labels", ("", {}))
+        if prev_title == title and ci in prev_cols:
+            gol = prev_cols[ci]                   # golongan kolom yang sama di halaman sebelumnya
         items = []
         for l in sub:
             t = te._norm(l.text)
@@ -331,6 +355,9 @@ def _parse_golongan_page(page, page_no, cfg, st, filename) -> list[dict]:
             }))
         if anchors:
             st.extra["gol_label"] = anchors[-1]["gol"]
+        col_gol[ci] = gol                 # judul golongan terakhir kolom ini (bisa tanpa item, hal. 84)
+    if col_gol:
+        st.extra["gol_labels"] = (title, col_gol if len(bounds) > 1 else {})
     return out
 
 
@@ -386,6 +413,47 @@ def _name_totals(items: list[dict]) -> list[dict]:
     return items
 
 
+def _dup_from_sibling(items: list[dict]) -> list[dict]:
+    """Nama yang tertulis 2x dalam satu blok paket bernomor (hal. 86 PLASTIC SURGERY: blok
+    MINOR berisi 'PLASTIC SURGERY MINOR' dua kali dengan harga beda) → ikuti pola blok
+    saudaranya (arahan user): blok MODERATE di posisi yang sama berisi 'OT ROOM PLASTIC
+    SURGERY MODERATE' = 'OT ROOM ' + item pertamanya → 'MINOR - OT ROOM PLASTIC SURGERY MINOR'."""
+    blocks, cur = [], []
+    for rec in items:
+        nm = rec["item_name"].strip()
+        if " - " not in nm or not rec["prices"]:
+            cur = []
+            continue
+        par, base = nm.split(" - ", 1)
+        if cur and (cur[0][0]["page"], cur[0][0]["section"], cur[0][1]) != (rec["page"], rec["section"], par):
+            cur = []
+        if TOTAL_RE.match(base.strip()):
+            if cur:
+                blocks.append(cur)
+            cur = []
+            continue
+        if not cur:
+            blocks.append(cur)
+        cur.append((rec, par, base.strip()))
+    for bi, blk in enumerate(blocks):
+        names = [b for _, _, b in blk]
+        for k, nm in enumerate(names):
+            j = names.index(nm)
+            if j == k:
+                continue
+            for sib in blocks[bi + 1:] + blocks[:bi][::-1]:
+                if len(sib) != len(blk) or sib[0][0]["page"] != blk[0][0]["page"]:
+                    continue
+                oj, ok = sib[j][2], sib[k][2]
+                if ok != oj and ok.upper().endswith(oj.upper()):
+                    rec = blk[k][0]
+                    rec["item_name"] = f"{blk[k][1]} - {ok[:len(ok) - len(oj)]}{nm}"
+                    rec["remarks"] = (rec.get("remarks") or "") + \
+                        f" NAMA MENGIKUTI BLOK SAUDARA (PDF: {nm})".strip()
+                    break
+    return items
+
+
 def parse_pdf(pdf_path) -> list[dict]:
     pdf_path = Path(pdf_path)
     cfg = make_config(pdf_path)
@@ -424,7 +492,7 @@ def parse_pdf(pdf_path) -> list[dict]:
             continue
         out.extend(te.parse_page(page, pi + 1, cfg, st, pdf_path.name))
     doc.close()
-    return _name_totals(out)
+    return _dup_from_sibling(_name_totals(out))
 
 
 if __name__ == "__main__":

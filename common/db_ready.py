@@ -79,6 +79,8 @@ strip_prefix_segments = tr.strip_prefix_segments
 
 def json_to_records(items: list[dict], stats: dict, warnings: list) -> list[dict]:
     out = []
+    items, renamed = tr.disambiguate(items, pl.normalize_kelas)
+    stats["nama_dibedakan"] = len(renamed)
     for it in items:
         name = pl.clean_text(it.get("item_name"))
         if not name and not pl.clean_text(it.get("item_code")):

@@ -7,45 +7,22 @@ Berlaku untuk semua RS:
   * Tarif berupa teks (persen, rentang, 'Sesuai kebutuhan', 'Manual Input', dst.) → nama_layanan = 'nama (teks)', tarif 0, per kelas kamar (aturan db ready).
   * Awalan penomoran (A. / I. / 1. / a. / II.2 ...) di kategori & nama dibuang (db ready).
   * Penggolongan: tiap tindakan di halaman penggolongan operasi = 1 baris baru, kelas UMUM/NON-KELAS, tarif 0, kolom 'golongan' = label golongan apa adanya. Baris tarif golongan yang memang bertarif (mis. Sewa OK Gol Kecil, Operasi Gol 1) TIDAK diubah, kolom golongan-nya kosong.
+  * Konflik tarif (kategori + nama + golongan + kelas sama, tarif beda) diberi pembeda nama (arahan user): (1) penanda di PDF dulu (judul/pita sub-tabel, kolom KAMAR OPERASI); (2) bila tidak ada, kode item → 'nama - <kode>'; (3) tanpa kode → 'nama - duplikat 1', 'nama - duplikat 2', ... (urutan PDF). Daftarnya ada di bagian A tiap RS.
 
 ########################################################################
 # Eka Hospital Pluit  (Eka Hospital/output/2026_Eka Hospital Pluit.json)
 ########################################################################
 A. PERUBAHAN BESAR TERHADAP PDF
-  -
+  - Kolom KAMAR OPERASI (MINOR/MODERATE/MAJOR/SPECIAL, 1.616 item) → akhiran nama (arahan user): 'SKINTAG / SKINTAG BAYI' → 'SKINTAG / SKINTAG BAYI - MINOR'. Appendiktomi Per hal. 47 (MAJOR) & hal. 54 (SPECIAL) kini terbedakan.
+  - Nama dibedakan karena konflik tarif (6 item): hal. 72 TONSIL/PERITONSIL/PARAFARING/RETROFARING - SPECIAL - S430800201; hal. 72 TONSIL/PERITONSIL/PARAFARING/RETROFARING - SPECIAL - S430800201A; hal. 72 TONSIL/PERITONSIL/PARAFARING/RETROFARING - SPECIAL - S430800201B; hal. 72 ARTERIETMOID/SFENOPALATINA - SPECIAL - S430800225; hal. 72 ARTERIETMOID/SFENOPALATINA - SPECIAL - S430800225A; hal. 72 ARTERIETMOID/SFENOPALATINA - SPECIAL - S430800225B
 B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   1. Harga janggal dalam satu item (<20% / >5x median kelas lain) (1):
-    - hal. 40 S430100209 RE LAPARATOMI DENGAN PENYULIT | VIP (B) = 1.320.000 (median kelas lain 10.780.000)
-  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda) (25):
-    - TARIF JASA MEDIS OPERASI BEDAH ANAK | Appendiktomi Per | BASIC: 5.310.000, 7.650.000
-    - TARIF JASA MEDIS OPERASI BEDAH ANAK | Appendiktomi Per | ODC / STANDARD: 6.107.000, 8.798.000
-    - TARIF JASA MEDIS OPERASI BEDAH ANAK | Appendiktomi Per | VIP (B): 7.169.000, 10.328.000
-    - TARIF JASA MEDIS OPERASI BEDAH ANAK | Appendiktomi Per | VIP (A): 8.231.000, 11.858.000
-    - TARIF JASA MEDIS OPERASI BEDAH ANAK | Appendiktomi Per | SUITE / PRES.SUITE: 9.293.000, 13.388.000
-    - TARIF JASA MEDIS OPERASI BEDAH ANAK | Jasa Anestesi Appendiktomi Per | BASIC: 1.859.000, 2.678.000
-    - TARIF JASA MEDIS OPERASI BEDAH ANAK | Jasa Anestesi Appendiktomi Per | ODC / STANDARD: 2.174.000, 3.080.000
-    - TARIF JASA MEDIS OPERASI BEDAH ANAK | Jasa Anestesi Appendiktomi Per | VIP (B): 2.510.000, 3.615.000
-    - TARIF JASA MEDIS OPERASI BEDAH ANAK | Jasa Anestesi Appendiktomi Per | VIP (A): 2.881.000, 4.151.000
-    - TARIF JASA MEDIS OPERASI BEDAH ANAK | Jasa Anestesi Appendiktomi Per | SUITE / PRES.SUITE: 3.253.000, 4.686.000
-    - TARIF JASA MEDIS OPERASI BEDAH ANAK | Jasa Asisten Appendiktomi Per | BASIC: 1.593.000, 2.295.000
-    - TARIF JASA MEDIS OPERASI BEDAH ANAK | Jasa Asisten Appendiktomi Per | ODC / STANDARD: 1.833.000, 2.640.000
-    - TARIF JASA MEDIS OPERASI BEDAH ANAK | Jasa Asisten Appendiktomi Per | VIP (B): 2.151.000, 3.099.000
-    - TARIF JASA MEDIS OPERASI BEDAH ANAK | Jasa Asisten Appendiktomi Per | VIP (A): 2.470.000, 3.558.000
-    - TARIF JASA MEDIS OPERASI BEDAH ANAK | Jasa Asisten Appendiktomi Per | SUITE / PRES.SUITE: 2.788.000, 4.017.000
-    - TARIF JASA MEDIS OPERASI BEDAH THT | Tonsil/Peritonsil/Parafaring/Retrofaring | BASIC: 6.300.000, 2.205.000, 1.890.000
-    - TARIF JASA MEDIS OPERASI BEDAH THT | Tonsil/Peritonsil/Parafaring/Retrofaring | ODC / STANDARD: 7.245.000, 2.536.000, 2.174.000
-    - TARIF JASA MEDIS OPERASI BEDAH THT | Tonsil/Peritonsil/Parafaring/Retrofaring | VIP (B): 8.505.000, 2.977.000, 2.552.000
-    - TARIF JASA MEDIS OPERASI BEDAH THT | Tonsil/Peritonsil/Parafaring/Retrofaring | VIP (A): 9.765.000, 3.418.000, 2.930.000
-    - TARIF JASA MEDIS OPERASI BEDAH THT | Tonsil/Peritonsil/Parafaring/Retrofaring | SUITE / PRES. SUITE: 11.025.000, 3.859.000, 3.308.000
-    - TARIF JASA MEDIS OPERASI BEDAH THT | Arterietmoid/Sfenopalatina | BASIC: 6.300.000, 2.205.000, 1.890.000
-    - TARIF JASA MEDIS OPERASI BEDAH THT | Arterietmoid/Sfenopalatina | ODC / STANDARD: 7.245.000, 2.536.000, 2.174.000
-    - TARIF JASA MEDIS OPERASI BEDAH THT | Arterietmoid/Sfenopalatina | VIP (B): 8.505.000, 2.977.000, 2.552.000
-    - TARIF JASA MEDIS OPERASI BEDAH THT | Arterietmoid/Sfenopalatina | VIP (A): 9.765.000, 3.418.000, 2.930.000
-    - TARIF JASA MEDIS OPERASI BEDAH THT | Arterietmoid/Sfenopalatina | SUITE / PRES. SUITE: 11.025.000, 3.859.000, 3.308.000
+    - hal. 40 S430100209 RE LAPARATOMI DENGAN PENYULIT - SPECIAL | VIP (B) = 1.320.000 (median kelas lain 10.780.000)
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
   3. Tindakan sama di >1 golongan dalam satu daftar penggolongan: -
   4. Kode item sama untuk nama berbeda (halaman sama) (2):
-    - hal. 62 kode S121500092A: JASA ANESTESI BIOPSI / JASA ANESTESI COUTER CONDILOMA
-    - hal. 62 kode S121500092B: JASA ASISTEN BIOPSI / JASA ASISTEN COUTER CONDILOMA
+    - hal. 62 kode S121500092A: JASA ANESTESI BIOPSI - MINOR / JASA ANESTESI COUTER CONDILOMA - MINOR
+    - hal. 62 kode S121500092B: JASA ASISTEN BIOPSI - MINOR / JASA ASISTEN COUTER CONDILOMA - MINOR
   5. Item tanpa tarif sama sekali ([NO TARIFF]): -
   6. Catatan pengecekan manual (1):
     - Hal. 40 S430100209 RE LAPARATOMI DENGAN PENYULIT: VIP (B) 1.320.000 (kelas lain ~10 juta, sesuai PDF).
@@ -58,16 +35,12 @@ A. PERUBAHAN BESAR TERHADAP PDF
   - Baris 'TOTAL' tanpa kode di blok paket (Cath Lab, Broncos-Endos, ESWL, OT ROOM) → '<nama blok> - TOTAL'; anggota blok yang namanya generik tapi harganya beda antar blok diberi awalan '<nama blok> - '.
   - Daftar golongan: penanda '(lanjutan' dibuang dari label golongan, kurung yang terpotong ditutup ('SPECIAL IV ( SPECIALIST GYNECOLOGY ONCOLOGY' → 'SPECIAL IV (SPECIALIST GYNECOLOGY ONCOLOGY)').
   - Baris yang namanya hanya tanda '-' (tanpa kode & harga) dibuang.
+  - OT hal. 86 PLASTIC SURGERY blok MINOR: 'PLASTIC SURGERY MINOR' tertulis 2x (5.040.000 & 2.730.000); yang kedua → 'OT ROOM PLASTIC SURGERY MINOR' mengikuti pola blok MODERATE/MAJOR di bawahnya (arahan user).
+  - Daftar golongan dua kolom: hal. 67 & 85 (tanpa baris judul 'NO KODE') kini dibelah kiri/kanan seperti halaman sebelumnya, golongan tiap kolom melanjutkan kolomnya (hal. 85 kiri SPECIAL I, kanan JANTUNG II; hal. 67 kiri SPECIAL, kanan SPECIAL I). Sebelumnya 2 tindakan menyatu dalam 1 nama ('... OPEN 25 0402042081024 PEMASANGAN ...'). Hal. 58 'LUDWIG' yang meluber ke kolom kanan dikembalikan ke kiri (no. 41 PALATOPLASTY tidak lagi hilang). Label 'JANTUNG I/II' (hal. 84-85) & 'MAYOR' (hal. 91) kini dikenali.
+  - Daftar golongan hal. 77-79 (Neuro Surgery): nama 2 baris yang baris atasnya TERPOTONG/tersembunyi di PDF (sel rata-bawah yang meluber) kini dipasang ke item yang benar, mis. 0402041741002 'ANTERIOR CERVICAL DECOMPRESSION STABILIZATION (ACDF ACCF) 1 LEVEL' (sebelumnya '1 LEVEL'), 0402041741010 'EDAMS (ENCEPHALODUROARTERIOMYOSYNANGIOSIS) PROCEDURES', 0402041761017 'POSTERIOR CERVICAL DECOMPRESSION + LATERAL MESH >1 LEVEL'. Teks yang tersembunyi itu tidak terlihat saat PDF dibuka — mohon dicek.
 B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   1. Harga janggal dalam satu item (<20% / >5x median kelas lain): -
-  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda) (7):
-    - OPERATING THEATRE (OT) - PLASTIC SURGERY | Minor - Plastic Surgery Minor | GENERAL OPD/ODC: 5.040.000, 2.730.000
-    - OPERATING THEATRE (OT) - PLASTIC SURGERY | Minor - Plastic Surgery Minor | SUPERIOR: 5.570.000, 3.010.000
-    - OPERATING THEATRE (OT) - PLASTIC SURGERY | Minor - Plastic Surgery Minor | DELUXE: 5.990.000, 3.240.000
-    - OPERATING THEATRE (OT) - PLASTIC SURGERY | Minor - Plastic Surgery Minor | EXECUTIVE: 6.510.000, 3.520.000
-    - OPERATING THEATRE (OT) - PLASTIC SURGERY | Minor - Plastic Surgery Minor | JR SUITE: 7.560.000, 4.090.000
-    - OPERATING THEATRE (OT) - PLASTIC SURGERY | Minor - Plastic Surgery Minor | SUITE: 7.980.000, 4.310.000
-    - OPERATING THEATRE (OT) - PLASTIC SURGERY | Minor - Plastic Surgery Minor | PRES SUITE: 8.510.000, 4.600.000
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
   3. Tindakan sama di >1 golongan dalam satu daftar penggolongan (1):
     - PENGGOLONGAN UROLOGY SURGERY | radical nephrectomy → SPECIAL II, SPECIAL III (hal. 74, 75)
   4. Kode item sama untuk nama berbeda (halaman sama): -
@@ -97,22 +70,21 @@ A. PERUBAHAN BESAR TERHADAP PDF
   - Endoskopi hal. 101-103 (disetujui user): item setelah 'Diagnostik' masuk '<GASTROSKOPI/KOLONOSKOPI/ERCP> - TERAPI'; 'CLIPS TERAPI' hanya 2 baris; Dilatasi Esofagus s/d Mukosektomie + Skleroterapi → 'GASTROSKOPI - TERAPI'; Rectosigmoidoskopi, ENDOSONOGRAPHIE dan item berbintang = tindakan sendiri; kata terpotong disambung ('ENDOSONOGR APHIE' → 'ENDOSONOGRAPHIE', 'Rectosigmodei skopi' → 'Rectosigmodeiskopi').
   - Baris tingkat B/C tanpa nama (mis. Klinik Orthopedi hal. 30) → '<nama induk> B' / '<nama induk> C'; sub-baris '- Ringan' dsb. di bawah induk tanpa harga → '<induk> - Ringan'.
   - Hemodialisa hal. 105: sub-judul baris ('HD Standar', 'Dengan SLED') jadi awalan nama.
+  - Hal. 39 'Angkat cerumen 1 telinga :' / '2 telinga ;' (tarif '-') tidak lagi jadi baris [NO TARIFF]; tarifnya ada di sub-baris 'Angkat cerumen 1 telinga - Ringan/Sedang/Berat' (arahan user).
+  - Bedah Saraf hal. 116-117: pita sub-judul di tengah tabel ('1. NEOPLASMA BASIS KRANIUM', '2. AVM / ANEURISMA', '1. FUSI KORPUS VERTEBRA', '2. LAMINEKTOMI', '3. TUMOR SPINAL', '1. BEDAH MIKRO', '1. NEOPLASMA / PROSES DESAK RUANG') disisipkan ke nama baris a./b./c. di bawahnya (sebelumnya 'a. Lama operasi > 4 jam' muncul 2x dengan tarif beda).
+  - Nama dibedakan karena konflik tarif (2 item): hal. 25 Ekstirpasi / Incisi / Eksisi / Biopsi Eksisi B - duplikat 1; hal. 25 Ekstirpasi / Incisi / Eksisi / Biopsi Eksisi B - duplikat 2
 B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   1. Harga janggal dalam satu item (<20% / >5x median kelas lain) (4):
     - hal. 102 - *LIGASI HEMORRHOID (PENGIKATAN WASIR) | KELAS III - Sewa Alat = 520.000 (median kelas lain 2.935.000)
     - hal. 102 - *ASPIRASI ABSES KISTA Dengan Suction | KELAS III - Sewa Alat = 520.000 (median kelas lain 2.645.000)
     - hal. 102 - *PTBD (Percutanuos Trans Bile Drainage) | KELAS III - Sewa Alat = 520.000 (median kelas lain 2.820.000)
     - hal. 102 - *Pemasangan PEG (Percutaneuos Endoscopic Gastrostomy) | KELAS III - Sewa Alat = 520.000 (median kelas lain 2.935.000)
-  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda) (2):
-    - TARIF RAWAT JALAN - TINDAKAN TANPA MENGGUNAKAN ALAT | Ekstirpasi / Incisi / Eksisi / Biopsi Eksisi B | UMUM/NON-KELAS: 5.000.000, 6.390.000
-    - TARIF KAMAR OPERASI & TINDAKAN BEDAH - TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA | Operasi Besar Khusus - Kraniotomi / Trepanasi Bedah Mikro - Lama Operasi > 4 Jam [golongan OPERASI BESAR KHUSUS] | KELAS III (RP): 23.900.000, 22.900.000
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
   3. Tindakan sama di >1 golongan dalam satu daftar penggolongan (1):
     - PENGGOLONGAN BEDAH OPERASI VASKULER DAN ENDOVASKULER | trombektomi 1 ekstremitas → KHUSUS 1, KHUSUS II (hal. 142)
   4. Kode item sama untuk nama berbeda (halaman sama) (1):
     - hal. 118 kode XXI: Aspirasi Hematom / Blok Saraf Perifer
-  5. Item tanpa tarif sama sekali ([NO TARIFF]) (2):
-    - hal. 39 38 Angkat cerumen 1 telinga :
-    - hal. 39 39 Angkat cerumen 2 telinga ;
+  5. Item tanpa tarif sama sekali ([NO TARIFF]): -
   6. Catatan pengecekan manual (5):
     - Hal. 101-103 Endoskopi: kolom Sewa Alat & Operator berselang-seling memang begitu di PDF; hal. 103 RFA kolom Sewa Alat kosong di PDF.
     - Hal. 102 item berbintang (*LIGASI HEMORRHOID, *PTBD, ...): Sewa Alat KELAS III 520.000 jauh di bawah kolom lain (sesuai PDF).
@@ -129,27 +101,11 @@ A. PERUBAHAN BESAR TERHADAP PDF
   - Hal. 82 OX001-OX005 kolom RJ tertulis '127.000,00' (desimal ,00) → dibaca 127.000 (sebelumnya salah terbaca 12.700.000).
   - Hal. 5 AD013-AD020: sel tarif teks gabungan 'Sesuai kebutuhan' diberlakukan ke semua item di sel gabungan tsb.
   - Teks tarif di kolom TARIF ('7 % dari total biaya perawatan', 'Sesuai kebutuhan') dipindah dari nama item ke remarks → jadi 'nama (teks)' tarif 0.
+  - Nama dibedakan karena konflik tarif (7 item): hal. 15 Aff Kateter Kandung Kencing - DS113; hal. 23 Aff Kateter Kandung Kencing - DS626; hal. 31 Insisi Abses Peritonsil - TH029; hal. 33 Insisi Abses Peritonsil - TH093; hal. 140 DSA Cerebral Embolisasi + Coiling - AG713; hal. 140 DSA Cerebral Embolisasi + Coiling - AG713O; hal. 140 DSA Cerebral Embolisasi + Coiling - AG713K
 B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   1. Harga janggal dalam satu item (<20% / >5x median kelas lain) (1):
     - hal. 27 DX056 USG Fetomaternal + Foto | SUITE = 5.965.000 (median kelas lain 1.077.500)
-  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda) (17):
-    - TARIF JASA TINDAKAN DOKTER SPESIALIS | Aff Kateter Kandung Kencing | RJ: 289.000, 248.000
-    - TARIF JASA TINDAKAN DOKTER SPESIALIS | Aff Kateter Kandung Kencing | III: 318.000, 273.000
-    - TARIF JASA TINDAKAN DOKTER SPESIALIS | Aff Kateter Kandung Kencing | II: 366.000, 314.000
-    - TARIF JASA TINDAKAN DOKTER SPESIALIS | Aff Kateter Kandung Kencing | I: 395.000, 339.000
-    - TARIF JASA TINDAKAN DOKTER SPESIALIS | Aff Kateter Kandung Kencing | SUITE: 450.000, 386.000
-    - TARIF JASA TINDAKAN DOKTER SPESIALIS | Aff Kateter Kandung Kencing | P SUITE: 493.000, 422.000
-    - TARIF POLIKLINIK THT | Insisi Abses Peritonsil | RJ: 1.519.000, 399.000
-    - TARIF POLIKLINIK THT | Insisi Abses Peritonsil | III: 1.671.000, 439.000
-    - TARIF POLIKLINIK THT | Insisi Abses Peritonsil | II: 1.922.000, 505.000
-    - TARIF POLIKLINIK THT | Insisi Abses Peritonsil | I: 2.076.000, 545.000
-    - TARIF POLIKLINIK THT | Insisi Abses Peritonsil | SUITE: 2.354.000, 618.000
-    - TARIF POLIKLINIK THT | Insisi Abses Peritonsil | P SUITE: 2.589.000, 680.000
-    - TARIF ANGIO NON JANTUNG | DSA Cerebral Embolisasi + Coiling | III: 34.000.000, 20.000.000, 14.000.000
-    - TARIF ANGIO NON JANTUNG | DSA Cerebral Embolisasi + Coiling | II: 39.100.000, 23.000.000, 16.100.000
-    - TARIF ANGIO NON JANTUNG | DSA Cerebral Embolisasi + Coiling | I: 42.228.000, 24.840.000, 17.388.000
-    - TARIF ANGIO NON JANTUNG | DSA Cerebral Embolisasi + Coiling | SUITE: 47.887.000, 28.169.000, 19.718.000
-    - TARIF ANGIO NON JANTUNG | DSA Cerebral Embolisasi + Coiling | P SUITE: 52.676.000, 30.986.000, 21.690.000
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
   3. Tindakan sama di >1 golongan dalam satu daftar penggolongan (10):
     - UROLOGI | biopsi penis → Kecil, Sedang (hal. 159)
     - THT | adenoidektomi → Besar I, Sedang (hal. 171)
@@ -186,6 +142,7 @@ B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
 ########################################################################
 A. PERUBAHAN BESAR TERHADAP PDF
   - Hal. 2: 15 item tanpa judul tabel diberi kategori 'ADMINISTRATIVE AND BED RENTAL' (disamakan dengan Siloam lain, sesuai arahan user; remarks ditandai).
+  - Nama dibedakan karena konflik tarif (4 item): hal. 44 SL-ADDITIONAL CLASP - duplikat 1; hal. 44 SL-ADDITIONAL CLASP - duplikat 2; hal. 45 SL-NIGHT GUARD - duplikat 1; hal. 45 SL-NIGHT GUARD - duplikat 2
 B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   1. Harga janggal dalam satu item (<20% / >5x median kelas lain) (13):
     - hal. 18 - HBV DNA QUALITATIVE | DELUXE (CLASS 1) = 3.910.500 (median kelas lain 296.000)
@@ -201,25 +158,7 @@ B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
     - hal. 33 - SAFETY GEAR (PPE) | ED = 10.927 (median kelas lain 54.636)
     - hal. 33 - SAFETY GEAR (PPE) | OPD = 10.927 (median kelas lain 54.636)
     - hal. 33 - SAFETY GEAR (PPE) | OPD EXECUTIVE = 10.927 (median kelas lain 54.636)
-  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda) (18):
-    - PROCEDURE AND THERAPHY | Sl-Additional Clasp | ED: 262.042, 340.549
-    - PROCEDURE AND THERAPHY | Sl-Additional Clasp | OPD: 262.042, 340.549
-    - PROCEDURE AND THERAPHY | Sl-Additional Clasp | OPD EXECUTIVE: 262.042, 340.549
-    - PROCEDURE AND THERAPHY | Sl-Additional Clasp | BASIC (CLASS 3): 262.042, 340.549
-    - PROCEDURE AND THERAPHY | Sl-Additional Clasp | STANDARD (CLASS 2): 262.042, 340.549
-    - PROCEDURE AND THERAPHY | Sl-Additional Clasp | DELUXE (CLASS 1): 262.042, 340.549
-    - PROCEDURE AND THERAPHY | Sl-Additional Clasp | VIP DELUXE: 262.042, 340.549
-    - PROCEDURE AND THERAPHY | Sl-Additional Clasp | VVIP: 262.042, 340.549
-    - PROCEDURE AND THERAPHY | Sl-Additional Clasp | SUITE: 254.410, 330.630
-    - PROCEDURE AND THERAPHY | Sl-Night Guard | ED: 2.134.531, 1.702.745
-    - PROCEDURE AND THERAPHY | Sl-Night Guard | OPD: 2.134.531, 1.702.745
-    - PROCEDURE AND THERAPHY | Sl-Night Guard | OPD EXECUTIVE: 2.134.531, 1.702.745
-    - PROCEDURE AND THERAPHY | Sl-Night Guard | BASIC (CLASS 3): 2.134.531, 1.702.745
-    - PROCEDURE AND THERAPHY | Sl-Night Guard | STANDARD (CLASS 2): 2.134.531, 1.702.745
-    - PROCEDURE AND THERAPHY | Sl-Night Guard | DELUXE (CLASS 1): 2.134.531, 1.702.745
-    - PROCEDURE AND THERAPHY | Sl-Night Guard | VIP DELUXE: 2.134.531, 1.702.745
-    - PROCEDURE AND THERAPHY | Sl-Night Guard | VVIP: 2.134.531, 1.702.745
-    - PROCEDURE AND THERAPHY | Sl-Night Guard | SUITE: 2.072.360, 1.653.150
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
   3. Tindakan sama di >1 golongan dalam satu daftar penggolongan: -
   4. Kode item sama untuk nama berbeda (halaman sama): -
   5. Item tanpa tarif sama sekali ([NO TARIFF]): -
@@ -230,18 +169,11 @@ B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
 ########################################################################
 A. PERUBAHAN BESAR TERHADAP PDF
   - Hal. 31-44 harga tertulis tanpa titik ribuan (mis. 150000) → dibaca sebagai angka biasa.
+  - Nama dibedakan karena konflik tarif (2 item): hal. 38 SL-NIGHT GUARD - duplikat 1; hal. 38 SL-NIGHT GUARD - duplikat 2
 B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   1. Harga janggal dalam satu item (<20% / >5x median kelas lain) (1):
     - hal. 28 - FOOD AND BEVERAGE FOR MEDICAL PACKAGE | OPD = 103.000 (median kelas lain 16.000)
-  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda) (8):
-    - PROCEDURE AND THERAPY | Sl-Night Guard | OPD: 1.937.000, 1.545.000
-    - PROCEDURE AND THERAPY | Sl-Night Guard | ED: 1.937.000, 1.545.000
-    - PROCEDURE AND THERAPY | Sl-Night Guard | BASIC: 1.937.000, 1.545.000
-    - PROCEDURE AND THERAPY | Sl-Night Guard | STANDARD: 1.937.000, 1.545.000
-    - PROCEDURE AND THERAPY | Sl-Night Guard | DELUXE: 1.937.000, 1.545.000
-    - PROCEDURE AND THERAPY | Sl-Night Guard | VIP: 1.937.000, 1.545.000
-    - PROCEDURE AND THERAPY | Sl-Night Guard | VIP DELUXE: 1.937.000, 1.545.000
-    - PROCEDURE AND THERAPY | Sl-Night Guard | SUITE: 3.099.000, 2.472.000
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
   3. Tindakan sama di >1 golongan dalam satu daftar penggolongan: -
   4. Kode item sama untuk nama berbeda (halaman sama): -
   5. Item tanpa tarif sama sekali ([NO TARIFF]) (4):
@@ -256,6 +188,7 @@ B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
 ########################################################################
 A. PERUBAHAN BESAR TERHADAP PDF
   - Hal. 70 = halaman ketentuan (bukan tabel tarif) → dilewati.
+  - Nama dibedakan karena konflik tarif (12 item): hal. 13 DOKTER ANESTHESI OBSGYN - KECIL - duplikat 1; hal. 14 DOKTER ANESTHESI OBSGYN - KECIL - duplikat 2; hal. 25 FROZEN SECTION OR VRIES COUPE (VC) (DIAGNOSTIC) - duplikat 1; hal. 25 FROZEN SECTION OR VRIES COUPE (VC) (DIAGNOSTIC) - duplikat 2; hal. 25 FROZEN SECTION OR VRIES COUPE (VC) (FREE MARGIN) - duplikat 1; hal. 25 FROZEN SECTION OR VRIES COUPE (VC) (FREE MARGIN) - duplikat 2; hal. 25 FROZEN SECTION OR VRIES COUPE (VC) DAY OFF (DIAGNOSTIC) - duplikat 1; hal. 25 FROZEN SECTION OR VRIES COUPE (VC) DAY OFF (DIAGNOSTIC) - duplikat 2; hal. 25 FROZEN SECTION OR VRIES COUPE (VC) DAY OFF (FREE MARGIN) - duplikat 1; hal. 25 FROZEN SECTION OR VRIES COUPE (VC) DAY OFF (FREE MARGIN) - duplikat 2; hal. 49 TEMPORARY FILLING - duplikat 1; hal. 49 TEMPORARY FILLING - duplikat 2
 B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   1. Harga janggal dalam satu item (<20% / >5x median kelas lain) (8):
     - hal. 20 - ANTI LEPTOSPIRA ANTIBODY | VVIP = 178.000 (median kelas lain 1.777.000)
@@ -266,61 +199,7 @@ B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
     - hal. 37 - CAUSTIC CONCHA. 2 SIDES | OPD = 600.000 (median kelas lain 4.350.000)
     - hal. 38 - CROSS INCISION | OPD = 245.000 (median kelas lain 1.702.000)
     - hal. 43 - NUR-WOUND CARE. A | OPD = 50.000 (median kelas lain 260.000)
-  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda) (54):
-    - ANESTHETIST | Dokter Anesthesi Obsgyn - Kecil | ED: 1.320.000, 1.440.000
-    - ANESTHETIST | Dokter Anesthesi Obsgyn - Kecil | OPD: 1.320.000, 1.080.000
-    - ANESTHETIST | Dokter Anesthesi Obsgyn - Kecil | BASIC: 1.320.000, 830.000
-    - ANESTHETIST | Dokter Anesthesi Obsgyn - Kecil | STANDARD: 1.584.000, 1.080.000
-    - ANESTHETIST | Dokter Anesthesi Obsgyn - Kecil | DELUXE: 1.980.000, 1.440.000
-    - ANESTHETIST | Dokter Anesthesi Obsgyn - Kecil | VIP: 2.640.000, 1.730.000
-    - ANESTHETIST | Dokter Anesthesi Obsgyn - Kecil | VVIP: 2.640.000, 1.800.000
-    - ANESTHETIST | Dokter Anesthesi Obsgyn - Kecil | EXECUTIVE SUITE: 2.640.000, 1.870.000
-    - ANESTHETIST | Dokter Anesthesi Obsgyn - Kecil | SILOAM SUITE: 2.640.000, 1.870.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) (Diagnostic) | ED: 4.960.000, 5.528.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) (Diagnostic) | OPD: 3.702.000, 3.896.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) (Diagnostic) | BASIC: 4.405.000, 4.675.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) (Diagnostic) | STANDARD: 4.960.000, 5.528.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) (Diagnostic) | DELUXE: 5.885.000, 6.307.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) (Diagnostic) | VIP: 6.774.000, 7.235.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) (Diagnostic) | VVIP: 6.959.000, 7.420.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) (Diagnostic) | EXECUTIVE SUITE: 7.329.000, 7.791.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) (Diagnostic) | SILOAM SUITE: 7.329.000, 7.791.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) (Free Margin) | ED: 5.109.000, 5.426.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) (Free Margin) | OPD: 3.813.000, 4.013.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) (Free Margin) | BASIC: 4.537.000, 4.815.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) (Free Margin) | STANDARD: 5.109.000, 5.426.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) (Free Margin) | DELUXE: 6.062.000, 6.496.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) (Free Margin) | VIP: 6.977.000, 7.451.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) (Free Margin) | VVIP: 7.168.000, 7.623.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) (Free Margin) | EXECUTIVE SUITE: 7.549.000, 8.025.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) (Free Margin) | SILOAM SUITE: 7.549.000, 8.025.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) Day Off (Diagnostic) | ED: 6.798.000, 7.221.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) Day Off (Diagnostic) | OPD: 5.073.000, 5.340.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) Day Off (Diagnostic) | BASIC: 6.037.000, 6.408.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) Day Off (Diagnostic) | STANDARD: 6.798.000, 7.221.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) Day Off (Diagnostic) | DELUXE: 8.067.000, 8.645.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) Day Off (Diagnostic) | VIP: 9.284.000, 9.916.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) Day Off (Diagnostic) | VVIP: 9.538.000, 10.145.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) Day Off (Diagnostic) | EXECUTIVE SUITE: 10.045.000, 10.679.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) Day Off (Diagnostic) | SILOAM SUITE: 10.045.000, 10.679.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) Day Off (Free Margin) | ED: 8.497.000, 9.010.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) Day Off (Free Margin) | OPD: 6.341.000, 6.674.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) Day Off (Free Margin) | BASIC: 7.545.000, 8.009.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) Day Off (Free Margin) | STANDARD: 8.497.000, 9.010.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) Day Off (Free Margin) | DELUXE: 10.082.000, 10.679.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) Day Off (Free Margin) | VIP: 11.603.000, 12.347.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) Day Off (Free Margin) | VVIP: 11.920.000, 12.681.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) Day Off (Free Margin) | EXECUTIVE SUITE: 12.554.000, 13.348.000
-    - LABORATORY | Frozen Section Or Vries Coupe (Vc) Day Off (Free Margin) | SILOAM SUITE: 12.554.000, 13.348.000
-    - PROCEDURE AND THERAPY | Temporary Filling | ED: 275.000, 300.000
-    - PROCEDURE AND THERAPY | Temporary Filling | OPD: 275.000, 300.000
-    - PROCEDURE AND THERAPY | Temporary Filling | BASIC: 275.000, 300.000
-    - PROCEDURE AND THERAPY | Temporary Filling | STANDARD: 330.000, 360.000
-    - PROCEDURE AND THERAPY | Temporary Filling | DELUXE: 415.000, 450.000
-    - PROCEDURE AND THERAPY | Temporary Filling | VIP: 550.000, 600.000
-    - PROCEDURE AND THERAPY | Temporary Filling | VVIP: 550.000, 600.000
-    - PROCEDURE AND THERAPY | Temporary Filling | EXECUTIVE SUITE: 550.000, 600.000
-    - PROCEDURE AND THERAPY | Temporary Filling | SILOAM SUITE: 550.000, 600.000
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
   3. Tindakan sama di >1 golongan dalam satu daftar penggolongan: -
   4. Kode item sama untuk nama berbeda (halaman sama): -
   5. Item tanpa tarif sama sekali ([NO TARIFF]): -
@@ -331,30 +210,12 @@ B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
 # RS Siloam Sriwijaya Palembang  (Siloam Hospitals/output/2026_Siloam Sriwijaya Palembang.json)
 ########################################################################
 A. PERUBAHAN BESAR TERHADAP PDF
-  -
+  - Nama dibedakan karena konflik tarif (17 item): hal. 31 BLEACHING GEL - duplikat 1; hal. 33 BLEACHING GEL - duplikat 2; hal. 33 BLEACHING GEL - duplikat 3; hal. 32 SUBSPECIALTY DENTAL DOCTOR-SPECIALIST-FLUOR APPLICATION - duplikat 1; hal. 35 SUBSPECIALTY DENTAL DOCTOR-SPECIALIST-FLUOR APPLICATION - duplikat 2; hal. 32 SUBSPECIALTY DENTAL DOCTOR-SPECIALIST- EXTRACTION INJECTION, B - duplikat 1; hal. 32 SUBSPECIALTY DENTAL DOCTOR-SPECIALIST- EXTRACTION INJECTION, B - duplikat 2; hal. 35 LOCAL-SPECIALIST_ADDITIONAL CLASP - duplikat 1; hal. 35 LOCAL-SPECIALIST_ADDITIONAL CLASP - duplikat 2; hal. 36 SUBSPECIALTY DENTAL DOCTOR-LOCAL-SPECIALIST_E MAX CROWN, B - duplikat 1; hal. 37 SUBSPECIALTY DENTAL DOCTOR-LOCAL-SPECIALIST_E MAX CROWN, B - duplikat 2; hal. 37 SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST_SPACE MAINTAINER OR REGAINER REMOVABLE - duplikat 1; hal. 37 SUBSPECIALTY DENTAL DOCTOR-LOCAL- SPECIALIST_SPACE MAINTAINER OR REGAINER REMOVABLE - duplikat 2; hal. 39 DENTAL DOCTOR-LOCAL-GENERAL_INLAY OR UPLAY, METAL - duplikat 1; hal. 39 DENTAL DOCTOR-LOCAL-GENERAL_INLAY OR UPLAY, METAL - duplikat 2; hal. 42 ELECTROPHYSIOLOGY STUDY - duplikat 1; hal. 42 ELECTROPHYSIOLOGY STUDY - duplikat 2
 B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   1. Harga janggal dalam satu item (<20% / >5x median kelas lain) (2):
     - hal. 4 - BAYI | KELAS 3 = 135.000 (median kelas lain 745.000)
     - hal. 16 - AMPHETAMINE AND METHAMPHETAMINE. BLOOD | PRESIDENTIAL SUITE = 9.540.000 (median kelas lain 888.000)
-  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda) (18):
-    - OUTPATIENT & INPATIENT PROCEDURES - DENTAL PROCEDURE | Bleaching Gel | OPD/RJ: 269.000, 399.000
-    - OUTPATIENT & INPATIENT PROCEDURES - DENTAL PROCEDURE | Subspecialty Dental Doctor-Specialist-Fluor Application | OPD/RJ: 596.000, 361.000
-    - OUTPATIENT & INPATIENT PROCEDURES - DENTAL PROCEDURE | Subspecialty Dental Doctor-Specialist- Extraction Injection, B | OPD/RJ: 504.000, 450.000
-    - OUTPATIENT & INPATIENT PROCEDURES - DENTAL PROCEDURE | Local-Specialist_Additional Clasp | OPD/RJ: 399.000, 305.000
-    - OUTPATIENT & INPATIENT PROCEDURES - DENTAL PROCEDURE | Subspecialty Dental Doctor-Local-Specialist_E Max Crown, B | OPD/RJ: 6.465.000, 7.459.000
-    - OUTPATIENT & INPATIENT PROCEDURES - DENTAL PROCEDURE | Subspecialty Dental Doctor-Local- Specialist_Space Maintainer Or Regainer Removable | OPD/RJ: 1.350.000, 1.789.000
-    - OUTPATIENT & INPATIENT PROCEDURES - DENTAL PROCEDURE | Dental Doctor-Local-General_Inlay Or Uplay, Metal | OPD/RJ: 1.873.000, 1.686.000
-    - OUTPATIENT & INPATIENT PROCEDURES - CATH LAB | Electrophysiology Study | OPD: 15.000.000, 8.000.000
-    - OUTPATIENT & INPATIENT PROCEDURES - CATH LAB | Electrophysiology Study | ED: 15.000.000, 8.000.000
-    - OUTPATIENT & INPATIENT PROCEDURES - CATH LAB | Electrophysiology Study | KELAS 3: 15.000.000, 8.000.000
-    - OUTPATIENT & INPATIENT PROCEDURES - CATH LAB | Electrophysiology Study | KELAS 2: 18.000.000, 9.604.000
-    - OUTPATIENT & INPATIENT PROCEDURES - CATH LAB | Electrophysiology Study | KELAS 1: 19.000.000, 10.002.000
-    - OUTPATIENT & INPATIENT PROCEDURES - CATH LAB | Electrophysiology Study | VIP: 20.250.000, 10.802.000
-    - OUTPATIENT & INPATIENT PROCEDURES - CATH LAB | Electrophysiology Study | VVIP: 20.250.000, 10.802.000
-    - OUTPATIENT & INPATIENT PROCEDURES - CATH LAB | Electrophysiology Study | SUITE: 20.700.000, 11.044.000
-    - OUTPATIENT & INPATIENT PROCEDURES - CATH LAB | Electrophysiology Study | EXECUTIVE SUITE: 20.700.000, 11.044.000
-    - OUTPATIENT & INPATIENT PROCEDURES - CATH LAB | Electrophysiology Study | SILOAM SUITE: 21.750.000, 11.606.000
-    - OUTPATIENT & INPATIENT PROCEDURES - CATH LAB | Electrophysiology Study | PRESIDENTIAL SUITE: 21.750.000, 11.606.000
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
   3. Tindakan sama di >1 golongan dalam satu daftar penggolongan: -
   4. Kode item sama untuk nama berbeda (halaman sama): -
   5. Item tanpa tarif sama sekali ([NO TARIFF]): -

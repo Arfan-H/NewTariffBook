@@ -6845,22 +6845,6 @@
     "page": 39,
     "section": "TARIF RAWAT JALAN",
     "sales_item_type": "KLINIK SPESIALIS TELINGA HIDUNG TENGGOROKAN (THT)",
-    "item_code": "38",
-    "item_name": "Angkat cerumen 1 telinga :",
-    "prices": {
-      "TARIF (Rp)": null
-    },
-    "raw_price_text": {
-      "TARIF (Rp)": "-"
-    },
-    "remarks": ""
-  },
-  {
-    "hospital": "RS Premier Jatinegara",
-    "file": "2026_RS Premier Jatinegara.pdf",
-    "page": 39,
-    "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS TELINGA HIDUNG TENGGOROKAN (THT)",
     "item_code": "",
     "item_name": "Angkat cerumen 1 telinga - Ringan",
     "prices": {
@@ -6900,22 +6884,6 @@
     },
     "raw_price_text": {
       "TARIF (Rp)": "343.000"
-    },
-    "remarks": ""
-  },
-  {
-    "hospital": "RS Premier Jatinegara",
-    "file": "2026_RS Premier Jatinegara.pdf",
-    "page": 39,
-    "section": "TARIF RAWAT JALAN",
-    "sales_item_type": "KLINIK SPESIALIS TELINGA HIDUNG TENGGOROKAN (THT)",
-    "item_code": "39",
-    "item_name": "Angkat cerumen 2 telinga ;",
-    "prices": {
-      "TARIF (Rp)": null
-    },
-    "raw_price_text": {
-      "TARIF (Rp)": "-"
     },
     "remarks": ""
   },
@@ -31930,7 +31898,7 @@
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
     "item_code": "",
-    "item_name": "OPERASI BESAR KHUSUS - Kraniotomi / Trepanasi Konvensional - a. Lama operasi > 4 jam",
+    "item_name": "OPERASI BESAR KHUSUS - Kraniotomi / Trepanasi Konvensional - 1. NEOPLASMA / PROSES DESAK RUANG - a. Lama operasi > 4 jam",
     "prices": {
       "Premier / Suite (Rp)": 60300000,
       "KELAS I (Rp)": 41600000,
@@ -31953,7 +31921,7 @@
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
     "item_code": "",
-    "item_name": "OPERASI BESAR KHUSUS - Kraniotomi / Trepanasi Konvensional - b. Lama operasi < 4 jam",
+    "item_name": "OPERASI BESAR KHUSUS - Kraniotomi / Trepanasi Konvensional - 1. NEOPLASMA / PROSES DESAK RUANG - b. Lama operasi < 4 jam",
     "prices": {
       "Premier / Suite (Rp)": 48500000,
       "KELAS I (Rp)": 37000000,
@@ -32045,7 +32013,7 @@
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
     "item_code": "",
-    "item_name": "OPERASI BESAR KHUSUS - Kraniotomi / Trepanasi Bedah Mikro - a. Lama operasi > 4 jam",
+    "item_name": "OPERASI BESAR KHUSUS - Kraniotomi / Trepanasi Bedah Mikro - 1. NEOPLASMA BASIS KRANIUM - a. Lama operasi > 4 jam",
     "prices": {
       "Premier / Suite (Rp)": 75900000,
       "KELAS I (Rp)": 46300000,
@@ -32068,7 +32036,7 @@
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
     "item_code": "",
-    "item_name": "OPERASI BESAR KHUSUS - Kraniotomi / Trepanasi Bedah Mikro - b. Lama operasi < 4 jam",
+    "item_name": "OPERASI BESAR KHUSUS - Kraniotomi / Trepanasi Bedah Mikro - 1. NEOPLASMA BASIS KRANIUM - b. Lama operasi < 4 jam",
     "prices": {
       "Premier / Suite (Rp)": 60300000,
       "KELAS I (Rp)": 41600000,
@@ -32091,7 +32059,7 @@
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
     "item_code": "",
-    "item_name": "OPERASI BESAR KHUSUS - Kraniotomi / Trepanasi Bedah Mikro - a. Lama operasi > 4 jam",
+    "item_name": "OPERASI BESAR KHUSUS - Kraniotomi / Trepanasi Bedah Mikro - 2. AVM / ANEURISMA - a. Lama operasi > 4 jam",
     "prices": {
       "Premier / Suite (Rp)": 75900000,
       "KELAS I (Rp)": 46300000,
@@ -32114,7 +32082,7 @@
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
     "item_code": "",
-    "item_name": "OPERASI BESAR KHUSUS - Kraniotomi / Trepanasi Bedah Mikro - b. Lama operasi < 4 jam",
+    "item_name": "OPERASI BESAR KHUSUS - Kraniotomi / Trepanasi Bedah Mikro - 2. AVM / ANEURISMA - b. Lama operasi < 4 jam",
     "prices": {
       "Premier / Suite (Rp)": 60300000,
       "KELAS I (Rp)": 41600000,
@@ -32344,7 +32312,7 @@
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
     "item_code": "",
-    "item_name": "OPERASI BESAR KHUSUS - Pembedahan Tulang Belakang - a. Approach Anterior",
+    "item_name": "OPERASI BESAR KHUSUS - Pembedahan Tulang Belakang - 1. FUSI KORPUS VERTEBRA - a. Approach Anterior",
     "prices": {
       "Premier / Suite (Rp)": 75900000,
       "KELAS I (Rp)": 46300000,
@@ -32367,7 +32335,7 @@
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
     "item_code": "",
-    "item_name": "OPERASI BESAR KHUSUS - Pembedahan Tulang Belakang - b. Approach Posterior",
+    "item_name": "OPERASI BESAR KHUSUS - Pembedahan Tulang Belakang - 1. FUSI KORPUS VERTEBRA - b. Approach Posterior",
     "prices": {
       "Premier / Suite (Rp)": 48500000,
       "KELAS I (Rp)": 37000000,
@@ -32390,7 +32358,7 @@
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
     "item_code": "",
-    "item_name": "OPERASI BESAR KHUSUS - Pembedahan Tulang Belakang - a. Laminektomi Kompleks",
+    "item_name": "OPERASI BESAR KHUSUS - Pembedahan Tulang Belakang - 2. LAMINEKTOMI - a. Laminektomi Kompleks",
     "prices": {
       "Premier / Suite (Rp)": 61400000,
       "KELAS I (Rp)": 41600000,
@@ -32413,7 +32381,7 @@
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
     "item_code": "",
-    "item_name": "OPERASI BESAR KHUSUS - Pembedahan Tulang Belakang - b. Laminektomi Sederhana",
+    "item_name": "OPERASI BESAR KHUSUS - Pembedahan Tulang Belakang - 2. LAMINEKTOMI - b. Laminektomi Sederhana",
     "prices": {
       "Premier / Suite (Rp)": 48500000,
       "KELAS I (Rp)": 37000000,
@@ -32436,7 +32404,7 @@
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
     "item_code": "",
-    "item_name": "OPERASI BESAR KHUSUS - Pembedahan Tulang Belakang - a. Daerah Kranioservical",
+    "item_name": "OPERASI BESAR KHUSUS - Pembedahan Tulang Belakang - 3. TUMOR SPINAL - a. Daerah Kranioservical",
     "prices": {
       "Premier / Suite (Rp)": 75900000,
       "KELAS I (Rp)": 46300000,
@@ -32459,7 +32427,7 @@
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
     "item_code": "",
-    "item_name": "OPERASI BESAR KHUSUS - Pembedahan Tulang Belakang - b. Daerah Servical",
+    "item_name": "OPERASI BESAR KHUSUS - Pembedahan Tulang Belakang - 3. TUMOR SPINAL - b. Daerah Servical",
     "prices": {
       "Premier / Suite (Rp)": 61400000,
       "KELAS I (Rp)": 41600000,
@@ -32482,7 +32450,7 @@
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
     "item_code": "",
-    "item_name": "OPERASI BESAR KHUSUS - Pembedahan Tulang Belakang - c. Daerah Torakolumbal",
+    "item_name": "OPERASI BESAR KHUSUS - Pembedahan Tulang Belakang - 3. TUMOR SPINAL - c. Daerah Torakolumbal",
     "prices": {
       "Premier / Suite (Rp)": 48500000,
       "KELAS I (Rp)": 37000000,
@@ -32505,7 +32473,7 @@
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
     "item_code": "",
-    "item_name": "OPERASI BESAR KHUSUS - Neuroplasti / Anastomosis & Eksplorasi - a. Pleksus Brachialis",
+    "item_name": "OPERASI BESAR KHUSUS - Neuroplasti / Anastomosis & Eksplorasi - 1. BEDAH MIKRO - a. Pleksus Brachialis",
     "prices": {
       "Premier / Suite (Rp)": 75900000,
       "KELAS I (Rp)": 46300000,
@@ -32528,7 +32496,7 @@
     "section": "TARIF KAMAR OPERASI & TINDAKAN BEDAH",
     "sales_item_type": "TARIF OPERASI DOKTER BEDAH SARAF DAN PENGGOLONGANNYA",
     "item_code": "",
-    "item_name": "OPERASI BESAR KHUSUS - Neuroplasti / Anastomosis & Eksplorasi - b. Saraf Perifer",
+    "item_name": "OPERASI BESAR KHUSUS - Neuroplasti / Anastomosis & Eksplorasi - 1. BEDAH MIKRO - b. Saraf Perifer",
     "prices": {
       "Premier / Suite (Rp)": 61400000,
       "KELAS I (Rp)": 41600000,
