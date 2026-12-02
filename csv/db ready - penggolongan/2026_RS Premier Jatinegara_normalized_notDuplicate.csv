@@ -1,0 +1,948 @@
+﻿rumah_sakit,tahun,specialty,golongan,service_code,nama_layanan
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,SEDERHANA,,Ekstirpasi Polip
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN I,,Kuretase / Ih
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN II,,Vaginaplasty
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN III,,Kista Ovarium
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN KHUSUS,,Histerektomi Total / Subtotal
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,SEDERHANA,,Kauterisasi Portio
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN I,,Polipektomi + Buang
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN II,,Pomeroy
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN III,,Miomektomi
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN KHUSUS,,Histerektomi Radikal
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,SEDERHANA,,Hidrotubasi
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN I,,Insisi / Ekstirpasi Kista Bartholini - Tulisan Insisi Dibuang
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN II,,Laparoskopi Diagnostik
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN III,,SC
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN KHUSUS,,Laparoskopi Operatif
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,SEDERHANA,,Biopsi Portio
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN I,,Ekstraksi / Kauter Kondiloma Akuminata
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN II,,Robekan Forniks
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN III,,Salpingo-Ooforektomi
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN KHUSUS,,Tuboplasty (Bedah Mikro)
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,SEDERHANA,,Pasang Laminaria
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN I,,Marsupialisasi Ec Bartho
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN II,,Operasi Perineum
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN KHUSUS,,SC + Penyulit
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,SEDERHANA,,Inseminasi
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN I,,Reparasi Ruptura Perinei Totalis
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN II,,Kolporaphia
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN KHUSUS,,Carcinoma Ovarium
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,SEDERHANA,,Aff IUD Dalam Narkose
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN II,,Laparoskopi Sterilisasi
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN KHUSUS,,Repair Fistula
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,SEDERHANA,,Insisi Abses
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN II,,Minilaparotomi
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN KHUSUS,,Prolapsus Uteri
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,SEDERHANA,,Reparasi Hematoma Post Partum
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN II,,Kauterisasi Endometriosis
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN KHUSUS,,Repair Tuba
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,SEDERHANA,,Angkat Susuk
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN II,,Ekstirpasi Kista Bartholini - Dibuang
+RS Premier Jatinegara,2026,BEDAH KEBIDANAN DAN KANDUNGAN,GOLONGAN KHUSUS,,Re SC
+RS Premier Jatinegara,2026,BEDAH MATA,SEDERHANA,,Chalazion
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN I,,Tatoage Kornea
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN II,,Strabismus
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN III,,Dacryocystorhinostomy
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN KHUSUS,,Optic Nerve Decompression
+RS Premier Jatinegara,2026,BEDAH MATA,SEDERHANA,,Hordeolum
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN I,,Ruptur Kornea
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN II,,Glaukoma
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN III,,Dacryocystectomy
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN KHUSUS,,Intrascleral Diathermy
+RS Premier Jatinegara,2026,BEDAH MATA,SEDERHANA,,Anel Sondase
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN I,,Tarsorrhaphy
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN II,,Enukleasi Bulbi
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN III,,Ecce + Iol
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN KHUSUS,,Vitrectomy
+RS Premier Jatinegara,2026,BEDAH MATA,SEDERHANA,,Ekstirpasi C. Alienum Non Komplikasi
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN I,,Tarsotomi
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN II,,Trabekulektomi
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN III,,Tumor Retrobulbi
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN KHUSUS,,Ablatio Repair Retina
+RS Premier Jatinegara,2026,BEDAH MATA,SEDERHANA,,Ekstirpasi Ca Oxalat
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN I,,Entropion
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN II,,Oculoplasti
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN III,,Dacryorhinostomi
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN KHUSUS,,Excimer Laser
+RS Premier Jatinegara,2026,BEDAH MATA,SEDERHANA,,Jahit Luka Kecil (Palpebra)
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN I,,Probing Duct. Nasolacrimalis
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN II,,Evisceratio Bulbi
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN III,,Pterygium Plasty
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN KHUSUS,,Eksenteratio Orbital
+RS Premier Jatinegara,2026,BEDAH MATA,SEDERHANA,,Granuloma
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN II,,Flap Conjunctiva
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN III,,Palpebra Plasty
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN KHUSUS,,Keratoplasti
+RS Premier Jatinegara,2026,BEDAH MATA,SEDERHANA,,Pinguecula
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN II,,Paracentesa Rekanalisasi Ruptur
+RS Premier Jatinegara,2026,BEDAH MATA,SEDERHANA,,Xanthelasma 1-2 Buah
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN II,,Transkanal
+RS Premier Jatinegara,2026,BEDAH MATA,SEDERHANA,,Epilasi& Cauterisasi Bipolar
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN II,,Iridektomi Basal
+RS Premier Jatinegara,2026,BEDAH MATA,SEDERHANA,,Pterygium / Bare Sclera
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN II,,Tumor Palpebra
+RS Premier Jatinegara,2026,BEDAH MATA,SEDERHANA,,Pinguecula Extirpasi
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN II,,Ekstirpasi Pterygium
+RS Premier Jatinegara,2026,BEDAH MATA,SEDERHANA,,"Extirpasi N Pigmentosus, V. Vulgaris Diluar Margo Palpebralis"
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN II,,Ekstirpasi Kista
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN II,,Pterygioplasty
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN II,,Conjunctiva
+RS Premier Jatinegara,2026,BEDAH MATA,GOLONGAN II,,Limbal Graft
+RS Premier Jatinegara,2026,BEDAH TUMOR MATA,GOLONGAN III,,Orbitotomi Simple
+RS Premier Jatinegara,2026,BEDAH TUMOR MATA,GOLONGAN KHUSUS,,Orbitotomi Lateral
+RS Premier Jatinegara,2026,BEDAH TUMOR MATA,GOLONGAN III,,Eksisi Tumor + Rekonstruksi Sederhana
+RS Premier Jatinegara,2026,BEDAH TUMOR MATA,GOLONGAN KHUSUS,,Eksenterasi
+RS Premier Jatinegara,2026,BEDAH TUMOR MATA,GOLONGAN KHUSUS,,Enukleasi + Dermis Fat Graft
+RS Premier Jatinegara,2026,BEDAH TUMOR MATA,GOLONGAN KHUSUS,,Tumor Kelopak + Cryotherapy +
+RS Premier Jatinegara,2026,BEDAH TUMOR MATA,GOLONGAN KHUSUS,,Rekonstruksi Kompleks
+RS Premier Jatinegara,2026,BEDAH TUMOR MATA,GOLONGAN III,,Catatan:
+RS Premier Jatinegara,2026,BEDAH TUMOR MATA,GOLONGAN III,,"• Tindakan Bedah Mata Selain Yang Disebutkan Di Atas, Maka Tarif Mengacu Pada ""Tarif Operasi"""
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,SEDANG (TANPA PEMBIUSAN),,Skleroterapi 1 Tungkai Sederhana
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,SEDANG (TANPA PEMBIUSAN),,Skleroterapi 1 Tungkai Kompleks
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,SEDANG (TANPA PEMBIUSAN),,Skleroterapi 2 Tungkai Sederhana
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,SEDANG (TANPA PEMBIUSAN),,Skleroterapi 2 Tungkai Kompleks
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,SEDANG (TANPA PEMBIUSAN),,Skin Laser Varises 1 Tungkai
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,SEDANG (TANPA PEMBIUSAN),,Skin Laser Varises 2 Tungkai
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,SEDANG (TANPA PEMBIUSAN),,Ganti Balutan
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,SEDANG (TANPA PEMBIUSAN),,Nekrotomi
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,SEDANG (TANPA PEMBIUSAN),,Cabut Cdl Temporer
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,SEDANG (TANPA PEMBIUSAN),,Insisi Drainase Abses Sederhana
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,SEDANG (TANPA PEMBIUSAN),,Cabut Cdl Semi Permanen
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,SEDANG (TANPA PEMBIUSAN),,Vena Seksi
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,SEDANG (TANPA PEMBIUSAN),,Pasang Cdl Temporer Untuk Hemodialisa
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,BESAR 1,,Insisi Drainase Abses Multiple / Kompleks
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,BESAR 1,,Debridement Sederhana
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,BESAR 1,,Debridement Dan Evakuasi Hematoma
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,BESAR 1,,Redebridement
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,BESAR 1,,Fasciotomi Dekompresi
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,BESAR 1,,Pasang Cdl Semipermanen
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,BESAR 1,,A-V Shunt Radial (Brescia Cimino)
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,BESAR 1,,Flebektomi 1 Tungkai
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,BESAR 1,,"Foam Skleroterapi,USG Guided Dan Dengan Anestesi 1 Tungkai"
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,BESAR II,,Debridement Kompleks
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,BESAR II,,Debridement Dengan Ultrasound
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,BESAR II,,Debridement Dan Tutup Defek Kaki Diabetik / Cvi Sederhana
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,BESAR II,,A-V Shunt Cubiti
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,BESAR II,,Debridement Dan Tutup Defek Kaki Dengan Stsg Kaki Diabetik / Cvi Kompleks
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,BESAR II,,"Foam Skleroterapi,USG Guided Dan Dengan Anestesi 2 Tungkai"
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,BESAR II,,Pasang Implantable Access Port (Celsite) Lokal Anestesi
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,BESAR II,,Debridement Dengan Amputasi Minor Kaki Diabetik
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,BESAR II,,Amputasi Mayor Kaki Diabetik Atau Kasus Vaskuler
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,BESAR II,,A-V Shunt Radial / Cubiti Dan Pasang Cdl
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,BESAR II,,Flebektomi 2 Tungkai
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,BESAR II,,Stripping Varises 1 Tungkai Sederhana
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS 1,,Debridement Dan Eksplorasi Angkat Graft
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS 1,,Second Look Laparotomi Pasca Op 1 Tanpa Rekonstruksi
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS 1,,Trombektomi 1 Ekstremitas
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS 1,,Endovenous Laser Treatment (Evlt) 1 Ekstremitas
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS 1,,Eksplorasi Vaskuler Intra Abdomen Tanpa Rekonstruksi
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS 1,,Eksplorasi Vaskuler Leher Tanpa Rekonstruksi
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS 1,,Eksplorasi Vaskuler Ekstremitas Tanpa Rekonstruksi
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS 1,,Eksisi Ligasi & Rekonstruksi Malformasi Vaskuler Sederhana (Tanpa Graft)
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS 1,,Lumbal Simpatektomi Unilateral
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS 1,,Stripping Varises 1 Tungkai Kompleks (Flebektomi/Debridement Ulkus Vena)
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS 1,,Stripping Varises 2 Tungkai Sederhana
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS 1,,Joint Operasi / Pendampingan Operasi Khusus Divisi Lain Tanpa Rekonstruksi Vaskuler
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS II,,Rekonstruksi Komplikasi A-V Shunt (Pseudoaneurisma) Tanpa Graft
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS II,,Rekonstruksi Komplikasi A-V Shunt (Pseudoaneurisma) Dengan Graft
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS II,,Rekonstruksi Komplikasi Pasca Trauma ( A-V Fistel / Pseudoaneurisma) Tanpa Graft
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS II,,Rekonstruksi Komplikasi Pasca Trauma ( A-V Fistel / Pseudoaneurisma) Dengan Graft
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS II,,Eksisi Dan Rekonstruksi Limfedema
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS II,,Konsul Cito Intraoperasi Divisi Lain Tanpa Rekonstruksi Vaskuler
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS II,,A-V Shunt Dengan Graft Vena/Sintetis
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS II,,Trombektomi 1 Ekstremitas Dengan Angiojet
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS II,,Trombektomi 1 Ekstremitas
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS II,,Trombektomi 1 Ekstremitas Dengan Debridement Dan Fasciotomi
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS II,,Eksisi Luas Dan Rekonstruksi Malformasi Vaskuler Kompleks (Tanpa Graft)
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS II,,Rekonstruksi Aneurisma Perifer
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS II,,Stripping Varises 2 Tungkai Kompleks (Flebektomi / Debridement Ulkus Vena)
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS II,,Evlt Dengan Multiple Flebektomi 1 Ekstremitas
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS II,,Splenektomi Ec Hipertensi Portal / Lain
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS II,,Lumbal Simpatektomi Bilateral
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Simpatektomi Laparoskopi
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Simpatektomi Torakoskopi
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Trombektomi 2 Ekstremitas Dengan Angiojet
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,"Karotis Endarterektomi (CEA,Eea)"
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,"Karotis Endarterektomi (CEA,Eea) Dengan Graft"
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Rekonstruksi Karotid Body Tumor
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Rekonstruksi Vaskuler Arteri Inominata Atau Subklavia Dengan Graft Sintetis
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Release Thoracic Outlet Syndrome
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,"Release Sindroma Vena Kava Superior,Rekonstruksi Dengan Graft Sintesis"
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Rekonstruksi Aneurisma Aorta Abdominalis Per Laparotomi
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Rekonstruksi Aneurisma Arteri Iliaka Per Laparotomi
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Rekonstruksi Aneurisma Aorta Abdominalis Dan Arteri Iliaka Per Laparotomi
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Rekonstruksi Arteri Ekstremitas Pada Chronic Limb Ischemic Dengan Graft Autolog
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Rekonstruksi Arteri Ekstremitas Pada Chronic Limb Ischemic Dengan Graft Sintetis
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Rekonstruksi Kompleks Arteri Ekstremitas Pada Chronic Limb Ischemic Dengan Graft Sintetis
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Rekonstruksi Kompleks Arteri Ekstremitas Pada Chronic Limb Ischemic Dengan Graft Autolog
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Rekonstruksi Aortoiliak/Bifemoral Pada Kasus Leriche's Syndrome
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Splenektomi Dan Ligasi Vv Coronaria Serta Splenorenal Shunt Pada Hipertensi Portal
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Splenektomi Dan Ligasi Vv Coronaria Serta Splenorenal Shunt Pada Hipertensi Portal Dengan Graft Sintetis
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Splenorenal Shunt Warren Pada Hipertensi Portal
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Splenorenal Shunt Warren Pada Hipertensi Portal Dengan Graft Sintetis
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Eksplorasi Dan Rekonstruksi Vena Cava
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Eksplorasi Dan Rekonstruksi Vena Cava Dengan Autograft
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Eksplorasi Dan Rekonstruksi Vena Cava Dengan Graft Sintetis
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Eksplorasi Dan Rekonstruksi Vena Iliaka
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Eksplorasi Dan Rekonstruksi Vena Iliaka Dengan Autograft
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Eksplorasi Dan Rekonstruksi Vena Iliaka Dengan Sintetis
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Eksplorasi Dan Rekonstruksi Aorta Kasus Trauma
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Eksplorasi Dan Rekonstruksi Aorta Kasus Trauma Dengan Graft Sintetis
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Rekonstruksi Vena Pada Kasus-Kasus Dvt Kronik
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Rekonstruksi Kerusakan Katup Vena Dalam Tungkai
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Eksplorasi Dan Ligasi Tinggi Vena Ovarica Pada Pelvic Congestive Disease
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Eksplorasi Dan Rekonstruksi Vaskuler Pada Trauma Ekstremitas
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Eksplorasi Dan Rekonstruksi Vaskuler Pada Trauma Ekstremitas Dengan Graft Autolog
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Eksplorasi Dan Rekonstruksi Vaskuler Pada Trauma Ekstremitas Dengan Graft Sintetis
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Joint Operasi/Pendampingan Operasi Khusus Divisi Lain Dengan Rekonstruksi Vaskuler Autograft
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Joint Operasi/Pendampingan Operasi Khusus Divisi Lain Dengan Rekonstruksi Vaskuler Graft Sintetis
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Konsul Cito Intraoperasi Divisi Lain Dengan Rekonstruksi Vaskuler Autograft
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Konsul Cito Intraoperasi Divisi Lain Dengan Rekonstruksi Vaskuler Graft Sintetis
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Tips Endovaskular
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Implantasi Vena Cava Filter
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Avm Angiografi Selektif
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Avm Angiografi+ Embolisasi
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Ekstremitas Angiografi Sederhana
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Ekstremitas Angiografi Selektif
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Ekstremitas Angiografi Dengan Balon (1 Balon)
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,"Ekstremitas Angiografi Dengan Balon + Stent (1 Balon,1 Stent)"
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Karotis Angiografi
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Karotis Dengan Balon (1 Balon)
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,"Karotis Angiografi Dengan Balon + Stent (1 Balon,1 Stent)"
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Viseral Angiografi
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Viseral Angiografi Dengan Balon (1 Balon)
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,"Viseral Angiografi Dengan Balon + Stent (1 Balon,1 Stent)"
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Evar Aorta Abdominalis Sederhana
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Evar Illaka Single
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Evar Illaka Bilateral
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Evar Abdomen +Iliaka Single
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Evar Kompleks
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Tindakan Embolisasi + Angiografi (Endofeak)
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Tambahan Trombolysis Kimia
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Konversi Evar - Open
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Evar Iliaka Single
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Evar Iliaka Bilateral
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Tindakan Embolisasi + Angiografi (Endoleak)
+RS Premier Jatinegara,2026,BEDAH OPERASI VASKULER DAN ENDOVASKULER,KHUSUS III,,Tambahan Trombolisis Kimia
+RS Premier Jatinegara,2026,BEDAH THT,SEDERHANA,,Ekstraksi Cerumen (Anestesi Lokal)
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN I,,Ekstraksi Cerumen (Anestesi Umum)
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN II,,Polipoethomoidektomi
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN III,,Rhinoplasti
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN KHUSUS,,Laringektomi
+RS Premier Jatinegara,2026,BEDAH THT,SEDERHANA,,Ekstraksi Corpus Alienum (Anestesi Lokal)
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN I,,Ekstraksi Corpus Alienum (Anestesi Umum)
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN II,,Eksplorasi Nasofaring
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN III,,Rekonstruksi Hidung
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN KHUSUS,,Diseksi Leher Radikal
+RS Premier Jatinegara,2026,BEDAH THT,SEDERHANA,,Biopsi Nasofaring (Anestesi Lokal)
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN I,,Biopsi Nasofaring (Anestesi Umum)
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN II,,Konkhotomi / Konkhoplasti
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN III,,Septum Reseksi / Smr
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN KHUSUS,,Ekstraksi Angiofibroma Nasofaring Juvenilis (Any)
+RS Premier Jatinegara,2026,BEDAH THT,SEDERHANA,,Ekstirpasi Kista Aurikularis (Anestesi Lokal)
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN I,,Ekstirpasi Kista Aurikularis (Anestesi Umum)
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN II,,Trakeostomi
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN III,,Bronkoskopi
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN KHUSUS,,Fess
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN II,,Insisi Abses Peritonsiler
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN III,,Septoplasty
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN KHUSUS,,Dekompresi N. VII
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN II,,Irigasi Sinus / Dawo
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN III,,Esofagoskopi
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN KHUSUS,,Parotidektomi
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN II,,Pemasangan Grommet
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN III,,Laringoskopi Direk
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN KHUSUS,,Mastoidektomi
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN II,,Ekstirpasi/ Biopsi Limfonodi Leher
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN III,,Sinuskopi / Sinuskopi Dengan Tindakan
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN KHUSUS,,Ekstirpasi Inverted Papilloma Hidung
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN II,,Insisi Abses Mastoid / Septum Nasi
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN III,,"Fistulektomi, Kongenital Fistula Pre Aurikuler"
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN KHUSUS,,Ekstirpasi Papiloma Laring
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN II,,"Biopsi Tumor Hidung, Lidah, Nasofaring"
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN III,,Caldwell - Luc
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN KHUSUS,,Mikrolaringoskopi
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN II,,Bellocq Tampon Dengan Narkosis
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN III,,Laringoskopi Diagnostik
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN KHUSUS,,Timpanoplasti
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN II,,Insisi Abses Sub Mandibula
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN III,,Laringoskopi Dengan Biopsi
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN KHUSUS,,Stapedektomi
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN III,,Eksplorasi Abses Mandibula
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN KHUSUS,,Temporal Bone Resection
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN III,,Eksplorasi Abses Parapharing
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN KHUSUS,,Pasang Stapes Prostesis
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN III,,Ekstirpasi Kista Branchialis
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN KHUSUS,,Thyroidektomi
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN III,,Eksplorasi Endoskopi Dan Biopsi
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN KHUSUS,,Ekstirpasi Kista Duktus Thyreoglossus
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN III,,"Ekstirpasi Tumor Jinak Sinonasal, Oral Cavity"
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN KHUSUS,,Osikuloplasti Dengan/ Tanpa Pemasangan Prostesis Telinga Tengah (Porp)
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN III,,Drainase Abses Parafaring / Retrofaring
+RS Premier Jatinegara,2026,BEDAH THT,GOLONGAN III,,Tonsilektomi
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN I,,Core Biopsi
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN II,,Eksisi Fam (1 Fam)
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN III,,Mastektomi Simpel
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOL KHUSUS 1,,Mastektomi Radikal Modifikasi
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOL KHUSUS 2,,Endoskopi Tiroidektomi Bilateral
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN I,,Biopsi Insisi
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN II,,Eksisi Mamaria Aberant ≤ 3
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN III,,Mastektomi Subkutan
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOL KHUSUS 1,,Mastektomi Radikal Klasik
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOL KHUSUS 2,,Maksilektomi Totalis
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN I,,Eksisi Lokal ≤ 3CM
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN II,,Eksisi Lokal > 3CM
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN III,,Eksisi Mamaria Aberant > 3
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOL KHUSUS 1,,Reduksi Payudara
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOL KHUSUS 2,,Parotidektomi Radikal
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN I,,Biopsi Kanker Laring
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN II,,Limfadenektomi (1 Kgb)
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN III,,Isthmolobektomi
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOL KHUSUS 1,,Bct
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOL KHUSUS 2,,Total Laringektomi
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN I,,Biopsi Cubit (Oral Cancer) Lokal
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN II,,Eksisi Kelenjar Getah Bening
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN III,,Limfadenektomi Multipel
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOL KHUSUS 1,,Total Tiroidektomi
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOL KHUSUS 2,,Pembedahan Forequarter
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN II,,Eksisi Kelenjar Liur Submandibula
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN III,,Eksisi Kista Ductus Thyroglosus
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOL KHUSUS 1,,Diseksi Leher Radikal Modifikasi/Fungsional (1 Sisi))
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOL KHUSUS 2,,Rekonstruksi Dengan Tram Flap
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN II,,Eksisi Hemangioma < 3CM
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN III,,Eksisi Hemangioma > 3CM
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOL KHUSUS 1,,Near Total Tiroidektomi
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN II,,Eksisi Limfangioma
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN III,,Eksisi Luas
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOL KHUSUS 1,,Diseksi Leher Upper Neck ( 1 Sisi )
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN II,,Eksisi Neurofibroma Simpel
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN III,,Eksisi Neurofibroma Kompleks
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOL KHUSUS 1,,Diseksi Leher Posterolateral ( 1 Sisi )
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN II,,Eksisi Papiloma
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN III,,"Ekstirpasi Tumor Jinak Kulit >3 Cm (Lipoma, Ateroma, Dll)"
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOL KHUSUS 1,,Diseksi Leher Supra Omohyoid ( 1 Sisi )
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN II,,Eksisi Tumor Jinak Sinonasal
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN III,,Flap Kulit Komplek
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOL KHUSUS 1,,Diseksi Leher Radikal Klasik (1 Sisi)
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN II,,Eksisi Tumor Scalp
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN III,,Hemiglosektomi
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOL KHUSUS 1,,Endoskopi Tiroidektomi Unilateral
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN II,,Eksisi Ganglion
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN III,,Hemimandibulektomi
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOL KHUSUS 1,,Glosektomi Totalis
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN II,,Ekstirpasi Mucocele
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN III,,Mandibulektomi Marginalis
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOL KHUSUS 1,,Total Mandibulektomi
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN II,,"Ekstirpasi Tumor Jinak Kulit <3CM (Lipoma, Ateroma,Dll)"
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN III,,Pembedahan Compartmental
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOL KHUSUS 1,,Rekonstruksi Plate And Screw + Bone Graft
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN II,,Flap Kulit Sederhana
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN III,,Parotidektomi Partial
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOL KHUSUS 1,,Parotidektomi Totalis
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN II,,Potong Flap
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN III,,Rekonstruksi Plate And Screw
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOL KHUSUS 1,,Maksilektomi Partialis
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN II,,Tracheostomi Cito
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN III,,Salpingo-Ooforektomi Bilateral
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOL KHUSUS 1,,Diseksi Kelenjar Inguinal Superficial
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN II,,Tracheostomi Elektif
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN III,,Eksisi Kista Branchiogenik
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOL KHUSUS 1,,Partial Laringektomi
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN II,,Caldwell Luc Antrostomi
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOLONGAN III,,Debulking
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOL KHUSUS 1,,Diseksi Kelenjar Inguinal Profunda
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOL KHUSUS 1,,Rekonstruksi Dengan Ld Flap
+RS Premier Jatinegara,2026,BEDAH TUMOR,GOL KHUSUS 1,,Rekonstruksi Dengan Silikon
+RS Premier Jatinegara,2026,BEDAH UMUM,SEDERHANA,,Buka Gips
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN I,,Aff Jahitan
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN II,,Appendectomy Soliter
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN III,,Abses + Fistula
+RS Premier Jatinegara,2026,BEDAH UMUM,GOL KHUSUS I,,Billroth I
+RS Premier Jatinegara,2026,BEDAH UMUM,GOL KHUSUS II,,Laparoscopy Cholecystectomy
+RS Premier Jatinegara,2026,BEDAH UMUM,SEDERHANA,,Eksisi Scar Kecil
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN I,,Circumcisi
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN II,,Biopsi / Ekstirpasi Kgb
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN III,,Amputasi Jari / Tungkai
+RS Premier Jatinegara,2026,BEDAH UMUM,GOL KHUSUS I,,Billroth II
+RS Premier Jatinegara,2026,BEDAH UMUM,GOL KHUSUS II,,Laparoscopy Appendectomy
+RS Premier Jatinegara,2026,BEDAH UMUM,SEDERHANA,,Incisi Abses Post Bcg
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN I,,Jahitan Simple
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN II,,Debridement Sederhana
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN III,,Appendectomy
+RS Premier Jatinegara,2026,BEDAH UMUM,GOL KHUSUS I,,Ekstirpasi > 15 Buah
+RS Premier Jatinegara,2026,BEDAH UMUM,SEDERHANA,,Labuloplasty
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN I,,Wsd
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN II,,Ekstirpasi Fam Soliter
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN III,,Baker Cys (Ganglion Poplitea)
+RS Premier Jatinegara,2026,BEDAH UMUM,GOL KHUSUS I,,Hemicolectomy
+RS Premier Jatinegara,2026,BEDAH UMUM,SEDERHANA,,Roserplasty
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN II,,Ekstirpasi Tumor Simple / Soliter < 5
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN III,,Cimino
+RS Premier Jatinegara,2026,BEDAH UMUM,GOL KHUSUS I,,Laparotomy Eksplorasi
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN II,,Fistulektomi (ANA Fistel / Fistula Ani) Simple
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN III,,Debridement Kompleks
+RS Premier Jatinegara,2026,BEDAH UMUM,GOL KHUSUS I,,Low Anterior Resection
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN II,,Ganglion
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN III,,Ekstirpasi Fam Multiple
+RS Premier Jatinegara,2026,BEDAH UMUM,GOL KHUSUS I,,Radical Mastectomy
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN II,,Herniotomy Simple
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN III,,Ekstirpasi Tumor > 5 / Penyulit
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN II,,Hidrocele
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN III,,Fistula Kompleks
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN II,,Jahitan Dengan Penyulit
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN III,,Flap / Giant
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN II,,Lateral Sphinkterotomi
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN III,,Haemorroid
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN III,,Haemorroid Dengan Stapler
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN III,,Hernia Skrotalis
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN III,,Herniorrhaphy
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN III,,Laparoskopi Diagnostik
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN III,,Simple Mastectomy
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN III,,Stripping Varices
+RS Premier Jatinegara,2026,BEDAH UMUM,GOLONGAN III,,Struma
+RS Premier Jatinegara,2026,BEDAH UROLOGI,SEDERHANA,,Dilatasi Dengan Bougie
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOLONGAN I,,Sistoskopi
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOLONGAN II,,Hidrokel
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOLONGAN III,,Udt
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOL KHUSUS I,,ESWL
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOL KHUSUS II,,ESWL + Pasang Dj Stent
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOL KHUSUS III,,Rirs - L + Pasang Dj Stent
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOL KHUSUS III,,Dj Stent
+RS Premier Jatinegara,2026,BEDAH UROLOGI,SEDERHANA,,Sistoskopi Lokal
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOLONGAN I,,Rpg
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOLONGAN II,,Funikokel
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOLONGAN III,,Nefrostomi Open
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOL KHUSUS I,,Urs / Lithoclast / Lasertripsi
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOL KHUSUS II,,Urs + Pasang Dj Stent
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOL KHUSUS III,,Pcn (+Pasang Dj Stent)
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOL KHUSUS III,,Stent)
+RS Premier Jatinegara,2026,BEDAH UROLOGI,SEDERHANA,,Sistostomi Dengan Cystofix
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOLONGAN I,,Nefrostomi Dengan USG
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOLONGAN II,,Orchidectomy
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOLONGAN III,,Lithotripsi
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOL KHUSUS I,,TURP
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOL KHUSUS II,,TURP + Biopsi
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOL KHUSUS III,,Varicocele Bilateral
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOLONGAN I,,Sistostomi
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOLONGAN II,,Sistostomi Open
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOLONGAN III,,Sectio Alta (Vesicolitotomi)
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOL KHUSUS I,,Rpg + ESWL
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOL KHUSUS II,,Open Batu Ureter + Pasang Dj Stent
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOL KHUSUS III,,Radikal Nefrektomi Tumor Ginjal
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOL KHUSUS II,,Pasang Dj Stent
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOLONGAN I,,Aff Double J
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOLONGAN II,,Rpg + Pasang Double J
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOLONGAN III,,Orchidopexy
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOL KHUSUS I,,Uretrotomi Interna (Sachse)
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOL KHUSUS III,,Urs-L + ESWL
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOL KHUSUS III,,(+Pasang Dj Stent)
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOLONGAN I,,Sirkumsisi
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOL KHUSUS I,,Varicocele
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOL KHUSUS II,,Open Prostatectomy
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOL KHUSUS III,,Urs Bilateral
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOLONGAN I,,Vasektomi
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOL KHUSUS I,,Tur Buli
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOL KHUSUS III,,ESWL Bilateral
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOLONGAN I,,Meatotomi
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOL KHUSUS I,,Ganti Dj Stent
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOL KHUSUS III,,Total Sistektomi
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOL KHUSUS III,,Ureteroneosistostomi
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOL KHUSUS III,,Extended Pyelonefrolitotomi
+RS Premier Jatinegara,2026,BEDAH UROLOGI,GOL KHUSUS III,,Urethroplasty
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - ONCOLOGY,GOLONGAN KECIL,,Tindakan Dilakukan Dengan Anestesi Local
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KECIL,,Tindakan Dilakukan Dengan Anestesi Local
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN KECIL,,Tindakan Dilakukan Dengan Anestesi Local
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN KECIL,,External Fixation Wire/Schanz Pin (Only) Revision And/Or Removal
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN KECIL,,"Screw (Only) Removal/Revision (I.E Syndesmotic Screw, Removal Of Interlocking Screw For Dynamization)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN KECIL,,Secondary /Delayed Primary Suturing Of Wounds
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KECIL,,Tindakan Dilakukan Dengan Anestesi Local
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KECIL,,Tindakan Dilakukan Dengan Anestesi Local
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KECIL,,Tindakan Dilakukan Dengan Anestesi Lokal
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - ONCOLOGY,GOLONGAN SEDANG I,,Eksisi Tumor Jaringan Lunak Ukuran Kecil (Marginal Margin Excision)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN SEDANG I,,Debridement Of Wound (Without Fracture)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN SEDANG I,,Removal Of External Fixation (Without Conversion To Other Fixation)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN SEDANG I,,Antibiotic Bone Spacer/Beads Insertion Or Exchange (Without Fixation / Revision Of Fixation)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN SEDANG I,,Bone Graft Insertion (Without Fixation Or Revision Of Fixation)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN SEDANG I,,Skin Graft (Full Or Split Thickness)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN SEDANG I,,Manipulation Of Joints Under Anesthesia
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN SEDANG I,,Fasciotomy For Compartment Syndrome Or Other Diagnosis (Without Fixation)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN SEDANG I,,Local Skin Flap For Wound Closure (Without Fracture)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN SEDANG I,,Injeksi Intraarticular / Intralesi Tanpa Guiding
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN SEDANG I,,Closed Reduction Untuk Dislokasi Sendi
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN SEDANG I,,Biopsy Shoulder/ Elbow Joint
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - ONCOLOGY,GOLONGAN SEDANG II,,Limb Ablasi 1 Jari (Toe)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - KNEE,GOLONGAN SEDANG II,,Tindakan Dilakukan Dengan Anestesi Local
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN SEDANG II,,"Mayor Degloving, Wound Debridement And Repair Of The Spine"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN SEDANG II,,Plaster Application Of Extremity & Spine
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN SEDANG II,,Traction Application Of The Spine
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN SEDANG II,,Tindakan Dilakukan Dengan Anestesi Local
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - ONCOLOGY,GOLONGAN SEDANG III,,"Ray Amputation, Bonegraft Only, Bone Open Biopsy, Marginal Margin Excise Soft Tissue"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - KNEE,GOLONGAN SEDANG III,,Closed Reduction Knee
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN SEDANG III,,Biopsy Vertebra (1 Level)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN SEDANG III,,Manipulation & Reduction Of Simple Fracture And Dislocation With General Anaesthesia.
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN SEDANG III,,Body Cast / Halo Vest / Minerva Application
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN SEDANG III,,Angkat K-Wire Tanpa Anesthesia/ Regional
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN SEDANG III,,"Tendon Sheath & Jaringan Subkutis, Ganglion /Small Bursa, Excision"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN SEDANG III,,Sendi ( Extremitas Atas) Rush Rods/ Wires/Screws Removal
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN SEDANG III,,"Nail Bed, Laceration, Repair (Single)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN SEDANG III,,Closed Reduction Hip
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - ONCOLOGY,GOLONGAN BESAR I,,"Total Patellectomy, Corrective Osteotomy Surgery, Wide Excision Tumor Jinak, Curettage + Bonegraft"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - KNEE,GOLONGAN BESAR I,,Open Reduction Knee
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN BESAR I,,Discograph (1 Level)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN BESAR I,,Reposisi Tertutup Dan Gips Pada Fraktur Extremitas Anak Kecuali Fraktur Femur
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN BESAR I,,Nekrotomi Small
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN BESAR I,,Skin Graft Small
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN BESAR I,,Injeksi Botoks Single Pada Kasus Cerebral Palsy
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN BESAR I,,"Fixation Of Simple Extraarticular Fracture (Internal Fixation, External Fixation)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN BESAR I,,Closed Reduction +/- Circular Cast / Splint
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN BESAR I,,Temporary Fixation By External Fixation (For Damage Control Orthopedics/Part Of Staged Fixation)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN BESAR I,,Debridement Of Open Fracture +/-Temporary External Fixation
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN BESAR I,,Debridement Of Osteomyelitis/Infected Fracture (Without Fixation / Revision Of Fixation)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN BESAR I,,Amputation (Primary / Revision)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN BESAR I,,Arthrodesis
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN BESAR I,,Removal Of Hardware
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN BESAR I,,Joint Contracture Release
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN BESAR I,,"Tendon – Extensor (Extremitas Atas) Injury, Repair (Single)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN BESAR I,,"Tendon Sheath (Extremitas Atas), Tenosynovitis (Single) , Drainage"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN BESAR I,,"Jari, Injury, Debridement"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN BESAR I,,"Jari, Superficial Infection, Drainage"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN BESAR I,,"Jari, Wart /Corn/Naevus, Excision"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN BESAR I,,"Jari, Various, Amputasi (Single)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN BESAR I,,"Jari, Deep Infection, Drainage"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN BESAR I,,"Jari, Extra Digit, Amputasi"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN BESAR I,,"Jari, Crush Injury (Simple), Wound Debridement"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN BESAR I,,Tendon Sheath (Extremitas Atas) Ganglion/ Villonodular Synovitis Excision
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN BESAR I,,"Tendon Sheath (Extremitas Atas), Trigger Jari (Single) Release"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN BESAR I,,Open Reduction Hip
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN BESAR I,,Debridement Terbuka
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN BESAR I,,Release Hammer Toe (Single)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN BESAR I,,Biopsi Eksisi
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN BESAR I,,Injeksi Intraarticular Dengan Image Guiding
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN BESAR I,,Implant Removal (Simple)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN BESAR I,,"Amputasi Toes / Disartikulasi Ip, Mtp Joint"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN BESAR I,,Ostectomy
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN BESAR I,,Morton Neuroma Decompression / Excision
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN BESAR I,,Debridement Shoulder / Elbow Joint
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - ONCOLOGY,GOLONGAN BESAR II,,"Marginal Margin Excisi – Bone Tumor, Open Biopsy Tumor Di Spine"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN BESAR II,,"Removal Of Implants (Plate, Nail, Screw)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN BESAR II,,Discograph (Multilevel)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN BESAR II,,Closed Reduction Dan Pemasangan Hemispica Fraktur Femur Pada Anak.
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN BESAR II,,Debridement Fraktur Terbuka Pada Anak Ga2 + Casting
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN BESAR II,,Nekrotomi Moderate
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN BESAR II,,Skin Graft Moderate
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN BESAR II,,Injeksi Botoks Multiple Pada Kasus Cerebral Palsy
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN BESAR II,,"Jari, Scar, Revision Osteotomy"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN BESAR II,,"Jari /Digit, Stump, Revision"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN BESAR II,,"Nail Bed, Laceration, Repair (Multiple)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN BESAR II,,"Jari, Foreign Body (Superficial), Removal With Mobilization Of Neurovascular Bundle"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN BESAR II,,"Jari, Jaringan Lunak Tumor, Excision"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN BESAR II,,"Tendon (Ekstremitas Atas), Bowstringing/ Entrapment, Pulley Rekonstruksi"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN BESAR II,,"Ttendon Sheath ( Ekstremitas Atas ), Tenosynovitis ( Multiple ) , Drainage"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN BESAR II,,"Tendon Sheath ( Ekstremitas Atas ), Tenosynovitis ( Multiple ) , Drainage"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN BESAR II,,"Carpus, Fracture/ Dislocation, Reduksi Terbuka Dan Fiksasi Interna"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN BESAR II,,"Jari, Crush Injuries (Complex) Wound Debridement"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN BESAR II,,Orif
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN BESAR II,,Implant Removal (Dengan Penyulit)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN BESAR II,,Arthrotomy Debridement
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN BESAR II,,Release Tarsal Tunnel
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN BESAR II,,Release Hammer Toe (Multiple)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN BESAR II,,"Amputasi Ray, Midfoot, Hindfoot, Ankle"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN BESAR II,,Closed Reduction + Internal Fixation
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN BESAR II,,Orif / Crif Fraktur Forefoot
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN BESAR II,,Tendon Lengthening
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN BESAR II,,Plantar Fasciotomy
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN BESAR II,,Syndesmosis Fixation
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN BESAR II,,Percutaneous Release Ecrb
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN BESAR II,,Hydrodilatation Frozen Shoulder
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - ONCOLOGY,GOLONGAN BESAR III,,"Limb Ablation: Above / Below Knee Dan Extremitas Atas, Synovectomy"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - KNEE,GOLONGAN BESAR III,,Orif
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN BESAR III,,Idet 1(1 Level)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN BESAR III,,Open Discectomy (1 Level)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN BESAR III,,Thermal Disc
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN BESAR III,,Facet Block
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN BESAR III,,Radiofrequency
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN BESAR III,,Cesi
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN BESAR III,,Foraminal Block / Selective Nerve Root Block
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN BESAR III,,Percutaneous Laser Disc Decompression (Pldd)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN BESAR III,,Stem Cells Injection To The Spine
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN BESAR III,,Secretome Injection To The Spine
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN BESAR III,,Closed Reduction Dan Pemasangan Gips Fraktur Salter Harris I
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN BESAR III,,Debridement Fraktur Terbuka Pada Anak Ga3 + Casting
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN BESAR III,,Nekrotomi Severe
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN BESAR III,,Skin Graft Severe
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN BESAR III,,Percutaneous Tendon Tenotomy
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN BESAR III,,"Tendon ( Ekstremitas Atas ) Contracture , Tenotomy"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN BESAR III,,"Kulit Dan Jaringan Subkutis, Laceration (Superficial) Of More Than 7 Cm, Repair"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN BESAR III,,"Sendi (Jari), Various Lesions, Arthrodesis"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN BESAR III,,Hip Arthroscopy Diagnostic
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN BESAR III,,Debridement
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - ONCOLOGY,GOLONGAN KHUSUS I,,Wide Excision / Radical Excision Tumor Extremitas Atas
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - KNEE,GOLONGAN KHUSUS I,,Orif Advance
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - KNEE,GOLONGAN KHUSUS I,,Arthroscopy Diagnostic
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - KNEE,GOLONGAN KHUSUS I,,Open Knee Debridement
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - KNEE,GOLONGAN KHUSUS I,,Arthroscopy Debridement Knee
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - KNEE,GOLONGAN KHUSUS I,,Arthroscopy Remove Loose Body
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - KNEE,GOLONGAN KHUSUS I,,Arthroscopy Meniscectomy
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - KNEE,GOLONGAN KHUSUS I,,Arthroscopy Synovectomy Knee
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS I,,Debridement In Spinal Infection Without Stabilization
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS I,,Open Reduction Of Spinal Fracture/ Dislocation Without Stabilization
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS I,,Posterolateral Fusion / Alar Transverse Fusion
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS I,,Endoscopic Decompression Of Nerve Root / Spinal Cord (1 Level)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS I,,Microscopic Decompression (1 Level)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS I,,Laminectomy (1 Level) In Simple Spine Stenosis
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS I,,Open Discectomy Multilevel
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS I,,Idet Multilevel
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS I,,Vertebroplasty
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS I,,Kyphoplasty
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS I,,Acromial Dc Score Level
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS I,,Accf / Acdf Single Level
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS I,,Open Door Laminoplasty Without Instrumentation
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS I,,Exploration And Repair Of Nerve And/ Or Spinal Cord Injury
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS I,,Open Achilles Tendon Lengthening
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS I,,Tendon Transfer Single Ekstremitas Atas Atau Bawah
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS I,,Reposisi Terbuka Dan Fiksasi Interna Kasus Fraktur Non Artikular Pada Anak.
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS I,,"Debridement, Nekrotomy Dan Saucerization Pada Chronic Osteomyelitis."
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS I,,Debridement Dan Soft Tissue Release Pada Infeksi Sendi.
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS I,,"Reposisi Tertutup, Arthogram Dan Hemispica Pada Kelainan Panggul"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS I,,Closed Reduction Dan Pemasangan Gips Fraktur Salter Harris II
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN KHUSUS I,,Fixation Of Multiple Extraarticular Fracture
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN KHUSUS I,,"Fixation Of Complex Extraarticular Fracture (Proximal Femur, Comminuted Diaphyseal, Bone Loss, Neglected, Etc)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN KHUSUS I,,Intraarticular/Periarticular Fracture Fixation (Other Than Acetabular Fracture)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN KHUSUS I,,Revision Surgery (Internal Fixation/ External Fixation/Other) Of Extraarticular Fracture
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN KHUSUS I,,Flap (Pedicled/Regional For Soft Tissue Defects Of The Limb (Without Bone Procedure)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN KHUSUS I,,Corrective Osteotomy
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN KHUSUS I,,Debridement Of Osteomyelitis/ Fracture Related Infection (With Fixation/ Revision Of Fixation)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN KHUSUS I,,Osseointegration Procedure For Amputation
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN KHUSUS I,,Distraction Arthroplasty
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN KHUSUS I,,Limb Lengthening
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN KHUSUS I,,Conversion To Internal Fixation After Bone Lengthening/Transport
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS I,,"Nerve, Various Lesions, Biopsy"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS I,,"Kulit Dan Jaringan Subkutis , Defect (Single Digit) , Free Full Thickness Graft"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS I,,"Jari, Various Lesions, Ray Amputasi (Single)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS I,,"Nerve (Ekstremitas Atas) , Entrapment Syndrome (Others) , Decompression (Unilateral)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS I,,"Nerve (Ekstremitas Atas), Guyon's Tunnel Syndrome, Release (Unilateral)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS I,,"Tendon Sheath (Ekstremitas Atas) , De Quervain's (Unilateral), Release"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS I,,"Tendon Sheath (Ekstremitas Atas), Trigger Jari (Multiple), Release"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS I,,"Jari, Defect/ Contracture (Single) Rekonstruksi"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS I,,"Jari, Trauma, Terminalisation (Single)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS I,,"Jari, Closed Fracture/ Dislocation, Reduksi Terbuka Dan Fixation (Single)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS I,,"Jaringan Lunak (Palmar Space) Abscess, Drainage"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS I,,"Jari, Defect/ Contracture (Multiple) Rekonstruksi"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS I,,"Jari, Ring Constriction (Single), Koreksi"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS I,,"Jari, Deformities, Osteotomy"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS I,,"Tendon - Flexor (Ekstremitas Atas) Injury, Tendon Graft"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS I,,"Tendon - Flexor (Ekstremitas Atas) Adhesion, Tenolysis (Multiple)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS I,,"Nerve ( Ekstremitas Atas ) , Carpal Tunnel Syndrome, Release (Bilateral With Endoneurolysis)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS I,,"Nerve (Ekstremitas Atas), Entrapment Syndrome (Others), Decompression (Bilateral)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS I,,"Nerve (Ekstremitas Atas), Entrapment Syndrome (Others), Decompression With Nerve Transposition /Endoneurolysis"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS I,,"Nerve (Ekstremitas Atas), Guyon's Tunnel Syndrome, Release Bilateral With Endoneurolysis)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS I,,"Tendon Sheath (Ekstremitas Atas), De Quervain's (Bilateral), Release"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS I,,"Thumb, Deformities, Koreksi"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS I,,"Jari, Tumors, Excision With Dissection Of Neurovascular Bundle"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS I,,"Carpus, Delayed / Non Union, Rekonstruksi"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS I,,"Jari, Ring Constriction (Multiple), Koreksi"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS I,,"Jari, Syndactyly (Multiple)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS I,,"Tendon - Flexor (Ekstremitas Atas), Adhesion, Tenolysis (Multiple)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS I,,"Tendon – Flexor (Ekstremitas Atas) , Defect Grafting (Single)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN KHUSUS I,,Advance Orif
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN KHUSUS I,,Simple Arthroscopy Hip
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN KHUSUS I,,Hip Arthroscopy Cam Osteoplasty
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN KHUSUS I,,Pincer Resection
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN KHUSUS I,,Subimpingement Resection
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN KHUSUS I,,Gluteus Tendon Repair / Snapping Hip
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN KHUSUS I,,Hamstring Repair/Reconstruction
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS I,,Diagnostic: Arthroscopic (Knee)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS I,,Debridement: Arthroscopic (Knee)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS I,,Cartilage Defect Treatment
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS I,,Microfracture : Arthroscopic
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS I,,Lateral Release (Combine) : Knee Arthroscopic And Open Surgery
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS I,,Knee Arthrofibrosis Release
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS I,,Diagnostic : Arthroscopic (Ankle)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS I,,Debridement: Arthroscopic (Ankle)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS I,,Ankle Peroneal Tendon Repair
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS I,,Management Of Plantar Fasciitis (Arthroscopic)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS I,,Cartilage Problem In Ankle Treatment
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS I,,Calcified Tendinosis Removal (Shoulder)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS I,,Management Of Elbow Tendinosis
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS I,,Tennis Elbow Release
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS I,,Loose Body Removal: Arthroscopic (Elbow)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS I,,Diagnostic: Arthroscopic (Hip)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS I,,Debridement: Arthroscopic (Hip)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS I,,Open Repair Achilles Tendon
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS I,,Gastrocnemius Recession
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS I,,Osteotomy Calcaneus
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS I,,Arthroscopy Diagnostik
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS I,,Arthroscopy Removal Loose Bodies
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS I,,Tendon Repair
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS I,,Percutaneous Pinning Pada Foot/Ankle Joint
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS I,,Calcaneoplasty Untuk Achilles Tendinopathy
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS I,,Open Reduction Untuk Dislokasi Sendi
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS I,,Orif Fraktur Ankle Malleolus / Bimalleolar
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS I,,Cheilectomy
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS I,,Peroneal Retinaculum Repair
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS I,,Midfoot Reconstruction (Termasuk Lisfranc Joint)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS I,,Release Baxter Nerve Entrapment
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS I,,Open Acromioplasty
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS I,,Orif Proximal Humerus Neer 2 Part
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS I,,Ulnar Nerve Decompression +/-Transposition
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - ONCOLOGY,GOLONGAN KHUSUS II,,"Hip Disarticulation, Shoulder Disarticulation, Hemiarthroplasty"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - KNEE,GOLONGAN KHUSUS II,,Arthroscopy Meniscus Repair
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - KNEE,GOLONGAN KHUSUS II,,Microfracture
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - KNEE,GOLONGAN KHUSUS II,,Single Ligament Reconstruction Of The Knee
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - KNEE,GOLONGAN KHUSUS II,,Primary Total Knee Replacement
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - KNEE,GOLONGAN KHUSUS II,,Autologous Chondrocyte Implantation
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - KNEE,GOLONGAN KHUSUS II,,Osteotomy Around The Knee (Hto/ Dfo)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS II,,Debridement Spinal Infection + Anterior/Posterior Stabilization
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS II,,Open Reduction Of Spinal Fracture + Stabilization
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS II,,Posterolateral Fusion / Alar Transverse Fusion + Stabilization
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS II,,Anterior Discectomy For Correction Of Scoliosis
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS II,,Open Door Laminoplasty + Instrumentation
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS II,,Microscopic Decompression (Multi Level)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS II,,Endoscopic Decompression Of Nerve Root / Spinal Cord (Multi Level)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS II,,"Lumbar Interbody Fusion (Posterior (Plif), Anterior (Alif), Oblique (Olif), Lateral (Xlif))"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS II,,Total Disc Replacement ( 1 Level)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS II,,Anterior Decompression Thoracic + Thoracotomy
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS II,,Decompression Dengan Score > 2 Level
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS II,,Accf / Acdf (Multi Level)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS II,,Thoracoscopy
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS II,,Open Reduction Dislokasi Panggul Dengan Soft Tissue Procedure
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS II,,Soft Tissue Correction Pada Cerebral Palsy
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS II,,Reposisi Terbuka Dan Fiksasi Interna Kasus Fraktur Peri Artikular Pada Anak.
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS II,,Soft Tissue Release Dan Enhancement Pada Kasus Habitual Dislokasi Tempurung Lutut/Patella Pada Anak.
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS II,,Operasi Rekonstruksi Soft Tissue Ibu Jari Kaki Pada Hallux Valgus.
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS II,,Single Hemiepiphysiodesis Atau Epiphysiodesis
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS II,,Soft Tissue Release Pada Deformitas Ekstremitas Atas Atau Bawah
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS II,,Release Pada Kasus Tarsal Coalition
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS II,,Fiksasi Insitu Cannulated Screw Pada Scfe
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS II,,Soft Tissue Procedure Pada Torticollis
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS II,,Arthroscopy Synovectomy Pada Kasus Anak
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS II,,Closed/Open Reduction Dan Internal Fiksasi Pada Fracture Salter Harris II
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS II,,Tendon Transfer Multiple Ekstremitas Atas Atau Bawah
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN KHUSUS II,,Fixation Of Pelvis And Acetabular Fracture
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN KHUSUS II,,Fixation Of Intraarticular Fracture With Ligament Repair Or Reconstruction
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN KHUSUS II,,Fixation Of Multiple Intraarticular Fracture
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN KHUSUS II,,Revision Surgery (Internal Fixation/ External Fixation/Other) Of Intraarticular Fracture
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN KHUSUS II,,Fixation Of Fracture Combined With Soft Tissue Coverage Procedure (Regional Flap And/Or Skin Graft)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN KHUSUS II,,"Critical-Sized Bone Defect Reconstruction (Distraction Osteogenesis, Masquelet, Vascularized Bone Graft.) Without Soft Tissue Procedure"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN KHUSUS II,,Flap (Free-Flap) For Soft Tissue Defects Of The Limb (Without Bone Procedure)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS II,,"Nerve Digital, Injury, Microsurgical ( Single )"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS II,,"Nerve Ulnar, Entrapment, Transposition"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS II,,"Elbow , Tennis Elbow, Release"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS II,,"Elbow ( Medial Epicondyle) , Fracture , Excision Bony Fragment"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS II,,"Jari, Various Lesions, Amputasi ( Multiple )"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS II,,"Artery, Large, Injury, Repair With Grafting"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS II,,"Sendi (Wrist), Various Lesions, Arthrodesis"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS II,,"Nerve-Digital, Injury, Microsurgical Repair (Multiple)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS II,,"Nerve (Ekstremitas Atas), Major, Injury, Microsurgical, Repair (Single)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS II,,"Thumb, Paralysis, Opponens Plasty"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS II,,"Jari, Deformity, Intrinsic Muscle Release / Transfer / Extensor Relocation"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS II,,"Jari, Deformities, Major Reconstructive Procedure"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS II,,"Jari, Fracture / Dislocation, Reduksi Terbuka Dan Fiksasi Interna (Multiple)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS II,,"Head-Face, Trauma, Craniofacial Approach Reduction Dan Fixation"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS II,,"Sendi (Jari), Various Lesions, Replacement Arthroplasty"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN KHUSUS II,,Hemiarthroplasty
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN KHUSUS II,,Advance Arthroscopy Hip
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN KHUSUS II,,Primary Total Hip Replacement (Thr)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN KHUSUS II,,Orif With Minimal Invasive
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN KHUSUS II,,Core Decompression
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN KHUSUS II,,Osteotomy Around The Hip
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN KHUSUS II,,Single Ligament Reconstruction Of The Hip
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN KHUSUS II,,Hip Arthroscopy Labral Repair
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN KHUSUS II,,Varus/ Valgus Derotational Osteotomy
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS II,,Collateral Ligament Reconstruction (Knee)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS II,,"Meniscus Repair : Arthroscopic"""
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS II,,Discoid Meniscus Treatment
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS II,,Arthroscopic Assisted Internal Fixation (Knee)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS II,,Postero Lateral Corner Reconstruction
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS II,,Management Of Ankle Impingement: Arthroscopic
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS II,,Sinus Tarsi Syndrome
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS II,,Management Of Achilles Problem
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS II,,Management Of Impingement Syndrome (Shoulder)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS II,,Open Rotator Cuff Repair
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS II,,Repair Rotator Cuff Tears (Mini Open)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS II,,Biceps Tendon Repair And Tenodesis
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS II,,Frozen Shoulder Treatment
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS II,,Anterior – Inferior Instability : Open Repair
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS II,,Adhesive Capsulitis Release (Shoulder)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS II,,Acromioclavicular Joint Treatment
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS II,,Elbow Contracture Release: Arthroscopic
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS II,,Wrist Sports Injury
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS II,,Tfcc Injury
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS II,,Loose Body Removal: Arthroscopic (Hip)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS II,,Femoral Acetabular Impingement Management: Arthroscopic
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS II,,Hip Extraarticular Management
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS II,,Arthroscopy Foot/Ankle Capsular Release
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS II,,Percutaneous Repair Achilles Tendon
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS II,,Hallux Valgus Reconstruction
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS II,,Flat Feet Primary Reconstruction
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS II,,Arthroereisis
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS II,,Foot/Ankle Joint Arthrodesis
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS II,,Orif Intraarticular Ankle Joint Dengan Lcp
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS II,,Diabetic Foot Reconstruction
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS II,,Single Stage Deformity Correction
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS II,,Achilles Tendon Reconstruction
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS II,,Tendon Transfer
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS II,,Arthroscopic Treatment For Ankle Impingement
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS II,,Open Ligament Repair / Reconstruction
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS II,,"Orif Fraktur Midfoot, Hindfoot"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS II,,Orif Fraktur Trimalleolar
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS II,,Open Technique For Osteochondral Lesion Treatment
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS II,,Plantar Plate Repair
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS II,,Peroneal Groove Deepening
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS II,,Weil Osteotomy
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS II,,"Arthroscopy Hindfoot, Subtalar, Forefoot"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS II,,"Endoscopy Tendon, Tendon Sheath, Sinus Tarsi"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS II,,Suprascapular Nerve Block For Adhesive Capsulitis
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS II,,Debridement For Septic Arthritis / Osteomyelitis And Prosthetic Joint Infection Around Shoulder And Elbow Joint
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS II,,Open Rotator Cuff Repair (<= 1 Tendon)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS II,,Orif Proximal Humerus Neer 3 Part With Bonegraft And Philos
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS II,,Orif Distal Humerus Double Column Without Olecranon Osteotomy
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS II,,Complex Radial Head Fracture (Orif/ Resection)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS II,,Arthroscopic Diagnostic Shoulder/ Elbow
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS II,,Arthroscopic Synovectomy/ Remove Loose Body Shoulder/ Elbow
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS II,,Early Repair Of Serratus Anterior Avulsion
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS II,,Neurolysis Of Long Thoracic Nerve
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - ONCOLOGY,GOLONGAN KHUSUS III,,"Limb Salvage Procedure, Hemipelvectomy, Fore Quarter Amputation"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - KNEE,GOLONGAN KHUSUS III,,I Revisi Tkr
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - KNEE,GOLONGAN KHUSUS III,,Difficulty Primary Total Knee Replacement
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - KNEE,GOLONGAN KHUSUS III,,Multiligament Reconstruction Of The Knee
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - KNEE,GOLONGAN KHUSUS III,,Ligament Reconstruction + Meniscus/ Cartilage Repair
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS III,,Anterior And Posterior Surgery In Spinal Disease / Deformity With Stabilization / Instrumentation
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS III,,Debridement In Infection Case Of The Spine + Anterior And Posterior Stabilization
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS III,,"Scoliosis Correction Surgery (Idiopathic, Congenital, Neuromuscular, Degenerative)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS III,,Endoscopic Decompression Of Nerve Root / Spinal Cord With Instrumentation/ Stabilization
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS III,,Spinal Osteotomy For Ankylosing Spondylitis
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS III,,"Lumbar Interbody Fusion (Posterior (Plif), Anterior (Alif), Oblique (Olif), Lateral (Xlif)) + Anterior/Posterior Stabilization"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS III,,Total Disc Replacement (Multi Level)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS III,,Deformity Correction
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPINE,GOLONGAN KHUSUS III,,Decompression + Miss Dengan Score
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS III,,"Rekonstruksi Osteotomi, Reposisi Dan Internal Fiksasi Pada Kasus Non Trauma Extremitas Atas Atau Bawah"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS III,,Open Reduction Dislokasi Panggul Dengan Bony Procedure
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS III,,Reposisi Terbuka Dan Fiksasi Interna Kasus Fraktur Intra Artikular Pada Anak.
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS III,,Rekonstruksi Osteotomi Reposisi Internal Fiksasi Malunion Fracture Pada Anak
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS III,,Operasi Rekonstruksi Bony Procedure Ibu Jari Kaki Pada Hallux Valgus
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS III,,Rekonstruksi Panggul; Pada Bladder Exstrophy
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS III,,Osteotomi Fiksasi Pada Scfe
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS III,,Limb Lengthening Pada Anak
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS III,,Rekonstruksi Radial Club Hand
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS III,,Rekonstruksi Sprengel's Deformity
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS III,,Bony Correction Pada Cerebral Palsy
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS III,,"Rekonstruksi Macrodactyly, Syndactyly Dan Polydactyly"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS III,,Reposisi Terbuka Dan Fiksasi Interna Pada Kasus Fraktur Salter Harris III Dan IV
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - PAEDIATRIK,GOLONGAN KHUSUS III,,Multiple Hemiepiphysiodesis Atau Epiphysiodesis
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN KHUSUS III,,Revision Of Pelvis And Acetabular Fracture
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN KHUSUS III,,"Critical-Sized Bone Defect Reconstruction (Distraction Osteogenesis, Masquelet, Vascularized Bone Graft, Etc) With Soft Tissue Procedure (Flap, Tendon Lengthening, Release, Etc)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN KHUSUS III,,Fixation Of Fracture Combined With Soft Tissue Coverage Procedure (Free Flap)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN KHUSUS III,,"Joint Replacement (For Intraarticular Fracture, Periarticular Nonunion/ Malunions, And/Or Musculoskeletal Infection)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - TRAUMA,GOLONGAN KHUSUS III,,"Megaprosthesis/Endoprosthesis (For Severe Fracture, Periarticular Bone Defects And/Or Musculoskeletal Infection)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS III,,"Kulit Dan Jaringan Subkutis, Defect (Deep) Staged Distant Flap (Division)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS III,,"Kulit Dan Jaringan Subkutis, Defect (Multiple Digits) Staged Local Flap (Division)"""
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS III,,"Kulit Dan Jaringan Subkutis, Defect ( Deep ) Staged Distant Flap (Division)"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS III,,"Nerve Defect, Peripheral Graft"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS III,,"Nerve Various Lesions, Primary / Secondary Suture"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS III,,"Jari, Swan Neck/ Boutonniere Deformity (Single), Koreksi"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS III,,"Jari, Deformities, Koreksi"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS III,,"Jari, Syndactyly (Single) Koreksi"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS III,,"Jari, Polydactyly, Amputasi With Rekonstruksi"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS III,,"Sendi (Jari), Contracture, Capsulectomy / Capsulotomy"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS III,,"Nerve Digital, Injury, Primary Repair"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HAND,GOLONGAN KHUSUS III,,"Jari, Macrodactyly, Debulking"""
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN KHUSUS III,,Revisi Thr
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN KHUSUS III,,Difficulty Primary Total Hip Replacement
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN KHUSUS III,,Multiligament Reconstruction Of The Hip
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN KHUSUS III,,Hip Arthroscopy Labral Reconstruction
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN KHUSUS III,,Ligamentum Teres Reconstruction
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN KHUSUS III,,Periacetabular Osteotomy
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN KHUSUS III,,Arthroplasty Jari
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN KHUSUS III,,Arthroscopy
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN KHUSUS III,,Tendon Transfer
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - HIP,GOLONGAN KHUSUS III,,Ffmt
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS III,,Acl Reconstruction (Single Or Double Bundle) : Arthroscopic
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS III,,Acl Reconstruction Adolescence: Arthroscopic
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS III,,Pcl Reconstruction: Arthroscopic
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS III,,Multi Ligament Reconstruction (Knee)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS III,,Revision Of Ligament Reconstruction (Knee)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS III,,Meniscus Transplant
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS III,,Terapi Sel : Sports Injury Related (Knee)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS III,,Mpfl Reconstruction (Combine): Arthroscopic And Open Surgery
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS III,,Chondrocyte Replantation: Arthroscopic (Knee)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS III,,Patella Instability Treatment
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS III,,Sports Related Osteotomy (Knee)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS III,,Management Of Ankle Instability
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS III,,Shoulder Instability Treatment
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS III,,Arthroscopic Rotator Cuff Repair
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS III,,Management Of Irreparable Rotator Cuff Tears
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS III,,Superior Labrum Anterior Posterior Lesion Repair (Shoulder)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS III,,Shoulder Anterior And Anteroinferior Instability : Arthroscopic Repair
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS III,,Shoulder Posterior Instability Treatment
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS III,,Shoulder Multi-Directional Instability Treatment
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS III,,Management Of Elbow Instability
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS III,,Labrum Repair: Arthroscopic
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SPORT INJURY,GOLONGAN KHUSUS III,,Stem Cells And Tissue Engineering
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS III,,Total Ankle Replacement
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS III,,Revisi Total Ankle Replacement
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS III,,Supramalleolar Osteotomy
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS III,,Hallux Valgus Reconstruction Dengan Prosedur Tambahan
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS III,,Flat Foot / Pes Cavovarus Reconstruction
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS III,,Gradual Deformity Correction Dengan Ilizarov Technique
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS III,,Distraction Arthroplasty / Arthrodesis Dengan Ilizarov Technique
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS III,,Arthroscopy Assisted Internal Fixation (Arif) Foot/Ankle Joint
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS III,,Arthroscopy Haglund Resection
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS III,,Arthroscopic Ligament Reconstruction / Tendon Transfer
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS III,,Arthroscopic Treatment For Osteochondral Lesion
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS III,,Orthobiologics Treatment
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - FOOT AND ANKLE,GOLONGAN KHUSUS III,,Arthrodesis Multiple Joints
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Transtendineous Rotator Cuff Repair
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Single Row Arthroscopic Rotator Cuff Repair
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Transosseus Equivalent/ Suture Bridge Repair Of Rotator Cuff- Arthroscopy
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Margin Convergence Repair In Large Massive Rotator Cuff Repair
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Muscle Sliding Repair In Retracted Rotator Cuff Repair
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Superior Capsular Reconstruction Fascia Lata For Massive Cuff Tear
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Lhb Capsular Reconstruction For Massive Cuff Tear
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Arthroscopy Rotator Cuff Repair With Augmentation
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Arthroscopic Subacromial Decompression
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Arthroscopic Subcoracoid Decompression
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Arthroscopy Biceps Tenodesis/ Tenotomy
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Mini Open Subpectoral Tenodesis
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Arthroscopy Rotator Interval Release
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Arthroscopy 360 Degree Capsular Release In Adhesive Capsulitis
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Latissimus Dorsi Transfer For Posterior Superior Cuff Deficiency
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Lower Trapezius Transfer For External Rotation Deficit Of Shoulder
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Pectoralis Major Transfer For Anterior Superior Cuff Deficiency
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Reverse Shoulder Arthroplasty For Massive Rotator Cuff Tear
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Graft Reconstruction For Late Pectoralis Major Rupture
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Pectoralis Major Transfer For Late Deltoid Rupture
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Arthroscopic Decompression For Snapping Scapula Syndrome
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Muscle Transfer For Scapular Winging
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Scapulothoracic Fusion
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Ac Joint Ligament Reconstruction Open / Arthroscopy
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Pectoralis Major Repair/ Reconstruction For Pectoralis Major Rupture
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Latissimus Dorsi Repair/ Reconstruction For Latissimus Dorsi Rupture
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Eden Hybinete For Anterior Recurrent Shoulder Dislocation
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Glenoid Bone Reconstruction For Anterior Recurrent Shoulder Dislocation (Open/ Arthroscopy)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Arthroscopy Capsulolabral Repair For Shoulder Instability
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Arthroscopic Bony Bankart Repair
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Arthroscopic Posterior Labral Repair
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Arthroscopic Slap Repair
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Arthroscopy Capsular Plication For Multidirectional Instability
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Arthroscopic Remplissage For Hillsach Lesion
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Reverse Mclaughin/ Iliac Crest Bone Graft To Humeral Head For Posterior Recurrent Shoulder Dislocation (Open/ Arthroscopy)
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Compex Fracture Of Acromion
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Complex Fracture Of Scapular (Open)/ Revision
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Complex Fracture Of Proximal Humerus
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Hemiarthroplasty For 4 Part Proximal Humerus Fracture
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Total/Reverse Shoulder Arthroplasty For 4 Part Proximal Humerus Fracture
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Arthroscopic Ecrb Release For Lateral Epicondylitis
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Medial Collateral Ligament Reconstruction Of Elbow
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Lateral Collateral Ligament Reconstruction Of Elbow
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Triceps Tendon Repair/Reconstruction
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,"Distal Biceps Tendon Repair, Button/ Anchor, Single/Double Incision"
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Ancones Interposition Arthroplasty For Lateral Compartment Oa
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Reconstruction Elbow For Stiff Elbow And Unreduced Dislocation
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Arthroscopy Release Lateral / Medial Epicondylitis Arthroscopic Assisted For Intraarticular Fracture Of Elbow
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Terrible Triad Of Elbow
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Complex Intra Articular Distal Humeral Fracture With Olecranon Osteotomy
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Radial Head Arthroplasty For Complex Radial Head Fracture
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Total Elbow Arthroplasty For Complex Fracture
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Elbow Interpositional Arthroplasty
+RS Premier Jatinegara,2026,DOKTER SPESIALIS ORTHOPEDI DAN TRAUMATOLOGI - SHOULDER AND ELBOW,GOLONGAN KHUSUS III,,Arthrosopic Of Osteochondritis Dissecans Of Elbow

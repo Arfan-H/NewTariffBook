@@ -108,6 +108,8 @@ KEPUTUSAN = [
     "di-.gitignore.",
     "Dibiarkan sesuai PDF: service_code '402.041.051.002' (Mayapada Bandung hal. 44, Laparoscopy "
     "Cholecystectomy) dan nama Premier 'Gigi Tiruan Sebagian Lepasan : Frame * Bilateral' (hal. 49).",
+    "Semua file db ready - Tarif & Golongan disalin sebagai CSV (UTF-8, koma, header sesuai contoh) ke "
+    "'csv/db ready - tarif' (9 file) dan 'csv/db ready - penggolongan' (4 file); file .xlsx tetap ada.",
 ]
 
 PERUBAHAN = {
