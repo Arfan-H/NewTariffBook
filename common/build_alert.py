@@ -88,8 +88,28 @@ KEPUTUSAN = [
     "hanya dihapus bila SEMUA kolom sama persis; baris '- duplikat N' tetap dipertahankan.",
     "Kolom 'flag_nan' dihapus dari db ready (tidak dipakai; semua baris sudah OK). Cek nilai "
     "kosong tetap ada di laporan _laporan_db_ready_*.xlsx (sheet Baris_Flag_NaN).",
-    "Semua file db ready disalin (copy, bukan cut) ke satu folder 'db ready' di root; file asli di "
-    "folder tiap RS tetap ada.",
+    "Semua file db ready disalin (copy, bukan cut) ke satu folder di root (oleh user diberi nama "
+    "'db ready - ALL'); file asli di folder tiap RS tetap ada.",
+    "User memisah db ready jadi 'db ready - Tarif' (9 RS) dan 'db ready - Golongan' (Mayapada "
+    "Bandung & Surabaya, Primaya, Premier; Eka & Siloam memang tanpa halaman penggolongan). Acuan "
+    "header: tarif_semua.csv (rumah_sakit, group_non_group, nama_group, kategori_harga, "
+    "nama_layanan, kelas_kamar, tahun, tarif) dan golongan.csv (rumah_sakit, tahun, specialty, "
+    "golongan, service_code, nama_layanan). Kolom 'shard' tidak penting; 'pct_increase' memang ada "
+    "di Tarif, dibiarkan. Hasil cek: semua file Tarif & Golongan sesuai acuan (nama & jumlah kolom).",
+    "Format contoh (contoh-tarif.csv / contoh-golongan.csv): urutan kolom diikuti, pct_increase "
+    "dihapus dari Tarif. Perbaikan berikut DITAMBAL LANGSUNG di file db ready - Tarif/Golongan "
+    "(parser tidak diubah, arahan user): Sheet2 di Golongan Mayapada Bandung & Surabaya dihapus; "
+    "Golongan Mayapada Surabaya hal. 79-83: baris miring berbintang ('* Simple diagnostic DSA', "
+    "'* DSA ...') DIBUANG dari nama (16 baris, mis. 'Surgical Site Infection Debridement * Simple "
+    "Diagnostic DSA ...' → 'Surgical Site Infection Debridement'); Golongan Mayapada Bandung hal. 51 "
+    "'Sectio Caesarea 0402041191006 Laparoscopy Sterilization' dipecah jadi 2 baris, spasi di ujung "
+    "nama 0402041561008 dibuang; Tarif Mayapada Bandung (4) & Primaya (6) baris kembar persis "
+    "(kode beda, tanpa kolom service_code jadi identik) dihapus; file kunci .~lock dihapus & "
+    "di-.gitignore.",
+    "Dibiarkan sesuai PDF: service_code '402.041.051.002' (Mayapada Bandung hal. 44, Laparoscopy "
+    "Cholecystectomy) dan nama Premier 'Gigi Tiruan Sebagian Lepasan : Frame * Bilateral' (hal. 49).",
+    "Semua file db ready - Tarif & Golongan disalin sebagai CSV (UTF-8, koma, header sesuai contoh) ke "
+    "'csv/db ready - tarif' (9 file) dan 'csv/db ready - penggolongan' (4 file); file .xlsx tetap ada.",
 ]
 
 PERUBAHAN = {
