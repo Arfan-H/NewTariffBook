@@ -96,6 +96,18 @@ KEPUTUSAN = [
     "nama_layanan, kelas_kamar, tahun, tarif) dan golongan.csv (rumah_sakit, tahun, specialty, "
     "golongan, service_code, nama_layanan). Kolom 'shard' tidak penting; 'pct_increase' memang ada "
     "di Tarif, dibiarkan. Hasil cek: semua file Tarif & Golongan sesuai acuan (nama & jumlah kolom).",
+    "Format contoh (contoh-tarif.csv / contoh-golongan.csv): urutan kolom diikuti, pct_increase "
+    "dihapus dari Tarif. Perbaikan berikut DITAMBAL LANGSUNG di file db ready - Tarif/Golongan "
+    "(parser tidak diubah, arahan user): Sheet2 di Golongan Mayapada Bandung & Surabaya dihapus; "
+    "Golongan Mayapada Surabaya hal. 79-83: baris miring berbintang ('* Simple diagnostic DSA', "
+    "'* DSA ...') DIBUANG dari nama (16 baris, mis. 'Surgical Site Infection Debridement * Simple "
+    "Diagnostic DSA ...' → 'Surgical Site Infection Debridement'); Golongan Mayapada Bandung hal. 51 "
+    "'Sectio Caesarea 0402041191006 Laparoscopy Sterilization' dipecah jadi 2 baris, spasi di ujung "
+    "nama 0402041561008 dibuang; Tarif Mayapada Bandung (4) & Primaya (6) baris kembar persis "
+    "(kode beda, tanpa kolom service_code jadi identik) dihapus; file kunci .~lock dihapus & "
+    "di-.gitignore.",
+    "Dibiarkan sesuai PDF: service_code '402.041.051.002' (Mayapada Bandung hal. 44, Laparoscopy "
+    "Cholecystectomy) dan nama Premier 'Gigi Tiruan Sebagian Lepasan : Frame * Bilateral' (hal. 49).",
 ]
 
 PERUBAHAN = {
