@@ -29,10 +29,10 @@ dirapikan (lihat RUMAH_SAKIT_NAMES / rapikan_nama_rs):
     └── _laporan_pipeline_<timestamp>.xlsx   (ringkasan & cek kualitas)
 
 Kolom output (sama dengan RS Permata Keluarga ..._normalized_notDuplicate.xlsx)
-+ 1 kolom penanda NaN:
++ service_code & golongan (permintaan user; kolom flag_nan dihapus atas permintaan user):
 
-    kategori_harga | nama_layanan | kelas_kamar | tarif | group_non_group |
-    nama_group | rumah_sakit | pct_increase | tahun | flag_nan
+    service_code | kategori_harga | nama_layanan | golongan | kelas_kamar | tarif |
+    group_non_group | nama_group | rumah_sakit | pct_increase | tahun
 
 Langkah per file:
   1. WIDE -> LONG  : semua kolom di kanan `nama_layanan` = kelas harga.
@@ -50,8 +50,9 @@ Langkah per file:
                      atau nama file yang dirapikan, pct_increase kosong, tahun=TAHUN.
   5. DEDUP         : hapus baris duplikat (kategori_harga, nama_layanan,
                      kelas_kamar, tarif) -> sisakan yang pertama.
-  6. FLAG NaN      : baris yang punya nilai kosong TIDAK dihapus, tapi kolom
-                     `flag_nan` diisi nama kolom yang kosong. Baris lengkap = "OK".
+  6. FLAG NaN      : baris yang punya nilai kosong TIDAK dihapus; penandanya
+                     (nama kolom yang kosong, lengkap = "OK") hanya dipakai untuk
+                     laporan cek kualitas, tidak ditulis sebagai kolom output.
                      (pct_increase memang selalu kosong, jadi tidak dihitung.)
 
 Cara pakai:
@@ -95,7 +96,6 @@ COL_KODE = "service_code"
 OUT_COLUMNS = [
     COL_KODE, "kategori_harga", "nama_layanan", COL_GOLONGAN, "kelas_kamar", "tarif",
     "group_non_group", "nama_group", "rumah_sakit", "pct_increase", "tahun",
-    COL_FLAG,
 ]
 DEDUP_KEYS = [COL_KODE, COL_KATEGORI, COL_NAMA, COL_GOLONGAN, COL_KELAS, COL_TARIF]
 # Kolom yang dicek kosong/tidak. pct_increase sengaja TIDAK dicek (memang kosong).
@@ -417,7 +417,7 @@ def transform(records, nama_group, rumah_sakit, tahun, stats, kelas_log):
     stats["baris_konflik_tarif"] = len(konflik)
 
     stats["baris_hasil"] = len(df)
-    return df[OUT_COLUMNS], konflik[key3 + [COL_TARIF]]
+    return df[OUT_COLUMNS + [COL_FLAG]], konflik[key3 + [COL_TARIF]]
 
 
 # ============================================================================
@@ -425,7 +425,7 @@ def transform(records, nama_group, rumah_sakit, tahun, stats, kelas_log):
 # ============================================================================
 def write_output(dst, df):
     dst.parent.mkdir(parents=True, exist_ok=True)
-    df.to_excel(dst, sheet_name="normalized", index=False)
+    df[OUT_COLUMNS].to_excel(dst, sheet_name="normalized", index=False)
 
     wb = load_workbook(dst)
     ws = wb.active
@@ -439,7 +439,7 @@ def write_output(dst, df):
         for cell in row:
             cell.font = font
         row[tarif_idx].number_format = "#,##0"
-    widths = [16, 45, 60, 24, 22, 14, 16, 14, 38, 13, 8, 30]
+    widths = [16, 45, 60, 24, 22, 14, 16, 14, 38, 13, 8]
     for i, w in enumerate(widths, start=1):
         ws.column_dimensions[get_column_letter(i)].width = w
     ws.freeze_panes = "A2"

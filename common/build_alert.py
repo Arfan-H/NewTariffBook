@@ -86,6 +86,8 @@ KEPUTUSAN = [
     "Kolom 'service_code' (kode item) di _normalized.xlsx & db ready, kolom PALING KIRI. Nomor urut "
     "(1-4 digit, romawi, huruf tunggal) → kosong. service_code ikut kunci hapus-duplikat; baris "
     "hanya dihapus bila SEMUA kolom sama persis; baris '- duplikat N' tetap dipertahankan.",
+    "Kolom 'flag_nan' dihapus dari db ready (tidak dipakai; semua baris sudah OK). Cek nilai "
+    "kosong tetap ada di laporan _laporan_db_ready_*.xlsx (sheet Baris_Flag_NaN).",
 ]
 
 PERUBAHAN = {
