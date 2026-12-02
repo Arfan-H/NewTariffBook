@@ -27,7 +27,8 @@ Langkah:
          "UMUM/NON-KELAS", tarif 0, kolom golongan = label golongan (permintaan user)
   2-6. pipeline_buku_tarif.transform(): mapping kelas_kamar, UPPERCASE/Title Case,
        kolom group (group_non_group, nama_group, rumah_sakit, pct_increase, tahun),
-       dedup (service_code, kategori_harga, nama_layanan, golongan, kelas_kamar, tarif), flag_nan.
+       dedup (service_code, kategori_harga, nama_layanan, golongan, kelas_kamar, tarif); cek nilai
+       kosong (flag NaN) hanya di laporan — kolom flag_nan tidak ditulis (permintaan user).
      service_code (kolom paling kiri) = kode item; nomor urut → kosong (lihat tariff_rules).
 """
 from __future__ import annotations
