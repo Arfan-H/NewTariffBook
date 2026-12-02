@@ -31,6 +31,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import db_ready  # noqa: E402
 import pipeline_buku_tarif as pl  # noqa: E402
+import tariff_rules as tr  # noqa: E402
 
 OUT = ROOT / "alert.txt"
 LOW, HIGH = 0.2, 5.0
@@ -44,6 +45,10 @@ UMUM = [
     "UMUM/NON-KELAS, tarif 0, kolom 'golongan' = label golongan apa adanya. Baris tarif "
     "golongan yang memang bertarif (mis. Sewa OK Gol Kecil, Operasi Gol 1) TIDAK diubah, "
     "kolom golongan-nya kosong.",
+    "Konflik tarif (kategori + nama + golongan + kelas sama, tarif beda) diberi pembeda nama "
+    "(arahan user): (1) penanda di PDF dulu (judul/pita sub-tabel, kolom KAMAR OPERASI); "
+    "(2) bila tidak ada, kode item → 'nama - <kode>'; (3) tanpa kode → 'nama - duplikat 1', "
+    "'nama - duplikat 2', ... (urutan PDF). Daftarnya ada di bagian A tiap RS.",
 ]
 
 PERUBAHAN = {
@@ -81,6 +86,15 @@ PERUBAHAN = {
         "ditutup ('SPECIAL IV ( SPECIALIST GYNECOLOGY ONCOLOGY' → 'SPECIAL IV (SPECIALIST "
         "GYNECOLOGY ONCOLOGY)').",
         "Baris yang namanya hanya tanda '-' (tanpa kode & harga) dibuang.",
+        "OT hal. 86 PLASTIC SURGERY blok MINOR: 'PLASTIC SURGERY MINOR' tertulis 2x (5.040.000 & "
+        "2.730.000); yang kedua → 'OT ROOM PLASTIC SURGERY MINOR' mengikuti pola blok MODERATE/MAJOR "
+        "di bawahnya (arahan user).",
+        "Daftar golongan dua kolom: hal. 67 & 85 (tanpa baris judul 'NO KODE') kini dibelah kiri/"
+        "kanan seperti halaman sebelumnya, golongan tiap kolom melanjutkan kolomnya (hal. 85 kiri "
+        "SPECIAL I, kanan JANTUNG II; hal. 67 kiri SPECIAL, kanan SPECIAL I). Sebelumnya 2 tindakan "
+        "menyatu dalam 1 nama ('... OPEN 25 0402042081024 PEMASANGAN ...'). Hal. 58 'LUDWIG' yang "
+        "meluber ke kolom kanan dikembalikan ke kiri (no. 41 PALATOPLASTY tidak lagi hilang). "
+        "Label 'JANTUNG I/II' (hal. 84-85) & 'MAYOR' (hal. 91) kini dikenali.",
         "Daftar golongan hal. 77-79 (Neuro Surgery): nama 2 baris yang baris atasnya TERPOTONG/"
         "tersembunyi di PDF (sel rata-bawah yang meluber) kini dipasang ke item yang benar, mis. "
         "0402041741002 'ANTERIOR CERVICAL DECOMPRESSION STABILIZATION (ACDF ACCF) 1 LEVEL' "
@@ -92,7 +106,11 @@ PERUBAHAN = {
         "Baris 'TOTAL' tanpa kode di blok paket → '<nama blok> - TOTAL' (lihat Bandung).",
         "Daftar golongan: label 'Major (lanjutan' → 'Major' (penanda lanjutan dibuang).",
     ],
-    "2026_Eka Hospital Pluit": [],
+    "2026_Eka Hospital Pluit": [
+        "Kolom KAMAR OPERASI (MINOR/MODERATE/MAJOR/SPECIAL, 1.616 item) → akhiran nama "
+        "(arahan user): 'SKINTAG / SKINTAG BAYI' → 'SKINTAG / SKINTAG BAYI - MINOR'. Appendiktomi Per "
+        "hal. 47 (MAJOR) & hal. 54 (SPECIAL) kini terbedakan.",
+    ],
     "2026_RS Premier Jatinegara": [
         "Halaman PENGGOLONGAN (hal. 137-138, 140-162; tanpa tarif) kini dibaca: matriks "
         "SEDERHANA | GOLONGAN I-III | GOLONGAN KHUSUS (Kebidanan, Mata, Tumor Mata, THT, Tumor, "
@@ -112,6 +130,13 @@ PERUBAHAN = {
         "'<nama induk> C'; sub-baris '- Ringan' dsb. di bawah induk tanpa harga → "
         "'<induk> - Ringan'.",
         "Hemodialisa hal. 105: sub-judul baris ('HD Standar', 'Dengan SLED') jadi awalan nama.",
+        "Hal. 39 'Angkat cerumen 1 telinga :' / '2 telinga ;' (tarif '-') tidak lagi jadi baris "
+        "[NO TARIFF]; tarifnya ada di sub-baris 'Angkat cerumen 1 telinga - Ringan/Sedang/Berat' "
+        "(arahan user).",
+        "Bedah Saraf hal. 116-117: pita sub-judul di tengah tabel ('1. NEOPLASMA BASIS KRANIUM', "
+        "'2. AVM / ANEURISMA', '1. FUSI KORPUS VERTEBRA', '2. LAMINEKTOMI', '3. TUMOR SPINAL', "
+        "'1. BEDAH MIKRO', '1. NEOPLASMA / PROSES DESAK RUANG') disisipkan ke nama baris a./b./c. "
+        "di bawahnya (sebelumnya 'a. Lama operasi > 4 jam' muncul 2x dengan tarif beda).",
     ],
 }
 
@@ -247,7 +272,11 @@ def build() -> Path:
         db = js.parent / db_ready.DB_DIRNAME / f"{stem}{pl.OUTPUT_SUFFIX}.xlsx"
         L += ["#" * 72, f"# {_rs_name(stem)}  ({js.relative_to(ROOT)})", "#" * 72,
               "A. PERUBAHAN BESAR TERHADAP PDF"]
-        L += [f"  - {x}" for x in PERUBAHAN.get(stem, [])] or ["  -"]
+        _, renamed = tr.disambiguate(items, pl.normalize_kelas)
+        chg = list(PERUBAHAN.get(stem, []))
+        if renamed:
+            chg.append(f"Nama dibedakan karena konflik tarif ({len(renamed)} item): " + "; ".join(renamed))
+        L += [f"  - {x}" for x in chg] or ["  -"]
         L += ["B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)"]
         L += _block("1. Harga janggal dalam satu item (<20% / >5x median kelas lain)", _outliers(items))
         L += _block("2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda)",

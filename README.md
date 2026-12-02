@@ -56,7 +56,7 @@ Kolom: `kategori_harga | nama_layanan | golongan | kelas_kamar | tarif | group_n
 | Siloam | Banjarmasin | 〃 | 25.307 (hal. 31-44 angka tanpa titik ribuan) |
 | Siloam | Surabaya | 〃 | 25.615 / 25.640 (hal. 70 = halaman ketentuan, dilewati) |
 | Siloam | Sriwijaya Palembang | 〃 | 31.618 / 31.619 |
-| Mayapada | Bandung | `Mayapada Hospital/parser/mayapada_parserv7.py` | 26.061 / 26.061 (+2.109 tindakan daftar golongan) |
+| Mayapada | Bandung | `Mayapada Hospital/parser/mayapada_parserv7.py` | 26.061 / 26.061 (+2.152 tindakan daftar golongan) |
 | Mayapada | Surabaya | 〃 | 18.443 / 18.443 (+1.829 tindakan daftar golongan) |
 | Eka | Pluit | `Eka Hospital/eka/eka_parser_v9.py` | 11.526 / 11.526 (v8: 954) |
 | Premier | Jatinegara | `Premier/parser/premier_jatinegara_parserv1.py` (+ `premier_penggolongan.py`) | 5.131 / 5.153 (sisanya tarif rentang & catatan; +958 tindakan penggolongan) |
@@ -68,14 +68,16 @@ Kolom: `kategori_harga | nama_layanan | golongan | kelas_kamar | tarif | group_n
   judul grup → `sales_item_type`, tarif rentang → 0 + teks di nama, induk bernomor → prefix nama).
   v26 (Siloam) dan v6 (Mayapada) tetap ada; pada PDF baru ini keduanya kehilangan banyak baris.
 
-### Catatan dari sumber PDF (bukan kesalahan parser)
-Baris dengan `kategori_harga + nama_layanan + kelas_kamar` sama tetapi tarif berbeda (sheet
-`Konflik_Tarif` di laporan) yang tersisa berasal dari PDF sendiri: item yang tertulis dua kali
-dengan harga beda (Siloam Surabaya *Frozen Section…*, *Temporary Filling*; Palembang
-*Electrophysiology Study*, *Bleaching Gel*; Mayapada Bandung *PLASTIC SURGERY MINOR* hal. 86),
-atau kode berbeda dengan nama sama (Primaya AG713 / AG713O / AG713K). Beberapa harga tampak
-janggal tetapi memang tertulis begitu di PDF (Siloam Surabaya VVIP *Anti Leptospira* 178.000,
-Eka S430100209 VIP (B) 1.320.000).
+### Konflik tarif & catatan dari sumber PDF
+Item berbeda yang di db ready jatuh ke `kategori_harga + nama_layanan + golongan + kelas_kamar`
+yang sama dengan tarif beda diberi pembeda nama (`common/tariff_rules.py: disambiguate`):
+1. penanda di PDF dipakai parser lebih dulu: pita sub-judul (Premier Bedah Saraf hal. 116-117),
+   kolom KAMAR OPERASI Eka (`… - MINOR/MODERATE/MAJOR/SPECIAL`, semua item), pola blok saudara
+   (Mayapada Bandung hal. 86 `OT ROOM PLASTIC SURGERY MINOR`);
+2. tanpa penanda → kode item: `Aff Kateter Kandung Kencing - DS113` / `- DS626`;
+3. tanpa kode (nomor urut bukan kode) → `nama - duplikat 1`, `nama - duplikat 2`, ...
+Daftar lengkapnya ada di `alert.txt`. Beberapa harga tampak janggal tetapi memang tertulis
+begitu di PDF (Siloam Surabaya VVIP *Anti Leptospira* 178.000, Eka S430100209 VIP (B) 1.320.000).
 
 ## Tidak dikerjakan
 

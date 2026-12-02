@@ -57,6 +57,8 @@ def normalize_items(items: list[dict]) -> tuple[list[list], dict]:
     stats = {"items": 0, "no_tariff_rows": 0, "rows": 0, "skipped_no_cols": 0, "text_tariff_rows": 0,
              "golongan_rows": 0}
     out: list[list] = []
+    items, renamed = tr.disambiguate(items)
+    stats["nama_dibedakan"] = len(renamed)
     for it in items:
         name = _clean(it.get("item_name"))
         if not name and not _clean(it.get("item_code")):
