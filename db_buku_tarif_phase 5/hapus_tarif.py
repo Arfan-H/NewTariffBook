@@ -138,8 +138,15 @@ def delete_tarif_rows(db, rs_id: int, tahun: int) -> dict:
     except APIError as err:
         # terlalu besar untuk satu statement (timeout) -> per kategori
         print(f"    satu kali hapus gagal ({err.message}); dihapus per kategori...")
-        for k in sorted(used["kategori_id"]):
-            delete_eq(db, "tarif_v2", rumah_sakit_id=rs_id, tahun=tahun, kategori_id=k)
+        try:
+            for k in sorted(used["kategori_id"]):
+                delete_eq(db, "tarif_v2", rumah_sakit_id=rs_id, tahun=tahun, kategori_id=k)
+        except APIError as err2:
+            sys.exit(f"\n    Hapus per kategori juga gagal ({err2.message}).\n"
+                     "    Kemungkinan trigger tarif_v2_refresh_filters_delete (hitung ulang filter tiap DELETE)\n"
+                     "    terlalu lama untuk batas waktu API. Hapus lewat SQL Editor tiap shard dengan file\n"
+                     "    hapus_tarif_2026.sql (trigger dimatikan sementara, refresh_filters sekali di akhir).\n"
+                     "    Baris yang gagal dihapus otomatis dibatalkan; tidak ada data yang setengah terhapus.")
         if count(db, "tarif_v2", rumah_sakit_id=rs_id, tahun=tahun):          # kategori kosong (NULL)
             ids = [r["id"] for r in fetch_all(db, "tarif_v2", "id", rumah_sakit_id=rs_id, tahun=tahun)]
             delete_ids(db, "tarif_v2", ids)
