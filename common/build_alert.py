@@ -110,6 +110,13 @@ KEPUTUSAN = [
     "Cholecystectomy) dan nama Premier 'Gigi Tiruan Sebagian Lepasan : Frame * Bilateral' (hal. 49).",
     "Semua file db ready - Tarif & Golongan disalin sebagai CSV (UTF-8, koma, header sesuai contoh) ke "
     "'csv/db ready - tarif' (9 file) dan 'csv/db ready - penggolongan' (4 file); file .xlsx tetap ada.",
+    "CSV dibuat ulang dengan delimiter ';' (bukan ',' karena banyak data berisi koma), UTF-8, tanpa "
+    "tanda kutip sama sekali: ';' di dalam data diganti ',' dan tanda kutip '\"' dibuang (28 sel: "
+    "mis. 'Biopsi Tumor Eksternal (Hidung Luar; Telinga)' → '(Hidung Luar, Telinga)', 'Pelaksanaan "
+    "\"Health Risk Assessment\"' → 'Pelaksanaan Health Risk Assessment'). File .xlsx tidak diubah.",
+    "Golongan Premier (Bedah Tumor Mata, GOLONGAN III): baris catatan '• Tindakan Bedah Mata Selain "
+    "Yang Disebutkan Di Atas, Maka Tarif Mengacu Pada Tarif Operasi' bukan tindakan → dihapus dari "
+    "db ready - Golongan (.xlsx) & CSV.",
 ]
 
 PERUBAHAN = {

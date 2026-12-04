@@ -1,0 +1,1830 @@
+﻿rumah_sakit;tahun;specialty;golongan;service_code;nama_layanan
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Minor surgery;;Circumcision (Local Anaesthesia)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Minor surgery;;Circumcision (General Anaesthesia)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Minor surgery;;Tumor Extirpation/Excision (Local Anesthesia)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Minor surgery;;Tumor Extirpation/Excision (General Anesthesia)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Minor surgery;;Abscess Incision (Local Anaesthesia)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Minor surgery;;Abscess Incision (General Anaesthesia)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Minor surgery;;Wound Debridement (Local Anesthesia)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Minor surgery;;Wound Debridement (General Anesthesia)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Minor surgery;;Polyp Removal
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Minor surgery;;Venous Cutdown (Vc)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Minor surgery;;Nail Extraction (Rozerplasty)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Minor surgery;;Wsd Setting
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Minor surgery;;Electrodessication + Curretage
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Minor surgery;;Incision Biopsy (Bedah Umum)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Moderate surgery;;Hernioplasty (Inguinal Unilateral)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Moderate surgery;;Appendectomy (Bedah Umum)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Moderate surgery;;Hydrocelectomy
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Moderate surgery;;Hemorrhoidectomy
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Moderate surgery;;Repair Of Perirectal Fistula
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Moderate surgery;;Fissura Ani Procedure (Bdh Umum)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Moderate surgery;;Amputation (Simple)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Moderate surgery;;Tumor Extirpation
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Moderate surgery;;Fibro Adenoma Mammae (Fam) Excision
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Moderate surgery;;Mammae Aberans Resection
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Moderate surgery;;Herniotomy (Unilateral)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Moderate surgery;;Combustio Debridement
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Moderate surgery;;Wound Exploration
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Moderate surgery;;Control Hemostase Bleeding
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Moderate surgery;;Debridement + Skin Graft
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Moderate surgery;;Debridement + Drainage
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Major surgery;;Exploratory Laparotomy
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Major surgery;;Herniorraphy, Hernioplasty (Unilateral)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Major surgery;;Excision Of Thyroglossal Duct
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Major surgery;;Complicated Appendectomy
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Major surgery;;Laparascopic Appendectomy
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Major surgery;;Herniotomy Inguinal Unilateral
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Major surgery;;Herniotomy Inguinal Bilateral
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Major surgery;;Mammae Aberans Bilateral Resection
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Major surgery;;Perianal Abscess Drainage
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Major surgery;;Perianal Abscess Multiple
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Major surgery;;Fam Duplex Procedure
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Major surgery;;Biopsy Regio Axilla Bilateral
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Major surgery;;Laparoscopic Herniotomy
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Major surgery;;Npwt (Negative Pressure Wound Therapy)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Major surgery;;Ultrasonic Hydrosurgery (Uws)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Major surgery;;Stapled Hemorrhoidectomy
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Major surgery;;Local Flap
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Special surgery;;Laparascopic Cholecystectomy
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Special surgery;;Bilateral Herniotomy With Mesh
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Special surgery;;Multiple Lipome Extirpation
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Special surgery;;Multiple Soft Tissue Tumor Excision
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Special surgery;;Vabb (Vacuum Asisted Breast Biopsy)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Special surgery;;Hemorrhoidopexy Rubber Ligation (Rbl)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY;Special surgery;;Skin Flap (Z-Plasty Multiple)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Minor surgery;;Circumcision (Local Anaesthesia)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Minor surgery;;Circumcision (General Anaesthesia)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Minor surgery;;Tumor Extirpation/Excision (Local Anesthesia)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Minor surgery;;Tumor Extirpation/Excision (General Anesthesia)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Minor surgery;;Abscess Incision (Local Anaesthesia)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Minor surgery;;Abscess Incision (General Anaesthesia)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Minor surgery;;Wound Debridement (Local Anesthesia)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Minor surgery;;Wound Debridement (General Anesthesia)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Minor surgery;;Polyp Removal
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Minor surgery;;Venous Cutdown (Vc)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Minor surgery;;Nail Extraction (Rozerplasty)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Minor surgery;;Wsd Setting
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Minor surgery;;Clavus Excision (Bedah Umum)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Minor surgery;;Core Biopsy (Bedah Umum)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Minor surgery;;Incision Biopsy (Bedah Umum)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Minor surgery;;Pleurosynthesis (Bedah Umum)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Moderate surgery;;Hernioplasty (Inguinal Unilateral)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Moderate surgery;;Appendectomy (Bedah Umum)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Moderate surgery;;Hydrocelectomy
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Moderate surgery;;Hemorrhoidectomy
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Moderate surgery;;Repair Of Perirectal Fistula
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Moderate surgery;;Fissura Ani Procedure (Bdh Umum)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Moderate surgery;;Amputation (Simple)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Moderate surgery;;Tumor Extirpation
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Moderate surgery;;Fibro Adenoma Mammae (Fam) Excision
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Moderate surgery;;Mammae Aberans Resection
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Moderate surgery;;Herniotomy (Unilateral)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Moderate surgery;;Combustio Debridement
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Moderate surgery;;Wound Exploration
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Moderate surgery;;Control Hemostase Bleeding
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Moderate surgery;;Debridement + Skin Graft
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Moderate surgery;;Debridement + Drainage
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Major surgery;;Exploratory Laparotomy
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Major surgery;;Herniorraphy, Hernioplasty (Unilateral)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Major surgery;;Excision Of Thyroglossal Duct
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Major surgery;;Complicated Appendectomy
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Major surgery;;Laparascopic Appendectomy
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Major surgery;;Herniotomy Inguinal Unilateral
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Major surgery;;Herniotomy Inguinal Bilateral
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Major surgery;;Mammae Aberans Bilateral Resection
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Major surgery;;Perianal Abscess Drainage
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Major surgery;;Perianal Abscess Multiple
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Major surgery;;Fam Duplex Procedure
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Major surgery;;Biopsy Regio Axilla Bilateral
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Major surgery;;Laparoscopic Herniotomy
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Major surgery;;Npwt (Negative Pressure Wound Therapy)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Major surgery;;Ultrasonic Hydrosurgery (Uws)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Major surgery;;Stapled Hemorrhoidectomy
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Major surgery;;Local Flap
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Special surgery;;Laparascopic Cholecystectomy
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Special surgery;;Bilateral Herniotomy With Mesh
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Special surgery;;Multiple Lipome Extirpation
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Special surgery;;Vabb (Vacuum Asisted Breast Biopsy)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Special surgery;;Hemorrhoidopexy Rubber Ligation (Rbl)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Special surgery;;Laparoskopi Varicocelectomy (Bedah Umum)
+Mayapada Hospital Surabaya;2026;GENERAL SURGERY - DR. ALEXANDER SURYA AGUNG / SPB / FINACS / FICS;Special surgery;;Laparascopic Hernia Repair / Ventral Hernia
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Minor;;Injeksi Sklerosing Agent
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Minor;;Biopsi (Anestesi Lokal)
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Moderate I;;Drainase Abses Dengan Anestesi Lokal
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Moderate II;;Drainase Abses Perianal Sederhana
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Moderate II;;Fistulektomi Sederhana
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Moderate II;;Polipektomy - Eksisi Polip Rektil / Anus
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Moderate II;;Percutaneus Endoscopic Gastrotomy (Peg)
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Moderate II;;Drainase Ascites
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Moderate II;;Thrombektomy Pada Hemorroid
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Moderate II;;Biopsi Intraabdominal
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Moderate II;;Biopsi Inguinal
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Moderate II;;Excisi Skin Tag Perianal
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major I;;Appendectomy (Akut/Elektif)
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major I;;Herniotomy Hernioplasty (Hil / Him)
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major I;;Incision Of Perianal Abscess
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major I;;Hemoroidectomy (Pph / Non Pph)
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major I;;Fissura Ani Procedure (Bdh Digestive)
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major I;;Sinus Umbilikalis Repair
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major I;;Excision Of Urachus
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major I;;Hernia Umbilikalis Sederhana
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major I;;Colostomy
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major I;;Laparoskopi Eksplorasi
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major I;;Hemorrhoidectomy (Dengan Stapler)
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major I;;Intraoperative Cholangiography (Ioc)
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major I;;Intraoperative Endoscopy
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major I;;Ileostomy
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major II;;Appendectomy (Perforasi)
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major II;;Laparascopic Appendectomy - Digestive Surgery
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major II;;Splenectomy (Tanpa Penyulit)
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major II;;Hernia Residif / Bilateral / Permagna
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major II;;Fistulektomi Kompleks / Hanley / Lift / Seton
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major II;;Hernia Umbikalis Besar / Insisional
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major II;;Laparotomi Perforasi Usus
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major II;;Laparotomi Biopsi
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major II;;Laparotomi Kelainan Usus
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major II;;Laparotomi Trauma
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major II;;Capd = Continuous Ambulatory Peritoneal Dialysis
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major II;;Laparoskopi Adhesiolisis Ringan - Sedang
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major II;;Laparoskopi Biopsi
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major II;;Open/Conventional Catheter Tenckhoff Insertion
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major II;;Anoplasty
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Major II;;Laparotomy Drainage Rupture Liver Abscess
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Spesial I;;Partial Gastrectomy (Billroth I/II)
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Spesial I;;Ulkus Gaster / Duodenum Procedure
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Spesial I;;Cholecystectomy
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Spesial I;;Laparascopic Cholecystectomy - Digestive Surgery
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Spesial I;;Splenektomi (Kompleks/Penyulit)
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Spesial I;;Hemikolektomi Kanan/Kiri
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Spesial I;;Reseksi Kolon Transversum
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Spesial I;;Reseksi Sigmoid
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Spesial I;;Laparoscopy Capd (Continuous Ambiulatory Peritoneal Dialysis)
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Spesial I;;Laparoscopy (Trauma)
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Spesial I;;Complex Adhesiolisis Laparascopy
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Spesial I;;Relaparotomi
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Spesial I;;Laparotomi Tumor Intra Abdomen
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Spesial I;;Laparotomi Adhesiolisis Kompleks
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Spesial I;;Laparoskopi Herniotomi
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Spesial I;;Tutup Stoma (Biasa)
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Spesial I;;Transanal Tumor Rectum Excision
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Spesial I;;Laparoscopy Ventral Rectopexy
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special II;;Laparotomi Kelainan Esofagus Distal Tumor
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special II;;Laparotomi Kelainan Esofagus Distal Striktur
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special II;;Laparotomi Kelainan Esofagus Distal Achalasia
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special II;;Batu Empedu Eksplorasi Cbd (Non Laparoskopi)
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special II;;Reseksi Hepar Sederhana
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special II;;Hepatiko Jejunostomi
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special II;;Repair Of Traumatic Liver
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special II;;Distal Pancreatectomy
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special II;;Anterior Perianal Resection (Apr) / Miles
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special II;;Anterior Resection (Ar)
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special II;;Tutup Kolostomi/Ileostomi (Post Hartmann Procedure)
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special II;;Heller Myotomi + Funduplikasi
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special II;;Total Removal Of Stomach (Gastrectomy)
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special II;;Rfa ≤ 3 Nodul Hepar
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special II;;Pankreatikojejunostomi / Puestow Procedure
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special II;;Wide Excision And Abdominal Wall Reconstruction
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.A;;Lar (Low Anterior Resection) & Ileostomy
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.A;;Laparoscopy (Common Bile Duct/Cbd Exploration)
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.A;;Laparoskopi Perforasi Gaster
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.A;;Laparoskopi Reseksi Kolon
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.A;;Laparoskopi Hemikolektomi
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.A;;Laparoskopi Hernia Abdominal Repair
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.A;;Double Bypass Biliodigestive
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.A;;Laparoskopi Achalasia (Heller Myotomy + Funduplikasi)
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.A;;Laparoskopi Splenektomi
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.A;;Hepatektomi ≤ 1 Segmen
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.A;;Rfa ≥ 4 Nodul Hepar
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.A;;Laparoskopi Tutup Stoma (Post Hartmann Procedure)
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.A;;Laparoscopy Bypass Gastrojejunostomy
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.A;;Laparoscopy Hernia Hiatal Repair
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.A;;Laparoscopic Unroofing Of Spleen Cyst
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.B;;Total Esofagektomi + Gastric Pull-Up
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.B;;Laparoscopy Sleeve Gastrectomy / Bariatric Surgery
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.B;;Laparoskopi Distal Gastrektomi
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.B;;Sugiura Procedure / Warren Shunt
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.B;;Laparoskopi Ar / Lar / Apr (Anterior Resection / Low Anterior Resection / Abdominoperineal Resection)
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.B;;Laparoskopi Hepatektomi ≤ 1 Segmen
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.C;;Total Esofagektomi + Transposisi Kolon
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.C;;Laparoskopi Total Esofagektomi + Gastric Pull-Up
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.C;;Hepatektomi ≥ 2 Segmen
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.C;;Laparoskopi Total Gastrektomi
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.C;;Laparoskopi Oagb / Bariatrik
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.C;;Whipple / Pankreatiko Duodenektomi
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.C;;Laparoskopi Distal Pankreatektomi
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.C;;Laparoskopi Whipple / Pankreatikoduodenektomi
+Mayapada Hospital Surabaya;2026;DIGESTIVE SURGERY;Special III.C;;Laparoskopi Hepatektomi ≥ 2 Segmen
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Minor;;Conisation
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Minor;;Douglas Punction
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Minor;;Amniotomi
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Minor;;Extirpasi Lipoma
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Minor;;Excisi Tumor Jinak Vulva
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Minor;;Cervix Biopsy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Minor;;Aff IUD With General Anesthesia
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Minor;;Exploratory Pph
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Moderate;;Post Partum Sterile
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Moderate;;Myoma Geburt Extirpation
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Moderate;;Curetage
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Moderate;;Cerclage Cervix
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Moderate;;Bartolini Cyst Incision
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Moderate;;Sterilisasi
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Moderate;;Fetal Amnioinfusion (Guiding USG)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Moderate;;Fetal Amnioreduction (Guiding USG)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Moderate;;Fetal Transfusion (Guiding USG)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Moderate;;Ruptur Perineum Grade I-II
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Moderate;;Polyp Cervix Extirpation
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Moderate;;Small Myoma Geburt
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Moderate;;Leep Cauter
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Major;;Sectio Caesarea
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Major;;Operasi Kehamilan Ektopik (Ket/Kehamilan Ektopik Terganggu)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Major;;Laparascopic Adnectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Major;;Sectio Caesarea + Sterilization
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Major;;Operative Hysteroscopy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Major;;Fetal Shunting (Guiding USG)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Major;;Oophorectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Major;;Large Myoma Geburt
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Major;;Molar Curretage
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Major;;B-Lynch Laparotomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Major;;Lletz
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Major;;Unilateral Salpingectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Major;;Bilateral Salpingectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Major;;Mini Laparotomy (Pomeroy)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Major;;Soft Tissue Tumor Excision (Gynecology Oncology)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special I;;Abdominal Hysterectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special I;;Cystectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special I;;Myomectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special I;;Cyst Punction
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special I;;Laparoscopy Diagnostic
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special I;;Hidrosalpingektomi
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special I;;Infracolic Omentectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special I;;Ruptur Perineum Grade III-IV
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special I;;Cystectomy Bilateral
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special I;;Cystectomy Unilateral
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special I;;Unilateral Salpingo Oophorectomy (Uso)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special I;;Myomectomy Single
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special I;;Purandare Laparotomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special I;;IUD Translocation
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special I;;Bilateral Salpingo Oophorectomy (Bso)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special I;;Supravaginal Hysterectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special I;;Adhesiolisis (Simple)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special I;;Ligation A. Hipogastric
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special I;;Ligation A. Uterina
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special I;;Fallopian Tube Recanalization
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special I;;Salpingostomi Unilateral/Bilateral
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special I;;Upp Hill Drain
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special I;;Laparoscopy Tubectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Laparoscopy Surgery (Cystectomy, Adnectomy, Salphingectomy)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Resectie Hysteroscopy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Hysterolaparoscopy Diagnostik
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Hysterolaparoscopy Operatif ( Special II + 15 % )
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Hysterectomy Per Vagina
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Vaginoplasty (Hymenoplasty, Colphocleisis, Vulvoplasty, Colphoraphy) - Hymenoplasty
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Ivf (In Vitro Fertilization)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Adenomyomectomy ( Osada )
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Cystectomy Laparoscopy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Ket Laparoscopy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Operative Hysteroscopy Complex
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Adhesiolisis (Complex)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Transvaginal Hysterectomy (Tvh)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Extended Hysterectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Myomectomy Multiple
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Total Abdominal Hysterectomy (Tah)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Hymenoraphy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Laparoscopy Exploratory (Obsgyn)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Special III ( Specialist Gynecology Oncology ) Hysterectomy Laparoscopy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Myomectomy Laparoscopy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Adhesiolysis Severe Laparoscopy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Laparoscopy Assisted Vaginal Hysterectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Ovarian Transportation
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Resection Adenomyosis Laparoscopy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Repair Fistula
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Special IV ( Specialist Gynecology Oncology ) Radical Hysterectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Radical Vulvectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Surgical Staging / Debulking
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Radical Trachelectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Special V ( Specialist Gynecology Oncology ) Laparascopy Hysterectomy Radical
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Eksenterasi
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Pelvic Lymphadenectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY;Special II;;Paraaortic Lymphadenectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Minor;;Conisation
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Minor;;Douglas Punction
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Minor;;Amniotomi
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Minor;;Extirpasi Lipoma
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Minor;;Excisi Tumor Jinak Vulva
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Minor;;Cervix Biopsy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Minor;;Aff IUD With General Anesthesia
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Minor;;Exploratory Pph
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Moderate;;Post Partum Sterile
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Moderate;;Myoma Geburt Extirpation
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Moderate;;Curetage
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Moderate;;Cerclage Cervix
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Moderate;;Bartolini Cyst Incision
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Moderate;;Sterilisasi
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Moderate;;Fetal Amnioinfusion (Guiding USG)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Moderate;;Fetal Amnioreduction (Guiding USG)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Moderate;;Fetal Transfusion (Guiding USG)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Moderate;;Ruptur Perineum Grade I-II
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Moderate;;Polyp Cervix Extirpation
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Moderate;;Small Myoma Geburt
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Moderate;;Leep Cauter
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Major;;Sectio Caesarea
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Major;;Operasi Kehamilan Ektopik (Ket/Kehamilan Ektopik Terganggu)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Major;;Laparascopic Adnectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Major;;Sectio Caesarea + Sterilization
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Major;;Operative Hysteroscopy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Major;;Fetal Shunting (Guiding USG)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Major;;Oophorectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Major;;Large Myoma Geburt
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Major;;Molar Curretage
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Major;;B-Lynch Laparotomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Major;;Lletz
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Major;;Unilateral Salpingectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Major;;Bilateral Salpingectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Major;;Mini Laparotomy (Pomeroy)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Major;;Soft Tissue Tumor Excision (Gynecology Oncology)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special I;;Abdominal Hysterectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special I;;Cystectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special I;;Myomectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special I;;Cyst Punction
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special I;;Laparoscopy Diagnostic
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special I;;Hidrosalpingektomi
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special I;;Infracolic Omentectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special I;;Ruptur Perineum Grade III-IV
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special I;;Cystectomy Bilateral
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special I;;Cystectomy Unilateral
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special I;;Unilateral Salpingo Oophorectomy (Uso)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special I;;Myomectomy Single
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special I;;Purandare Laparotomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special I;;IUD Translocation
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special I;;Bilateral Salpingo Oophorectomy (Bso)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special I;;Supravaginal Hysterectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special I;;Adhesiolisis (Simple)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special I;;Ligation A. Hipogastric
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special I;;Ligation A. Uterina
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special I;;Fallopian Tube Recanalization
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special I;;Salpingostomi Unilateral/Bilateral
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special I;;Upp Hill Drain
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special I;;Laparoscopy Tubectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Laparoscopy Surgery (Cystectomy, Adnectomy, Salphingectomy)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Resectie Hysteroscopy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Hysterolaparoscopy Diagnostik
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Hysterolaparoscopy Operatif ( Special II + 15 % )
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Hysterectomy Per Vagina
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Vaginoplasty (Hymenoplasty, Colphocleisis, Vulvoplasty, Colphoraphy) - Hymenoplasty
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Ivf (In Vitro Fertilization)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Adenomyomectomy ( Osada )
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Cystectomy Laparoscopy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Ket Laparoscopy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Operative Hysteroscopy Complex
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Adhesiolisis (Complex)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Transvaginal Hysterectomy (Tvh)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Extended Hysterectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Myomectomy Multiple
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Total Abdominal Hysterectomy (Tah)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Hymenoraphy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Laparoscopy Exploratory (Obsgyn)
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Special III ( Specialist Gynecology Oncology ) Hysterectomy Laparoscopy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Myomectomy Laparoscopy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Adhesiolysis Severe Laparoscopy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Laparoscopy Assisted Vaginal Hysterectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Ovarian Transportation
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Resection Adenomyosis Laparoscopy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Repair Fistula
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Special IV ( Specialist Gynecology Oncology ) Radical Hysterectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Radical Vulvectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Surgical Staging / Debulking
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Radical Trachelectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Special V ( Specialist Gynecology Oncology ) Laparascopy Hysterectomy Radical
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Eksenterasi
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Pelvic Lymphadenectomy
+Mayapada Hospital Surabaya;2026;OBSTETRIC AND GYNECOLOGY SURGERY - SUB SPECIALIST;Special II;;Paraaortic Lymphadenectomy
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Minor;;Quinsy / Abses Peritonsiler Exploration
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Minor;;Othaehematoma / Pseudo Othahaematoma
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Minor;;Absces / Haematoma Septi Exploration
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Minor;;Polyp / Granulation Tissue (Ear, Nose)
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Minor;;Corpus Alienum Extraction (Ear,Nose,Throat)
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Minor;;Awo (Anthral Wash Out/Spool Sinus Maxillaris)
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Minor;;Belloq Tampon Insertion
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Minor;;Aff Tampon Anterior / Belloque / Posterior Dengan General Anesthesia
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Moderate;;Parapharyng Absces Exploration
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Moderate;;Retropharyng Absces Exploration
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Moderate;;Angina Ludwig Exploration
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Moderate;;Sinus Preauriculer / Fistulectomy
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Moderate;;Nasopharyng Endoscopic Biopsy
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Moderate;;Cavum Oris / Lingual Biopsy
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Moderate;;Auricula Lobulus Retension Cyst Extirpation
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Moderate;;Operable Benign/Maligna Tumor (Ent)
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Moderate;;Marsupialisasi / Mucocele Cavum Oris Extirpation
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Moderate;;Intranasal Ethmoidectomy
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Moderate;;Intranasal Polypectomy
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Moderate;;Tonsilectomy
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Moderate;;Curretage Adenoidectomy
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Moderate;;Awo & Antrostomy
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Moderate;;Os Nasale Reconstruction
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Moderate;;Tracheostomy / Tracheotomy
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Moderate;;Drainase Deep Neck Absecess
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Moderate;;Abscess Incision And Drainage
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Major;;Eagle Syndrome Exploration
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Major;;Frontoethmoidectomy Extra Nasal
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Major;;Turbinectomy / Conchoplasty
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Major;;Dermoid Cyst Excision (Colli)
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Major;;Tyroglossal Duct Excision
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Major;;Laryngoscopy
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Major;;Esophagoscopy
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Major;;Bronchoscopy
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Major;;Lateral Rhinotomy
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Major;;Vestibuloplasty
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Special I;;Endoscopic Adenoidectomy
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Special I;;Cwl (Caldwell Luc)
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Special I;;Smr (Sub Mucous Resection)
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Special I;;Septoplasty
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Special I;;Myringoplasty
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Special I;;Grommet Tube Incersion
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Special I;;Exploratory Endoscopy (Ear, Nose, Throat)
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Special I;;Endoscopic Conchotomy
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Special I;;Endoscopic Turbinoplasty
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Special II;;Angiofibroma Nasopharyng Exploration
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Special II;;Choanal Atresia Exploration
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Special II;;Maxillectomy
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Special II;;Mandibulectomy
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Special II;;Laryngectomy
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Special II;;Mastoidectomy
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Special II;;Timpanoplasty
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Special II;;Stapedectomy
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Special II;;Orbita / N.Fascialis Decompression
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Special II;;Fess (Functional Endoscopic Sinus Surgery)
+Mayapada Hospital Surabaya;2026;ENT SURGERY;Special II;;Rhinoplasty
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Major;;Eagle Syndrome Exploration
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Major;;Frontoethmoidectomy Extra Nasal
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Major;;Turbinectomy / Conchoplasty
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Major;;Dermoid Cyst Excision (Colli)
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Major;;Tyroglossal Duct Excision
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Major;;Laryngoscopy
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Major;;Esophagoscopy
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Major;;Bronchoscopy
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Major;;Lateral Rhinotomy
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Major;;Vestibuloplasty
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special I;;Endoscopic Adenoidectomy
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special I;;Cwl (Caldwell Luc)
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special I;;Smr (Sub Mucous Resection)
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special I;;Septoplasty
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special I;;Myringoplasty
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special I;;Grommet Tube Incersion
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special I;;Endoscopic Turbinoplasty
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special I;;Endoscopic Septoplasty
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special I;;Endoscopic Septal Abscess Drainage
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Angiofibroma Nasopharyng Exploration
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Choanal Atresia Exploration
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Maxillectomy
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Mandibulectomy
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Laryngectomy
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Mastoidectomy
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Timpanoplasty
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Stapedectomy
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Orbita / N.Fascialis Decompression
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Fess (Functional Endoscopic Sinus Surgery)
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Rhinoplasty
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Endoscopic Synechial Release (Complex)
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Revision Fess **
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Endoscopic Septal Perforation Repair **
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Fullhouse Fess *
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Endoscopic Skull Base Surgery *
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Endoscopic Medial Maxilectomy *
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Endoscopic Prelacrimal Recess Approach
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Endoscopic Epistaxis Exploration (Complex) *
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Endoscopic Sphenopalatine Artery Ligation *
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Endoscopic Choanal Atresia Repair
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Endoscopic Orbital Decompression
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Endoscopic Optic Nerve Decompression *
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Endoscopic Sinonasal Tumor Surgery *
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Endoscopic Csf Leak Repair *
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Endoscopic Sinonasal Foreign Body Removal (Complex) *
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Endoscopic Vidian Neurectomy *
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Endoscopic Posterolateral Nasal Neurectomy *
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Endoscopic Dcr ***
+Mayapada Hospital Surabaya;2026;ENT SURGERY - SUB SPECIALIST;Special II;;Endoscopic Transnasal Transsphenoidal Pituitary Surgery ***
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Minor;;Hecting Conjunctiva
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Minor;;Hordeolum / Chalazion / Granuloma / Milium Incision
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Minor;;Nevus, Small Xantelasma Extirpation
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Minor;;Lithiasis / Corpus Alienum Extirpation
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Minor;;Subconjunctival Injection
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Minor;;Chemical Trauma Injection
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Minor;;Limbal Graft
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Minor;;Nevus Pigmentosa
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Minor;;Pterygium
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Minor;;Rupture Palpebra
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Minor;;Tarsoraphy
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Minor;;Intravitreal Injection
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Minor;;Angkat Jahitan Kornea (Ot)
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Moderate;;Iridectomy
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Moderate;;Hecting Cornea / Sclera
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Moderate;;Parasynthesis
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Moderate;;Small Tumor / Palpebra Cyst / Pterigium Cyst
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Moderate;;Vulnus Palpebra / Margo Palpebra Reconstruction
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Moderate;;Tarsotomy
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Moderate;;Mild Blepharoplasty
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Moderate;;Symblepharectomy
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Moderate;;Conjunctiva Flap Surgery
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Moderate;;Scrapping Cornea
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Moderate;;Kultur Dari Hipopion & Membran
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Major;;Cataract Extractie + Iol Implant
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Major;;Trabeculectomy
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Major;;Blepharoplasty
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Major;;Recession Resection
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Major;;Enucleasi - Evisceration
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Major;;Socket Surgery For Prosthesis
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Major;;Cataract Extractie + Iol Implant + Phaco
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Special;;Combined / Triple Procedure
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Special;;Trabeculectomy & Cataract Extractie & Iol Implant
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Special;;Exenteration
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Special;;Secondary Implant
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Special;;Eylea Intravitreal Injection
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Special;;Ruptur Cornea Sclera Exploration
+Mayapada Hospital Surabaya;2026;OPHTHALMOLOGY SURGERY;Special;;Glaucoma Drainage Device (Gdd) Implantation
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Minor;;Cast At Poli Clinic
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Minor;;Minor Procedure With Local Anaesthesia
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Debridement
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Triggered Finger Release
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Closed Reduction Of Fracture Without / With Internal Fixation
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Dislocation Reposition (Shoulder,Hip,Elbow,Knee)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Biopsy
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Digiti Amputation
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Feet Block
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;K Wire Removal
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Fasciotomy For Vascular Insufficiency
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Manipulative/Reduction Of Simple Fracture & Dislocation ( Including Plaster Application )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Pins & Wire Removal By Local Procedure
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Plaster Application Of Extremity & Spine
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Skeletal Traction
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Intra Foramen Injection
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Amputation Distal To Metacarpal/Metatarsal
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Plate & Screw Or Implants Removal With General Anesthesia
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Bone Grafting Alone
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Closed Reduction Internal Fixation ( Crif ) K Wire Colli's
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Decompression Of Nerve Entrapment Syndrome ( Carpal Tunnel Syndrome, Cubital )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Decompression Of Tendon Sheath And Synovial ( Eg. Triggered Finger )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Excision Of Ganglion, Lymphoma
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Finger Tip Injury
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Major Desloughing, Wound Debridement
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Release De Quervain
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Single Amputation Distal To Metacarpal-Single Digit
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Synovectomy Of Small Joints
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Achiles Tendon Lengthening
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Crif (Closed Reduction Internal Fixation) K Wire Supraondylar Humerus
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Excision Arhtoplasty Of Small Joints
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Repair Tendon / Nerve / Vascular ( Single )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Skin Graft ( Length + Width , 20 Cm )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Moderate;;Wound Debridement For Major Crush Injuries
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Orif (Open Reduction Internal Fixation) Clavicula
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Clavicula Removal Implant
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Tendon Repair (Less Than 4 Digiti)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Extremities (Femur, Cruris, Etc) Amputation
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Arthrodesis
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Osteomyelitis Debridement
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Carpal Tunnel Release
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Debridement, Reconstruction On Palm (Single Digiti)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Debridement & Digiti Amputation
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Orif (Open Reduction Interna Fixation) Fracture Malleoulus ( Single )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Orif (Open Reduction Internal Fixation) Fracture Base Metatarsal
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Achilles Tendon Repair
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Amputation Of The Arm, Forearm, Below Knee And Above Knee
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Arthrodesis Of Small Joints
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Artroscopic Diagnostic / Washout
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Excision Of Benign Tumor
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Open Reduction & Internal Fixation ( Orif ) With Wires ( Eg. Patella, Olecranon ) And Screws ( Eg. Tibial Plateau, Condylar Fracture )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Operation On The Clavicle, Acromion, Acromioclavicular Joint ( Fracture & Dislocation )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Orif (Open Reduction Internal Fixation) Of Long Bone Simple Fracture
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Oref (Open Reduction External Fixation)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Repair Of Multiple Extensor Tendon
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Skin Graft, > 10 X 10 Cm
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Synovectomy Of Large Joints
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Simple Mipo (Minimally Invasive Plate Osteosynthesis)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Multiple Flexor Tendon Repair
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Neglection Achiles Tendon Repair
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Orif (Open Reduction Internal Fixation) Long Bone Complete Fracture
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Removal Of Implants In Hemerus/ Acetabulum
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Ligament Tissue Repair
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Repair Of Large Vessel Including : Grafting
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Repair Of Single Major Nerve ( Eg Median, Ulnar, Radial, Or Multiple Digital Nerve )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Multiple Tendon Repair + Blood Vessels + Nerves
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Syme's Amputation
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Arthrodesis Of Large Joints
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Congenital Talipes Equinovarus(Ctev) Repair
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Corrective Surgery For Bone & Joint Deformities And Contractures (Malunion/Delayed Union/Non Union/High Tibial Osteotomy,Low Femoral Ostoetomy)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Haglund Osteotomy
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Interposition Arthoplasty
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Complex Mipo (Minimally Invasive Plate Osteosynthesis)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Operation Of Hallux Valgus
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Orif Ulna And Radius Fracture
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Orif Fracture Bimaleolar
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Orif Fracture Simple Of Intra Articular
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Orif Locking Compression Plate
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Osteotomy
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Resection Arthoplasty ( Girdlestone )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Single Flexor Tendon Grafting
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Single Tendon Transfer
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Removal Of Implant Radius
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Femur Implant Removal
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Major;;Removal Of Implant Ulna
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special;;Arthroscopy Debridement
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special;;Orif (Dhs/Condylar Blade Plate)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special;;Simple Tendon Transfer
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special;;Arthroscopy Diagnostic Lavage
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special;;Orif Mandibule
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special;;Orif & Reconstruction Neglected Fracture
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special;;Multiple Tendon Repair
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special;;Debridement & Orif / Oref Open Fracture Grade III
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special;;Fore Quarter Amputation
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special;;Orif Revision
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special;;Orif (Humerus, Femur)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special;;Arthoplasty Of Small Joints
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special;;Arthroscopic Surgery ( Partial Meniscectom, Removal Of Loosebodies )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special;;Reconstruction + Debridement Finger Tip Injury
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special;;Arthroscopic Surgery (Removal Of Loose Bodies For Pvns)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Meniscus Repair With Arthroscopy
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Club Foot Reconstruction
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Corrective Surgery (Hto=High Tibial Osteotomy, Lto=Lesser Tuberosity Osteotomy & Bone Tumor)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Reconstruction Debridement (On Crush Injury Hand )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Tendon Transfer (Drop Hand / Drop Foot)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Contracture Reconstruction
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Multiple Orif (Less Than 3 Digiti)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Hemiarthrosplasty
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Bristow / Bankart/Putti Platt Procedure
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Hemiarthroplasty ( Austin Moore Prostheses, Thompson Prostheses)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Locking Proximal Humerus Plate (Lphp)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Major Excision Of Malignant Tumor
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Major Soft Tissue, Muscle & Tendon Relase In Deformities Of Cerebral Palsy)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Orif Intertrochanter
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Orif Neglected Fracture With Severe Deformity Supracondyler Humerus
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Orif Fracture Acetabular Lips
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Orif Interlocking Nail
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Orif Fracture Intra Articular Complex
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Orif Fracture Special Plate
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Mozaic Plasty
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Reconstructive Procedure Of Shoulder (Eg: Putti Platt, Bristow, Bankart)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Reconstructive Surgery Of Patellar Habitual / Recurrent Dislocation
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Triple Arthrodesis
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Arthroscopic Excision Of Cyst
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Orif Collum Femur
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Arthroscopic Shoulder Decompression
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Open Repair Elbow Lateral Ulnar Collateral Ligament
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Open Repair Medial Ulnar Collateral Ligament
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special I;;Anterior Transposition Of The Ulnar Nerve
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special II;;Pcl (Posterior Cruciate Ligament)/Acl (Anterior Cruciate Ligament) Repair With Arthroscopy
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special II;;Rotator Cuff Tear Repair With Arthroscopy
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special II;;Replantation
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special II;;Plexus Brachialis Injuries Exploration
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special II;;Free Vascularized Bone Graft
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special II;;Multiple Orif ( More Than 4 Digiti)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special II;;Anterior Cruciate Ligament (Acl) Reconstruction
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special II;;Brachial Plexus Injury
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special II;;Fore Quarter And Nice Quarter Amputation
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special II;;Complex Pelvic Fracture
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special II;;Ligament Reconstructive Surgery, Arthroscopic Assisted / Guided
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special II;;Multiple Tendon Grafting
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special II;;Multiple Tendon Transfer
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special II;;Open Door Laminoplasty
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special II;;Reconstructive Surgery Of Hand (Eg: L Pollicization)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special II;;Re-Operation Hemiarthroplasty (Austin Moore Prostheses)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special II;;Revascularization Of Digits (Re-Implantation Of Single Digit)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special II;;Total Hip Replacement (Thr)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special II;;Total Knee Replacement (Tkr)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special II;;Distraction Osteogenesis
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special II;;Unicondylar Knee Arthroplasty
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special II;;Labral Repair
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special III;;Thr / Tkr Revision
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special III;;Acl + Pcl Repair
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special III;;Multiple Nerve Repair (Eg. Brachial Plexus Injury)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special III;;Nerve Grafting, Interfascicular Repair And Neuromuscular Transfer
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special III;;Acl Revision
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special III;;Hip Arthroscopy Labral Repair + Pincer Resection
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY;Special III;;Hip Arthroscopy Cam Resection
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Minor;;Cast At Poli Clinic
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Minor;;Minor Procedure With Local Anaesthesia
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Debridement
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Triggered Finger Release
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Closed Reduction Of Fracture Without / With Internal Fixation
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Dislocation Reposition (Shoulder,Hip,Elbow,Knee)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Biopsy
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Digiti Amputation
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Feet Block
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;K Wire Removal
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Fasciotomy For Vascular Insufficiency
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Manipulative/Reduction Of Simple Fracture & Dislocation ( Including Plaster Application )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Pins & Wire Removal By Local Procedure
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Plaster Application Of Extremity & Spine
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Skeletal Traction
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Intra Foramen Injection
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Amputation Distal To Metacarpal/Metatarsal
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Plate & Screw Or Implants Removal With General Anesthesia
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Bone Grafting Alone
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Closed Reduction Internal Fixation ( Crif ) K Wire Colli's
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Decompression Of Nerve Entrapment Syndrome ( Carpal Tunnel Syndrome, Cubital )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Decompression Of Tendon Sheath And Synovial ( Eg. Triggered Finger )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Excision Of Ganglion, Lymphoma
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Finger Tip Injury
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Major Desloughing, Wound Debridement
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Release De Quervain
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Single Amputation Distal To Metacarpal-Single Digit
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Synovectomy Of Small Joints
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Achiles Tendon Lengthening
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Crif (Closed Reduction Internal Fixation) K Wire Supraondylar Humerus
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Excision Arhtoplasty Of Small Joints
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Repair Tendon / Nerve / Vascular ( Single )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Skin Graft ( Length + Width , 20 Cm )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Wound Debridement For Major Crush Injuries
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Facet Block Non Rf (Ortho)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Moderate;;Injeksi Piriform USG Guided
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Orif (Open Reduction Internal Fixation) Clavicula
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Clavicula Removal Implant
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Tendon Repair (Less Than 4 Digiti)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Extremities (Femur, Cruris, Etc) Amputation
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Arthrodesis
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Osteomyelitis Debridement
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Carpal Tunnel Release
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Debridement, Reconstruction On Palm (Single Digiti)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Debridement & Digiti Amputation
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Orif (Open Reduction Interna Fixation) Fracture Malleoulus ( Single )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Orif (Open Reduction Internal Fixation) Fracture Base Metatarsal
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Achilles Tendon Repair
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Amputation Of The Arm, Forearm, Below Knee And Above Knee
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Arthrodesis Of Small Joints
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Artroscopic Diagnostic / Washout
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Excision Of Benign Tumor
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Open Reduction & Internal Fixation ( Orif ) With Wires ( Eg. Patella, Olecranon ) And Screws ( Eg. Tibial Plateau, Condylar Fracture )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Operation On The Clavicle, Acromion, Acromioclavicular Joint ( Fracture & Dislocation )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Orif (Open Reduction Internal Fixation) Of Long Bone Simple Fracture
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Oref (Open Reduction External Fixation)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Repair Of Multiple Extensor Tendon
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Skin Graft, > 10 X 10 Cm
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Synovectomy Of Large Joints
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Simple Mipo (Minimally Invasive Plate Osteosynthesis)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Multiple Flexor Tendon Repair
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Neglection Achiles Tendon Repair
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Orif (Open Reduction Internal Fixation) Long Bone Complete Fracture
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Removal Of Implants In Hemerus/ Acetabulum
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Ligament Tissue Repair
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Repair Of Large Vessel Including : Grafting
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Repair Of Single Major Nerve ( Eg Median, Ulnar, Radial, Or Multiple Digital Nerve )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Multiple Tendon Repair + Blood Vessels + Nerves
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Syme's Amputation
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Arthrodesis Of Large Joints
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Congenital Talipes Equinovarus(Ctev) Repair
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Corrective Surgery For Bone & Joint Deformities And Contractures (Malunion/Delayed Union/Non Union/High Tibial Osteotomy,Low Femoral Ostoetomy)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Haglund Osteotomy
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Interposition Arthoplasty
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Complex Mipo (Minimally Invasive Plate Osteosynthesis)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Operation Of Hallux Valgus
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Orif Ulna And Radius Fracture
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Orif Fracture Bimaleolar
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Orif Fracture Simple Of Intra Articular
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Orif Locking Compression Plate
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Osteotomy
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Resection Arthoplasty ( Girdlestone )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Single Flexor Tendon Grafting
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Single Tendon Transfer
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Removal Of Implant Radius
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Bursectomy
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Femur Implant Removal
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Major;;Removal Of Implant Ulna
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special;;Arthroscopy Debridement
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special;;Orif (Dhs/Condylar Blade Plate)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special;;Simple Tendon Transfer
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special;;Arthroscopy Diagnostic Lavage
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special;;Orif Mandibule
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special;;Orif & Reconstruction Neglected Fracture
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special;;Multiple Tendon Repair
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special;;Debridement & Orif / Oref Open Fracture Grade III
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special;;Fore Quarter Amputation
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special;;Orif Revision
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special;;Orif (Humerus, Femur)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special;;Arthoplasty Of Small Joints
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special;;Arthroscopic Surgery ( Partial Meniscectom, Removal Of Loosebodies )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special;;Reconstruksi Ingrowing Toe Nail
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special;;Arthroscopic Surgery (Removal Of Loose Bodies For Pvns)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Meniscus Repair With Arthroscopy
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Club Foot Reconstruction
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Corrective Surgery (Hto=High Tibial Osteotomy, Lto=Lesser Tuberosity Osteotomy & Bone Tumor)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Reconstruction Debridement (On Crush Injury Hand )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Tendon Transfer (Drop Hand / Drop Foot)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Contracture Reconstruction
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Multiple Orif (Less Than 3 Digiti)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Hemiarthrosplasty
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Bristow / Bankart/Putti Platt Procedure
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Hemiarthroplasty ( Austin Moore Prostheses, Thompson Prostheses)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Locking Proximal Humerus Plate (Lphp)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Major Excision Of Malignant Tumor
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Major Soft Tissue, Muscle & Tendon Relase In Deformities Of Cerebral Palsy)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Orif Intertrochanter
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Orif Neglected Fracture With Severe Deformity Supracondyler Humerus
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Orif Fracture Acetabular Lips
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Orif Interlocking Nail
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Orif Fracture Intra Articular Complex
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Orif Fracture Special Plate
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Mozaic Plasty
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Reconstructive Procedure Of Shoulder (Eg: Putti Platt, Bristow, Bankart)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Reconstructive Surgery Of Patellar Habitual / Recurrent Dislocation
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Triple Arthrodesis
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Arthroscopic Excision Of Cyst
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Arthroscopic Shoulder Decompression
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Cementoplasty Femur
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Core Decompression Of The Hip
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Open Repair Elbow Lateral Ulnar Collateral Ligament
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Open Repair Medial Ulnar Collateral Ligament
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special I;;Anterior Transposition Of The Ulnar Nerve
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special II;;Pcl (Posterior Cruciate Ligament)/Acl (Anterior Cruciate Ligament) Repair With Arthroscopy
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special II;;Rotator Cuff Tear Repair With Arthroscopy
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special II;;Replantation
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special II;;Plexus Brachialis Injuries Exploration
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special II;;Free Vascularized Bone Graft
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special II;;Multiple Orif ( More Than 4 Digiti)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special II;;Anterior Cruciate Ligament (Acl) Reconstruction
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special II;;Brachial Plexus Injury
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special II;;Fore Quarter And Nice Quarter Amputation
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special II;;Complex Pelvic Fracture
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special II;;Ligament Reconstructive Surgery, Arthroscopic Assisted / Guided
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special II;;Multiple Tendon Grafting
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special II;;Multiple Tendon Transfer
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special II;;Open Door Laminoplasty
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special II;;Reconstructive Surgery Of Hand (Eg: L Pollicization)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special II;;Re-Operation Hemiarthroplasty (Austin Moore Prostheses)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special II;;Revascularization Of Digits (Re-Implantation Of Single Digit)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special II;;Total Hip Replacement (Thr)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special II;;Total Knee Replacement (Tkr)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special II;;Excision Of Malignant Tumor (Complex)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special II;;Distraction Osteogenesis
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special II;;Unicondylar Knee Arthroplasty
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special II;;Labral Repair
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special III;;Thr / Tkr Revision
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special III;;Acl + Pcl Repair
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special III;;Multiple Nerve Repair (Eg. Brachial Plexus Injury)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special III;;Nerve Grafting, Interfascicular Repair And Neuromuscular Transfer
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special III;;Arthroscopic Release Piriformis And Ischiadicus
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special III;;Acl Revision
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special III;;Hip Arthroscopy Labral Repair + Pincer Resection
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - SUB SPECIALIST;Special III;;Hip Arthroscopy Cam Resection
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Minor;;Cast At Poli Clinic
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Minor;;Minor Procedure With Local Anaesthesia
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Debridement
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Triggered Finger Release
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Closed Reduction Of Fracture Without / With Internal Fixation
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Dislocation Reposition (Shoulder,Hip,Elbow,Knee)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Biopsy
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Digiti Amputation
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Feet Block
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;K Wire Removal
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Fasciotomy For Vascular Insufficiency
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Manipulative/Reduction Of Simple Fracture & Dislocation ( Including Plaster Application )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Pins & Wire Removal By Local Procedure
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Plaster Application Of Extremity & Spine
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Skeletal Traction
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Intra Foramen Injection
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Amputation Distal To Metacarpal/Metatarsal
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Plate & Screw Or Implants Removal With General Anesthesia
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Bone Grafting Alone
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Closed Reduction Internal Fixation ( Crif ) K Wire Colli's
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Decompression Of Nerve Entrapment Syndrome ( Carpal Tunnel Syndrome, Cubital )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Decompression Of Tendon Sheath And Synovial ( Eg. Triggered Finger )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Excision Of Ganglion, Lymphoma
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Finger Tip Injury
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Major Desloughing, Wound Debridement
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Release De Quervain
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Single Amputation Distal To Metacarpal-Single Digit
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Synovectomy Of Small Joints
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Achiles Tendon Lengthening
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Crif (Closed Reduction Internal Fixation) K Wire Supraondylar Humerus
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Excision Arhtoplasty Of Small Joints
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Repair Tendon / Nerve / Vascular ( Single )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Skin Graft ( Length + Width , 20 Cm )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Wound Debridement For Major Crush Injuries
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Facet Block Non Rf (Ortho)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Moderate;;Injeksi Piriform USG Guided
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Orif (Open Reduction Internal Fixation) Clavicula
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Clavicula Removal Implant
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Tendon Repair (Less Than 4 Digiti)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Extremities (Femur, Cruris, Etc) Amputation
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Arthrodesis
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Osteomyelitis Debridement
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Carpal Tunnel Release
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Debridement, Reconstruction On Palm (Single Digiti)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Debridement & Digiti Amputation
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Orif (Open Reduction Interna Fixation) Fracture Malleoulus ( Single )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Orif (Open Reduction Internal Fixation) Fracture Base Metatarsal
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Achilles Tendon Repair
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Amputation Of The Arm, Forearm, Below Knee And Above Knee
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Arthrodesis Of Small Joints
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Artroscopic Diagnostic / Washout
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Excision Of Benign Tumor
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Open Reduction & Internal Fixation ( Orif ) With Wires ( Eg. Patella, Olecranon ) And Screws ( Eg. Tibial Plateau, Condylar Fracture )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Operation On The Clavicle, Acromion, Acromioclavicular Joint ( Fracture & Dislocation )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Orif (Open Reduction Internal Fixation) Of Long Bone Simple Fracture
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Oref (Open Reduction External Fixation)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Repair Of Multiple Extensor Tendon
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Skin Graft, > 10 X 10 Cm
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Synovectomy Of Large Joints
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Simple Mipo (Minimally Invasive Plate Osteosynthesis)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Multiple Flexor Tendon Repair
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Neglection Achiles Tendon Repair
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Orif (Open Reduction Internal Fixation) Long Bone Complete Fracture
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Removal Of Implants In Hemerus/ Acetabulum
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Ligament Tissue Repair
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Repair Of Large Vessel Including : Grafting
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Repair Of Single Major Nerve ( Eg Median, Ulnar, Radial, Or Multiple Digital Nerve )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Multiple Tendon Repair + Blood Vessels + Nerves
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Syme's Amputation
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Arthrodesis Of Large Joints
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Congenital Talipes Equinovarus(Ctev) Repair
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Corrective Surgery For Bone & Joint Deformities And Contractures (Malunion/Delayed Union/Non Union/High Tibial Osteotomy,Low Femoral Ostoetomy)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Haglund Osteotomy
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Interposition Arthoplasty
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Complex Mipo (Minimally Invasive Plate Osteosynthesis)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Operation Of Hallux Valgus
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Orif Ulna And Radius Fracture
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Orif Fracture Bimaleolar
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Orif Fracture Simple Of Intra Articular
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Orif Locking Compression Plate
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Osteotomy
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Resection Arthoplasty ( Girdlestone )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Single Flexor Tendon Grafting
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Single Tendon Transfer
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Removal Of Implant Radius
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Bursectomy
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Femur Implant Removal
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Major;;Removal Of Implant Ulna
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special;;Arthroscopy Debridement
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special;;Orif (Dhs/Condylar Blade Plate)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special;;Simple Tendon Transfer
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special;;Arthroscopy Diagnostic Lavage
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special;;Orif Mandibule
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special;;Orif & Reconstruction Neglected Fracture
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special;;Multiple Tendon Repair
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special;;Debridement & Orif / Oref Open Fracture Grade III
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special;;Fore Quarter Amputation
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special;;Orif Revision
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special;;Orif (Humerus, Femur)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special;;Arthoplasty Of Small Joints
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special;;Arthroscopic Surgery ( Partial Meniscectom, Removal Of Loosebodies )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special;;Reconstruksi Ingrowing Toe Nail
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special;;Arthroscopic Surgery (Removal Of Loose Bodies For Pvns)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Meniscus Repair With Arthroscopy
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Club Foot Reconstruction
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Corrective Surgery (Hto=High Tibial Osteotomy, Lto=Lesser Tuberosity Osteotomy & Bone Tumor)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Reconstruction Debridement (On Crush Injury Hand )
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Tendon Transfer (Drop Hand / Drop Foot)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Contracture Reconstruction
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Multiple Orif (Less Than 3 Digiti)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Hemiarthrosplasty
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Bristow / Bankart/Putti Platt Procedure
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Hemiarthroplasty ( Austin Moore Prostheses, Thompson Prostheses)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Locking Proximal Humerus Plate (Lphp)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Major Excision Of Malignant Tumor
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Major Soft Tissue, Muscle & Tendon Relase In Deformities Of Cerebral Palsy)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Orif Intertrochanter
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Orif Neglected Fracture With Severe Deformity Supracondyler Humerus
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Orif Fracture Acetabular Lips
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Orif Interlocking Nail
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Orif Fracture Intra Articular Complex
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Orif Fracture Special Plate
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Mozaic Plasty
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Reconstructive Procedure Of Shoulder (Eg: Putti Platt, Bristow, Bankart)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Reconstructive Surgery Of Patellar Habitual / Recurrent Dislocation
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Triple Arthrodesis
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Arthroscopic Excision Of Cyst
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Arthroscopic Shoulder Decompression
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Cementoplasty Femur
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Core Decompression Of The Hip
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Open Repair Elbow Lateral Ulnar Collateral Ligament
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Open Repair Medial Ulnar Collateral Ligament
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special I;;Anterior Transposition Of The Ulnar Nerve
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special II;;Pcl (Posterior Cruciate Ligament)/Acl (Anterior Cruciate Ligament) Repair With Arthroscopy
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special II;;Rotator Cuff Tear Repair With Arthroscopy
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special II;;Replantation
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special II;;Plexus Brachialis Injuries Exploration
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special II;;Free Vascularized Bone Graft
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special II;;Multiple Orif ( More Than 4 Digiti)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special II;;Anterior Cruciate Ligament (Acl) Reconstruction
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special II;;Brachial Plexus Injury
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special II;;Fore Quarter And Nice Quarter Amputation
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special II;;Complex Pelvic Fracture
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special II;;Ligament Reconstructive Surgery, Arthroscopic Assisted / Guided
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special II;;Multiple Tendon Grafting
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special II;;Multiple Tendon Transfer
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special II;;Open Door Laminoplasty
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special II;;Reconstructive Surgery Of Hand (Eg: L Pollicization)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special II;;Re-Operation Hemiarthroplasty (Austin Moore Prostheses)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special II;;Revascularization Of Digits (Re-Implantation Of Single Digit)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special II;;Total Hip Replacement (Thr)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special II;;Total Knee Replacement (Tkr)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special II;;Excision Of Malignant Tumor (Complex)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special II;;Long Stem Bipolar Hemiarthroplasty
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special II;;Distraction Osteogenesis
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special II;;Unicondylar Knee Arthroplasty
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special II;;Labral Repair
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special III;;Thr / Tkr Revision
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special III;;Acl + Pcl Repair
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special III;;Multiple Nerve Repair (Eg. Brachial Plexus Injury)
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special III;;Nerve Grafting, Interfascicular Repair And Neuromuscular Transfer
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special III;;Acl Revision
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special III;;Hip Arthroscopy Labral Repair + Pincer Resection
+Mayapada Hospital Surabaya;2026;ORTHOPEDIC SURGERY - PROFESSOR;Special III;;Hip Arthroscopy Cam Resection
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Moderate;;Facet Block Non Rf
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Major I;;Radiofrequency Ablation
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Major II;;Vertebroplasty/ Kyphoplasty
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Major II;;Radiofrequency Modulation
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Major II;;Intradiscal Injection
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Special I;;Laminectomy Open, Dissectomy
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Special I;;Spinal Implant Removal
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Special II;;Microendoscopic Discectomy (Med)
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Special II;;Kyphosis Correction (Anterior - Posterior)
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Special II;;Adsf (Anterior Decompression Spinal Fusion) Cervical
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Special II;;Laminectomy & Posterior Stabilization
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Special II;;Anterior Debridement Spine & Anterior Stabilization
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Special II;;Cervical Open Door Laminoplasty (Posterir)
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Special II;;Laminectomy, Discectomy ( ≥ 2 Procedures)
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Special II;;Debridement & Anterior Fusion In Tb Spine
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Special II;;Decompression Laminectomy For Hnp, Spinal Stenosis, Spondylolisthesis & Stabilization
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Special II;;Posterior Lumbar Interbody Fusion (Plif) / Transforaminal Interbody Fusion (Tlif)
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Special II;;Posteralteral Fusion / Alartransverse Fusion
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Special II;;Debridement & Posterior Fusion In Tb Spine
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Special II;;Alif (Anterior Lumbar Interbody Fusion)/Olif (Oblique Lumbar Interbody Fusion)
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Special III;;Scoliosis Correction
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Special III;;Lumbal / Cervical = Disc Replacement
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Special III;;Debridement & Anterior Fusion In Tb Spine + Stabilization
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Special III;;Instrumentation Of Spine (Scoliosis, Fracture)
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Special III;;Spinal Osteotomy For Ankylosing Spondylitis
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Special III;;Decompression & Stabilization
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Special III;;Mis-Tlif (Minimal Invasive Spine Surgery Transforaminal Lumbal Interbody Fusion)
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Special III;;Peld (Percutaneous Endoscopic Lumbar Discectomy)
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Special III;;Percutaneous Stenoscopic Lumbar Decompression (Psld)
+Mayapada Hospital Surabaya;2026;SPINE SURGERY;Special III;;Biportal Endoscopic Spine Surgery (Bess)
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Minor;;Skin Tumor Excision With Local Anaesthesia
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Minor;;Absces Incision With Local Anaesthesia
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Minor;;Clavus Excision With Local Anaesthesia
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Minor;;Core Biopsy With Local Anaesthesia
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Minor;;Incision Biopsy With Local Anaesthesia
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Minor;;Pleurosynthesis With Local Anaesthesia
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Minor;;Cyst Aspiration With Local Anaesthesia
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Minor;;Simple Lymph Node Biopsy With Local Anaesthesia
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Minor;;Ganglion Excision With Local Anaesthesia
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Minor;;Debridement With Local Anaesthesia
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Minor;;Removal Chemoport With Local Anaesthesia
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Moderate;;Skin Tumor Excision With General Anaesthesia
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Moderate;;Fam (Fibroadenoma Mammae) Excision
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Moderate;;Tracheostomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Moderate;;Simple Lymph Node Biopsy With General Anaesthesia
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Moderate;;Pleurodesis
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Moderate;;Ganglion Excision With General Anaesthesia
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Moderate;;Abscess Incision With General Anaesthesia
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Moderate;;Clavus Excision With General Anaesthesia
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Moderate;;Core Biopsy With General Anaesthesia
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Moderate;;Incision Biopsy With General Anaesthesia
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Moderate;;Pleurosynthesis With General Anaesthesia
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Moderate;;Debridement With General Anaesthesia
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Moderate;;Removal Chemoport With General Anaesthesia
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Moderate;;Baker's Cyst
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Major;;Haemangioma Excision
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Major;;Giant Fam (Fibroadenoma Mammae) Excision
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Major;;Stsg (Split-Thickness Skin Grafts) Reconstruction
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Major;;Ganglion Poplitea Excision
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Major;;Abberans Mammae Excision
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Major;;Gastrostomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Major;;Lymphangioma Excision
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Major;;Ductus Thyroglossus Excision
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Major;;Brachialis Cyst Excision
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Major;;Soft Tissue Tumor Excision
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Major;;Multiple Skin Tumor Excision
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Major;;Chemoport Insertion
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Major;;Complicated Tracheostomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Major;;Awake Tracheostomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Major;;Fam Multiple
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Major;;Ftsg (Full Thickness Skin Graft)
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Major;;Ligasi Arteri Lingualis
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special;;Subtotal Lobectomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special;;Simple Mastectomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special;;Soft Tissue Tumor Wide Excision
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special;;Skin Tumor Wide Excision
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special;;Vacuum Assisted Biopsy (Vab) / Vacuum Assisted Excision (Vae)
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special;;Radiofrequency Ablation (Rfa)
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special;;Partial Amputation
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special I;;Total Lobectomy / Ismolobectomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special I;;Sub Mandibula Tumor Excision
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special I;;Superficial Parotidectomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special I;;Partial Glossectomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special I;;Sampling Lateral Neck Dissection Unilateral
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special I;;Sampling Central Neck Dissection Unilateral
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special I;;Complex Soft Tissue Tumor Wide Excision
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special I;;Complex Skin Tumor Wide Excision
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special I;;Axilla Dessection
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special I;;Inguinal Dessection
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special I;;Nipple Sparing Mastectomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special I;;Skin Sparing Mastectomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special I;;Lumpectomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special I;;Central Compartment Sampling
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special I;;Lateral Compartment Sampling
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special I;;Local Flap Reconstruction
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special I;;Selective Neck Dissection
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special I;;Sentinel Lymph Node Biopsy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special II;;Bct (Breast-Conserving Treatment)
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special II;;Total Parotidectomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special II;;Hemiglossectomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special II;;Completion Sub Total Thyroidectomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special II;;Completion Total Thyroidectomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special II;;Deep Inguinal Dessection
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special II;;Pedicle Flap Reconstruction
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special II;;Regional Flap Reconstruction
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special II;;Marginal Mandibulectomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special II;;Sub Mandibula Tumor Dissection
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special II;;Compartment Excision
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special II;;Buttockectomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special II;;Nerve Repair
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special II;;Modified Radical Mastectomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special III;;Rnd (Radical Neck Dissection)/Mrnd
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special III;;Hemi Mandibulectomy & Reconstruction
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special III;;Wide Excision & Severe Reconstruction
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special III;;Big Tumor Total Thyroidectomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special III;;Hemi Maxillectomy & Reconstruction
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special III;;Modified Rnd Unilateral
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special III;;Central Compartment Clearance Unilateral
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special III;;Complex Skin Tumor Wide Excision & Reconstruction
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special III;;Complex Soft Tissue Wide Excision & Reconstruction
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special III;;Radical Parotidectomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special III;;Segmental Mandibulectomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special III;;Bilateral Salphingo Oophorectomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special III;;Partial Laringectomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special III;;Reseksi Trakea
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special III;;Radical Tonsilectomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special III;;Classic Radical Mastectomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special III;;Forequarter Amputation
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special III;;Hemimaxillectomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special III;;Hemimandibulectomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special III;;Partial Mandibulectomy & Reconstruction
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special IV;;Total Maxillectomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special IV;;Total Laringectomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special IV;;Subtotal/Total Mandibulectomy
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special IV;;Microsurgery Reconstruction
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special IV;;Minimally Invasive Breast Surgery
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special IV;;Minimally Invasive Thyroid Surgery
+Mayapada Hospital Surabaya;2026;ONCOLOGY SURGERY;Special IV;;Robotic Tumor Excision
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Minor;;Penis Biopsy
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Minor;;Businasi /Bougienage
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Minor;;Businasi/ Dilatation Of Urethra
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Minor;;Phymosis Dilatation
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Minor;;Dorsumcision (Parafimosis)
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Minor;;Nephrostomi Changing
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Minor;;Urethra Calibration
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Minor;;Prostate Massage
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Minor;;Meatoplasty
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Minor;;Catheter Insertion With Mandrain
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Minor;;Circumcision
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Minor;;Percutaneus Cystostomi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Aff Dj (Double J) Stent
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Aff Dj Stent + General Anesthesia
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Aff Dj Stent Lokal
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Antegrad Pyelografi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Prostate Biopsy
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Testis Biopsy
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Testis Biopsy + General Anesthesia
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Testis Biopsy Local Anesthesia
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Periureter Draiage
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Funicocelectomy
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Hidrocele Per Skrotal
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Perineal Abscess Incision
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Scrotal Abscess Incision
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Nephrectomy
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Orchidektomy
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Tenckhoff Catheter Insertion For Capd
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Rpg (Retrograde Pyelogram)
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Circumcision + General Anesthesia
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Cistoscopy Local
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Cistoscopy
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Cistoscopy + General Anesthesia
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Cistoscopy Oneday-Surgery
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Percutaneus Cistostomy
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Open Cistostomy
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Spermatocelectomy
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Varicocelectomy (Palomo)
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Vasectomy
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Vasectomy (Narkose)
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Vasografi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Moderate;;Biopsy Buli
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Anastomosis End To End Ureter
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Biopsi Ginjal Perkutan
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Biopsi Ginjal Terbuka
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Deroofing/ Unroofing Kista
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Divertikulektomi Buli
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Eksisi Divertikulum Uretra
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Eksisi Webbed Penis
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Eksplorasi Testis Dan Biopsi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Ekstraksi Batu
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Evakuasi Bekuan Darah (Clot)
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Fistulektomi/ Repair Fistel Uretra
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Hidrokel Per Inguinal/ Ligasi Tinggi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Insersi Dj Stent
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Johanson I (Urethroplasty)
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Koreksi Priapismus
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Ligasi Vena Mikrosurgeri Unilateral
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Open Renal Biopsy
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Operasi Peyroni
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Orkhidektomi Extended
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Orkhidektomi Ligasi Tinggi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Orkhidopeksi (Torsio Testis)
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Penektomi Parsial
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Pielolitotomi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Prostatektomi Terbuka
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Repair Fistel Vesikokutan
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Repair Fistel Uretra
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Repair Torsio Testis
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Retrograde Pielografi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Tvp (Transurethral Electrovaporization)
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Ureterolisis
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Ureterolitotomi Proximal / Tengah
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Varicocele Incision
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Major;;Vesikolitothomi / Sectio Alta
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Buried Penis Correction
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Diseksi Kelenjar Getah Bening Inguinal
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Eksisi Chordae/ Chordektomi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Eksisi Fibroma/ Rekonstruksi Penis
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Eksisi Plaque (Peyronie Disease)
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Extended Pielolitotomy
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Extended Pyelolithotomy
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Hipospadia (Uretroplasty)
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Hipospadia Subkoronal Correction
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Insisi Posterior Urethral Valve
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Johanson II (Urethroplasty)
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Ligasi V. Spermatika Interna (Microsurgery) Bilateral
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Limfadenektomi Ilioinguinal
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Lithotripsy
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Nefrektomi Sederhana
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Nefropeksi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Nefrolitotomi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Nefrostomi Perkutan/ Temporer
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Nefrostomi Terbuka/ Permanen
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Operasi Repair Buli Trauma
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Operasi Sistokel
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Operasi Urakhus/ Reseksi Urakhus
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Orkhidopeksi (Udt/Undesensus Testis))
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Per (Primary Endoscopic Realignment)
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Pielokalikotomi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Pyeloplasti
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Railroading Ruptur Uretra
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Reimplantasi Ureter Unilateral/ Ureteroneosistostomi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Reparasi Penis / Parafinoma
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Reseksi-Anastomosis Uretra Anterior
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Uretrotomi Interna (Sachse)
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Sistektomi Parsial/ Sistoplasti Reduksi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Skrotoplasti
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Tailoring Ureter Tindakan Pembedahan Testis Untuk Pengambilan Spermatozoa ( Tesa / Tese / Pesa / Mesa )
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Tesa = Testicular Sperm Aspiration Tese = Testicular Sperm Extraction Pesa = Percutaneous Epididymal Sperm Aspiration
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Mesa = Micro Epididymal Sperm Aspiration Transuretero-Ureterostomi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Ureterolithotomi Distal
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Ureterouretostomi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Uretroplasti Hipospadia
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special I;;Urs (Ureteroscopy) Diagnostik + Dj Stent
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Adrenalektomi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Deroofing Kista Ginjal Per Laparoskopi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Diseksi Kelenjar Getah Bening Pelvis Per Laparoskopi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Eksplorasi Testis (Microsurgery)
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Holmium Yag Laser
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Ileal Conduit (Bricker)
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Laparaskopi Ra Ureter
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Laparotomi Eksplorasi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Limfadenektomi Retroperitoneal/ Rplnd (Retroperitoneal Lymph Node Dissection)
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Mmk (Marshall-Marchetti-Krantz)/ Sling Uretra
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Nefrektomi + Penyulit
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Nefroureterektomi Per Laparoskopik
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Neobladder Reconstruction
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Operasi Trauma Ginjal
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Orkhidopeksi Per Laparoskopi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Pcnl (Percutaneous Nephrolithotomy)/ Pnl
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Perkutaneus Nefrolitotomi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Pieloplasti
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Prostatektomi Radikal
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Psoas Hitch/ Boari Flapnprocedure
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Reimplantasi Ureter Bilateral
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Repair Fistel Enterovesika
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Repair Fistel Vesikorektal
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Repair Fistel Vesikovagina
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Sistektomi Per Laparoskopi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Sistektomi Total/ Radikal
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Tur (Transurethral Resection) Prostat/Tuip (Transurethral Incision Of The Prostate)/Bni (Bladder Neck Incision)
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Ureterlitotomi Proksimal Per Laparoskopik
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Ureterokutaneostomi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Ureterosigmoidostomi (Coffey)
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Uretroplasti Bukal Graf
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Vasovasostomi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Laparoskopi Varicocelectomy
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Laparoskopi Varicocelectomy Dextra
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Laparoskopi Varicocelectomy Sinistra
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Retrograde Intrarenal Surgery (Rirs)
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special II;;Varicocelectomy Scrotal Approach
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Adrenalektomi Radikal
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Adrenalektomi Abdominotorakal
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Augmentasi Buli-Buli (Bladder Augmentation)
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Bladder Neck Reconstruction
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Rekonstruksi Buli Ekstrofi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Epididimovasosotomi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Epispadia Repair
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Heminefrektomi Laparaskopi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Koreksi Horseshoe Kidney
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Laparaskopi Colpopexy
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Laparaskopi Parsial Nefrektomi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Laparaskopi Reimplantasi Ureter / Boari Flap
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Laparoskopi Adrenalektomi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Laparoskopi Diseksi Kelenjar Getah Bening Pelvis
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Laparoskopi Ginjal ( Pyeloplasty, Nefrektomi)
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Laparoskopi Nefrektomi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Laparoskopi Prostatektomi Radikal
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Laparoskopi Sistektomi Radikal
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Laparoskopik Radikal Prostatektomi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Nefrektomi Donor Transplant
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Nefrektomi Parsial
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Nefrektomi Per Laparoskopi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Nefrektomi Radikal
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Nefroureterektomi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Operasi Prosthesis Penis
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Penektomi Total + Perineostomi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Penektomi Total/Amputasi Penis
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Pieloplasti Per Laparoskopi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Radikal Cystektomi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Radikal Nefrektomi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Radikal Prostatektomi
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Rekonstruksi Renovaskular
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Repair Fistel Vesico Vaginal Komplek
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Sistektomi Radikal
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Transplantasi Ginjal (Bila Ada)
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Transplantasi Ginjal Resipien
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Transplantasi Resipien
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Vasoepididimostomy (Microsurgery)
+Mayapada Hospital Surabaya;2026;UROLOGY SURGERY;Special III;;Vasovasostomy (Microsurgery)
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Minor;;Cutaneus/Muscle Biopsy
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Minor;;Liquor Cerebrospinal/Lumbar Punkti
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Minor;;Cervical Traction
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Minor;;Occipital Nerve Block
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Moderate;;Surface Tumor Extirpation
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Moderate;;Trigger Finger Release
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Moderate;;Peripheral Nerve Decompresion/ Cts (Carpal Tunnel Syndrome) Release
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Moderate;;Lumbar Epidural Steroid Injection/ Trans Foraminal/Caudal/Facet Block
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Moderate;;Lumbar Drainage
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Moderate;;USG Guided Facet Block
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Moderate;;Surgical Site Infection Debridement
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Moderate;;Cervical Facet Block
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Major;;Skull Debridement
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Major;;Skull Tumor Excision
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Major;;Radiofrequency Neuroablation Lumbal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Major;;USG Guided Geniculate Ganglion Rf (Radiofrequency) Neuroablation
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Major;;External Ventricle Drainage
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Major;;Cranioplasty
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Major;;Simple Epidural Hematome Evacuation/ Simple Craniotomy
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Major;;Burrhole Drainage Chronic Subdural Hematome
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Major;;Thoracal & Lumbar Csf (Cerebro Spinal Fluid) Leakage
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Major;;Perigenicular Nerve Radiofrequency Ablation
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special I;;Rf Neuroablation Cervical/ Thoracal/ Cranial (Trigeminal Neuralgia)
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special I;;Pldd (Percutaneus Laser Disc Decompression)
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special I;;Drg (Dorsal Root Ganglia) Rf (Radiofrequency) Neuroablation
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special I;;Cervical Epidural Steroid Injection
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special I;;Kyphoplasty
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special I;;Spinal Cord Stimulation
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special I;;Extra Dural Spinal Tumor Removal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special I;;Sympatectomy
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special I;;Complex Epidural/Subdural Hematoma Evacuation
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special I;;Decompressive Craniectomy
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special I;;Endoscopic Third Ventriculostomy
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special I;;Cranio-Fascial Reconstruction
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special I;;Skull Hiperostosis Reconstruction
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special I;;Anterior Meningoencephalocele Reconstruction
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special I;;Craniocervical Junction Csf Leakage
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special I;;Pericapsular Nerve Group Block
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special II;;Peld (Percutaneus Endoscopy Lumbar Decompression)
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special II;;Micro Lumbar Decompression
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special II;;Intra Dural Extra Medulair Spinal Tumor Removal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special II;;Posterior Lumbar & Thoracal Spine Decompression & Stabilization 1-2 Level
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special II;;Anterior Cervical Decompression & Stabilization 1 Level (Acdf & Accf)
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special II;;Acdf = Anterior Cervical Discectomy And Fusion Accf = Anterior Cervical Corpectomy And Fusion
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special II;;Convexity Meningioma Removal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special II;;Subcortical & Cortical Glioma Removal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special II;;Surface Venous Angioma Excision
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special II;;Posterior Meningoencephalocel Reconstruction
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special II;;Ventriculoatrial Shunt (Va Shunt)
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special II;;Edams (Encephaloduroarteriomyosynangiosis) Procedure
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special II;;Ventriculoperitoneal Shunting
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special II;;Simple Foramen Magnum Decompression
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special II;;Intracerebral Hemorrhage (Ich) Evacuation
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special II;;Peripheral Nerve Decompression And Preservation
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special II;;Ventriculoperitoneal (Vp) Shunt Revision
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Intra Dural Intra Medulair Spinal Tumor Operation
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Posterior Lumbar & Thoracal Spine Decompression & Stabilization >2 Level
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Anterior Lumbal Interbody Fusion (Alif) Procedure
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Extreme Lateral Interbody Fusion (Xlif) Procedure
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Far Lateral Microdisectomy
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Anterior Cervical Decompression & Stabilization >1 Level (Acdf & Accf)
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Posterior Cervical Decompression & Stabilization
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Atlanto Occipital Decompression
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Atlanto Occipital Fusion
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Complex Foramen Magnum Decompression (With Tonsil Excision)
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Cranio-Cervical Junction Tumor Removal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Periferal Nerve Decompresion, Transplantation, Graft
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Skull Base Tumor Removal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Trans Nasal Endoscopic Hypophysectomy
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Meningioma Complex (Falx, Orbita , Intra Ventricle, Tuberculum Sella, Atau Convexity Sixe >5 Cm) Removal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Metastatic Brain Tumor Removal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Diffuse Astrocytoma Removal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Deep Seated Tumor Removal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Intra Ventricle Tumor Removal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Brain Stem Glioma Removal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Brain Stem Angioma Removal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Deep Seated Venous Angioma Excision
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Optic Nerve Decompression
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Cerebral Aneurysm Neck Clip
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Cerebral Avm (Arteriovenous Malformation)/Avf (Arteriovenous Fistulae) Resection/Closure
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Spinal Avm/Avf Resection/Closure
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Carotid Endarterectomy
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Vascular By Pass/ Anastomosis
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Lesioning
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Stereotactic Biopsy
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Dbs (Deep Brain Stimulation)
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Epilepsy Surgery
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Anterior Microdisectomy (Amd)
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY;Special III;;Microvascular Decompression (Mvd)
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Minor;;Cutaneus/Muscle Biopsy
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Minor;;Liquor Cerebrospinal/Lumbar Punkti
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Minor;;Cervical Traction
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Minor;;Occipital Nerve Block
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Moderate;;Surface Tumor Extirpation
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Moderate;;Trigger Finger Release
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Moderate;;Peripheral Nerve Decompresion/ Cts (Carpal Tunnel Syndrome) Release
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Moderate;;Lumbar Epidural Steroid Injection/ Trans Foraminal/Caudal/Facet Block
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Moderate;;Lumbar Drainage
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Moderate;;USG Guided Facet Block
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Moderate;;Surgical Site Infection Debridement
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Moderate;;Cervical Facet Block
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Major;;Skull Debridement
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Major;;Skull Tumor Excision
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Major;;Radiofrequency Neuroablation Lumbal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Major;;USG Guided Geniculate Ganglion Rf (Radiofrequency) Neuroablation
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Major;;External Ventricle Drainage
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Major;;Cranioplasty
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Major;;Simple Epidural Hematome Evacuation/ Simple Craniotomy
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Major;;Burrhole Drainage Chronic Subdural Hematome
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Major;;Thoracal & Lumbar Csf (Cerebro Spinal Fluid) Leakage
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Major;;Perigenicular Nerve Radiofrequency Ablation
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special I;;Rf Neuroablation Cervical/ Thoracal/ Cranial (Trigeminal Neuralgia)
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special I;;Pldd (Percutaneus Laser Disc Decompression)
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special I;;Drg (Dorsal Root Ganglia) Rf (Radiofrequency) Neuroablation
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special I;;Cervical Epidural Steroid Injection
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special I;;Kyphoplasty
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special I;;Spinal Cord Stimulation
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special I;;Extra Dural Spinal Tumor Removal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special I;;Sympatectomy
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special I;;Complex Epidural/Subdural Hematoma Evacuation
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special I;;Decompressive Craniectomy
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special I;;Endoscopic Third Ventriculostomy
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special I;;Cranio-Fascial Reconstruction
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special I;;Skull Hiperostosis Reconstruction
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special I;;Anterior Meningoencephalocele Reconstruction
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special I;;Craniocervical Junction Csf Leakage
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special I;;Pericapsular Nerve Group Block
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special II;;Peld (Percutaneus Endoscopy Lumbar Decompression)
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special II;;Micro Lumbar Decompression
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special II;;Intra Dural Extra Medulair Spinal Tumor Removal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special II;;Posterior Lumbar & Thoracal Spine Decompression & Stabilization 1-2 Level
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special II;;Anterior Cervical Decompression & Stabilization 1 Level (Acdf & Accf)
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special II;;Acdf = Anterior Cervical Discectomy And Fusion Accf = Anterior Cervical Corpectomy And Fusion
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special II;;Convexity Meningioma Removal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special II;;Subcortical & Cortical Glioma Removal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special II;;Surface Venous Angioma Excision
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special II;;Posterior Meningoencephalocel Reconstruction
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special II;;Ventriculoatrial Shunt (Va Shunt)
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special II;;Edams (Encephaloduroarteriomyosynangiosis) Procedure
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special II;;Ventriculoperitoneal Shunting
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special II;;Simple Foramen Magnum Decompression
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special II;;Intracerebral Hemorrhage (Ich) Evacuation
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special II;;Other Brain And Spine Tumor Removal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special II;;Peripheral Nerve Decompression And Preservation
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special II;;Ventriculoperitoneal (Vp) Shunt Revision
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Intra Dural Intra Medulair Spinal Tumor Operation
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Posterior Lumbar & Thoracal Spine Decompression & Stabilization >2 Level
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Anterior Lumbal Interbody Fusion (Alif) Procedure
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Extreme Lateral Interbody Fusion (Xlif) Procedure
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Far Lateral Microdisectomy
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Anterior Cervical Decompression & Stabilization >1 Level (Acdf & Accf)
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Posterior Cervical Decompression & Stabilization
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Atlanto Occipital Decompression
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Atlanto Occipital Fusion
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Complex Foramen Magnum Decompression (With Tonsil Excision)
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Cranio-Cervical Junction Tumor Removal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Periferal Nerve Decompresion, Transplantation, Graft
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Skull Base Tumor Removal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Trans Nasal Endoscopic Hypophysectomy
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Meningioma Complex (Falx, Orbita , Intra Ventricle, Tuberculum Sella, Atau Convexity Sixe >5 Cm) Removal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Metastatic Brain Tumor Removal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Diffuse Astrocytoma Removal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Deep Seated Tumor Removal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Intra Ventricle Tumor Removal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Brain Stem Glioma Removal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Brain Stem Angioma Removal
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Deep Seated Venous Angioma Excision
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Optic Nerve Decompression
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Cerebral Aneurysm Neck Clip
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Cerebral Avm (Arteriovenous Malformation)/Avf (Arteriovenous Fistulae) Resection/Closure
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Spinal Avm/Avf Resection/Closure
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Carotid Endarterectomy
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Vascular By Pass/ Anastomosis
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Lesioning
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Stereotactic Biopsy
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Dbs (Deep Brain Stimulation)
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Epilepsy Surgery
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Anterior Microdisectomy (Amd)
+Mayapada Hospital Surabaya;2026;NEUROLOGY SURGERY - SUB SPECIALIST;Special III;;Microvascular Decompression (Mvd)
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MINOR;;Akses Vaskuler Pro Hemodialisa / Double Lumen Catheter
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MINOR;;Vena Seksi Dan Pasang Akses Vaskuler
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MINOR;;Av Shunt Radial/ Cubiti
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MINOR;;Torakosintesis/ Pungsi Pleura
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MINOR;;Pasang Wsd
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MINOR;;Digiti Amputation
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MINOR;;Debridement Minor - Btkv
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MINOR;;Npwt - Btkv
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MINOR;;Chemotherapy Port (Chemoport) Removal
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MINOR;;Tunneled Double Lumen Catheter Removal
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MODERATE;;Chest Closure (Sternotomi/ Thorakotomi)
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MODERATE;;Flebektomi
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MODERATE;;Fasciotomi Dekompresi
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MODERATE;;Debridement Gangren Diabetik
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MODERATE;;Skleroterapi Dengan Anesthesi
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MODERATE;;Pasang Double Lumen Catheter Semi Permanen / Tunneling Dl
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MODERATE;;Trakeostomi Temporer/ Perkutan, Revisi Trakheostomi, Tutup Trakheostomi / Fistula
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MODERATE;;Eksisi Lokal Pada Trakhea
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MODERATE;;Biopsi Mediastinum Perkutan
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MODERATE;;Perikardiosintesis
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MODERATE;;Pemasangan Labp (Intraaortic Balloon Pump)
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MODERATE;;Biopsi Dinding Dada
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MODERATE;;Wsd Pada Distress Pernafasan
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MODERATE;;Skin Graft
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MODERATE;;Mediastinoskopi
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MODERATE;;Trakeostomi Temporer
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MODERATE;;Debridement Major - Btkv
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MODERATE;;Pectus Bar Removal
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Stripping Varises 1 Tungkai Dengan Flebektomi, Debridement Dan Ligasi Vv Perforantes
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Debridement Dengan Amputasi Kaki / Tungkai
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Trombektomi/ Embolektomi Pembuluh-Pembuluh Darah Ekstremitas
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Pasang Implantable Akses Port
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Debridement Dan Tutup Defek Pada Gangren Diabetik
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Trakheostomi Permanen
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Biopsi Mediastinum Terbuka
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Biopsi Pleura Terbuka
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Pleurodesis
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Pleurektomi
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Insisi Web Esofagus
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Eksisi Lesi/Jaringan Pada Diagfragma
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Esofogostomi Cervical
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Tutup Esofogostomi Cervical
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Eksisi Lokal Lesi Esofagus Cervical
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Ligasi Bulae Open Atau Dengan Vats
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Splenektomi Ec Hipertensi Portal / Lain
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Eksisi Ligasi & Rekonstruksi Malformasi Vasculer Sederhana
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Lumbal Simpatektomi
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Operasi Repair Pada Paru Dan Brokhus ( Laserasi, Fistula, Dll )
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Pleural Window
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Biopsi Pleura Open Atau Dengan Vats (Video-Assisted Thoracoscopic Surgery)
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Biopsi Diafragma
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Repair/ Laserasi Diafragma
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Eksisi Terbatas ( Lokal / Simple ) Pada Paru Open Atau Dengan Torakoskopik / Vats
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Eksisi Terbatas ( Lokal / Simpel ) Pad Paru
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Biopsi Terbuka Pada Paru ( Diagnostik )
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Evla (Endovenous Laser Ablation)
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;MAJOR;;Orif Costae
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Operasi Repair Pada Paru Dan Bronkus ( Laserasi, Fistula, Dll )
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Evakuasi Efusi/Empiema ( Open Dan Vats )
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Trakheostomi Mediastinal Permanen
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Tutup Esofagostomi Torakal ( Torakotomi )
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Stripping Varises 2 Tungkai Dengan Multiple Flebektomi
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Eksisi Lokal Lesi Esofagus ( Torakotomi )
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Repair Laserasi Esofagus
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Insersi Non Drug Eluting Stent Ke Pembuluh Darah Perifer
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Repair Fistula Esofagus ( Torakotomi )
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Rekonstruksi Komplikasi Pasca Trauma ( A-V Fistel /Pseudoaneurisma )
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Eksisi Dan Rekonstruksi Limfedema
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Eksisi Luas Dan Rekonstruksi Malformasi Vaskuler
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Rekonstruksi Vaskuler Aneurisma Perifer
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Carotid Endarterectomy
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Repair Striktur Esofagus ( Torakotomi )
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Dilatasi Esofagus ( Torakotomi )
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Repair Lain Pada Diagfragma ( Mis : Plikasi )
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Biopsi Terbuka Pada Bronkhus ( Diagnostik )
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Dekortikasi Open
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Dekortikasi Dengan Torakoskopi ( Vats )
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Esofagomiotomi
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Repair Kelainan Pektus Ekskavatum / Karinatum
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Rekonstruksi Vaskuler Aneurisma Aorta Abdominalis / Aorta Arteri/ Per-Laparotomi
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Rekonstruksi Vaskuler Arteri Tungkai Dan Lengan Pada Chronic Limb Ischemic
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Rekonstruksi Vaskuler Kombinasi Arteriae Dan Arteri Tungkai
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Splenorenal Shunt Pada Hipertensi Portal
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Rekonstruksi Vena Abdomen Dan Pelvis Perlaparotomi
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Rekonstruksi Kerusakan Katup Vena Dalam Tungkai
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Rekonstruksi Vena Pada Kasus - Kasus Dvt Kronik
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Eksplorasi Dan Rekonstruksi Vaskuler Pada Trauma Vaskuler Akut
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Simpatektomi Per Laparascopy / Thoracoscopy
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Lung Volume Reduction
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Reseksi Segmental / Lobektomi Parsial Paru Open
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Reseksi Segmental / Lobektomi Parsial Paru Dengan Torakoskopi ( Vats )
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Lobektomi /Bilobektomi Open
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Lobektomi /Bilobektomi Dengan Torkoskopik ( Vats )
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Pneumonektomi Open
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Pneumonektomi Dengan Torkoskopik ( Vats )
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Operasi Kolaps Paru
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Air Plombage
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Thoracoplasty
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Esofagektomi Parsial
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Esofagektomi Total
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Anastomosis Dan Rekonstruksi Esofagus Di Intra Torakal
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Anastomosis Dan Rekonstruksi Esofagus Antesternal
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Pintas Arteri Sistemik -Pulmonal
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Evla Bilateral
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Clipping Internal Fiksasi Costae Multiple
+Mayapada Hospital Surabaya;2026;THORACIC AND VASCULAR SURGERY;SPECIAL;;Evakuasi Efusi Hematotoraks (Open)
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;MODERATE;;Midcab 1 Graft (Lad) Midcab = Minimally Invasive Direct Coronary Artery Bypass Lad = Left Anterior Descending
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;MODERATE;;Opcab 1 Graft (Lad/ Other Vessel) Opcab = Off-Pump Coronary Artey Bypass
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;MODERATE;;Pda (Patent Ductus Arteriosus) Repair
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;MODERATE;;Bt-Shunt (Bt = Blalock-Taussig)
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;MODERATE;;Pacemaker 1-2 Chamber
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;MODERATE;;Pemasangan Atau Pengangkatan/ Revisi Ecmo (Ecmo = Extracorporeal Membrane Oxygenation)
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;MAJOR;;CABG 1 Graft Dengan Cpb (CABG = Coronary Artery Bypass Grafting)
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;MAJOR;;CABG 2-3 Graft
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;MAJOR;;Penggantian Atau Reparasi Katup Aorta (Avr)
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;MAJOR;;Penggantian Atau Reparasi Katup Mitral (Mvr)
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;MAJOR;;Reparasi Katup Trikuspid
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;MAJOR;;Pengangkatan Tumor Jantung
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;MAJOR;;Opcab Lebih Dari 1 Graft
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;MAJOR;;Asd Repair (Asd = Atrial Septal Defect)
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;MAJOR;;Vsd Repair (Vsd = Ventricular Septal Defect)
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;MAJOR;;Perikardektomi
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;SPECIAL I;;CABG Complex
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;SPECIAL I;;Penggantian Atau Reparasi Double Valve
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;SPECIAL I;;Asd+Ph (Ph = Pulmonary Hypertension) Repair
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;SPECIAL I;;Tof (Tof = Tetralogy Of Fallot)
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;SPECIAL I;;Reparasi Pada Aneurysma Aorta Ascendens Tanpa Penggantian Katup Aorta
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;SPECIAL I;;Reparasi Aneurysma Aorta Abdominalis
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;SPECIAL I;;Thrombektomi/ Embolektomi Pembuluh Darah Paru
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;SPECIAL II;;CABG Dengan Penggantian Atau Reparasi Katup Jantung
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;SPECIAL II;;Operasi Bentall Atau David
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;SPECIAL II;;Reparasi Arkus Aorta
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;SPECIAL II;;Penggantian Dan Atau Reparasi Tiga Katup Jantung
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;SPECIAL II;;CABG Dengan Reparasi Aorta Ascendens
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;SPECIAL II;;CABG Dengan Vsd
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;SPECIAL II;;Septostomi Prosedur Rashkind
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;SPECIAL II;;Septostomi Blalock-Hanlon
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;SPECIAL II;;Repair Avsd (Avsd = Atrioventricular Septal Defect)
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;SPECIAL II;;Repair Pada Tapvc (Tapvc = Total Anomalous Pulmonary Venous Connection)
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;SPECIAL II;;Repair Trunkus Arteriosus
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;SPECIAL II;;Koreksi Pada Tga (Tga = Transposition Of The Great Arteries)
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;SPECIAL II;;Bt-Shunt Dg Cpb
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;SPECIAL II;;Konduit/Shunt Ventrikel Kiri Dan Aorta
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;SPECIAL II;;Konduit/Shunt Ventrikel Kanan Dan Arteri Pulmonal
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;SPECIAL II;;Prosedur Bcps Atau Fontan (Bcps = Bidirectional Cavo-Pulmonary Shunt)
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;SPECIAL II;;Pemasangan Heart Assist System/ Device
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;SPECIAL II;;Endovascular Repair (Evar/Tevar)
+Mayapada Hospital Surabaya;2026;CARDIAC SURGERY;SPECIAL II;;Minimal Invasive Mitral Valve Repair/Replacement (Mvr)
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Minor;;Small Benign Tumor Extirpation
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Minor;;Roserplasty (Bedah Plastik)
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Minor;;Circumcision (Bedah Plastik)
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Minor;;Remove Skin Tag
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Minor;;Abscess Incision (Bedah Plastik)
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Minor;;Arch Bar Remove
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Minor;;Ekstirpasi Kista Atheroma
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Moderate;;Unilateral Labioplasty
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Moderate;;Scar Revision (Small)
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Moderate;;Debridement
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Moderate;;Skin Graft (< 2X5 Cm)
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Moderate;;Small Local Flap
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Moderate;;Moderate Tumor Excision
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Moderate;;Laceration Simple (Face)
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Moderate;;Tendon Repair
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Moderate;;Contracture Release
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Moderate;;Small Liposuction
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Moderate;;Double Eyelid
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Moderate;;Blepharoplasty
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Moderate;;Rhinoplasty
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Moderate;;Mentoplasty
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Moderate;;Nipple Reconstruction
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Moderate;;Temporal Lift
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Moderate;;Ptosis Correction
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Moderate;;Extirpatie Veruca Vulgaris
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Major;;Bilateral Labioplasty
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Major;;Palatoplasty
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Major;;Skin Graft (.2X5CM)
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Major;;Complex Contracture Release
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Major;;Complex Tendon Repair
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Major;;Reconstruction After Tumor Excision
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Major;;Breast Augmentation
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Major;;Brow Lift
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Major;;Moderate Liposuction
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Major;;Multiple Laceration
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Major;;Facial Bone Fracture
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Major;;Complex Rhinoplasty
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Major;;Fat Graft (Sedang)
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Special I;;Microsurgery (Free Flap,Neuroraphy,Revascularization)
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Special I;;Big Local Flap
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Special I;;Body Sculpturing
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Special I;;Complex Facial Bone Fracture
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Special I;;Face Lift
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Special I;;Mastopexy
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Special I;;Breast Reduction
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Special I;;Abdominoplasty
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Special I;;Facial Bone Debridement + Implant Removal
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Special I;;Fat Graft (Besar)
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Special II;;Breast Reduction Wide
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Special II;;Full Abdominoplasty
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Special II;;Micro Surgery Single Flap
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Special II;;Amputasi 1 Jari
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Special II;;Facial Bone Reconstruction
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Special III;;Multiple / Complex Flap
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Special III;;Multiple / Complex Amputasi
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Special III;;Microsurgery Lainnya
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY;Special III;;Facial Bone Reconstruction Complex
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Scar Revision
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Subrow / Brow Lift
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Alarplasty
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Lip Reduction (Single)
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Ptosis Correction (Single)
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Reposisi Implan
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Reduksi Silikonoma Hidung
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Reduksi Silikonoma Dagu
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Liposuction Double Chin
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Debridement - Plastic Surgery - Ot
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Sirkumsisi - Plastic Surgery - Ot
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Eksisi Nevus - Plastic Surgery - Ot
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Eksisi Hemangioma
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Aff Implan
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Aff Implan Breast (Single)
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Eksisi 1 - Plastic Surgery - Ot
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Cheilorafi
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Fat Graft
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Rhinoplasty Kombinasi
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Rhinoplasty (Revision 1)
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Potong Flap
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Flap
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Otoplasty
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Nasolabial Flap
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Skin Graft
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Reduksi Silikonoma
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Release Scar
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Eye Lift
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Tipplasty I
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Fat Transfer I
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Rhinoplasty Implant
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Minor;;Ectropion Correction
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Moderate;;Chin Implan Augmentation
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Moderate;;Upper Blepharoplasty
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Moderate;;Buccal Fat Removal
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Moderate;;Lip Reduction (Bilateral)
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Moderate;;Ptosis Correction (Bilateral)
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Moderate;;Double Eyelids
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Moderate;;Lower Blepharoplasty
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Moderate;;Eksisi Mammae Abberans
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Moderate;;Aff Implan Dagu + Notch Removal
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Moderate;;Eksisi 2 - Plastic Surgery - Ot
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Moderate;;Aff Implan Breast (Bilateral)
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Moderate;;Secondary Brow Lift
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Moderate;;Rhinoplasty Kombinasi (Revision)
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Moderate;;Brachioplasty
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Moderate;;Nasorafi
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Moderate;;Recheilorafi
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Moderate;;Rhinoplasty (Revision 2)
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Moderate;;Nipple Reduction
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Moderate;;Medial Epicanthoplasty
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Moderate;;Forehead Lift
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Moderate;;Liposuction Paha Dalam
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Moderate;;Liposuction Lengan
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Moderate;;Paranasal Implant
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Moderate;;Liposuction Bra Fat
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Major;;Secondary Upper Blepharoplasty
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Major;;Secondary Chin Implan
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Major;;Rhinoplasty I
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Major;;Breast Implan Augmentation
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Major;;Breast Lift
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Major;;Septoplasty
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Major;;Gynecomastia (Breast Reduction Male ) I
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Major;;Liposuction Paha
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Major;;Mini Facelift
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Major;;Cheilonasorafi
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Major;;Tipplasty II
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Major;;Liposuction Perut
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Major;;Liposuction Pinggul
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Major;;Liposuction Paha Dalam Full
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Major;;Fat Transfer II
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Special I;;Abdominoplasty
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Special I;;Breast Lift Augmentation
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Special I;;Septorhinoplasty
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Special I;;Rhinoplasty II
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Special I;;Secondary Cheilonasorafi
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Special I;;Gynecomastia (Breast Reduction Male ) II
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Special I;;Secondary Breast Implan
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Special I;;Secondary Breast Lift
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Special I;;Neck Lift
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Special I;;Facelift
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Special I;;Fat Transfer (Breast)
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Special II;;Secondary Breast Lift Augmentation
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Special II;;Secondary Septorhinoplasty
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Special II;;Breast Reduction
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Special II;;Rhinoplasty III
+Mayapada Hospital Surabaya;2026;PLASTIC SURGERY - DR. BETA SUBAKTI NATA'ATMADJA / SP. BP-RE (K) / FICS;Special III;;Secondary Breast Reduction

@@ -58,6 +58,36 @@ Kolom: `service_code | kategori_harga | nama_layanan | golongan | kelas_kamar | 
 - Tambahan mapping kelas: `TARIF (RP)`, `TARIF (RP) PERHARI`, `TARIF (RP) PER 1 X PERTEMUAN`, `JUMLAH (RP)`, `HARGA (RP)` → `UMUM/NON-KELAS`.
 - `rumah_sakit` mengikuti daftar nama master; `nama_group`: Primaya, Siloam, Mayapada, Eka, Premier; `tahun` 2026.
 
+## Upload & hapus di Supabase (`db_buku_tarif_phase 5/`)
+Folder `db_buku_tarif_phase 5/` di root = folder kerja upload, siap disalin apa adanya
+(tambahkan `.env` sendiri): script `upload_tarif.py`, `upload_golongan.py`, `hapus_tarif.py`,
+`hapus_upload.py` + salinan CSV `db ready - tarif` & `db ready - penggolongan` dari `csv/`.
+Bedanya dengan `csv/`: specialty Mayapada Surabaya yang berisi koma ditulis dengan " / "
+(`upload_golongan.py` menolak koma di specialty), mis. `GENERAL SURGERY - DR. ALEXANDER SURYA
+AGUNG / SPB / FINACS / FICS`. Folder hasil parsing (`csv/`, `db ready - *`) tidak diubah.
+
+```
+db_buku_tarif_phase 5\
+  .env  upload_tarif.py  upload_golongan.py  hapus_tarif.py  hapus_upload.py
+  db ready - tarif\*.csv
+  db ready - penggolongan\*.csv
+```
+Kredensial di `.env`: `SHARDS`, `SHARD_<n>_URL`, `SHARD_<n>_SERVICE_KEY`, `GOLONGAN_URL`,
+`GOLONGAN_SERVICE_KEY`. Tanpa argumen path, script memakai kedua folder itu.
+
+```bash
+python hapus_tarif.py --cek              # tarif_v2 vs CSV: OK / BERMASALAH / TIDAK ADA (semua shard)
+python hapus_tarif.py --cek --execute    # hapus hanya RS + tahun yang BERMASALAH
+python hapus_tarif.py --rs "Mayapada Hospital Bandung" --tahun 2026 [--execute]   # manual per RS
+python upload_tarif.py --dry-run         # lalu: python upload_tarif.py
+python upload_golongan.py --dry-run      # lalu: python upload_golongan.py
+python hapus_upload.py --tarif --golongan [--execute]   # hapus semua RS + tahun di CSV (tarif & golongan)
+```
+`upload_*.py` membaca CSV `;` maupun `,`, dan menerima file, folder, atau pola glob.
+Yang dihapus: baris `tarif_v2` RS + tahun itu (tahun lain tidak disentuh), filter
+`layanan_ref` / `kategori_ref` / `kelas_kamar_ref` yang tidak dipakai lagi, RS di
+`rumah_sakit_ref` & `rumahsakit` bila sudah tanpa data, lalu `refresh_filters()`.
+
 ## Parser yang dipakai
 
 | RS | PDF | Parser | Harga terbaca / harga terlihat di PDF |
