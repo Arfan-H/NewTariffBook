@@ -70,6 +70,12 @@ python upload_golongan.py "../csv/db ready - penggolongan" --dry-run
 python hapus_upload.py --tarif "../csv/db ready - tarif" --golongan "../csv/db ready - penggolongan"
 python hapus_upload.py --tarif "../csv/db ready - tarif" --golongan "../csv/db ready - penggolongan" --execute
 ```
+Khusus tarif per RS (`hapus_tarif.py`, semua shard dicek):
+```bash
+python hapus_tarif.py --cek "../csv/db ready - tarif"            # banding database vs CSV: OK / BERMASALAH / TIDAK ADA
+python hapus_tarif.py --cek "../csv/db ready - tarif" --execute  # hapus hanya RS + tahun yang BERMASALAH
+python hapus_tarif.py --rs "Mayapada Hospital Bandung" --tahun 2026 [--execute]   # manual per nama RS
+```
 `upload_*.py` membaca CSV `;` maupun `,` dan menerima file, folder, atau pola glob.
 `hapus_upload.py` menghapus `tarif_v2` (RS + tahun di CSV; tahun lain tidak disentuh), filter
 `layanan_ref` / `kategori_ref` / `kelas_kamar_ref` yang hanya dipakai data itu, RS di
