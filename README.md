@@ -58,10 +58,13 @@ Kolom: `service_code | kategori_harga | nama_layanan | golongan | kelas_kamar | 
 - Tambahan mapping kelas: `TARIF (RP)`, `TARIF (RP) PERHARI`, `TARIF (RP) PER 1 X PERTEMUAN`, `JUMLAH (RP)`, `HARGA (RP)` → `UMUM/NON-KELAS`.
 - `rumah_sakit` mengikuti daftar nama master; `nama_group`: Primaya, Siloam, Mayapada, Eka, Premier; `tahun` 2026.
 
-## Upload & hapus di Supabase (`scripts/`)
-Salin isi `scripts/` (`upload_tarif.py`, `upload_golongan.py`, `hapus_tarif.py`, `hapus_upload.py`)
-ke satu folder bersama `.env` dan folder `db ready - tarif` & `db ready - penggolongan`
-(isi `csv/`), mis.:
+## Upload & hapus di Supabase (`db_buku_tarif_phase 5/`)
+Folder `db_buku_tarif_phase 5/` di root = folder kerja upload, siap disalin apa adanya
+(tambahkan `.env` sendiri): script `upload_tarif.py`, `upload_golongan.py`, `hapus_tarif.py`,
+`hapus_upload.py` + salinan CSV `db ready - tarif` & `db ready - penggolongan` dari `csv/`.
+Bedanya dengan `csv/`: specialty Mayapada Surabaya yang berisi koma ditulis dengan " / "
+(`upload_golongan.py` menolak koma di specialty), mis. `GENERAL SURGERY - DR. ALEXANDER SURYA
+AGUNG / SPB / FINACS / FICS`. Folder hasil parsing (`csv/`, `db ready - *`) tidak diubah.
 
 ```
 db_buku_tarif_phase 5\

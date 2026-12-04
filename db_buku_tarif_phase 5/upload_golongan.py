@@ -16,7 +16,7 @@ semua buku memakai nilai yang sama di filter dan urutan.
 Baris yang persis sama dengan yang sudah ada dilewati oleh database
 (golongan_operasi_unique), jadi upload ulang file yang sama tidak membuat dobel.
 
-Kredensial di scripts/.env (jangan di-commit):
+Kredensial di .env di folder yang sama dengan script ini (jangan di-commit):
     GOLONGAN_URL=https://xxxx.supabase.co
     GOLONGAN_SERVICE_KEY=eyJ...   # service_role key project golongan
 """
@@ -68,7 +68,7 @@ def main() -> None:
     load_env(Path(__file__).with_name(".env"))
     url, key = os.environ.get("GOLONGAN_URL"), os.environ.get("GOLONGAN_SERVICE_KEY")
     if not url or not key:
-        sys.exit("GOLONGAN_URL / GOLONGAN_SERVICE_KEY belum diisi di scripts/.env")
+        sys.exit("GOLONGAN_URL / GOLONGAN_SERVICE_KEY belum diisi di .env")
 
     rows = read_rows(expand_paths(args.csv))
     per_rs = Counter(r["rumah_sakit"] for r in rows)

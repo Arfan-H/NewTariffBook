@@ -20,7 +20,7 @@ Aturan shard:
   Kalau tidak ada yang muat, script berhenti sebelum menulis apa pun:
   buat shard baru dulu (atau pindahkan RS dengan scripts/move-hospital.js).
 
-Kredensial di scripts/.env (jangan di-commit):
+Kredensial di .env di folder yang sama dengan script ini (jangan di-commit):
     SHARDS=1,2
     SHARD_1_URL=https://xxxx.supabase.co
     SHARD_1_SERVICE_KEY=eyJ...   # service_role key (anon tidak boleh menulis karena RLS)
@@ -55,7 +55,7 @@ UNIQUE_COLS = "rumah_sakit_id,kategori_id,kelas_kamar_id,layanan_id,tahun,tarif"
 
 
 def load_env(path: Path) -> None:
-    """KEY=VALUE per baris dari scripts/.env; variabel yang sudah ada menang."""
+    """KEY=VALUE per baris dari .env (folder script ini); variabel yang sudah ada menang."""
     if not path.exists():
         return
     for line in path.read_text().splitlines():
@@ -68,7 +68,7 @@ def load_env(path: Path) -> None:
 def shard_config() -> dict:
     ids = [s.strip() for s in os.environ.get("SHARDS", "").split(",") if s.strip()]
     if not ids:
-        sys.exit("SHARDS belum diisi di scripts/.env (contoh: SHARDS=1,2)")
+        sys.exit("SHARDS belum diisi di .env (contoh: SHARDS=1,2)")
     config = {}
     for sid in ids:
         url = os.environ.get(f"SHARD_{sid}_URL")

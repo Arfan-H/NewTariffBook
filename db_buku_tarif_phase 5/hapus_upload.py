@@ -24,7 +24,7 @@ Yang dihapus:
     golongan_operasi: baris dengan rumah_sakit = RS di CSV (+ tahun bila tabelnya
     punya kolom tahun).
 
-Kredensial sama dengan upload_tarif.py / upload_golongan.py (scripts/.env).
+Kredensial sama dengan upload_tarif.py / upload_golongan.py (.env di folder yang sama).
 """
 import argparse
 import os
@@ -156,7 +156,7 @@ def main() -> None:
         targets = read_targets(args.golongan, need_tahun=False)
         url, key = os.environ.get("GOLONGAN_URL"), os.environ.get("GOLONGAN_SERVICE_KEY")
         if not url or not key:
-            sys.exit("GOLONGAN_URL / GOLONGAN_SERVICE_KEY belum diisi di scripts/.env")
+            sys.exit("GOLONGAN_URL / GOLONGAN_SERVICE_KEY belum diisi di .env")
         gol_db = create_client(url, key)
         gol_plan = plan_golongan(gol_db, targets)
 
