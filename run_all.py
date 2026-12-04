@@ -11,7 +11,8 @@ Menjalankan pipeline lengkap untuk semua PDF tarif yang ada di repo:
     hasil yang sudah diselesaikan) di root (common/build_alert.py), lalu semua file db ready
     disalin (copy) ke folder "db ready - ALL" di root
 
-Tidak dikerjakan (sesuai permintaan): folder "Mitra Keluarga", "Siloam Hospitals/gambar",
+Mitra Keluarga (sumber Excel) dijalankan terpisah: "Mitra Keluarga/parser/run_mika.py".
+Tidak dikerjakan (sesuai permintaan): "Siloam Hospitals/gambar",
 dan PDF yang butuh OCR / ekstraksi gambar.
 
 Pemakaian:

@@ -55,6 +55,731 @@ B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   5. Catatan pengecekan manual: -
 
 ########################################################################
+# Mitra Keluarga Bekasi Barat  (Mitra Keluarga/output/2027_Mitra Keluarga Bekasi Barat.json)
+########################################################################
+A. PERUBAHAN BESAR TERHADAP PDF
+  -
+B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
+  1. Harga janggal dalam satu item (<20% / >5x median kelas lain): -
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
+  3. Kode item sama untuk nama berbeda (halaman sama) (16):
+    - hal. 20 kode KOND000001: Spesialis / SubSpesialis/Konsultan
+    - hal. 20 kode KONA000002: IGD / Klinik Dokter Umum
+    - hal. 20 kode KONA000001: Klinik Dokter Spesialis / Klinik Dokter SubSpesialis
+    - hal. 20 kode KONA000011: Konsultasi Dokter Gigi MCU / Konsultasi Dokter Spesialis MCU
+    - hal. 20 kode KONA000015: Telekonsultasi Spesialis / Telekonsultasi SubSpesialis
+    - hal. 20 kode KONA000016: Konsultasi Spesialis Anastesi OnCall di IGD (MN) / Konsultasi Spesialis OnCall di IGD (MN)
+    - hal. 20 kode KONA000017: Konsultasi Spesialis Anastesi OnCall di IGD (OS) / Konsultasi Spesialis OnCall di IGD (OS)
+    - hal. 21 kode RUAB010001: Bayi Gemelli / Bayi Tunggal / KAMAR BERSALIN
+    - hal. 21 kode RUAA050004: Jasa Perawatan / KAMAR BERSALIN
+    - hal. 22 kode RUAB010002: Gol. 1 Kecil / Gol. 10 Khusus III / Gol. 2 Sedang / Gol. 5 Besar 1 (IIIA) / Gol. 6 Besar 2 (IIIB) / Gol. 8 Khusus I / Gol. 9 Khusus II
+    - hal. 22 kode OPRD990001: Gol. 1 Kecil / Gol. 10 Khusus III / Gol. 2 Sedang / Gol. 5 Besar 1 (IIIA) / Gol. 6 Besar 2 (IIIB) / Gol. 8 Khusus I / Gol. 9 Khusus II
+    - hal. 23 kode RUAB010002: Gol. 1 Kecil / Gol. 10 Khusus III / Gol. 2 Sedang / Gol. 5 Besar 1 (IIIA) / Gol. 6 Besar 2 (IIIB) / Gol. 8 Khusus I / Gol. 9 Khusus II
+    - hal. 23 kode OPRD990001: Gol. 1 Kecil / Gol. 10 Khusus III / Gol. 2 Sedang / Gol. 5 Besar 1 (IIIA) / Gol. 6 Besar 2 (IIIB) / Gol. 8 Khusus I / Gol. 9 Khusus II
+    - hal. 24 kode RUAB010002: Gol. 1 Kecil / Gol. 10 Khusus III / Gol. 2 Sedang / Gol. 5 Besar 1 (IIIA) / Gol. 6 Besar 2 (IIIB) / Gol. 8 Khusus I / Gol. 9 Khusus II
+    - hal. 24 kode OPRD990001: Gol. 1 Kecil / Gol. 10 Khusus III / Gol. 2 Sedang / Gol. 5 Besar 1 (IIIA) / Gol. 6 Besar 2 (IIIB) / Gol. 8 Khusus I / Gol. 9 Khusus II
+    - hal. 25 kode OPRD990001: Gol. 1 Kecil / Gol. 10 Khusus III / Gol. 5 Besar 1 (IIIA) / Gol. 6 Besar 2 (IIIB) / Gol. 8 Khusus I / Gol. 9 Khusus II
+  4. Item tanpa tarif sama sekali ([NO TARIFF]) (1):
+    - hal. 26 KMBF020009 Partus oleh Bidan
+  5. Catatan pengecekan manual: -
+C. SHEET EXCEL DILEWATI / CATATAN PARSER
+  - FASILITAS KAMAR: dilewati (bukan tabel tarif)
+  - KETENTUAN TINDAKAN OPERASI: dilewati (bukan tabel tarif)
+  - KETENTUAN TINDAKAN MEDIS LAIN: dilewati (bukan tabel tarif)
+
+########################################################################
+# Mitra Keluarga Bekasi Timur  (Mitra Keluarga/output/2027_Mitra Keluarga Bekasi Timur.json)
+########################################################################
+A. PERUBAHAN BESAR TERHADAP PDF
+  -
+B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
+  1. Harga janggal dalam satu item (<20% / >5x median kelas lain): -
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
+  3. Kode item sama untuk nama berbeda (halaman sama) (15):
+    - hal. 4 kode KONA000001: Konsultasi Konsultan / Konsultasi Spesialis / Konsultasi Sub Spesialis
+    - hal. 4 kode KONA000002: Konsultasi Umum IGD / Konsultasi Umum Poli Umum
+    - hal. 4 kode KONA000004: Konsultasi Laktasi Bidan / Konsultasi Laktasi Spesialis
+    - hal. 4 kode KONA000011: Konsultasi Dokter Gigi Umum MCU / Konsultasi Dokter Spesialis MCU
+    - hal. 4 kode KONA000008: Konsultasi Spesialis OnCall di IGD - Spesialis / Konsultasi Spesialis OnCall di IGD - Spesialis Anestesi
+    - hal. 4 kode KONA000015: Telekonsultasi Dokter Konsultan / Telekonsultasi Dokter Spesialis / Telekonsultasi Dokter Sub Spesialis
+    - hal. 4 kode KONA000016: Konsultasi Spesialis OnCall di IGD (MN) - Spesialis / Konsultasi Spesialis OnCall di IGD (MN) - Spesialis Anestesi
+    - hal. 4 kode KONA000017: Konsultasi Spesialis OnCall di IGD (OS) - Spesialis / Konsultasi Spesialis OnCall di IGD (OS) - Spesialis Anestesi
+    - hal. 5 kode KOND000001: Konsultasi Konsultan Rawat Inap / Konsultasi Spesialis Rawat Inap / Konsultasi Sub Spesialis Rawat Inap
+    - hal. 72 kode BUMD: Drainase Abses Sedang / Laparoskopi Eksplorasi + Appendektomi
+    - hal. 73 kode UROD: ESWL + RPG (Narkose) / Eksplorasi Penis / Repair Prolaps Organ Panggul / Sistografi / Sistoskopi Hidrodistensi
+    - hal. 74 kode BOND: Diseksi Inguinal / Hemi Mandibulektomi / Laparoskopi BCS + Diseksi Axilla / Laparoskopi Tiroidektomi TOETVA ( Transoral Endoscopic Thyroidectomy Vestibular Approach ) / Minimal Invasive Breast Surgery / STSG > 20 cm / Vacuum Assisted Breast Biopsy ( VABB ) / Wide Eksisi Tumor > 20 cm / Wide Eksisi Tumor dengan Amputasi Ektremitas
+    - hal. 77 kode BDAD: Reseksi Teratoma/ Ovarium/ Neuroblastoma / Reseksi Tumor Retroperitoneal / Uretroskopi
+    - hal. 81 kode THTD: Adenoidektomi dengan Plasma Coblation / Biopsi Tumor Nasofaring dengan Endoskopi / Drug Induced Sleep Evaluation / Tonsilektomi dengan Plasma Coblation
+    - hal. 90 kode BTKD: Angiography / Venography / Angioplasty / Venoplasty / Endovascular Coiling / Minimally Invasive Cardiac Surgery (MICS) Pericardiotomy Windows
+  4. Item tanpa tarif sama sekali ([NO TARIFF]): -
+  5. Catatan pengecekan manual: -
+C. SHEET EXCEL DILEWATI / CATATAN PARSER
+  - TARIF & FASILITAS KAMAR RAWAT: dilewati (bukan tabel tarif)
+  - KETENTUAN UANG MUKA: dilewati (bukan tabel tarif)
+  - PERKIRAAN BIAYA  PERSALINAN: dilewati (bukan tabel tarif)
+  - PERKIRAAN BIAYA TIND OBSGYN VK : dilewati (bukan tabel tarif)
+  - KETENTUAN OPERASI BEDAH UMUM: dilewati (bukan tabel tarif)
+  - KETENTUAN TINDK ENDOSKOPI: dilewati (bukan tabel tarif)
+  - KETENTUAN TINDK OBGYN DI VK: dilewati (bukan tabel tarif)
+  - KETENTUAN TINDK ANGIOGRAFI: dilewati (bukan tabel tarif)
+  - TARIF PBO SPESIALIS: dilewati (bukan tabel tarif)
+  - TARIF PBO BEDAH ORTHOPEDI: dilewati (bukan tabel tarif)
+  - TARIF PBO BEDAH ORTHOPEDI SUBSP: dilewati (bukan tabel tarif)
+  - TARIF PBO BEDAH SARAF: dilewati (bukan tabel tarif)
+  - TARIF PBO BEDAH THORAX: dilewati (bukan tabel tarif)
+  - TARIF ANGIOGRAFI JANTUNG: dilewati (judul 'PERKIRAAN BIAYA ANGIOGRAFI SPESIALIS JANTUNG')
+  - TARIF ANGIOGRAFI SARAF: dilewati (judul 'PERKIRAAN BIAYA ANGIOGRAFI SPESIALIS SARAF')
+  - TARIF ANGIOGRAFI BEDAH VASKULER: dilewati (judul 'PERKIRAAN BIAYA ANGIOGRAFI SPESIALIS BEDAH VASKULER')
+  - TARIF ANGIOGRAFI BEDAH THORAX: dilewati (judul 'PERKIRAAN BIAYA ANGIOGRAFI SPESIALIS BEDAH THORAX')
+  - TARIF ANGIOGRAFI BEDAH SARAF: dilewati (judul 'PERKIRAAN BIAYA ANGIOGRAFI SPESIALIS BEDAH SARAF')
+  - TARIF ANGIOGRADI RAD INTERVENSI: dilewati (judul 'PERKIRAAN BIAYA ANGIOGRAFI RADIOLOGI INTERVENSI')
+
+########################################################################
+# Mitra Keluarga Bina Husada  (Mitra Keluarga/output/2027_Mitra Keluarga Bina Husada.json)
+########################################################################
+A. PERUBAHAN BESAR TERHADAP PDF
+  -
+B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
+  1. Harga janggal dalam satu item (<20% / >5x median kelas lain): -
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
+  3. Kode item sama untuk nama berbeda (halaman sama) (8):
+    - hal. 7 kode RUAB010002: BESAR 1 / BESAR 2 / KECIL / KHUSUS 1 / KHUSUS 2 / KHUSUS 3 / MINOR / SEDANG
+    - hal. 7 kode OPRD990001: OPRD990007 OPRD990009 OPRD990015 OPRD990016 OPRD990017 OPRD990018 - BESAR 1 / OPRD990007 OPRD990009 OPRD990015 OPRD990016 OPRD990017 OPRD990018 - BESAR 2 / OPRD990007 OPRD990009 OPRD990015 OPRD990016 OPRD990017 OPRD990018 - KECIL / OPRD990007 OPRD990009 OPRD990015 OPRD990016 OPRD990017 OPRD990018 - KHUSUS 1 / OPRD990007 OPRD990009 OPRD990015 OPRD990016 OPRD990017 OPRD990018 - KHUSUS 2 / OPRD990007 OPRD990009 OPRD990015 OPRD990016 OPRD990017 OPRD990018 - KHUSUS 3 / OPRD990007 OPRD990009 OPRD990015 OPRD990016 OPRD990017 OPRD990018 - MINOR / OPRD990007 OPRD990009 OPRD990015 OPRD990016 OPRD990017 OPRD990018 - SEDANG
+    - hal. 7 kode OPRD990003: HONOR DOKTER ANESTESI / OPRD990008 OPRD990010 - BESAR 1 / OPRD990008 OPRD990010 - BESAR 2 / OPRD990008 OPRD990010 - KECIL / OPRD990008 OPRD990010 - KHUSUS 1 / OPRD990008 OPRD990010 - KHUSUS 2 / OPRD990008 OPRD990010 - KHUSUS 3 / OPRD990008 OPRD990010 - MINOR / OPRD990008 OPRD990010 - SEDANG
+    - hal. 7 kode OPRD990006: BESAR 1 / BESAR 2 / HONOR Dokter Anak (Melahirkan) / KECIL / KHUSUS 1 / KHUSUS 2 / KHUSUS 3 / MINOR / SEDANG
+    - hal. 7 kode OPRD990012: BESAR 1 / BESAR 2 / KHUSUS 1 / KHUSUS 2 / KHUSUS 3 / SEDANG
+    - hal. 10 kode KOND000001: Konsultasi/ Visite Spesialis Rawat Inap / Konsultasi/ Visite Sub Spesialis Rawat Inap
+    - hal. 10 kode KONA000001: Konsultasi Spesialis / Konsultasi SubSpesialis
+    - hal. 10 kode KONA000002: Konsultasi Poli Umum / Konsultasi dr umum IGD
+  4. Item tanpa tarif sama sekali ([NO TARIFF]): -
+  5. Catatan pengecekan manual: -
+C. SHEET EXCEL DILEWATI / CATATAN PARSER
+  - COVER: dilewati (bukan tabel tarif)
+  - DAFTAR ISI: dilewati (bukan tabel tarif)
+  - Ketentuan Adm : dilewati (bukan tabel tarif)
+  - Fasilitas Kamar Perawatan: dilewati (bukan tabel tarif)
+  - Peraturan Tindakan Operasi: dilewati (bukan tabel tarif)
+
+########################################################################
+# Mitra Keluarga Bintaro  (Mitra Keluarga/output/2027_Mitra Keluarga Bintaro.json)
+########################################################################
+A. PERUBAHAN BESAR TERHADAP PDF
+  -
+B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
+  1. Harga janggal dalam satu item (<20% / >5x median kelas lain): -
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
+  3. Kode item sama untuk nama berbeda (halaman sama) (14):
+    - hal. 6 kode KONA000001: Konsultasi Spesialis / Konsultasi Spesialis (Konsulen) / Konsultasi Spesialis (Sub Spesialis) / Konsultasi Spesialis dr. Edwin P. H. Simatupang Sp.PD-KGH. / Konsultasi Spesialis dr. Yahya Berkahanto Sp.JP.
+    - hal. 6 kode KONA000002: Konsultasi Umum (IGD) / Konsultasi Umum Poli Umum
+    - hal. 6 kode KONA000006: Konsultasi Psikologi per Jam / Konsultasi Psikologi per Jam Liza Marielly Djaprie M.Psi.
+    - hal. 6 kode KONA000008: Konsultasi Spesialis Oncall IGD / Konsultasi Spesialis Oncall IGD (Konsulen)
+    - hal. 6 kode KONA000015: Telekonsultasi Dokter Spesialis / Telekonsultasi Dokter Sub Spesialis
+    - hal. 6 kode KOND000001: Konsultasi Rawat Inap / Konsultasi Rawat Inap (Konsulen) / Konsultasi Rawat Inap (Sub Spesialis)
+    - hal. 6 kode KOND000002: Konsultasi Intensive Care / Konsultasi NICU
+    - hal. 7 kode KONA000001: Konsultasi Rawat Jalan / Konsultasi Rawat Jalan - dr. Teuku Adifitrian, Sp.BP-RE
+    - hal. 7 kode KONA000008: Konsultasi Spesialis On Call IGD / Konsultasi Spesialis On Call IGD - dr. Teuku Adifitrian, Sp.BP-RE
+    - hal. 42 kode BDVJ000011: FNAB (Fine Needle Aspiration Biopsi) / FNAB (Fine Needle Aspiration Biopsy )
+    - hal. 47 kode DIAA000010: USG Non Obsgyn Di Poli / USG Non Obsgyn Di Poli dr. Harris M Banadji Sp.U / USG Non Obsgyn Di Poli dr. Virly Nanda Muzellina Sp.PD-KGEH. / USG Non Obsgyn Di Poli dr. Yudhistira Pradnyan Kloping Sp.U,M.Ked.Klin
+    - hal. 47 kode DIAA000011: USG Obsgyn / USG Obsgyn dr. Erdiyan Astato Sp.OG (K)FM
+    - hal. 47 kode DIAA000014: USG Transvaginal / USG Transvaginal dr. Erdiyan Astato Sp.OG (K)FM
+    - hal. 47 kode DIAA000119: USG Ginekologi / USG Ginekologi dr. Erdiyan Astato Sp.OG (K)FM
+  4. Item tanpa tarif sama sekali ([NO TARIFF]): -
+  5. Catatan pengecekan manual: -
+C. SHEET EXCEL DILEWATI / CATATAN PARSER
+  - COVER: dilewati (bukan tabel tarif)
+  - DAFTAR ISI: dilewati (bukan tabel tarif)
+  - FASILITAS KAMAR: dilewati (bukan tabel tarif)
+  - ATURAN OPERASI: dilewati (bukan tabel tarif)
+
+########################################################################
+# Mitra Keluarga Cibubur  (Mitra Keluarga/output/2027_Mitra Keluarga Cibubur.json)
+########################################################################
+A. PERUBAHAN BESAR TERHADAP PDF
+  -
+B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
+  1. Harga janggal dalam satu item (<20% / >5x median kelas lain) (1):
+    - hal. 9 LABA371400 TSH Neonatus (R) | EKSEKUTIF = 125.000 (median kelas lain 1.024.500)
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
+  3. Kode item sama untuk nama berbeda (halaman sama) (7):
+    - hal. 6 kode KONA000001: - Konsultasi Spesialis / - Konsultasi Spesialis (Konsultan)
+    - hal. 6 kode KONA000002: - Konsultasi Umum (IGD) / - Konsultasi Umum (Poli Umum)
+    - hal. 6 kode KONA000004: - Konsultasi Laktasi Bidan / - Konsultasi Laktasi Spesialis
+    - hal. 6 kode KONA000008: - Konsultasi Spesialis OnCall di IGD / - Konsultasi Spesialis OnCall di IGD (Konsultan)
+    - hal. 6 kode KOND000001: - Konsultasi Spesialis Neonatologi (NICU) / - Konsultasi Spesialis Rawat Inap / - Konsultasi Spesialis Rawat Inap (Konsultan)
+    - hal. 60 kode RUAB010002: 1 ( KECIL ) / 10 ( KHUSUS 3 ) / 2 ( SEDANG ) / 5 ( BESAR 1 ) / 6 ( BESAR 2 ) / 8 ( KHUSUS 1 ) / 9 ( KHUSUS 2 ) / M (MINOR)
+    - hal. 60 kode OPRD990007: 1 ( KECIL ) / 10 ( KHUSUS 3 ) / 2 ( SEDANG ) / 5 ( BESAR 1 ) / 6 ( BESAR 2 ) / 8 ( KHUSUS 1 ) / 9 ( KHUSUS 2 ) / M (MINOR)
+  4. Item tanpa tarif sama sekali ([NO TARIFF]): -
+  5. Catatan pengecekan manual: -
+C. SHEET EXCEL DILEWATI / CATATAN PARSER
+  - COVER: dilewati (bukan tabel tarif)
+  - DAFTAR ISI : dilewati (bukan tabel tarif)
+  - FASILITAS KAMAR: dilewati (bukan tabel tarif)
+  - ATURAN TINDAKAN: dilewati (bukan tabel tarif)
+
+########################################################################
+# Mitra Keluarga Cikarang  (Mitra Keluarga/output/2027_Mitra Keluarga Cikarang.json)
+########################################################################
+A. PERUBAHAN BESAR TERHADAP PDF
+  -
+B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
+  1. Harga janggal dalam satu item (<20% / >5x median kelas lain): -
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
+  3. Kode item sama untuk nama berbeda (halaman sama) (4):
+    - hal. 7 kode KOND000001: Konsultasi Spesialis Rawat Inap / Konsultasi Spesialis Rawat Inap (Bedah Syaraf) / Konsultasi Spesialis Rawat Inap (Sub spesialis & Konsultan)
+    - hal. 7 kode KONA000001: Konsultasi Spesialis / Konsultasi Spesialis (Sub Spesialis & Konsultan)
+    - hal. 7 kode KONA000002: Konsultasi Umum / Konsultasi Umum (IGD)
+    - hal. 7 kode KONA000015: Telekonsultasi Dokter Spesialis / Telekonsultasi Dokter Spesialis (Sub Spesialis)
+  4. Item tanpa tarif sama sekali ([NO TARIFF]): -
+  5. Catatan pengecekan manual: -
+C. SHEET EXCEL DILEWATI / CATATAN PARSER
+  - COVER: dilewati (bukan tabel tarif)
+  - DAFTAR ISI: dilewati (bukan tabel tarif)
+  - 1. FASILITAS KAMAR: dilewati (bukan tabel tarif)
+  - 2. KETENTUAN OPERASI: dilewati (bukan tabel tarif)
+  - tarif obgyn tambahan 2022: dilewati (sheet tersembunyi)
+  - tarif kulit tambahan2022: dilewati (sheet tersembunyi)
+  - JANTUNG: dilewati (sheet tersembunyi)
+  - NAMA OPERASI: dilewati (sheet tersembunyi)
+  - DOBU STRESS TEST: dilewati (sheet tersembunyi)
+  - tarif radiologi tambahan2022(3): dilewati (sheet tersembunyi)
+  - tarif rad tambahan2022: dilewati (sheet tersembunyi)
+  - tarif PA tambahan 2022: dilewati (sheet tersembunyi)
+  - tarif PA tambahan 2022(2): dilewati (sheet tersembunyi)
+  - tarif lab tambahan2022(4): dilewati (sheet tersembunyi)
+  - tarif lab tambahan2022(5): dilewati (sheet tersembunyi)
+
+########################################################################
+# Mitra Keluarga Depok  (Mitra Keluarga/output/2027_Mitra Keluarga Depok.json)
+########################################################################
+A. PERUBAHAN BESAR TERHADAP PDF
+  -
+B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
+  1. Harga janggal dalam satu item (<20% / >5x median kelas lain) (1):
+    - hal. 12 LABA381300 Progesteron 17-OH Neonatus (R) | RAWAT JALAN / ODC / KELAS III = 299.000 (median kelas lain 1.515.000)
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
+  3. Kode item sama untuk nama berbeda (halaman sama) (6):
+    - hal. 7 kode KOND000001: Konsultasi Spesialis Rawat Inap / Konsultasi Spesialis Rawat Inap (Subspesialis)
+    - hal. 7 kode KOND000002: Konsultasi Intensive Care ICU / Konsultasi Intensive Care NICU
+    - hal. 7 kode KONA000001: Konsultasi Spesialis / Konsultasi Spesialis (Subspesialis)
+    - hal. 7 kode KONA000002: Konsultasi Umum / Konsultasi Umum IGD
+    - hal. 62 kode RUAB010002: Golongan Besar 1 (Grade 5) / Golongan Besar 2 (Grade 6) / Golongan Kecil (Grade 1) / Golongan Khusus 1 (Grade 8) / Golongan Khusus 2 (Grade 9) / Golongan Khusus 3 (Grade 10) / Golongan Minor (Grade M) / Golongan Sedang 1 (Grade 2)
+    - hal. 62 kode OPRD990001: Golongan Besar 1 (Grade 5) / Golongan Besar 2 (Grade 6) / Golongan Kecil (Grade 1) / Golongan Khusus 1 (Grade 8) / Golongan Khusus 2 (Grade 9) / Golongan Khusus 3 (Grade 10) / Golongan Minor (Grade M) / Golongan Sedang 1 (Grade 2)
+  4. Item tanpa tarif sama sekali ([NO TARIFF]): -
+  5. Catatan pengecekan manual: -
+C. SHEET EXCEL DILEWATI / CATATAN PARSER
+  - COVER: dilewati (bukan tabel tarif)
+  - DAFTAR ISI: dilewati (bukan tabel tarif)
+  - 1. FASILITAS KAMAR: dilewati (bukan tabel tarif)
+  - 4. KETENTUAN UANG MUKA: dilewati (bukan tabel tarif)
+  - 48. ATURAN OPERASI: dilewati (bukan tabel tarif)
+  - NTPK: dilewati (sheet tersembunyi)
+
+########################################################################
+# Mitra Keluarga Gading Serpong  (Mitra Keluarga/output/2027_Mitra Keluarga Gading Serpong.json)
+########################################################################
+A. PERUBAHAN BESAR TERHADAP PDF
+  -
+B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
+  1. Harga janggal dalam satu item (<20% / >5x median kelas lain): -
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
+  3. Kode item sama untuk nama berbeda (halaman sama) (4):
+    - hal. 16 kode KONA000016: Konsultasi Spesialis OnCall di IGD (MN) / Konsultasi Sub Spesialis OnCall di IGD (MN)
+    - hal. 16 kode KONA000017: Konsultasi Spesialis OnCall di IGD (OS) / Konsultasi SubSpesialis OnCall di IGD (OS)
+    - hal. 16 kode KONA000008: Konsultasi Spesialis OnCall di IGD / Konsultasi SubSpesialis OnCall di IGD
+    - hal. 60 kode NYRJ000050: Radiofrekuensi Lumbosakral USG/ C Arm / Radiofrekuensi Lumbosakral USG/C Arm
+  4. Item tanpa tarif sama sekali ([NO TARIFF]): -
+  5. Catatan pengecekan manual: -
+C. SHEET EXCEL DILEWATI / CATATAN PARSER
+  - DAFTAR ISI: dilewati (bukan tabel tarif)
+  - ATURAN TIND MEDIS: dilewati (bukan tabel tarif)
+
+########################################################################
+# Mitra Keluarga Grand Wisata  (Mitra Keluarga/output/2027_Mitra Keluarga Grand Wisata.json)
+########################################################################
+A. PERUBAHAN BESAR TERHADAP PDF
+  -
+B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
+  1. Harga janggal dalam satu item (<20% / >5x median kelas lain) (3):
+    - hal. 7 TINJ000073 Jasa Pendampingan Anestesi | PRESIDENT SUITE = 9.734.000 (median kelas lain 920.000)
+    - hal. 7 TINJ000073 Jasa Pendampingan Anestesi | SUITE = 9.450.000 (median kelas lain 920.000)
+    - hal. 31 LABA132000 Protein C (R) | EKSEKUTIF = 134.000 (median kelas lain 1.086.000)
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
+  3. Kode item sama untuk nama berbeda (halaman sama) (18):
+    - hal. 4 kode RUAB010001: Kamar Bersalin - Eksekutif / Kamar Bersalin - Junior Eksekutif / Kamar Bersalin - Kelas 1 / Kamar Bersalin - Kelas 2 / Kamar Bersalin - Kelas 3 / Kamar Bersalin - President Suite / Kamar Bersalin - Suite
+    - hal. 4 kode RUAA050004: Jasa Perawatan - Eksekutif / Jasa Perawatan - Junior Eksekutif / Jasa Perawatan - Kelas 1 / Jasa Perawatan - Kelas 2 / Jasa Perawatan - Kelas 3 / ODC / Jasa Perawatan - President Suite / Jasa Perawatan - Suite
+    - hal. 6 kode KOND000001: Konsultasi Spesialis Rawat Inap / Konsultasi Sub Spesialis Rawat Inap
+    - hal. 6 kode KOND000004: Konsultasi Dokter Umum (Ruang Intensive) / Konsultasi Dokter Umum (Ruang Non Intensive)
+    - hal. 6 kode KONA000001: Konsultasi Spesialis / Konsultasi Sub Spesialis
+    - hal. 6 kode KONA000002: Konsultasi Umum IGD / Konsultasi Umum Poli Umum
+    - hal. 32 kode PKTG020003: APTT / Creatinin / Darah Lengkap / Elektrolit (Na, K, Cl) / Glukosa Darah Sewaktu / Golongan Darah / Rhesus / Masa Pembekuan / Masa Pendarahan / Masa Protrombin / Operasi Besar / SGOT / SGPT / Ureum
+    - hal. 32 kode PKTG020004: Darah Rutin / Masa Pembekuan / Masa Pendarahan / Operasi Kecil / Urin Lengkap
+    - hal. 32 kode PKTG020005: Cholesterol Total / HDL Cholesterol / LDL Cholesterol / Paket Lemak / Trigliserida
+    - hal. 32 kode PKTG020006: Anti CMV IgG / Anti CMV IgM / Anti HSV-1 IgG / Anti HSV-1 IgM / Anti HSV-2 IgG / Anti HSV-2 IgM / Anti Rubella IgG / Anti Rubella IgM / Anti Toxoplasma IgG / Anti Toxoplasma IgM / Torch
+    - hal. 32 kode PKTG020007: Amphetamin / Kanabis/THC/Marijuana / Opiat / Morfin / Skrining NAPZA I
+    - hal. 32 kode PKTG020009: Amphetamin / Benzodiazepin / Cocaine / Kanabis/THC/Marijuana / Metamphetamin / Opiat / Morfin / Skrining NAPZA II
+    - hal. 32 kode PKTG020012: Anti Dengue IgG+IgM / Darah Lengkap / Demam Sederhana / WIDAL
+    - hal. 32 kode PKTG020013: Anti Dengue IgG+IgM / Darah Lengkap / Demam Lanjutan / Malaria / SGOT / SGPT / Urin Lengkap / WIDAL
+    - hal. 32 kode PKTG020014: Bilirubin Bayi / Darah Rutin / Glukosa Darah Sewaktu / Golongan Darah / Rhesus / Paket BBL / Skrining TSH Neonatus
+    - hal. 52 kode ENDB010001: EGD / EGD + Aff Stent / EGD + Biopsi / EGD + Ekstraksi Corpus Alienum / EGD + Polipektomi / Ligasi Varices Esofagus / Skleroterapi Varices Esofagus
+    - hal. 52 kode ENDB990003: Anuskopi- Rektoskopi / EGD / EGD + Aff Stent / EGD + Biopsi / EGD + Ekstraksi Corpus Alienum / EGD + Polipektomi / Kolonoskopi / Kolonoskopi + Biopsi / Kolonoskopi + Ekstraksi Corpus Alienum / Kolonoskopi + Polipektomi / Ligasi Hemoroid / Ligasi Varices Esofagus / Skleroterapi Varices Esofagus
+    - hal. 52 kode ENDB030001: Anuskopi- Rektoskopi / Kolonoskopi / Kolonoskopi + Biopsi / Kolonoskopi + Ekstraksi Corpus Alienum / Kolonoskopi + Polipektomi / Ligasi Hemoroid
+  4. Item tanpa tarif sama sekali ([NO TARIFF]): -
+  5. Catatan pengecekan manual: -
+C. SHEET EXCEL DILEWATI / CATATAN PARSER
+  - COVER: dilewati (bukan tabel tarif)
+  - DAFTAR ISI: dilewati (bukan tabel tarif)
+  - FASILITAS KAMAR PERAWATAN: dilewati (bukan tabel tarif)
+  - KRITERIA OPERASI: dilewati (bukan tabel tarif)
+  - KRITERIA TINDAKAN ENDOSKOPI: dilewati (bukan tabel tarif)
+
+########################################################################
+# Mitra Keluarga Kalideres  (Mitra Keluarga/output/2027_Mitra Keluarga Kalideres.json)
+########################################################################
+A. PERUBAHAN BESAR TERHADAP PDF
+  -
+B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
+  1. Harga janggal dalam satu item (<20% / >5x median kelas lain) (1):
+    - hal. 45 UMUE000006 Paket APD ( Perhari ) | RJ = 35.000 (median kelas lain 715.000)
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
+  3. Kode item sama untuk nama berbeda (halaman sama) (6):
+    - hal. 7 kode KONA000001: Konsultasi Spesialis / Konsultasi Subspesialis
+    - hal. 7 kode KONA000002: Konsultasi IGD / Konsultasi Poli Umum
+    - hal. 7 kode KONA000008: Konsultasi Spesialis OnCall di IGD / Konsultasi Subspesialis OnCall di IGD
+    - hal. 7 kode KONA000016: Konsultasi Subspesialis oncall di IGD (MN) / Konsultasi spesialis oncall di IGD (MN)
+    - hal. 7 kode KOND000001: Konsultasi Spesialis Rawat Inap / Konsultasi Subspesialis Rawat Inap
+    - hal. 42 kode ENDB990003: (Apabila Diperlukan) / JASA DOKTER ANESTESI
+  4. Item tanpa tarif sama sekali ([NO TARIFF]): -
+  5. Catatan pengecekan manual: -
+C. SHEET EXCEL DILEWATI / CATATAN PARSER
+  - COVER: dilewati (bukan tabel tarif)
+  - DAFTAR ISI: dilewati (bukan tabel tarif)
+  - PERATURAN TIND MEDIS: dilewati (bukan tabel tarif)
+  - FASILITAS  KAMAR: dilewati (bukan tabel tarif)
+
+########################################################################
+# Mitra Keluarga Kelapa Gading  (Mitra Keluarga/output/2027_Mitra Keluarga Kelapa Gading.json)
+########################################################################
+A. PERUBAHAN BESAR TERHADAP PDF
+  -
+B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
+  1. Harga janggal dalam satu item (<20% / >5x median kelas lain) (2):
+    - hal. 83 LABA221500 Beta Keton Darah | President Suite / Suite = 2.630.000 (median kelas lain 300.000)
+    - hal. 83 LABD405600 HapOnco Star Panel (R) | KELAS I / INT / IMC / IMA / NINT / PERINA / ISO = 3.400.000 (median kelas lain 33.500.000)
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
+  3. Kode item sama untuk nama berbeda (halaman sama) (9):
+    - hal. 5 kode RUAA050004: Jasa Perawatan - Executive / Jasa Perawatan - Kelas I/INT/PE/INA/ISO / Jasa Perawatan - Kelas II / Jasa Perawatan - Kelas III / Jasa Perawatan - President Suite / Jasa Perawatan - Suite / Jasa Perawatan - VIP/ICU/NICU/PICU
+    - hal. 7 kode KOND000001: Konsultasi Profesor Rawat Inap / Konsultasi Spesialis Rawat Inap / Konsultasi Spesialis Senior (>10 thn) / Konsultasi Sub Spesialis / Konsultan Rawat Inap / Konsultasi Sub Spesialis / Konsultan Senior (>10 thn)
+    - hal. 7 kode KONA000001: Konsultasi Profesor / Konsultasi Spesialis / Konsultasi Spesialis Senior (>10 thn) / Konsultasi Sub Spesialis / Konsultan / Konsultasi Sub Spesialis / Konsultan Senior (>10 thn)
+    - hal. 7 kode KONA000006: Konsultasi Psikolog Tumbuh Kembang / Konsultasi Psikologi Per Jam
+    - hal. 7 kode KONA000009: Konsultasi Profesor via Telp / Konsultasi Spesialis Senior (>10 thn) via Telp / Konsultasi Spesialis via Telp / Konsultasi Sub Spesialis / Konsultan Senior (>10 thn) via Telp / Konsultasi Sub Spesialis / Konsultan via Telp
+    - hal. 7 kode KONC000005: Konsultasi Dokter Gigi Spesialis / Konsultasi Dokter Gigi Spesialis (drg. Masita)
+    - hal. 8 kode KOND000001: Prof. Dr. Dante Saksono Harbuwono, Sp PD-KEMD, PhD / Prof. Dr. dr. H. Murdani A, SpPD KGEH
+    - hal. 8 kode KONA000001: Dr. Andito Wibisono, Sp OT FICS / Prof. Dr. Dante Saksono Harbuwono, Sp PD-KEMD, PhD / Prof. Dr. dr. H. Murdani A, SpPD KGEH
+    - hal. 102 kode BDGD010053: Laparoskopi Gastrostomi / Pasang Tenckhoff Kateter
+  4. Item tanpa tarif sama sekali ([NO TARIFF]): -
+  5. Catatan pengecekan manual: -
+C. SHEET EXCEL DILEWATI / CATATAN PARSER
+  - COVER: dilewati (bukan tabel tarif)
+  - DAFTAR ISI: dilewati (bukan tabel tarif)
+  - DAFTAR LAMPIRAN: dilewati (bukan tabel tarif)
+  - L.15.Peraturan Medis: dilewati (bukan tabel tarif)
+  - L.16.Peraturan medis Angi Endos: dilewati (bukan tabel tarif)
+  - L,17,Per.Medis Gigi Pedo&Knserv: dilewati (judul 'PERATURAN TINDAKAN MEDIS')
+
+########################################################################
+# Mitra Keluarga Kemayoran  (Mitra Keluarga/output/2027_Mitra Keluarga Kemayoran.json)
+########################################################################
+A. PERUBAHAN BESAR TERHADAP PDF
+  -
+B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
+  1. Harga janggal dalam satu item (<20% / >5x median kelas lain): -
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
+  3. Kode item sama untuk nama berbeda (halaman sama) (37):
+    - hal. 6 kode RUAA050004: Jasa Perawatan - Executive / Jasa Perawatan - Kelas I / Jasa Perawatan - Kelas II / Jasa Perawatan - Kelas III / Jasa Perawatan - President Suite / Jasa Perawatan - Suite
+    - hal. 8 kode KONA000001: Dr. dr. Alfiah Amiruddin, MD, MSurg / Konsultasi Spesialis / Konsultasi Spesialis (Konsultan) / Konsultasi Spesialis (Subspesialis) / Prof. Dr. dr. Maya Devita L, Sp.DV, FINS-DV, FAADV / dr. Andito Wibisono, Sp.OT(K) / dr. Fachrisal Ipang, Sp.OT(K) / dr. Roy Edward K, Sp.OT / dr. Sidharta Salim, Sp.PD
+    - hal. 8 kode KONA000002: Konsultasi Umum (IGD) / Konsultasi Umum (Poli Umum)
+    - hal. 8 kode KONA000004: Konsultasi Laktasi / Konsultasi Laktasi (Bidan)
+    - hal. 9 kode KOND000001: Konsultasi Rawat Inap (Konsultan) / Konsultasi Rawat Inap (Spesialis) / Konsultasi Rawat Inap (Subspesialis)
+    - hal. 9 kode KOND000002: Konsultasi Intensive Care / Konsultasi NICU
+    - hal. 9 kode KOND000001: Prof. Dr. dr. Maya Devita L, Sp.DV, FINS-DV, FAADV / dr. Roy Edward K, Sp.OT / dr. Sidharta Salim, Sp.PD
+    - hal. 17 kode BDGJ020000: Eksisi Besar / Eksisi Kecil / Eksisi Sedang
+    - hal. 42 kode SRFJ000000: Canalith Repositioning Therapy / Pengukuran Motor Threshold TMS
+    - hal. 45 kode RHBA000000: Dry Needling Area Besar / Dry Needling Area Kecil / Dry Needling Area Sedang
+    - hal. 64 kode ENDB020000: ERCP + Spinterotomi + Ekstraksi Batu + Stent / ERCP + Stent Replacement
+    - hal. 71 kode OPRD990001: BESAR / KECIL / KHUSUS I / KHUSUS II / KHUSUS III / SEDANG
+    - hal. 71 kode RUAB010002: BESAR / KECIL / KHUSUS I / KHUSUS II / KHUSUS III / SEDANG
+    - hal. 72 kode OPRD990001: BESAR / KHUSUS I / KHUSUS II / KHUSUS III / SEDANG
+    - hal. 72 kode RUAB010002: BESAR / KHUSUS I / KHUSUS II / KHUSUS III / SEDANG
+    - hal. 73 kode OPRD990001: BESAR / KECIL / KHUSUS I / KHUSUS II / KHUSUS III / SEDANG
+    - hal. 73 kode RUAB010002: BESAR / KECIL / KHUSUS I / KHUSUS II / KHUSUS III / SEDANG
+    - hal. 74 kode OPRD990001: BESAR / KECIL / KHUSUS I / KHUSUS II / KHUSUS III / SEDANG
+    - hal. 74 kode RUAB010002: BESAR / KECIL / KHUSUS I / KHUSUS II / KHUSUS III / SEDANG
+    - hal. 75 kode OPRD990001: BESAR / KECIL / KHUSUS I / KHUSUS II / KHUSUS III / SEDANG
+    - hal. 75 kode RUAB010002: BESAR / KECIL / KHUSUS I / KHUSUS II / KHUSUS III / SEDANG
+    - hal. 77 kode OPRD990001: BESAR / KECIL / KHUSUS I / KHUSUS II / KHUSUS III / SEDANG
+    - hal. 77 kode RUAB10002: BESAR / KECIL / KHUSUS I / KHUSUS II / KHUSUS III / SEDANG
+    - hal. 78 kode OPRD990001: BESAR / KECIL / KHUSUS I / KHUSUS II / KHUSUS III / SEDANG
+    - hal. 78 kode RUAB010002: BESAR / KECIL / KHUSUS I / KHUSUS II / KHUSUS III / SEDANG
+    - hal. 79 kode OPRD990001: BESAR / KECIL / KHUSUS I / KHUSUS II / KHUSUS III / SEDANG
+    - hal. 79 kode RUAB010002: BESAR / KECIL / KHUSUS I / KHUSUS II / KHUSUS III / SEDANG
+    - hal. 80 kode OPRD990001: BESAR / KECIL / KHUSUS I / KHUSUS II / KHUSUS III / SEDANG
+    - hal. 80 kode RUAB10002: BESAR / KECIL / KHUSUS I / KHUSUS II / KHUSUS III / SEDANG
+    - hal. 81 kode BPDD000000: Skin + Nipple Scarring + Mastectomy + Axillary Clearance + Breast Reconstruction / Wide Local Excision Breast Conserving Surgery
+    - hal. 81 kode RUAB010002: Sewa Kamar Operasi / Sewa Kamar Operasi Skin + Nipple Sparing Mastectomy + Scarless LD Flap + Axillary Clearance
+    - hal. 82 kode OPRD990001: BESAR / KECIL / KHUSUS / SEDANG
+    - hal. 82 kode RUAB10002: BESAR / KECIL / KHUSUS I / SEDANG
+    - hal. 87 kode BPLD000000: Debridement Kecil / Debridement Luas
+    - hal. 88 kode BSRD000000: Biopsi Tumor Stereotaktik Kompleks / Epidural Tumor Removal / Hemispherectomy / Innere Neurolyse Kompleks / Intradural Tumor Removal / Radiofrequency Thermocoagulatoin Intracranial / Temporal Lobectomy
+    - hal. 92 kode MATD000000: Eksisi Tumor Konjungtiva / Eksisi Tumor Palpebra
+    - hal. 94 kode BOTD000000: AFF K Wire / Amputasi Above Knee / Amputasi Arm / Amputasi Below Knee / Amputasi Fore Arm / Amputasi Jari Kaki 1 Jari / Amputasi Jari Tangan 1 Jari / Artrodesis Sendi / Autologous Bone Graft / Biopsi Vertebra / CTS/ Cubital Perarthroscopy / Closed Reduction Dislokasi Sendi / Crush Injury Repair / Eksisi Tophus / Finger Tip Injury Repair / Foot Osteotomy / Open Reduction Dislokasi Sendi / PCP Wire Colles / PCP Wire Supracondylar / Pain Management with USG Guided / Rekonstruksi Patela / Remove Implant Kompleks (Nail, Implant arthroplasty) / Repair Cartilage / Repair Nail Bed Laceration / Shrinkage Acl / Soft Tissue / Kontraktur Release / Tendon Lengthening
+  4. Item tanpa tarif sama sekali ([NO TARIFF]): -
+  5. Catatan pengecekan manual: -
+C. SHEET EXCEL DILEWATI / CATATAN PARSER
+  - COVER: dilewati (bukan tabel tarif)
+  - DAFTAR ISI: dilewati (bukan tabel tarif)
+  - 1B. KETENTUAN UANG MUKA: dilewati (bukan tabel tarif)
+  - 2. FASILITAS KAMAR: dilewati (bukan tabel tarif)
+  - 49. KETENTUAN TIND RUANG OK: dilewati (bukan tabel tarif)
+  - 50a.KETENTUAN TIND RUANG NON OK: dilewati (bukan tabel tarif)
+  - 50b. KETENTUAN TIND KMR BERSALI: dilewati (bukan tabel tarif)
+
+########################################################################
+# Mitra Keluarga Kenjeran  (Mitra Keluarga/output/2027_Mitra Keluarga Kenjeran.json)
+########################################################################
+A. PERUBAHAN BESAR TERHADAP PDF
+  -
+B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
+  1. Harga janggal dalam satu item (<20% / >5x median kelas lain) (1):
+    - hal. 57 UMUE000006 Paket APD | Rawat Jalan = 75.000 (median kelas lain 774.500)
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
+  3. Kode item sama untuk nama berbeda (halaman sama) (15):
+    - hal. 9 kode OPRD990001: GOL BESAR 1 / GOL BESAR 2 / GOL BESAR 3 / GOL KECIL / GOL KHUSUS 1 / GOL KHUSUS 2 / GOL KHUSUS 3 / GOL SEDANG 1 / GOL SEDANG 2 / GOL SEDANG 3
+    - hal. 9 kode OPRD990001: GOL BESAR 1 / GOL BESAR 2 / GOL BESAR 3 / GOL KECIL / GOL KHUSUS 1 / GOL KHUSUS 2 / GOL KHUSUS 3 / GOL SEDANG 1 / GOL SEDANG 2 / GOL SEDANG 3
+    - hal. 9 kode OPRD990001: GOL BESAR 1 / GOL BESAR 2 / GOL BESAR 3 / GOL KECIL / GOL KHUSUS 1 / GOL KHUSUS 2 / GOL KHUSUS 3 / GOL SEDANG 1 / GOL SEDANG 2 / GOL SEDANG 3 / GOL. CANGGIH
+    - hal. 9 kode OPRD990001: GOL BESAR 1 / GOL BESAR 2 / GOL BESAR 3 / GOL CANGGIH / GOL KECIL / GOL KHUSUS 1 / GOL KHUSUS 2 / GOL KHUSUS 3 / GOL SEDANG 1 / GOL SEDANG 2 / GOL SEDANG 3
+    - hal. 9 kode OPRD990001: GOL BESAR 1 / GOL CANGGIH / GOL KECIL / GOL KHUSUS 1 / GOL KHUSUS 2 / GOL KHUSUS 3 / GOL SEDANG 1
+    - hal. 9 kode OPRD990001: GOL BESAR 1 / GOL BESAR 2 / GOL BESAR 3 / GOL KECIL / GOL KHUSUS 1 / GOL KHUSUS 2 / GOL SEDANG 1
+    - hal. 9 kode OPRD990001: GOL BESAR 1 / GOL KECIL / GOL KHUSUS 1 / GOL KHUSUS 2 / GOL KHUSUS 3 / GOL SEDANG 1
+    - hal. 9 kode OPRD990001: GOL BESAR 1 / GOL KECIL / GOL KHUSUS 1 / GOL KHUSUS 2 / GOL SEDANG 1
+    - hal. 9 kode OPRD990001: GOL BESAR 1 / GOL CANGGIH / GOL KECIL / GOL KHUSUS 1 / GOL KHUSUS 2 / GOL KHUSUS 3 / GOL SEDANG 1
+    - hal. 9 kode OPRD990001: GOL BESAR 1 / GOL KECIL / GOL KHUSUS 1 / GOL SEDANG 1
+    - hal. 9 kode OPRD990001: GOL BESAR 1 / GOL BESAR 2 / GOL BESAR 3 / GOL KECIL / GOL KHUSUS 1 / GOL KHUSUS 2 / GOL SEDANG 1
+    - hal. 9 kode OPRD990001: GOL BESAR 1 / GOL BESAR 2 / GOL BESAR 3 / GOL KECIL / GOL KHUSUS 1 / GOL KHUSUS 2 / GOL SEDANG 1
+    - hal. 10 kode OPRD990001: GOL BESAR 1 / GOL BESAR 2 / GOL BESAR 3 / GOL KECIL / GOL KHUSUS 1 / GOL KHUSUS 2 / GOL SEDANG 1
+    - hal. 12 kode RUAB010002: GOL BESAR 1 / GOL BESAR 2 / GOL BESAR 3 / GOL CANGGIH / GOL KECIL / GOL KHUSUS 1 / GOL KHUSUS 2 / GOL KHUSUS 3 / GOL SEDANG 1 / GOL SEDANG 2 / GOL SEDANG 3
+    - hal. 13 kode KMBF020001: Partus Normal / Partus Normal (dr. Benediktus Arifin, Sp. OG (K))
+  4. Item tanpa tarif sama sekali ([NO TARIFF]): -
+  5. Catatan pengecekan manual: -
+C. SHEET EXCEL DILEWATI / CATATAN PARSER
+  - COVER: dilewati (bukan tabel tarif)
+  - DAFTAR ISI.: dilewati (bukan tabel tarif)
+  - ATURAN MEDIS: dilewati (bukan tabel tarif)
+  - ALL SERVICE.: dilewati (sheet tersembunyi)
+  - coba berjenjang: dilewati (sheet tersembunyi)
+  - Coba berjenjang Dokter Operator: dilewati (sheet tersembunyi)
+  - coba % berjenjang: dilewati (sheet tersembunyi)
+
+########################################################################
+# Mitra Keluarga Pamulang  (Mitra Keluarga/output/2027_Mitra Keluarga Pamulang.json)
+########################################################################
+A. PERUBAHAN BESAR TERHADAP PDF
+  -
+B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
+  1. Harga janggal dalam satu item (<20% / >5x median kelas lain): -
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
+  3. Kode item sama untuk nama berbeda (halaman sama) (7):
+    - hal. 4 kode RUAA050004: Jasa Perawatan - Bronze / Jasa Perawatan - Diamond / Jasa Perawatan - Gold / Jasa Perawatan - Platinum / Jasa Perawatan - Silver
+    - hal. 6 kode KOND000001: KONSULTASI RAWAT INAP / KONSULTASI RAWAT INAP (KONSULEN)
+    - hal. 6 kode KOND000002: KONSULTASI INTENSIVE CARE / KONSULTASI NICU
+    - hal. 6 kode KONA000001: KONSULTASI SPESIALIS / KONSULTASI SPESIALIS (KONSULTAN)
+    - hal. 6 kode KONA000002: KONSULTASI UMUM / KONSULTASI UMUM (UGD)
+    - hal. 8 kode RUAB010002: GOL. I ( KECIL ) / GOL. II ( SEDANG ) / GOL. III. A ( BESAR 1 ) / GOL. III. B ( BESAR 2 ) / GOL. IV. A ( KHUSUS 1 ) / GOL. IV. B ( KHUSUS 2 ) / MINOR
+    - hal. 8 kode OPRD990001: GOL. I ( KECIL ) / GOL. II ( SEDANG ) / GOL. III. A ( BESAR 1 ) / GOL. III. B ( BESAR 2 ) / GOL. IV. A ( KHUSUS 1 ) / GOL. IV. B ( KHUSUS 2 ) / MINOR
+  4. Item tanpa tarif sama sekali ([NO TARIFF]): -
+  5. Catatan pengecekan manual: -
+C. SHEET EXCEL DILEWATI / CATATAN PARSER
+  - Cover: dilewati (bukan tabel tarif)
+  - Daftar Isi: dilewati (bukan tabel tarif)
+  - Fasilitas Kamar Perawatan: dilewati (bukan tabel tarif)
+  - Aturan Tindakan Operasi: dilewati (bukan tabel tarif)
+
+########################################################################
+# Mitra Keluarga Pondok Tjandra  (Mitra Keluarga/output/2027_Mitra Keluarga Pondok Tjandra.json)
+########################################################################
+A. PERUBAHAN BESAR TERHADAP PDF
+  -
+B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
+  1. Harga janggal dalam satu item (<20% / >5x median kelas lain) (2):
+    - hal. 18 LABA131300 G6PD Neonatus (R) | Rawat Jalan = 100.000 (median kelas lain 644.000)
+    - hal. 18 LABA390300 ACTH (R) | Rawat Jalan = 1.014.000 (median kelas lain 5.652.000)
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
+  3. Kode item sama untuk nama berbeda (halaman sama) (30):
+    - hal. 5 kode KONA000001: Konsultasi Spesialis / Konsultasi Spesialis (Konsultan Ginjal) / Konsultasi Spesialis (Konsultan Saraf) / Konsultasi Spesialis (Konsultan) / Konsultasi Spesialis (Professor)
+    - hal. 5 kode KONA000002: Konsultasi Umum (IGD) / Konsultasi Umum (Poli Umum)
+    - hal. 5 kode KONA000008: Konsultasi Spesialis OnCall di IGD (Konsultan) / Konsultasi Spesialis OnCall di IGD (Spesialis)
+    - hal. 5 kode KONA000010: Telekonsultasi Spesialis / Telekonsultasi Spesialis konsultan
+    - hal. 5 kode KONA000001: Konsultasi Spesialis (Konsultan Ginjal) / Konsultasi Spesialis (Konsultan Saraf)
+    - hal. 6 kode KOND000001: Konsultasi Spesialis Rawat Inap / Konsultasi Spesialis Rawat Inap (Konsultan ginjal) / Konsultasi Spesialis Rawat Inap (Konsultan) / Konsultasi Spesialis Rawat Inap (Professor)
+    - hal. 8 kode RUAB010002: Kamar Operasi - Golongan Besar 1 / Kamar Operasi - Golongan Besar 2 / Kamar Operasi - Golongan Besar 3 / Kamar Operasi - Golongan Canggih / Kamar Operasi - Golongan Kecil / Kamar Operasi - Golongan Khusus 1 / Kamar Operasi - Golongan Khusus 2 / Kamar Operasi - Golongan Khusus 3 / Kamar Operasi - Golongan Sedang 1 / Kamar Operasi - Golongan Sedang 2 / Kamar Operasi - Golongan Sedang 3 / Kamar Operasi - Tindakan Bronchoscopy
+    - hal. 9 kode OPRD990001: Jasa Dokter Operaror - Besar 1 / Jasa Dokter Operaror - Besar 2 / Jasa Dokter Operaror - Besar 3 / Jasa Dokter Operaror - Canggih / Jasa Dokter Operaror - Kecil / Jasa Dokter Operaror - Khusus 1 / Jasa Dokter Operaror - Khusus 2 / Jasa Dokter Operaror - Khusus 3 / Jasa Dokter Operaror - Sedang 1 / Jasa Dokter Operaror - Sedang 2 / Jasa Dokter Operaror - Sedang 3
+    - hal. 9 kode OPRD990001: Jasa Dokter Operaror - Besar 1 / Jasa Dokter Operaror - Besar 2 / Jasa Dokter Operaror - Besar 3 / Jasa Dokter Operaror - Canggih / Jasa Dokter Operaror - Kecil / Jasa Dokter Operaror - Khusus 1 / Jasa Dokter Operaror - Khusus 2 / Jasa Dokter Operaror - Khusus 3 / Jasa Dokter Operaror - Sedang 1 / Jasa Dokter Operaror - Sedang 2 / Jasa Dokter Operaror - Sedang 3
+    - hal. 9 kode OPRD990001: Jasa Dokter Operaror - Besar 1 / Jasa Dokter Operaror - Besar 2 / Jasa Dokter Operaror - Besar 3 / Jasa Dokter Operaror - Canggih / Jasa Dokter Operaror - Kecil / Jasa Dokter Operaror - Khusus 1 / Jasa Dokter Operaror - Khusus 2 / Jasa Dokter Operaror - Khusus 3 / Jasa Dokter Operaror - Sedang 1 / Jasa Dokter Operaror - Sedang 2 / Jasa Dokter Operaror - Sedang 3
+    - hal. 9 kode OPRD990001: Jasa Dokter Operaror - Besar 1 / Jasa Dokter Operaror - Besar 2 / Jasa Dokter Operaror - Besar 3 / Jasa Dokter Operaror - Canggih / Jasa Dokter Operaror - Kecil / Jasa Dokter Operaror - Khusus 1 / Jasa Dokter Operaror - Khusus 2 / Jasa Dokter Operaror - Khusus 3 / Jasa Dokter Operaror - Sedang 1 / Jasa Dokter Operaror - Sedang 2 / Jasa Dokter Operaror - Sedang 3
+    - hal. 9 kode OPRD990001: Jasa Dokter Operaror - Besar 1 / Jasa Dokter Operaror - Besar 2 / Jasa Dokter Operaror - Besar 3 / Jasa Dokter Operaror - Kecil / Jasa Dokter Operaror - Khusus 1 / Jasa Dokter Operaror - Khusus 2 / Jasa Dokter Operaror - Khusus 3 / Jasa Dokter Operaror - Sedang 1 / Jasa Dokter Operaror - Sedang 2 / Jasa Dokter Operaror - Sedang 3
+    - hal. 9 kode OPRD990001: Jasa Dokter Operaror - Besar 1 / Jasa Dokter Operaror - Besar 2 / Jasa Dokter Operaror - Besar 3 / Jasa Dokter Operaror - Kecil / Jasa Dokter Operaror - Khusus 1 / Jasa Dokter Operaror - Khusus 2 / Jasa Dokter Operaror - Khusus 3 / Jasa Dokter Operaror - Sedang 1 / Jasa Dokter Operaror - Sedang 2 / Jasa Dokter Operaror - Sedang 3
+    - hal. 9 kode OPRD990001: Jasa Dokter Operaror - Besar 1 / Jasa Dokter Operaror - Besar 2 / Jasa Dokter Operaror - Kecil / Jasa Dokter Operaror - Khusus 1 / Jasa Dokter Operaror - Khusus 2 / Jasa Dokter Operaror - Khusus 3 / Jasa Dokter Operaror - Sedang 1 / Jasa Dokter Operaror - Sedang 2 / Jasa Dokter Operaror - Sedang 3
+    - hal. 9 kode OPRD990001: Jasa Dokter Operaror - Besar 1 / Jasa Dokter Operaror - Canggih / Jasa Dokter Operaror - Kecil / Jasa Dokter Operaror - Khusus 1 / Jasa Dokter Operaror - Khusus 2 / Jasa Dokter Operaror - Sedang 1
+    - hal. 9 kode OPRD990001: Jasa Dokter Operaror - Besar 1 / Jasa Dokter Operaror - Besar 2 / Jasa Dokter Operaror - Kecil / Jasa Dokter Operaror - Khusus 1 / Jasa Dokter Operaror - Khusus 2 / Jasa Dokter Operaror - Sedang 1
+    - hal. 9 kode OPRD990001: Jasa Dokter Operaror - Besar 1 / Jasa Dokter Operaror - Canggih / Jasa Dokter Operaror - Kecil / Jasa Dokter Operaror - Khusus 1 / Jasa Dokter Operaror - Khusus 2 / Jasa Dokter Operaror - Khusus 3 / Jasa Dokter Operaror - Sedang 1
+    - hal. 9 kode OPRD990001: Jasa Dokter Operaror - Besar 1 / Jasa Dokter Operaror - Besar 2 / Jasa Dokter Operaror - Besar 3 / Jasa Dokter Operaror - Canggih / Jasa Dokter Operaror - Kecil / Jasa Dokter Operaror - Khusus 1 / Jasa Dokter Operaror - Khusus 2 / Jasa Dokter Operaror - Khusus 3 / Jasa Dokter Operaror - Sedang 1 / Jasa Dokter Operaror - Sedang 2 / Jasa Dokter Operaror - Sedang 3
+    - hal. 9 kode OPRD990001: Jasa Dokter Operaror - Besar 1 / Jasa Dokter Operaror - Besar 2 / Jasa Dokter Operaror - Kecil / Jasa Dokter Operaror - Khusus 1 / Jasa Dokter Operaror - Khusus 2 / Jasa Dokter Operaror - Sedang 1
+    - hal. 9 kode OPRD990001: Jasa Dokter Operaror - Besar 1 / Jasa Dokter Operaror - Besar 2 / Jasa Dokter Operaror - Kecil / Jasa Dokter Operaror - Khusus 1 / Jasa Dokter Operaror - Khusus 2 / Jasa Dokter Operaror - Sedang 1
+    - hal. 9 kode OPRD990001: Jasa Dokter Operaror - Besar 1 / Jasa Dokter Operaror - Besar 2 / Jasa Dokter Operaror - Besar 3 / Jasa Dokter Operaror - Kecil / Jasa Dokter Operaror - Khusus 1 / Jasa Dokter Operaror - Khusus 2 / Jasa Dokter Operaror - Sedang 1 / Jasa Dokter Operaror - Sedang 2
+    - hal. 9 kode OPRD990001: Jasa Dokter Operaror - Besar 1 / Jasa Dokter Operaror - Khusus 1 / Jasa Dokter Operaror - Sedang 1
+    - hal. 10 kode CATA990001: Aff Permanent Pace Maker / Angiografi Koroner / Angiografi Koroner + PCI / Angiografi Koroner + PCI Kompleks (CTO/ Rotablator/Primary PCI/ 2 - 3 VD/ LMD) / Angiografi Koroner + PCI Kompleks (CTO/ Rotablator/Primary PCI/ 2 - 3 VD/ LMD)+ IVUS / Angiografi Koroner + Primary PCI / Angiografi Koroner+ PCI 2 Vessel+IVUS / Angiografi Koroner+ PCI 3 Vessel+IVUS / Arteriografi / BMV (Balon Mitral Valvuloplasty) / Diagnostik Saturasi Pediatri / EVLA (Endovenous Laser Ablation) / Evar/ Tevar Kompleks / Evar/ Tevar Simple / FFR (Fractional Flow Reserve)/ DFR (Diastolic Hyperemia Free Ratio) / IVUS (Intravascular Ultrasound) / Implantasi Vena Cava Filter / OCT (Optical Coherence Tomography) / PPM Dual Chamber / PPM Single Chamber / Pemasangan ASO / Pemasangan Amplatzer Ductal Occluder (ADO) / Pemasangan IABP / Pemasangan Ventrikel Septal Occluder (VSO) / Penyadapan Jantung Kanan dan Kiri / Percutaneous Coronary Intervention (PCI) / Percutaneous Transluminal Angioplasty (PTA) / Percutaneous Transluminal Angioplasty (PTA) Kompleks / Perikardiosintesis (Pericardial Tapping) / Plain Old Balloon Angioplasty (POBA) / Plebografi / Reposisi IABP / Reposisi PPM / Reposisi TPM / Revisi Pelepasan IABP/ TPM / Temporary Pace Maker (TPM) / Trans Esophageal Echocardiografi / Trombektomi / Vena Cava Filter / Venografi/ Plebografi
+    - hal. 10 kode CATA990001: Arteriografi / Arteriografic + Trombectomy / EVLA (Endovenous Laser Ablation) / Embolisasi Sederhana (Endovaskular Embolisasi) / Embolisasi per Endovaskular Kompleks / Evar/ Tevar Kompleks / Evar/ Tevar Simple / Intravaskuler Ultrasound (IVUS) / PTA Kompleks / PTA Simple / Pasang Pigtail / Pelvic Angiografi Kompleks / Pemasangan Port A Cath / Pemasangan Stent Arteri/ Vena Perifer / Pemasangan Tunnelid/ Chronic Double Lumen / Vena Cava Filter / Venografi/ Plebografi
+    - hal. 10 kode CATA990001: Acromio - Clavicular Joint C Arm / Blok Epidural / Coiling Kompleks (Stent, Multiple Kateter) / Coiling Simple / Digital Subtraction Angiography (DSA) / Digital Subtraction Angiography (DSA) + Embolisasi / Digital Subtraction Angiography (DSA) Coiling / Digital Subtraction Angiography (DSA) Stenting / Digital Subtraction Angiography (DSA) Trombektomi / Embolisasi AV - Fistula/ Avm / Embolisasi Tumor Pre Operatif / Epidural Neuroplasty / Epidurolisis / Flow Diverter / Genicular Block C Arm / Genicular Block USG / Gleno Humeral C Arm / Greater Occipital Nerve Block / Hidrodilatasi Carpal Tunnel Syndrom / Hidrodilatasi Glenohumeral Joint / Illiotibial Band Syndrome USG / Implantasi Stem Cell / Knee Bursitis USG Guided / Lesser Occipital Nerve Block / Lumbar Drain / Lumbar Facet Joint Injection C Arm / Lumbar Interlaminar Injection C Arm / Lumbar Intralaminar Injection Manual / Lumbar Median Branch Radiofrekuensi C Arm / Lumbar Sympathetic Radiofrekuensi C Arm / Lumbar Transforaminal Radiofrekuensi C Arm / Percutaneus Rhizotomy / Peroneal Entrapment Manual / Platellet Rich Plasma USG Guided / Popliteal Entrapment Manual / Prolotheraphy USG Guided / Prpp Injection C Arm / Pyriformis Injection / Sacral Epidural Injection C Arm / Sacral Epidural Injection Manual / Sacral Transforaminal Injection C Arm / Sacroiliac Joint Injection C Arm / Servikal Facet Joint Injection C Arm / Servikal Interlaminar Injection C Arm / Servikal Median Branch Injection C Arm / Servikal Sympathetic Injection C Arm / Servikal Sympathetic Injection Manual / Stenting Karotid / Supra Scapular C Arm / Tarsal Tunnel Syndrome Manual / Tendinitis Bicipitalis Manual / Tendinitis Patella C Arm / Tendinitis Patella Manual / Tennis Elbow Manual / Teres Mayor Manual / Third Occipital Nerve Block / Thorakal Facet Joint Injection C Arm / Thorakal Interlaminar Injection C Arm / Thorakal Interlaminar Injection Manual / Thorakal Median Branch Injection C Arm / Thorakal Transforaminal Injection C Arm / Tibial Entrapment Manual
+    - hal. 10 kode CATA990001: Coiling Kompleks (Stent, Multiple Kateter) / Coiling Simple / Digital Subtraction Angiography (DSA) / Digital Subtraction Angiography (DSA) + Embolisasi / Digital Subtraction Angiography (DSA) Coiling / Digital Subtraction Angiography (DSA) Stenting / Digital Subtraction Angiography (DSA) Trombektomi / Embolisasi AV Fistula/ AVM / Embolisasi Tumor Pre Operatif / Flow Diverter / Percutaneous Transluminal Angioplasty (PTA) / Stenting
+    - hal. 10 kode RUAB010003: Aff Permanent Pace Maker / Aff Vena Cava Filter / Angiografi Koroner / Angiografi Koroner + PCI / Angiografi Koroner + PCI Kompleks (CTO/ Rotablator/Primary PCI/ 2 - 3 VD/ LMD) / Angiografi Koroner + PCI Kompleks (CTO/ Rotablator/Primary PCI/ 2 - 3 VD/ LMD)+ IVUS / Angiografi Koroner + Primary PCI / Angiografi Koroner+ PCI 2 Vessel+IVUS / Angiografi Koroner+ PCI 3 Vessel+IVUS / Arteriografi / BMV (Balon Mitral Valvuloplasty) / Diagnostik Saturasi Pediatri / EVLA (Endovenous Laser Ablation) / Evar/ Tevar Complex / Evar/ Tevar Simple / FFR (Fractional Flow Reserve)/ DFR (Diastolic Hyperemia Free Ratio) / IVUS (Intravascular Ultrasound) / Implantasi Vena Cava Filter / OCT (Optical Coherence Tomography) / PPM Dual Chamber / PPM Single Chamber / Pemasangan ASO / Pemasangan Amplatzer Ductal Occluder (ADO) / Pemasangan IABP / Pemasangan Ventrikel Septal Occluder (VSO) / Penyadapan Jantung kanan dan kiri / Percutaneous Coronary Intervention (PCI) / Percutaneous Transluminal Angioplasty (PTA) / Percutaneous Transluminal Angioplasty (PTA) Kompleks / Perikardiosintesis (Pericardial Tapping) / Plain Old Balloon Angioplasty (POBA) / Plebografi / Reposisi IABP / Reposisi PPM / Reposisi TPM / Revisi Pelepasan IABP/TPM / Temporary Pace Maker (TPM) / Trans Esophageal Echocardiografi / Trombektomi / Venografi/ Plebografi
+    - hal. 10 kode RUAB010003: Arteriografi / Arteriografic + Trombectomy / EVLA (Endovenous Laser Ablation) / Embolisasi Sederhana (Endovaskular Embolisasi) / Embolisasi per Endovaskular Kompleks / Evar/ Tevar Complex / Evar/ Tevar Simple / Intravaskuler Ultrasound (IVUS) / PTA Compleks / PTA Simple / Pasang Pigtail / Pelvic Angiografi Compleks / Pemasangan Port A Cath / Pemasangan Stent Arteri/ Vena Perifer / Pemasangan Tunnelid/ Chronic Double Lumen / Vena Cava Filter / Venografi/ Plebografi
+    - hal. 10 kode RUAB010003: Coiling Complex (Stent, Multiple Kateter) / Coiling Simple / Digital Subtraction Angiography (DSA) / Digital Subtraction Angiography (DSA) + Embolisasi / Digital Subtraction Angiography (DSA) Coiling / Digital Subtraction Angiography (DSA) Stenting / Digital Subtraction Angiography (DSA) Trombektomi / Embolisasi Av-Fistula/ Avm / Embolisasi Tumor Pre Operatif / Flow Diverter / Implantasi Stem Cell / Lumbar Drain / Percutaneus Rhizotomy / Ruang Angiografi - Bedah Syaraf / Stenting Karotid
+    - hal. 10 kode RUAB010003: Coiling Komplex (Stent,Multiple Catheter) / Coiling Simple / Digital Subtraction Angiography (DSA) / Digital Subtraction Angiography (DSA) + Embolisasi / Digital Subtraction Angiography (DSA) Coiling / Digital Subtraction Angiography (DSA) Stenting / Digital Subtraction Angiography (DSA) Trombektomi / Embolisasi AV Fistula/AVM / Embolisasi Tumor Pre Operatif / Flow Diverter / Percutaneous Transluminal Angioplasty (PTA) / Stenting
+  4. Item tanpa tarif sama sekali ([NO TARIFF]): -
+  5. Catatan pengecekan manual: -
+C. SHEET EXCEL DILEWATI / CATATAN PARSER
+  - COVER: dilewati (bukan tabel tarif)
+  - DAFTAR ISI: dilewati (bukan tabel tarif)
+  - PENGANTAR: dilewati (bukan tabel tarif)
+  - prosentasi tiap kelas : dilewati (sheet tersembunyi)
+  - persen kenaikan sercat2: dilewati (sheet tersembunyi)
+
+########################################################################
+# Mitra Keluarga Sidoarjo  (Mitra Keluarga/output/2027_Mitra Keluarga Sidoarjo.json)
+########################################################################
+A. PERUBAHAN BESAR TERHADAP PDF
+  -
+B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
+  1. Harga janggal dalam satu item (<20% / >5x median kelas lain): -
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
+  3. Kode item sama untuk nama berbeda (halaman sama) (11):
+    - hal. 10 kode RUAB010002: Kamar Operasi - Besar 1 / Kamar Operasi - Besar 2 / Kamar Operasi - Besar 3 / Kamar Operasi - Canggih / Kamar Operasi - Kecil / Kamar Operasi - Khusus 1 / Kamar Operasi - Khusus 2 / Kamar Operasi - Khusus 3 / Kamar Operasi - Sedang 1 / Kamar Operasi - Sedang 2 / Kamar Operasi - Sedang 3 / Kamar Operasi - Tindakan Bronchoscopy
+    - hal. 11 kode OPRD990001: Jasa Dokter Operator - BESAR 1 / Jasa Dokter Operator - BESAR 2 / Jasa Dokter Operator - BESAR 3 / Jasa Dokter Operator - CANGGIH / Jasa Dokter Operator - KECIL / Jasa Dokter Operator - KHUSUS 1 / Jasa Dokter Operator - KHUSUS 2 / Jasa Dokter Operator - KHUSUS 3 / Jasa Dokter Operator - SEDANG 1 / Jasa Dokter Operator - SEDANG 2 / Jasa Dokter Operator - SEDANG 3
+    - hal. 11 kode OPRD990001: Jasa Dokter Operaror - BESAR 1 / Jasa Dokter Operaror - BESAR 2 / Jasa Dokter Operaror - BESAR 3 / Jasa Dokter Operaror - CANGGIH / Jasa Dokter Operaror - KECIL / Jasa Dokter Operaror - KHUSUS 1 / Jasa Dokter Operaror - KHUSUS 2 / Jasa Dokter Operaror - KHUSUS 3 / Jasa Dokter Operaror - SEDANG 1 / Jasa Dokter Operaror - SEDANG 2 / Jasa Dokter Operaror - SEDANG 3
+    - hal. 11 kode OPRD990001: Jasa Dokter Operaror - BESAR 1 / Jasa Dokter Operaror - BESAR 2 / Jasa Dokter Operaror - BESAR 3 / Jasa Dokter Operaror - CANGGIH / Jasa Dokter Operaror - KECIL / Jasa Dokter Operaror - KHUSUS 1 / Jasa Dokter Operaror - KHUSUS 2 / Jasa Dokter Operaror - KHUSUS 3 / Jasa Dokter Operaror - SEDANG 1 / Jasa Dokter Operaror - SEDANG 2 / Jasa Dokter Operaror - SEDANG 3
+    - hal. 11 kode OPRD990001: Jasa Dokter Operator - BESAR 1 / Jasa Dokter Operator - BESAR 2 / Jasa Dokter Operator - BESAR 3 / Jasa Dokter Operator - CANGGIH / Jasa Dokter Operator - KECIL / Jasa Dokter Operator - KHUSUS 1 / Jasa Dokter Operator - KHUSUS 2 / Jasa Dokter Operator - KHUSUS 3 / Jasa Dokter Operator - SEDANG 1 / Jasa Dokter Operator - SEDANG 2 / Jasa Dokter Operator - SEDANG 3
+    - hal. 11 kode OPRD990001: Jasa Dokter Operaror - BESAR 1 / Jasa Dokter Operaror - BESAR 2 / Jasa Dokter Operaror - BESAR 3 / Jasa Dokter Operaror - KECIL / Jasa Dokter Operaror - KHUSUS 1 / Jasa Dokter Operaror - KHUSUS 2 / Jasa Dokter Operaror - KHUSUS 3 / Jasa Dokter Operaror - SEDANG 1 / Jasa Dokter Operaror - SEDANG 2 / Jasa Dokter Operaror - SEDANG 3
+    - hal. 11 kode OPRD990001: Jasa Dokter Operator - BESAR 1 / Jasa Dokter Operator - BESAR 2 / Jasa Dokter Operator - KECIL / Jasa Dokter Operator - KHUSUS 1 / Jasa Dokter Operator - KHUSUS 2 / Jasa Dokter Operator - KHUSUS 3 / Jasa Dokter Operator - SEDANG 1 / Jasa Dokter Operator - SEDANG 2 / Jasa Dokter Operator - SEDANG 3
+    - hal. 11 kode OPRD990001: Jasa Dokter Operator - BESAR 1 / Jasa Dokter Operator - CANGGIH / Jasa Dokter Operator - KECIL / Jasa Dokter Operator - KHUSUS 1 / Jasa Dokter Operator - KHUSUS 2 / Jasa Dokter Operator - KHUSUS 3 / Jasa Dokter Operator - SEDANG 1
+    - hal. 11 kode OPRD990001: Jasa Dokter Operator - BESAR 1 / Jasa Dokter Operator - BESAR 2 / Jasa Dokter Operator - BESAR 3 / Jasa Dokter Operator - CANGGIH / Jasa Dokter Operator - KECIL / Jasa Dokter Operator - KHUSUS 1 / Jasa Dokter Operator - KHUSUS 2 / Jasa Dokter Operator - KHUSUS 3 / Jasa Dokter Operator - SEDANG 1 / Jasa Dokter Operator - SEDANG 2 / Jasa Dokter Operator - SEDANG 3
+    - hal. 11 kode OPRD990001: Jasa Dokter Operator - BESAR 1 / Jasa Dokter Operator - BESAR 2 / Jasa Dokter Operator - KECIL / Jasa Dokter Operator - KHUSUS 1 / Jasa Dokter Operator - KHUSUS 2 / Jasa Dokter Operator - SEDANG 1
+    - hal. 11 kode OPRD990001: Jasa Dokter Operator - BESAR 1 / Jasa Dokter Operator - BESAR 2 / Jasa Dokter Operator - BESAR 3 / Jasa Dokter Operator - KECIL / Jasa Dokter Operator - KHUSUS 1 / Jasa Dokter Operator - KHUSUS 2 / Jasa Dokter Operator - SEDANG 1 / Jasa Dokter Operator - SEDANG 2
+  4. Item tanpa tarif sama sekali ([NO TARIFF]): -
+  5. Catatan pengecekan manual: -
+C. SHEET EXCEL DILEWATI / CATATAN PARSER
+  - cover: dilewati (bukan tabel tarif)
+  - DAFTAR ISI: dilewati (bukan tabel tarif)
+  - ATURAN TINDAKAN MEDIS: dilewati (bukan tabel tarif)
+  - LAMPIRAN DOKTER KHUSUS: dilewati (sheet tersembunyi)
+  - CATATAN RUMUS: dilewati (sheet tersembunyi)
+
+########################################################################
+# Mitra Keluarga Slawi  (Mitra Keluarga/output/2027_Mitra Keluarga Slawi.json)
+########################################################################
+A. PERUBAHAN BESAR TERHADAP PDF
+  -
+B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
+  1. Harga janggal dalam satu item (<20% / >5x median kelas lain): -
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
+  3. Kode item sama untuk nama berbeda (halaman sama) (5):
+    - hal. 5 kode KONA000001: Konsultasi Spesialis / Konsultasi Spesialis (Hari Minggu)
+    - hal. 5 kode KONA000002: Konsultasi Umum (Akupuntur) / Konsultasi Umum (IGD) / Konsultasi Umum (Poli Umum)
+    - hal. 5 kode ADMB000001: Administrasi ( Asuransi / Perusahaan ) / Administrasi ( Pasien Umum )
+    - hal. 33 kode RUAB010002: Kamar Operasi (Golongan Besar) / Kamar Operasi (Golongan Kecil) / Kamar Operasi (Golongan Khusus 1) / Kamar Operasi (Golongan Khusus 2) / Kamar Operasi (Golongan Sedang)
+    - hal. 33 kode OPRD990001: Dokter Operator (Golongan Besar) / Dokter Operator (Golongan Kecil) / Dokter Operator (Golongan Khusus 1) / Dokter Operator (Golongan Khusus 2) / Dokter Operator (Golongan Sedang)
+  4. Item tanpa tarif sama sekali ([NO TARIFF]): -
+  5. Catatan pengecekan manual: -
+C. SHEET EXCEL DILEWATI / CATATAN PARSER
+  - COVER: dilewati (bukan tabel tarif)
+  - DAFTAR ISI: dilewati (bukan tabel tarif)
+  - 0. FASILITAS KAMAR: dilewati (bukan tabel tarif)
+  - L8. PERATURAN TINDAKAN MEDIS: dilewati (bukan tabel tarif)
+
+########################################################################
+# Mitra Keluarga Surabaya  (Mitra Keluarga/output/2027_Mitra Keluarga Surabaya.json)
+########################################################################
+A. PERUBAHAN BESAR TERHADAP PDF
+  -
+B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
+  1. Harga janggal dalam satu item (<20% / >5x median kelas lain): -
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
+  3. Kode item sama untuk nama berbeda (halaman sama) (23):
+    - hal. 6 kode KONA000001: Dokter Spesialis Rank 1 / Dokter Spesialis Rank 2 / Dokter Spesialis Rank 3 - Konsultan / Dokter Spesialis Rank 4 - Professor / Dokter Spesialis Rank 5 - Anestesi
+    - hal. 6 kode KONA000002: Dokter Umum / Dokter Umum I G D
+    - hal. 6 kode KONA000010: Dokter Spesialis Rank 1 (Telekonsultasi) / Dokter Spesialis Rank 2 (Telekonsultasi) / Dokter Spesialis Rank 3 Konsultan (Telekonsultasi) / Dokter Spesialis Rank 4 Professor (Telekonsultasi)
+    - hal. 6 kode KONA000008: Dokter Spesialis Rank 1 (Konsultasi Spesialis OnCall di IGD) / Dokter Spesialis Rank 2 (Konsultasi Spesialis OnCall di IGD) / Dokter Spesialis Rank 3 Konsultan (Konsultasi Spesialis OnCall di IGD) / Dokter Spesialis Rank 4 Professor (Konsultasi Spesialis OnCall di IGD) / Dokter Spesialis Rank 5 Anestesi (Konsultasi Spesialis OnCall di IGD)
+    - hal. 6 kode KONA000015: Dokter Spesialis Rank 1 (Telekonsultasi) / Dokter Spesialis Rank 2 (Telekonsultasi) / Dokter Spesialis Rank 3 Konsultan (Telekonsultasi) / Dokter Spesialis Rank 4 Professor (Telekonsultasi)
+    - hal. 6 kode KONA000001: Klinik Endokrin Anak - dr M.Connie Untario, Sp A (K) / Konsultasi Rawat Jalan - Prof. dr. M. Sjaifullah Noer, Sp A (K) / Konsultasi Rawat Jalan - dr. Iswanto Pratanu, SpJP (K) FIHA, FASCC / Konsultasi Rawat Jalan - dr. Nario Gunawan, SpOT / Konsultasi Rawat Jalan - dr. Theresia Muktiwidjojo, SpJP
+    - hal. 6 kode KONA000010: Telekonsultasi - Prof. dr. M. Sjaifullah Noer, SpA (K) / Telekonsultasi - dr. Iswanto Pratanu, SpJP (K) FIHA, FASCC / Telekonsultasi - dr. Nario Gunawan, SpOT / Telekonsultasi - dr. Theresia Muktiwidjojo, SpJP
+    - hal. 6 kode KONA000008: Konsultasi Oncall IGD - Prof. dr. M. Sjaifullah Noer, SpA (K) / Konsultasi Oncall IGD - dr M.Connie Untario, Sp A (K) / Konsultasi Oncall IGD - dr. Iswanto Pratanu, SpJP (K) FIHA, FASCC / Konsultasi Oncall IGD - dr. Nario Gunawan, SpOT / Konsultasi Oncall IGD - dr. Theresia Muktiwidjojo, SpJP / Konsultasi Oncall IGD - drg. Ester H Lodra, SpBM
+    - hal. 6 kode KONA000015: Telekonsultasi - Prof. dr. M. Sjaifullah Noer, SpA (K) / Telekonsultasi - dr. Iswanto Pratanu, SpJP (K) FIHA, FASCC / Telekonsultasi - dr. Nario Gunawan, SpOT / Telekonsultasi - dr. Theresia Muktiwidjojo, SpJP
+    - hal. 7 kode KOND000001: Konsultasi Dokter Spesialis / Konsultasi Dokter Spesialis Konsultan / Konsultasi Profesor
+    - hal. 8 kode RUAB010002: Grade Besar / Grade Kecil / Grade Khusus / Grade Khusus (Bedah Saraf) / Grade Sedang / Non Grade / Non Grade (Bedah Saraf) / Ruang Kemoterapi > 6 Jam
+    - hal. 8 kode RUAB010005: Ruang Endoskopi / Ruang Endoskopi - Anuskopi- Rektoskopi -FOL (Fiber Optik Laringoscope) / Ruang Endoskopi - Kamar Operasi / Ruang Multiple Endoskopi
+    - hal. 8 kode RUAB010001: Kamar Bersalin - Persalinan / Kamar Bersalin - Tindakan Obsgyn
+    - hal. 8 kode RUAB010003: Ruang Angiografi Koroner + PCI Kompleks / Ruang Angiografi Koroner + PCI Kompleks (CTO/ Rotablator/Primary PCI/ 2 - 3 VD/ LMD)+ IVUS
+    - hal. 8 kode RUAB010003: Ruang Angiografi - Ablasi 3D HD Grid Epicardial / Ruang Angiografi - Ablasi 3D HD Grid VPC/ VT / Ruang Angiografi - Ablasi Atrial Fibrilation 3D / Ruang Angiografi - Ablasi Electrophysiologi ( Ep Study ) / Ruang Angiografi - Ablasi Konvensional AFL / Ruang Angiografi - Ablasi Konvensional SVT/ AVJ / Ruang Angiografi - Ablasi Konvensional VPC / Ruang Angiografi - Ablasi Konvensional VT / Ruang Angiografi - Ablasi PFA AF / Ruang Angiografi - Aff Permanent Pace Maker / Ruang Angiografi - Alcohol Septal Ablation / Ruang Angiografi - Angiografi Koroner / Ruang Angiografi - Angiografi Koroner + PCI / Ruang Angiografi - Arteriografi / Ruang Angiografi - BMV (Balon Mitral Valvuloplasty) / Ruang Angiografi - CSP (Conduction System Pacing) 1 Chamber / Ruang Angiografi - CSP (Conduction System Pacing) 2 Chamber / Ruang Angiografi - Catheter - Directed Thrombolysis / Ruang Angiografi - Diagnostik Saturasi Pediatri / Ruang Angiografi - Digital Subtraction Angiography (DSA) Diagnostik / Ruang Angiografi - Digital Subtraction Angiography (DSA) Trombektomi / Ruang Angiografi - EVLA (Endovenous Laser Ablation) / Ruang Angiografi - Evar/ Tevar Complex / Ruang Angiografi - Evar/ Tevar Simple / Ruang Angiografi - FFR (Fractional Flow Reserve)/ DFR (Diastolic Hyperemia Free Ratio) / Ruang Angiografi - ICD 1 Chamber / Ruang Angiografi - ICD 2 Chamber / Ruang Angiografi - Implantable Loop Recorder (ILR) / Ruang Angiografi - Intravaskuler ultrasound (ivus) / Ruang Angiografi - Left Atrial Appendage Closure / Ruang Angiografi - PCI Complex (CTO Rotablator Primary PCI 2-3 VD LMD) / Ruang Angiografi - PPM Dual Chamber / Ruang Angiografi - PPM Single Chamber / Ruang Angiografi - Pemasangan ASO / Ruang Angiografi - Pemasangan Amplatzer Ductal Occluder (ADO) / Ruang Angiografi - Pemasangan IABP / Ruang Angiografi - Pemasangan Ventrikel Septal Occluder (VSO) / Ruang Angiografi - Penyadapan Jantung kanan dan kiri / Ruang Angiografi - Percutaneous Coronary Intervention (PCI) / Ruang Angiografi - Percutaneous Transluminal Angioplasty (PTA) / Ruang Angiografi - Perikardiosintesis (Pericardial Tapping) / Ruang Angiografi - Plain Old Balloon Angioplasty (POBA) / Ruang Angiografi - Plebografi / Ruang Angiografi - Primary Percutaneous Coronary Intervention (Primary PCI) / Ruang Angiografi - REVISI PELEPASAN IABP/TPM / Ruang Angiografi - Reposisi IABP / Ruang Angiografi - Reposisi PPM / Ruang Angiografi - Reposisi TPM / Ruang Angiografi - S - ICD (Subcutaneous Implantable Cardioverter Defibrilator) / Ruang Angiografi - Skleroterapi / Ruang Angiografi - Temporary Pace Maker (TPM) / Ruang Angiografi - Vena Cava Filter / Ruang Angiografi - Venografi/ Plebografi
+    - hal. 8 kode RUAB010003: Ruang Angiografi - Coiling Komplex (StentMultiple Catheter) / Ruang Angiografi - Coiling Simple / Ruang Angiografi - Digital Subtraction Angiography (DSA) + Embolisasi / Ruang Angiografi - Digital Subtraction Angiography (DSA) Coiling / Ruang Angiografi - Digital Subtraction Angiography (DSA) Diagnostik / Ruang Angiografi - Digital Subtraction Angiography (DSA) Stenting / Ruang Angiografi - Digital Subtraction Angiography (DSA) Trombektomi / Ruang Angiografi - Embolisasi AV Fistula/AVM / Ruang Angiografi - Embolisasi Tumor Pre Operatif / Ruang Angiografi - Flow Diverter / Ruang Angiografi - Percutaneous Transluminal Angioplasty (PTA) / Ruang Angiografi - Stenting Karotid
+    - hal. 8 kode RUAB010003: Ruang Angiografi - Arteriografi / Ruang Angiografi - Cholangiography / Ruang Angiografi - Coiling / Ruang Angiografi - DSA Diagnostik / Ruang Angiografi - Embolisasi / Ruang Angiografi - Percutaneous Transhepatic Biliary Drainage / Ruang Angiografi - Percutaneous Transhepatic Biliary Stenting / Ruang Angiografi - Stenting / Ruang Angiografi - TACI/ TACE dengan Embolisasi/ Obat CA / Ruang Angiografi - Venografi/ Plebografi
+    - hal. 8 kode RUAB010003: Ruang Angiografi - Aff Pemasangan Port A Cath/ Tunneling Double Lumen / Ruang Angiografi - Arteriografi / Ruang Angiografi - Arteriografic + Trombectomy / Ruang Angiografi - Coiling Embolisasi/ Vaskuler Plug pada Avm/ Vaskular Tumor / Ruang Angiografi - EVLA (Endovenous Laser Ablation) / Ruang Angiografi - Evar/ Tevar Complex / Ruang Angiografi - Evar/ Tevar Simple / Ruang Angiografi - Intravaskuler ultrasound (ivus) / Ruang Angiografi - Open Akses Arteri / Ruang Angiografi - PTA Compleks / Ruang Angiografi - PTA Simple / Ruang Angiografi - Pasang Pigtail / Ruang Angiografi - Pelvic Angiografi Compleks / Ruang Angiografi - Pemasangan Port A Cath / Ruang Angiografi - Pemasangan Tunnelid/ Chronic Double Lumen / Ruang Angiografi - Vena Cava Filter / Ruang Angiografi - Venografi/ Plebografi
+    - hal. 8 kode RUAB010003: Ruang Angiografi - Cerebral Angiography + Angioplasty / Ruang Angiografi - Cerebral Angiography + CVP / Ruang Angiografi - Coiling Complex (Stent Multiple Kateter) / Ruang Angiografi - Coiling Simple / Ruang Angiografi - Digital Subtraction Angiography (DSA) + Embolisasi / Ruang Angiografi - Digital Subtraction Angiography (DSA) Coiling / Ruang Angiografi - Digital Subtraction Angiography (DSA) Diagnostik / Ruang Angiografi - Digital Subtraction Angiography (DSA) Stenting / Ruang Angiografi - Digital Subtraction Angiography (DSA) Trombektomi / Ruang Angiografi - Embolisasi Av-Fistula/ Avm / Ruang Angiografi - Embolisasi Tumor Pre Operatif / Ruang Angiografi - Flow Diverter / Ruang Angiografi - Implantasi Stem Cell / Ruang Angiografi - Intravaskuler ultrasound (ivus) / Ruang Angiografi - Lumbar Drain / Ruang Angiografi - Percutaneus Rhizotomy / Ruang Angiografi - Stenting Karotid
+    - hal. 44 kode ENDB990003: Dokter Anestesi Endoskopi / Dokter Anestesi Endoskopi Multiple
+    - hal. 51 kode BUMD010069: Laparotomi Eksplorasi + Reduksi Invaginasi tanpa Reseksi / Laparotomi Eksplorasi + Reduksi invaginasi tanpa reseksi
+    - hal. 51 kode BUMD010276: Repair/ Platting Fraktur Zygoma / Repair/Plating Fraktur Zygoma
+    - hal. 51 kode OBGD010105: Sectio Caesaria dengan Pendarahan Varises/ Placenta Site / Sectio Caesaria dengan Pendarahan Varises/ Placental Site
+  4. Item tanpa tarif sama sekali ([NO TARIFF]): -
+  5. Catatan pengecekan manual: -
+C. SHEET EXCEL DILEWATI / CATATAN PARSER
+  - cover: dilewati (bukan tabel tarif)
+  - daftar isi: dilewati (bukan tabel tarif)
+  - aturan medis: dilewati (bukan tabel tarif)
+  - Sheet48: dilewati (sheet tersembunyi)
+
+########################################################################
+# Mitra Keluarga Tegal  (Mitra Keluarga/output/2027_Mitra Keluarga Tegal.json)
+########################################################################
+A. PERUBAHAN BESAR TERHADAP PDF
+  -
+B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
+  1. Harga janggal dalam satu item (<20% / >5x median kelas lain): -
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
+  3. Kode item sama untuk nama berbeda (halaman sama) (7):
+    - hal. 6 kode KONA000002: Konsultasi Akupuntur / Konsultasi Umum IGD / Konsultasi Umum Poli Umum
+    - hal. 6 kode ADMB000001: Administrasi ( Asuransi / Perusahaan ) / Administrasi (Pasien Umum)
+    - hal. 7 kode ADMB000001: Administrasi ( Asuransi / Perusahaan ) / Administrasi (Pasien Umum)
+    - hal. 35 kode RUAB010002: Golongan Besar / Golongan Kecil / Golongan Khusus 1 / Golongan Khusus 2 / Golongan Sedang
+    - hal. 35 kode OPRD990001: Golongan Besar / Golongan Kecil / Golongan Khusus 1 / Golongan Khusus 2 / Golongan Sedang
+    - hal. 36 kode RUAB010002: Golongan Besar / Golongan Kecil / Golongan Khusus 1 / Golongan Khusus 2 / Golongan Khusus 3 / Golongan Sedang
+    - hal. 36 kode OPRD990001: Golongan Besar / Golongan Kecil / Golongan Khusus 1 / Golongan Khusus 2 / Golongan Khusus 3 / Golongan Sedang
+  4. Item tanpa tarif sama sekali ([NO TARIFF]): -
+  5. Catatan pengecekan manual: -
+C. SHEET EXCEL DILEWATI / CATATAN PARSER
+  - COVER : dilewati (bukan tabel tarif)
+  - Daftar Isi: dilewati (bukan tabel tarif)
+  - 1. FASILITAS KAMAR 27: dilewati (bukan tabel tarif)
+  - 4. TARIF KONSUL&ADMIN 25: dilewati (sheet tersembunyi)
+  - 4. TARIF KONSUL SUBSPESIALIS: dilewati (sheet tersembunyi)
+  - perkiraan biaya persalinan 2020: dilewati (sheet tersembunyi)
+  - L1. PERATURAN TIND.MEDIS: dilewati (bukan tabel tarif)
+
+########################################################################
+# Mitra Keluarga Waru  (Mitra Keluarga/output/2027_Mitra Keluarga Waru.json)
+########################################################################
+A. PERUBAHAN BESAR TERHADAP PDF
+  -
+B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
+  1. Harga janggal dalam satu item (<20% / >5x median kelas lain): -
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
+  3. Kode item sama untuk nama berbeda (halaman sama) (25):
+    - hal. 10 kode OPRD990001: GOL BESAR 1 / GOL KECIL / GOL KHUSUS 1 / GOL SEDANG 1 / GOL. KHUSUS 2
+    - hal. 10 kode OPRD990001: GOL BESAR 1 / GOL KECIL / GOL SEDANG 1 / GOL. BESAR 2 / GOL. BESAR 3 / GOL. KHUSUS 1 / GOL. KHUSUS 2
+    - hal. 10 kode OPRD990001: GOL BESAR 1 / GOL KECIL / GOL SEDANG 1 / GOL. KHUSUS 1 / GOL. KHUSUS 2
+    - hal. 10 kode OPRD990001: GOL BESAR 1 / GOL KECIL / GOL SEDANG 1 / GOL. CANGGIH / GOL. KHUSUS 1 / GOL. KHUSUS 2
+    - hal. 10 kode OPRD990001: GOL BESAR 1 / GOL KECIL / GOL SEDANG 1 / GOL SEDANG 2 / GOL SEDANG 3 / GOL. BESAR 2 / GOL. BESAR 3 / GOL. KHUSUS 1 / GOL. KHUSUS 2 / GOL. KHUSUS 3
+    - hal. 10 kode OPRD990001: GOL BESAR 1 / GOL KECIL / GOL SEDANG 1 / GOL SEDANG 2 / GOL. KHUSUS 1 / GOL. KHUSUS 2 / GOL. KHUSUS 3
+    - hal. 10 kode OPRD990001: GOL. BESAR 2 / GOL. BESAR 3 / GOL. CANGGIH / GOL. KHUSUS 1 / GOL. KHUSUS 2 / GOL. KHUSUS 3
+    - hal. 10 kode OPRD990001: GOL BESAR 1 / GOL KECIL / GOL SEDANG 1 / GOL. KHUSUS 1 / GOL. KHUSUS 2 / GOL. KHUSUS 3
+    - hal. 10 kode OPRD990001: GOL BESAR 1 / GOL BESAR 3 / GOL KECIL / GOL KHUSUS 1 / GOL KHUSUS 2 / GOL SEDANG 1
+    - hal. 10 kode OPRD990001: GOL BESAR 1 / GOL KECIL / GOL KHUSUS 1 / GOL KHUSUS 2 / GOL SEDANG 1
+    - hal. 10 kode OPRD990001: GOL BESAR 1 / GOL BESAR 2 / GOL KECIL / GOL SEDANG 2
+    - hal. 10 kode OPRD990001: GOL BESAR 1 / GOL KECIL / GOL KHUSUS 1 / GOL SEDANG 1
+    - hal. 10 kode OPRD990001: GOL BESAR 1 / GOL BESAR 2 / GOL KECIL / GOL SEDANG 1 / GOL. KHUSUS 1 / GOL. KHUSUS 2 / GOL. KHUSUS 3
+    - hal. 10 kode OPRD990001: GOL BESAR 1 / GOL KECIL / GOL KHUSUS 1 / GOL KHUSUS 2 / GOL KHUSUS 3 / GOL SEDANG 1
+    - hal. 10 kode OPRD990001: GOL BESAR 1 / GOL BESAR 3 / GOL KECIL / GOL KHUSUS 1 / GOL KHUSUS 2 / GOL SEDANG 1 / GOL SEDANG 2
+    - hal. 10 kode CATA990001: / OPRD990001 - GOL BESAR 1 / / OPRD990001 - GOL KECIL / / OPRD990001 - GOL KHUSUS 1 / / OPRD990001 - GOL SEDANG 1
+    - hal. 11 kode RUAB010002: GOL BESAR 1 / GOL BESAR 2 / GOL BESAR 3 / GOL KECIL / GOL KHUSUS 1 / GOL KHUSUS 2 / GOL KHUSUS 3 / GOL SEDANG 1 / GOL SEDANG 2 / GOL SEDANG 3 / GOL. CANGGIH
+    - hal. 11 kode RUAB010003: GOL BESAR 1 / GOL KECIL / GOL SEDANG 1 / GOL. KHUSUS 1
+    - hal. 11 kode RUAB010002: GOL BESAR 1 / GOL KECIL / GOL SEDANG 1 / GOL. KHUSUS 1
+    - hal. 11 kode RUAB010003: Ablasi 3D AT Kanan / Ablasi 3D HD Grid AF / Ablasi 3D HD Grid AF/ AT Kiri/ AFL Kiri / Ablasi 3D HD Grid AT/ AFL/ AF Kanan / Ablasi 3D HD Grid Epicardial / Ablasi 3D HD Grid VPC/ VT / Ablasi 3D HD Grid VT / Ablasi 3D VPC/ VT / Ablasi Atrial Fibrilation 3D / Ablasi Electrophysiologi (EP Study) / Ablasi Konvensional AFL / Ablasi Konvensional AT / Ablasi Konvensional SVT/ AVJ / Ablasi Konvensional VPC / Ablasi Konvensional VT / Alcohol Septal Ablation / Angiografi Koroner / Angiografi Koroner + PCI / Angiografi Koroner + PCI 2 Vessel + IVUS / Angiografi Koroner + PCI 3 Vessel + IVUS / Angiografi Koroner + PCI Kompleks (CTO/ Rotablator/Primary PCI/ 2 - 3 VD/ LMD) / Angiografi Koroner + PCI Kompleks (CTO/ Rotablator/Primary PCI/ 2 - 3 VD/ LMD) + IVUS / BMV (Balon Mitral Valvuloplasty) / CRTD / CRTP / CSP (Conduction System Pacing) 1 Chamber / CSP (Conduction System Pacing) 2 Chamber / Catheter - Directed Thrombolysis / Diagnostik Saturasi Pediatri / EVLA (Endovenous Laser Ablation) / FFR (Fractional Flow Reserve)/ DFR (Diastolic Hyperemia Free Ratio) / ICD 1 Chamber / ICD 2 Chamber / IVL (Intravaskular Lithotripsy) / IVUS (Intravascular Ultrasound) / Implantable Loop Recorder (ILR) / Left Atrial Appendage Closure / OCT (Optical Coherence Tomography) / PCI + Trombektomi / PCI 2 vessel / PCI 3 vessel / PCI 4 vessels / PCI Coiling Fistula Coroner / PCI Simple/ Direct Stenting / PPM Dual Chamber / PPM Single Chamber / Pemasangan ASO / Pemasangan Amplatzer Ductal Occluder (ADO) / Pemasangan IABP / Pemasangan Ventrikel Septal Occluder (VSO) / Penyadapan Jantung kanan dan kiri / Percutaneous Coronary Intervention (PCI) / Percutaneous Transluminal Angioplasty (PTA) / Percutaneous Transluminal Coronary Angioplasty (PTCA) / Perikardiosintesis (Pericardial Tapping) / Plain Old Balloon Angioplasty (POBA) / Plebografi / Primary Percutaneous Coronary Intervention (Primary PCI) / Renal Arteriografi / Reposisi IABP / Reposisi TPM / S - ICD (Subcutaneous Implantable Cardioverter Defibrilator) / TTT (TILT TABLE TEST) / Temporary Pace Maker (TPM) / Trans Esophageal Echocardiogram Khusus / Trombektomi / Venografi/ Plebografi
+    - hal. 11 kode RUAB010003: Coiling Komplex (Stent,Multiple Catheter) / Coiling Simple / Digital Subtraction Angiography (DSA) + Embolisasi / Digital Subtraction Angiography (DSA) Coiling / Digital Subtraction Angiography (DSA) Diagnostik / Digital Subtraction Angiography (DSA) Stenting / Digital Subtraction Angiography (DSA) Trombektomi / Embolisasi AV Fistula/AVM / Embolisasi Tumor Pre Operatif / Flow Diverter / Percutaneous Transluminal Angioplasty (PTA) / Stenting
+    - hal. 11 kode RUAB010003: Arteriografi / Arteriografic + Trombectomy / EVLA (Endovenous Laser Ablation) / Evar/ Tevar Kompleks / Evar/ Tevar Simple / PTA Kompleks / Percutaneous Transluminal Angioplasty (PTA)
+    - hal. 13 kode RUAB010001: Kamar Bersalin / Kamar Bersalin (Partus dengan Tindakan + Penyulit + ILA)
+    - hal. 51 kode RUAB010005: Ruang Endoskopi / Ruang Endoskopi (khusus Ligasi) / Ruang Endoskopi (khusus PH Metri)
+    - hal. 51 kode RUAB010002: Kamar Operasi / Kamar Operasi (Balloon Dilatation)
+  4. Item tanpa tarif sama sekali ([NO TARIFF]): -
+  5. Catatan pengecekan manual: -
+C. SHEET EXCEL DILEWATI / CATATAN PARSER
+  - Cover: dilewati (bukan tabel tarif)
+  - Daftar Isi: dilewati (bukan tabel tarif)
+  - Aturan Tindakan Medis: dilewati (bukan tabel tarif)
+
+########################################################################
+# Rs Mitra Keluarga Deltamas  (Mitra Keluarga/output/2027_Rs Mitra Keluarga Deltamas.json)
+########################################################################
+A. PERUBAHAN BESAR TERHADAP PDF
+  -
+B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
+  1. Harga janggal dalam satu item (<20% / >5x median kelas lain) (1):
+    - hal. 47 LABB103400 Swab Rectal (R) | EXECUTIVE = 106.000 (median kelas lain 1.111.000)
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
+  3. Kode item sama untuk nama berbeda (halaman sama) (7):
+    - hal. 10 kode KOND000001: Konsultasi Spesialis Rawat Inap / Konsultasi Sub Spesialis atau Konsultan
+    - hal. 10 kode KONA000002: Konsultasi IGD / Konsultasi Umum
+    - hal. 10 kode KONA000001: Konsultasi Spesialis / Konsultasi Sub Spesialis
+    - hal. 14 kode KMBF990006: Dokter Anak (Persalinan) / Dokter Anak (Persalinan) Partus Bidan
+    - hal. 75 kode UROD: Biopsi Prostat MRI Fusion / Endoscopic Water Vapor Ablation of Prostat / Laser Prostat
+    - hal. 80 kode BSRD: Pain Management dengan Nerve Block / Pain Management dengan Nerve Block >1 Titik
+    - hal. 81 kode BTKD: ASD closure/ VSD closure / Ligasi PDA / TOF repair
+  4. Item tanpa tarif sama sekali ([NO TARIFF]): -
+  5. Catatan pengecekan manual: -
+C. SHEET EXCEL DILEWATI / CATATAN PARSER
+  - COVER: dilewati (bukan tabel tarif)
+  - SURAT PELAYANAN DIR MIKA DMA: dilewati (bukan tabel tarif)
+  - FASILITAS KAMAR: dilewati (bukan tabel tarif)
+  - UANG MUKA RI: dilewati (sheet tersembunyi)
+  - KETENTUAN TINDAKAN OPERASI: dilewati (bukan tabel tarif)
+  - KENAIKAN TARIF 2026: dilewati (sheet tersembunyi)
+  - ADMINISTRASI INTERNAL: dilewati (sheet tersembunyi)
+  - OP BEDAH SYARAF: dilewati (sheet tersembunyi)
+  - PARTUS (2): dilewati (sheet tersembunyi)
+  - JANTUNG: dilewati (sheet tersembunyi)
+  - DOBU STRESS TEST: dilewati (sheet tersembunyi)
+  - GOL. OPERASI BEDAH UMUM: dilewati (sheet tersembunyi)
+  - OPERASI BEDAH UMUM copy: dilewati (sheet tersembunyi)
+  - GOL. OPERASI BEDAH ORTHOPEDI : dilewati (sheet tersembunyi)
+  - GOL. OPERASI BEDAH ORTHOPED (2): dilewati (sheet tersembunyi)
+  - GOL. OPERASI MATA (rev.2): dilewati (sheet tersembunyi)
+  - GOL. OPERASI MATA: dilewati (sheet tersembunyi)
+  - GOL. OPERASI THT: dilewati (sheet tersembunyi)
+  - GOL. OPERASI THT (rev.2): dilewati (sheet tersembunyi)
+  - GOL. OP KANDUNGAN & KANDUNGAN: dilewati (sheet tersembunyi)
+  - GOL. OPERASI GIGI : dilewati (sheet tersembunyi)
+  - GOL. OP KANDUNGAN & KANDUNG (2): dilewati (sheet tersembunyi)
+  - GOL. OPERASI GIGI  (rev. 2): dilewati (sheet tersembunyi)
+  - GOL. OPERASI BEDAH UROLOGI: dilewati (sheet tersembunyi)
+  - GOL. OPERASI BEDAH UROLOGI (2): dilewati (sheet tersembunyi)
+  - GOL. OPERASI BEDAH SYARAF: dilewati (sheet tersembunyi)
+  - HEMODIALISA: dilewati (sheet tersembunyi)
+  - TAMBAHAN ENDOSKOPI: dilewati (sheet tersembunyi)
+  - GOL. OPERASI BEDAH SYARAF (REV2: dilewati (sheet tersembunyi)
+  - Sheet6: dilewati (sheet tersembunyi)
+
+########################################################################
+# Rs Mitra Keluarga Jatiasih  (Mitra Keluarga/output/2027_Rs Mitra Keluarga Jatiasih.json)
+########################################################################
+A. PERUBAHAN BESAR TERHADAP PDF
+  -
+B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
+  1. Harga janggal dalam satu item (<20% / >5x median kelas lain): -
+  2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
+  3. Kode item sama untuk nama berbeda (halaman sama) (1):
+    - hal. 5 kode KONA000002: Konsultasi Umum IGD / Konsultasi Umum Poli Umum
+  4. Item tanpa tarif sama sekali ([NO TARIFF]): -
+  5. Catatan pengecekan manual: -
+C. SHEET EXCEL DILEWATI / CATATAN PARSER
+  - 1. PERATURAN TINDAKAN MEDIS: dilewati (bukan tabel tarif)
+  - 4. FASILITAS KAMAR PERAWATAN: dilewati (bukan tabel tarif)
+
+########################################################################
 # RS Premier Jatinegara  (Premier/output/2026_RS Premier Jatinegara.json)
 ########################################################################
 A. PERUBAHAN BESAR TERHADAP PDF

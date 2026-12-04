@@ -24,6 +24,8 @@ KEPUTUSAN USER (urutan waktu):
   19. Semua file db ready - Tarif & Golongan disalin sebagai CSV (UTF-8, koma, header sesuai contoh) ke 'csv/db ready - tarif' (9 file) dan 'csv/db ready - penggolongan' (4 file); file .xlsx tetap ada.
   20. CSV dibuat ulang dengan delimiter ';' (bukan ',' karena banyak data berisi koma), UTF-8, tanpa tanda kutip sama sekali: ';' di dalam data diganti ',' dan tanda kutip '"' dibuang (28 sel: mis. 'Biopsi Tumor Eksternal (Hidung Luar; Telinga)' → '(Hidung Luar, Telinga)', 'Pelaksanaan "Health Risk Assessment"' → 'Pelaksanaan Health Risk Assessment'). File .xlsx tidak diubah.
   21. Golongan Premier (Bedah Tumor Mata, GOLONGAN III): baris catatan '• Tindakan Bedah Mata Selain Yang Disebutkan Di Atas, Maka Tarif Mengacu Pada Tarif Operasi' bukan tindakan → dihapus dari db ready - Golongan (.xlsx) & CSV.
+  22. MIKA (folder 'Mitra Keluarga', 22 buku tarif Excel banyak sheet) dikerjakan: tahun = 2027; rumah_sakit = nama di database (mis. Bekasi → 'Mitra Keluarga Bekasi Barat', Jati Asih → 'Rs Mitra Keluarga Jatiasih', Deltamas → 'Rs Mitra Keluarga Deltamas'), nama_group 'MIKA'; sheet tersembunyi & sheet bukan tarif (cover, daftar isi, ketentuan/aturan, uang muka, perkiraan biaya, surat, catatan, kenaikan/persen, fasilitas kamar, PBO, coba/SheetN) dilewati dan didaftar per RS di alert.txt; label golongan ditulis APA ADANYA (tidak diseragamkan).
+  23. MIKA: aturan fase 5 dipakai juga — penggolongan tanpa harga → baris UMUM/NON-KELAS tarif 0 + kolom golongan, masuk 'db ready - Golongan' (specialty = judul pita/sheet spesialis); tabel tarif per golongan (berharga) → nama '<tindakan> - <golongan>', masuk 'db ready - Tarif'; konflik → pembeda nama; dedup hanya bila semua kolom sama; service_code paling kiri; CSV ';' tanpa kutip, koma di specialty/golongan → ' / '; baris kembar persis di Tarif (kode beda) dibuang, db ready - ALL tetap menyimpan keduanya.
 
 ########################################################################
 # Eka Hospital Pluit  (Eka Hospital/output/2026_Eka Hospital Pluit.json)
@@ -51,6 +53,799 @@ KEPUTUSAN USER (urutan waktu):
 
 ########################################################################
 # Mayapada Hospital Surabaya  (Mayapada Hospital/output/2026_Mayapada Hospital Surabaya.json)
+########################################################################
+  1. Perubahan sesuai arahan user: -
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N): -
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda: -
+
+########################################################################
+# Mitra Keluarga Bekasi Barat  (Mitra Keluarga/output/2027_Mitra Keluarga Bekasi Barat.json)
+########################################################################
+  1. Perubahan sesuai arahan user: -
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N) (44):
+    - hal. 21 KAMAR PERAWATAN - RUAA010002
+    - hal. 21 KAMAR PERAWATAN - RUAA010006
+    - hal. 21 KAMAR PERAWATAN - RUAA010007
+    - hal. 21 KAMAR PERAWATAN - RUAA010008
+    - hal. 21 KAMAR PERAWATAN - RUAA040002
+    - hal. 21 KAMAR PERAWATAN - RUAA040006
+    - hal. 21 KAMAR PERAWATAN - RUAA040007
+    - hal. 21 KAMAR PERAWATAN - RUAA040008
+    - hal. 21 KAMAR PERAWATAN - RUAA020002
+    - hal. 21 KAMAR PERAWATAN - RUAA020003
+    - hal. 21 KAMAR PERAWATAN - RUAA020004
+    - hal. 21 KAMAR PERAWATAN - RUAA020005
+    - hal. 21 KAMAR BERSALIN - duplikat 1
+    - hal. 21 KAMAR BERSALIN - duplikat 2
+    - hal. 21 KAMAR BERSALIN - duplikat 3
+    - hal. 21 KAMAR BERSALIN - duplikat 4
+    - hal. 21 KAMAR BERSALIN - duplikat 5
+    - hal. 21 KAMAR BERSALIN - duplikat 6
+    - hal. 21 KAMAR BERSALIN - duplikat 7
+    - hal. 21 KAMAR BERSALIN - duplikat 8
+    - hal. 21 KAMAR BERSALIN - duplikat 9
+    - hal. 21 KAMAR BERSALIN - duplikat 10
+    - hal. 21 KAMAR BERSALIN - duplikat 11
+    - hal. 21 KAMAR BERSALIN - duplikat 12
+    - hal. 21 KAMAR BERSALIN - duplikat 13
+    - hal. 31 Bilibed - ALAB000001
+    - hal. 32 Bilibed - ALAC000199
+    - hal. 31 Continous Suction - ALAB000006
+    - hal. 31 Continous Suction - ALAD000025
+    - hal. 32 Continous Suction - ALAC000100
+    - hal. 31 Decubitus Bed per Hari - ALAB000007
+    - hal. 31 Decubitus Bed per Hari - ALAD000022
+    - hal. 31 Optiflow - ALAB000015
+    - hal. 32 Optiflow - ALAC000247
+    - hal. 31 Patient Monitor per Hari - ALAB000021
+    - hal. 31 Patient Monitor per Hari - ALAD000016
+    - hal. 31 Ventilator < 6 Jam - ALAB000086
+    - hal. 31 Ventilator < 6 Jam - ALAD000010
+    - hal. 31 Nasal C - PAP - ALAB000088
+    - hal. 32 Nasal C - PAP - ALAC000249
+    - hal. 67 H Pylori Stool Antigen (HpSA) (R) - duplikat 1
+    - hal. 67 H Pylori Stool Antigen (HpSA) (R) - duplikat 2
+    - hal. 67 Antibodi Anti Sperma (ASA) (R) - duplikat 1
+    - hal. 67 Antibodi Anti Sperma (ASA) (R) - duplikat 2
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda (4):
+    - BEDAH ANAK | esofagomyotomi heller → GOL. II (SEDANG), GOL. KHUSUS II (hal. 11)
+    - BEDAH VASKULER | eksisi luas dan rekonstruksi malformasi vaskuler → GOL. III B (BESAR 2), GOL. KHUSUS I (hal. 12)
+    - BEDAH VASKULER | rekonstruksi vena abdomen dan pelvis per laparotomi → GOL. III B (BESAR 2), GOL. KHUSUS I (hal. 12)
+    - THT | ekstirpasi preaurikuler fistel → GOL. II (SEDANG), GOL. III A (BESAR 1) (hal. 15)
+
+########################################################################
+# Mitra Keluarga Bekasi Timur  (Mitra Keluarga/output/2027_Mitra Keluarga Bekasi Timur.json)
+########################################################################
+  1. Perubahan sesuai arahan user: -
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N) (4):
+    - hal. 20 GenExpert (R) - LABA702700
+    - hal. 20 GenExpert (R) - LABD402400
+    - hal. 23 CT Kepala + Soft Tissue Leher Kontras - RADE020082
+    - hal. 23 CT Kepala + Soft Tissue Leher Kontras - RADE020096
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda (3):
+    - BEDAH ORTHOPEDI | joint stiffness liberation → BESAR 1, BESAR 2 (hal. 86)
+    - BEDAH ORTHOPEDI | multiple nerve repair (eg. brachial, plexus injury) → BESAR 2, KHUSUS 1 (hal. 86)
+    - BEDAH THORAX | la myxoma ekstirpasi → KHUSUS 2, KHUSUS 3 (hal. 90)
+
+########################################################################
+# Mitra Keluarga Bina Husada  (Mitra Keluarga/output/2027_Mitra Keluarga Bina Husada.json)
+########################################################################
+  1. Perubahan sesuai arahan user: -
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N): -
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda (6):
+    - BEDAH UMUM | insisi abses dengan anestesi lokal → KECIL, MINOR (hal. 53)
+    - ORTHOPEDI | release trigger finger (minor) → BESAR 1, MINOR (hal. 58)
+    - THT | miringotomi → KECIL, SEDANG 1 (hal. 59)
+    - THT | ekstraksi benda asing laringofaring → BESAR 1, SEDANG 1 (hal. 59)
+    - THT | ethmoidektomi (intranasal) → BESAR 1, SEDANG 1 (hal. 59)
+    - THT | insisi abses peritonsil → BESAR 1, SEDANG 1 (hal. 59)
+
+########################################################################
+# Mitra Keluarga Bintaro  (Mitra Keluarga/output/2027_Mitra Keluarga Bintaro.json)
+########################################################################
+  1. Perubahan sesuai arahan user: -
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N) (6):
+    - hal. 32 Hecting Luka Besar - BSRJ000027
+    - hal. 32 Hecting Luka Besar - BSRJ000028
+    - hal. 39 Partial Denture Valplast 1 Gigi GP - GIGI010052
+    - hal. 39 Partial Denture Valplast 1 Gigi GP - GIGI010056
+    - hal. 39 Partial Denture Valplast 2 Gigi GP - GIGI010053
+    - hal. 39 Partial Denture Valplast 2 Gigi GP - GIGI010057
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda: -
+
+########################################################################
+# Mitra Keluarga Cibubur  (Mitra Keluarga/output/2027_Mitra Keluarga Cibubur.json)
+########################################################################
+  1. Perubahan sesuai arahan user: -
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N) (15):
+    - hal. 77 FOLDABLE ASPHERIC INDIA - OPRD990007
+    - hal. 77 FOLDABLE ASPHERIC INDIA - RUAB010002
+    - hal. 77 FOLDABLE ASPHERIC INDIA - ALAC000029
+    - hal. 77 FOLDABLE ASPHERIC INDIA - ALAZ000001
+    - hal. 77 FOLDABLE ASPHERIC INDIA - ALAZ000002
+    - hal. 77 FOLDABLE ASPHERIC USA - OPRD990007
+    - hal. 77 FOLDABLE ASPHERIC USA - RUAB010002
+    - hal. 77 FOLDABLE ASPHERIC USA - ALAC000030
+    - hal. 77 FOLDABLE ASPHERIC USA - ALAZ000001
+    - hal. 77 FOLDABLE ASPHERIC USA - ALAZ000003
+    - hal. 77 FOLDABLE ASPHERIC USA (MONOVISION) - OPRD990007
+    - hal. 77 FOLDABLE ASPHERIC USA (MONOVISION) - RUAB010002
+    - hal. 77 FOLDABLE ASPHERIC USA (MONOVISION) - ALAC000165
+    - hal. 77 FOLDABLE ASPHERIC USA (MONOVISION) - ALAZ000001
+    - hal. 77 FOLDABLE ASPHERIC USA (MONOVISION) - ALAZ000042
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda (2):
+    - BEDAH UMUM | eksisi veruca → 1 (KECIL), M (MINOR) (hal. 61)
+    - BEDAH THORAX | endoablation vena kompleks (evlt/ rfa/ venoseal/ clarivein) → 10 (KHUSUS 3), 9 (KHUSUS 2) (hal. 73)
+
+########################################################################
+# Mitra Keluarga Cikarang  (Mitra Keluarga/output/2027_Mitra Keluarga Cikarang.json)
+########################################################################
+  1. Perubahan sesuai arahan user: -
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N) (14):
+    - hal. 6 Jasa Perawatan - duplikat 1
+    - hal. 6 Jasa Perawatan - duplikat 2
+    - hal. 6 Jasa Perawatan - duplikat 3
+    - hal. 6 Jasa Perawatan - duplikat 4
+    - hal. 6 Jasa Perawatan - duplikat 5
+    - hal. 6 Jasa Perawatan - duplikat 6
+    - hal. 6 Kamar Bersalin - duplikat 1
+    - hal. 6 Kamar Bersalin - duplikat 2
+    - hal. 6 Kamar Bersalin - duplikat 3
+    - hal. 6 Kamar Bersalin - duplikat 4
+    - hal. 6 Kamar Bersalin - duplikat 5
+    - hal. 6 Kamar Bersalin - duplikat 6
+    - hal. 40 Dokter Anak Melahirkan - KMBF990006
+    - hal. 40 Dokter Anak Melahirkan - OPRD990006
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda (1):
+    - BEDAH UMUM | eksisi veruca → MINOR (M), SEDANG 1 (2) (hal. 66)
+
+########################################################################
+# Mitra Keluarga Depok  (Mitra Keluarga/output/2027_Mitra Keluarga Depok.json)
+########################################################################
+  1. Perubahan sesuai arahan user: -
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N) (114):
+    - hal. 12 Chlamydia trachomatis IgM (R) - duplikat 1
+    - hal. 12 Chlamydia trachomatis IgM (R) - duplikat 2
+    - hal. 12 Skrining Penyakit Pernafasan (R) - duplikat 1
+    - hal. 12 Skrining Penyakit Pernafasan (R) - duplikat 2
+    - hal. 19 Paket APD - duplikat 1
+    - hal. 19 Paket APD - duplikat 2
+    - hal. 51 Ruang Endoskopi - duplikat 1
+    - hal. 51 Ruang Endoskopi - duplikat 2
+    - hal. 51 Ruang Endoskopi - duplikat 3
+    - hal. 51 Ruang Endoskopi - duplikat 4
+    - hal. 51 Ruang Endoskopi - duplikat 5
+    - hal. 51 Ruang Endoskopi - duplikat 6
+    - hal. 51 Ruang Endoskopi - duplikat 7
+    - hal. 51 Ruang Endoskopi - duplikat 8
+    - hal. 51 Ruang Endoskopi - duplikat 9
+    - hal. 51 Ruang Endoskopi - duplikat 10
+    - hal. 51 Ruang Endoskopi - duplikat 11
+    - hal. 51 Ruang Endoskopi - duplikat 12
+    - hal. 51 Ruang Endoskopi - duplikat 13
+    - hal. 51 Ruang Endoskopi - duplikat 14
+    - hal. 51 Ruang Endoskopi - duplikat 15
+    - hal. 51 Ruang Endoskopi - duplikat 16
+    - hal. 51 Ruang Endoskopi - duplikat 17
+    - hal. 51 Ruang Endoskopi - duplikat 18
+    - hal. 51 Ruang Endoskopi - duplikat 19
+    - hal. 51 Ruang Endoskopi - duplikat 20
+    - hal. 51 Ruang Endoskopi - duplikat 21
+    - hal. 51 Ruang Endoskopi - duplikat 22
+    - hal. 51 Ruang Endoskopi - duplikat 23
+    - hal. 51 Ruang Endoskopi - duplikat 24
+    - hal. 51 Ruang Endoskopi - duplikat 25
+    - hal. 51 Dokter Operator Endoskopi - duplikat 1
+    - hal. 51 Dokter Operator Endoskopi - duplikat 2
+    - hal. 51 Dokter Operator Endoskopi - duplikat 3
+    - hal. 51 Dokter Operator Endoskopi - duplikat 4
+    - hal. 51 Dokter Operator Endoskopi - duplikat 5
+    - hal. 51 Dokter Operator Endoskopi - duplikat 6
+    - hal. 51 Dokter Operator Endoskopi - duplikat 7
+    - hal. 51 Dokter Operator Endoskopi - duplikat 8
+    - hal. 51 Dokter Operator Endoskopi - duplikat 9
+    - hal. 51 Dokter Operator Endoskopi - duplikat 10
+    - hal. 51 Dokter Operator Endoskopi - duplikat 11
+    - hal. 51 Dokter Operator Endoskopi - duplikat 12
+    - hal. 51 Dokter Operator Endoskopi - duplikat 13
+    - hal. 51 Dokter Operator Endoskopi - duplikat 14
+    - hal. 51 Dokter Operator Endoskopi - duplikat 15
+    - hal. 51 Dokter Operator Endoskopi - duplikat 16
+    - hal. 51 Dokter Operator Endoskopi - duplikat 17
+    - hal. 51 Dokter Operator Endoskopi - duplikat 18
+    - hal. 51 Dokter Operator Endoskopi - duplikat 19
+    - hal. 51 Dokter Operator Endoskopi - duplikat 20
+    - hal. 51 Dokter Operator Endoskopi - duplikat 21
+    - hal. 51 Dokter Operator Endoskopi - duplikat 22
+    - hal. 51 Dokter Operator Endoskopi - duplikat 23
+    - hal. 51 Dokter Operator Endoskopi - duplikat 24
+    - hal. 51 Dokter Operator Endoskopi - duplikat 25
+    - hal. 51 Ruang Endoskopi - duplikat 1
+    - hal. 51 Ruang Endoskopi - duplikat 2
+    - hal. 51 Ruang Endoskopi - duplikat 3
+    - hal. 51 Ruang Endoskopi - duplikat 4
+    - hal. 51 Ruang Endoskopi - duplikat 5
+    - hal. 51 Ruang Endoskopi - duplikat 6
+    - hal. 51 Ruang Endoskopi - duplikat 7
+    - hal. 51 Ruang Endoskopi - duplikat 8
+    - hal. 51 Ruang Endoskopi - duplikat 9
+    - hal. 51 Ruang Endoskopi - duplikat 10
+    - hal. 51 Ruang Endoskopi - duplikat 11
+    - hal. 51 Ruang Endoskopi - duplikat 12
+    - hal. 51 Dokter Operator Endoskopi - duplikat 1
+    - hal. 51 Dokter Operator Endoskopi - duplikat 2
+    - hal. 51 Dokter Operator Endoskopi - duplikat 3
+    - hal. 51 Dokter Operator Endoskopi - duplikat 4
+    - hal. 51 Dokter Operator Endoskopi - duplikat 5
+    - hal. 51 Dokter Operator Endoskopi - duplikat 6
+    - hal. 51 Dokter Operator Endoskopi - duplikat 7
+    - hal. 51 Dokter Operator Endoskopi - duplikat 8
+    - hal. 51 Dokter Operator Endoskopi - duplikat 9
+    - hal. 51 Dokter Operator Endoskopi - duplikat 10
+    - hal. 51 Dokter Operator Endoskopi - duplikat 11
+    - hal. 51 Dokter Operator Endoskopi - duplikat 12
+    - hal. 51 Ruang Endoskopi - duplikat 1
+    - hal. 51 Ruang Endoskopi - duplikat 2
+    - hal. 51 Ruang Endoskopi - duplikat 3
+    - hal. 51 Ruang Endoskopi - duplikat 4
+    - hal. 51 Ruang Endoskopi - duplikat 5
+    - hal. 51 Ruang Endoskopi - duplikat 6
+    - hal. 51 Ruang Endoskopi - duplikat 7
+    - hal. 51 Ruang Endoskopi - duplikat 8
+    - hal. 51 Ruang Endoskopi - duplikat 9
+    - hal. 51 Ruang Endoskopi - duplikat 10
+    - hal. 51 Ruang Endoskopi - duplikat 11
+    - hal. 51 Ruang Endoskopi - duplikat 12
+    - hal. 51 Ruang Endoskopi - duplikat 13
+    - hal. 51 Ruang Endoskopi - duplikat 14
+    - hal. 51 Ruang Endoskopi - duplikat 15
+    - hal. 51 Ruang Endoskopi - duplikat 16
+    - hal. 51 Ruang Endoskopi - duplikat 17
+    - hal. 51 Dokter Operator Endoskopi - duplikat 1
+    - hal. 51 Dokter Operator Endoskopi - duplikat 2
+    - hal. 51 Dokter Operator Endoskopi - duplikat 3
+    - hal. 51 Dokter Operator Endoskopi - duplikat 4
+    - hal. 51 Dokter Operator Endoskopi - duplikat 5
+    - hal. 51 Dokter Operator Endoskopi - duplikat 6
+    - hal. 51 Dokter Operator Endoskopi - duplikat 7
+    - hal. 51 Dokter Operator Endoskopi - duplikat 8
+    - hal. 51 Dokter Operator Endoskopi - duplikat 9
+    - hal. 51 Dokter Operator Endoskopi - duplikat 10
+    - hal. 51 Dokter Operator Endoskopi - duplikat 11
+    - hal. 51 Dokter Operator Endoskopi - duplikat 12
+    - hal. 51 Dokter Operator Endoskopi - duplikat 13
+    - hal. 51 Dokter Operator Endoskopi - duplikat 14
+    - hal. 51 Dokter Operator Endoskopi - duplikat 15
+    - hal. 51 Dokter Operator Endoskopi - duplikat 16
+    - hal. 51 Dokter Operator Endoskopi - duplikat 17
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda (2):
+    - BEDAH ANAK | eksisi clavus kecil/ tunggal → KECIL, MINOR (hal. 63)
+    - BEDAH ORTHOPEDI | cavocarus reconstruction → KHUSUS 2, KHUSUS 3 (hal. 68)
+
+########################################################################
+# Mitra Keluarga Gading Serpong  (Mitra Keluarga/output/2027_Mitra Keluarga Gading Serpong.json)
+########################################################################
+  1. Perubahan sesuai arahan user: -
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N) (14):
+    - hal. 16 Konsultasi Spesialis - duplikat 1
+    - hal. 16 Konsultasi Spesialis - duplikat 2
+    - hal. 16 Konsultasi Spesialis - duplikat 3
+    - hal. 16 Konsultasi Umum - duplikat 1
+    - hal. 16 Konsultasi Umum - duplikat 2
+    - hal. 16 Konsultasi Spesialis Rawat Inap - duplikat 1
+    - hal. 16 Konsultasi Spesialis Rawat Inap - duplikat 2
+    - hal. 24 Kuretase - duplikat 1
+    - hal. 24 Kuretase - duplikat 2
+    - hal. 24 Kuretase - duplikat 3
+    - hal. 53 Aff Tampon Hidung 1 Sisi - duplikat 1
+    - hal. 53 Aff Tampon Hidung 1 Sisi - duplikat 2
+    - hal. 53 Penatalaksanaan Epistaksis dengan Tampon Anterior 1 Sisi - duplikat 1
+    - hal. 53 Penatalaksanaan Epistaksis dengan Tampon Anterior 1 Sisi - duplikat 2
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda (5):
+    - OBGYN | kauterisasi kondiloma → KECIL, SEDANG 1 (hal. 69)
+    - OBGYN | laparoskopi histerektomi total → KHUSUS 1, KHUSUS 2 (hal. 69)
+    - OBGYN | laparoskopi kistektomi dengan penyulit → KHUSUS 1, KHUSUS 2 (hal. 69)
+    - OBGYN | laparoskopi kistektomi bilateral → KHUSUS 1, KHUSUS 2 (hal. 69)
+    - BEDAH THORAX | simpatektomi lumbal → BESAR 1, KHUSUS 1 (hal. 77)
+
+########################################################################
+# Mitra Keluarga Grand Wisata  (Mitra Keluarga/output/2027_Mitra Keluarga Grand Wisata.json)
+########################################################################
+  1. Perubahan sesuai arahan user: -
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N) (29):
+    - hal. 32 Darah Lengkap - PKTG020003
+    - hal. 32 Darah Lengkap - PKTG020012
+    - hal. 32 Darah Lengkap - PKTG020013
+    - hal. 32 Masa Pendarahan - PKTG020003
+    - hal. 32 Masa Pendarahan - PKTG020004
+    - hal. 32 Masa Pembekuan - PKTG020003
+    - hal. 32 Masa Pembekuan - PKTG020004
+    - hal. 32 Golongan Darah / Rhesus - PKTG020003
+    - hal. 32 Golongan Darah / Rhesus - PKTG020014
+    - hal. 32 SGOT - PKTG020003
+    - hal. 32 SGOT - PKTG020013
+    - hal. 32 SGPT - PKTG020003
+    - hal. 32 SGPT - PKTG020013
+    - hal. 32 Glukosa Darah Sewaktu - PKTG020003
+    - hal. 32 Glukosa Darah Sewaktu - PKTG020014
+    - hal. 32 Darah Rutin - PKTG020004
+    - hal. 32 Darah Rutin - PKTG020014
+    - hal. 32 Urin Lengkap - PKTG020004
+    - hal. 32 Urin Lengkap - PKTG020013
+    - hal. 32 Opiat / Morfin - PKTG020007
+    - hal. 32 Opiat / Morfin - PKTG020009
+    - hal. 32 Kanabis/THC/Marijuana - PKTG020007
+    - hal. 32 Kanabis/THC/Marijuana - PKTG020009
+    - hal. 32 Amphetamin - PKTG020007
+    - hal. 32 Amphetamin - PKTG020009
+    - hal. 32 Anti Dengue IgG+IgM - PKTG020012
+    - hal. 32 Anti Dengue IgG+IgM - PKTG020013
+    - hal. 32 WIDAL - PKTG020012
+    - hal. 32 WIDAL - PKTG020013
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda (20):
+    - OBGYN | kuretase → Kecil, Sedang 1 (hal. 55)
+    - OBGYN | himenektomi → Khusus 2, Sedang 1 (hal. 55)
+    - BEDAH ORTHOPEDI | eksplorasi dan ekstraksi corpus alienum → Besar 1, Sedang 1 (hal. 56)
+    - BEDAH UMUM | eksisi veruca → Kecil, Sedang 1 (hal. 58)
+    - BEDAH UMUM | eksisi clavus kecil/ tunggal → Kecil, Sedang 1 (hal. 58)
+    - BEDAH UMUM | insisi abses dengan anestesi lokal → Kecil, Sedang 1 (hal. 58)
+    - BEDAH UMUM | injeksi keloid → Kecil, Sedang 1 (hal. 58)
+    - BEDAH NYERI | vagal nerve ablation block → Besar 1, Khusus 2 (hal. 61)
+    - BEDAH NYERI | intercostal nerve block → Besar 2, Khusus 1 (hal. 61)
+    - BEDAH NYERI | facial nerve ablation block → Khusus 1, Khusus 2 (hal. 61)
+    - BEDAH NYERI | spinal accessory nerve ablation block → Khusus 1, Khusus 2 (hal. 61)
+    - BEDAH NYERI | facet toracal derajat 1 → Khusus 1, Khusus 2 (hal. 61)
+    - BEDAH NYERI | facet toracal derajat 2 → Khusus 1, Khusus 2 (hal. 61)
+    - BEDAH NYERI | facet toracal derajat 3 → Khusus 1, Khusus 2 (hal. 61)
+    - BEDAH NYERI | facet lumbal derajat 1 → Khusus 1, Khusus 2 (hal. 61)
+    - BEDAH NYERI | facet lumbal derajat 2 → Khusus 1, Khusus 2 (hal. 61)
+    - BEDAH NYERI | facet lumbal derajat 3 → Khusus 1, Khusus 2 (hal. 61)
+    - BEDAH NYERI | phrenic nerve ablation block → Khusus 1, Khusus 2 (hal. 61)
+    - BEDAH NYERI | thoracic paravertebral nerve block → Khusus 1, Khusus 2 (hal. 61)
+    - BEDAH NYERI | thoracic symphathetic ganglion block → Khusus 1, Khusus 2 (hal. 61)
+
+########################################################################
+# Mitra Keluarga Kalideres  (Mitra Keluarga/output/2027_Mitra Keluarga Kalideres.json)
+########################################################################
+  1. Perubahan sesuai arahan user: -
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N) (132):
+    - hal. 9 Dokter Operator - duplikat 1
+    - hal. 9 Dokter Operator - duplikat 2
+    - hal. 9 Dokter Anak Melahirkan - duplikat 1
+    - hal. 9 Dokter Anak Melahirkan - duplikat 2
+    - hal. 9 Kamar Bersalin - duplikat 1
+    - hal. 9 Kamar Bersalin - duplikat 2
+    - hal. 9 Dokter Operator - duplikat 1
+    - hal. 9 Dokter Operator - duplikat 2
+    - hal. 9 Dokter Operator - duplikat 3
+    - hal. 9 Dokter Operator - duplikat 4
+    - hal. 9 Dokter Operator - duplikat 5
+    - hal. 9 Dokter Anak Melahirkan - duplikat 1
+    - hal. 9 Dokter Anak Melahirkan - duplikat 2
+    - hal. 9 Dokter Anak Melahirkan - duplikat 3
+    - hal. 9 Dokter Anak Melahirkan - duplikat 4
+    - hal. 9 Dokter Anak Melahirkan - duplikat 5
+    - hal. 9 Kamar Bersalin - duplikat 1
+    - hal. 9 Kamar Bersalin - duplikat 2
+    - hal. 9 Kamar Bersalin - duplikat 3
+    - hal. 9 Kamar Bersalin - duplikat 4
+    - hal. 9 Kamar Bersalin - duplikat 5
+    - hal. 10 Dokter Operator - duplikat 1
+    - hal. 10 Dokter Operator - duplikat 2
+    - hal. 10 Dokter Operator - duplikat 3
+    - hal. 10 Dokter Operator - duplikat 4
+    - hal. 10 Dokter Operator - duplikat 5
+    - hal. 10 Dokter Operator - duplikat 6
+    - hal. 10 Dokter Operator - duplikat 7
+    - hal. 10 Dokter Operator - duplikat 8
+    - hal. 10 Dokter Operator - duplikat 9
+    - hal. 10 Dokter Operator - duplikat 10
+    - hal. 10 Dokter Operator - duplikat 11
+    - hal. 10 Dokter Operator - duplikat 12
+    - hal. 10 Dokter Operator - duplikat 13
+    - hal. 10 Dokter Operator - duplikat 14
+    - hal. 10 Dokter Operator - duplikat 15
+    - hal. 10 Dokter Operator - duplikat 16
+    - hal. 10 Dokter Operator - duplikat 17
+    - hal. 10 Dokter Operator - duplikat 18
+    - hal. 10 Dokter Operator - duplikat 19
+    - hal. 10 Dokter Operator - duplikat 20
+    - hal. 10 Dokter Operator - duplikat 21
+    - hal. 10 Dokter Operator - duplikat 22
+    - hal. 10 Dokter Anestesi - duplikat 1
+    - hal. 10 Dokter Anestesi - duplikat 2
+    - hal. 10 Dokter Anestesi - duplikat 3
+    - hal. 10 Dokter Anestesi - duplikat 4
+    - hal. 10 Dokter Anestesi - duplikat 5
+    - hal. 10 Dokter Anestesi - duplikat 6
+    - hal. 10 Dokter Anestesi - duplikat 7
+    - hal. 10 Dokter Anestesi - duplikat 8
+    - hal. 10 Dokter Anestesi - duplikat 9
+    - hal. 10 Dokter Anestesi - duplikat 10
+    - hal. 10 Dokter Anestesi - duplikat 11
+    - hal. 10 Dokter Anestesi - duplikat 12
+    - hal. 10 Dokter Anestesi - duplikat 13
+    - hal. 10 Kamar Bersalin - duplikat 1
+    - hal. 10 Kamar Bersalin - duplikat 2
+    - hal. 10 Kamar Bersalin - duplikat 3
+    - hal. 10 Kamar Bersalin - duplikat 4
+    - hal. 10 Kamar Bersalin - duplikat 5
+    - hal. 10 Kamar Bersalin - duplikat 6
+    - hal. 10 Kamar Bersalin - duplikat 7
+    - hal. 10 Kamar Bersalin - duplikat 8
+    - hal. 10 Kamar Bersalin - duplikat 9
+    - hal. 10 Kamar Bersalin - duplikat 10
+    - hal. 10 Kamar Bersalin - duplikat 11
+    - hal. 10 Kamar Bersalin - duplikat 12
+    - hal. 10 Kamar Bersalin - duplikat 13
+    - hal. 10 Kamar Bersalin - duplikat 14
+    - hal. 10 Kamar Bersalin - duplikat 15
+    - hal. 10 Kamar Bersalin - duplikat 16
+    - hal. 10 Kamar Bersalin - duplikat 17
+    - hal. 10 Kamar Bersalin - duplikat 18
+    - hal. 10 Kamar Bersalin - duplikat 19
+    - hal. 10 Kamar Bersalin - duplikat 20
+    - hal. 10 Kamar Bersalin - duplikat 21
+    - hal. 10 Kamar Bersalin - duplikat 22
+    - hal. 47 KECIL - duplikat 1
+    - hal. 47 KECIL - duplikat 2
+    - hal. 47 KECIL - duplikat 3
+    - hal. 47 SEDANG 1 - duplikat 1
+    - hal. 47 SEDANG 1 - duplikat 2
+    - hal. 47 SEDANG 1 - duplikat 3
+    - hal. 47 BESAR 1 - duplikat 1
+    - hal. 47 BESAR 1 - duplikat 2
+    - hal. 47 BESAR 1 - duplikat 3
+    - hal. 47 BESAR 2 - duplikat 1
+    - hal. 47 BESAR 2 - duplikat 2
+    - hal. 47 BESAR 2 - duplikat 3
+    - hal. 47 KHUSUS 1 - duplikat 1
+    - hal. 47 KHUSUS 1 - duplikat 2
+    - hal. 47 KHUSUS 1 - duplikat 3
+    - hal. 47 KHUSUS 2 - duplikat 1
+    - hal. 47 KHUSUS 2 - duplikat 2
+    - hal. 47 KHUSUS 2 - duplikat 3
+    - hal. 47 KHUSUS 3 - duplikat 1
+    - hal. 47 KHUSUS 3 - duplikat 2
+    - hal. 47 KHUSUS 3 - duplikat 3
+    - hal. 47 KECIL - duplikat 1
+    - hal. 47 KECIL - duplikat 2
+    - hal. 47 KECIL - duplikat 3
+    - hal. 47 SEDANG 1 - duplikat 1
+    - hal. 47 SEDANG 1 - duplikat 2
+    - hal. 47 SEDANG 1 - duplikat 3
+    - hal. 47 BESAR 1 - duplikat 1
+    - hal. 47 BESAR 1 - duplikat 2
+    - hal. 47 BESAR 1 - duplikat 3
+    - hal. 47 BESAR 2 - duplikat 1
+    - hal. 47 BESAR 2 - duplikat 2
+    - hal. 47 BESAR 2 - duplikat 3
+    - hal. 47 KHUSUS 1 - duplikat 1
+    - hal. 47 KHUSUS 1 - duplikat 2
+    - hal. 47 KHUSUS 1 - duplikat 3
+    - hal. 47 KHUSUS 2 - duplikat 1
+    - hal. 47 KHUSUS 2 - duplikat 2
+    - hal. 47 KHUSUS 2 - duplikat 3
+    - hal. 47 KHUSUS 3 - duplikat 1
+    - hal. 47 KHUSUS 3 - duplikat 2
+    - hal. 47 KHUSUS 3 - duplikat 3
+    - hal. 47 SEDANG 2 - duplikat 1
+    - hal. 47 SEDANG 2 - duplikat 2
+    - hal. 47 SEDANG 3 - duplikat 1
+    - hal. 47 SEDANG 3 - duplikat 2
+    - hal. 47 BESAR 3 - duplikat 1
+    - hal. 47 BESAR 3 - duplikat 2
+    - hal. 47 SEDANG 2 - duplikat 1
+    - hal. 47 SEDANG 2 - duplikat 2
+    - hal. 47 SEDANG 3 - duplikat 1
+    - hal. 47 SEDANG 3 - duplikat 2
+    - hal. 47 BESAR 3 - duplikat 1
+    - hal. 47 BESAR 3 - duplikat 2
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda: -
+
+########################################################################
+# Mitra Keluarga Kelapa Gading  (Mitra Keluarga/output/2027_Mitra Keluarga Kelapa Gading.json)
+########################################################################
+  1. Perubahan sesuai arahan user: -
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N) (9):
+    - hal. 6 Kamar Bersalin - duplikat 1
+    - hal. 6 Kamar Bersalin - duplikat 2
+    - hal. 6 Kamar Bersalin - duplikat 3
+    - hal. 6 Kamar Bersalin - duplikat 4
+    - hal. 6 Kamar Bersalin - duplikat 5
+    - hal. 6 Kamar Bersalin - duplikat 6
+    - hal. 6 Kamar Bersalin - duplikat 7
+    - hal. 14 FNAB - PDMJ000005
+    - hal. 15 FNAB - PDEJ000002
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda (5):
+    - BEDAH THORAKS | simpatektomi lumbal → BESAR 1, KHUSUS 1 (hal. 103)
+    - ORTOPEDI | simple soft tissue procedure → BESAR, SEDANG (hal. 104)
+    - ORTOPEDI | cavocarus reconstruction → KHUSUS 2, KHUSUS 3 (hal. 104)
+    - BEDAH PLASTIK | debridement luka bakar sedang + skin graft → BESAR 1, KECIL (hal. 106)
+    - BEDAH PLASTIK | fat transfer → BESAR 1, KHUSUS 1 (hal. 106)
+
+########################################################################
+# Mitra Keluarga Kemayoran  (Mitra Keluarga/output/2027_Mitra Keluarga Kemayoran.json)
+########################################################################
+  1. Perubahan sesuai arahan user: -
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N) (88):
+    - hal. 59 CT Kepala + Soft Tissue Leher Kontras - RADE020082
+    - hal. 59 CT Kepala + Soft Tissue Leher Kontras - RADE020096
+    - hal. 64 EGD + Ekstraksi Corpus Alienum - duplikat 1
+    - hal. 64 EGD + Ekstraksi Corpus Alienum - duplikat 2
+    - hal. 64 Gastroskopi + Hemostasis - ENDB010010
+    - hal. 64 Gastroskopi + Hemostasis - ENDB010032
+    - hal. 67 Evar/ Tevar - duplikat 1
+    - hal. 67 Evar/ Tevar - duplikat 2
+    - hal. 67 Implantasi Vena Cava Filter - duplikat 1
+    - hal. 67 Implantasi Vena Cava Filter - duplikat 2
+    - hal. 67 Percutaneous Transluminal Angioplasty (PTA) - duplikat 1
+    - hal. 67 Percutaneous Transluminal Angioplasty (PTA) - duplikat 2
+    - hal. 67 Tindakan Embolisasi + Angiografi (Endoleak) - duplikat 1
+    - hal. 67 Tindakan Embolisasi + Angiografi (Endoleak) - duplikat 2
+    - hal. 67 TIPS Endovaskuler - duplikat 1
+    - hal. 67 TIPS Endovaskuler - duplikat 2
+    - hal. 67 Trombektomi - duplikat 1
+    - hal. 67 Trombektomi - duplikat 2
+    - hal. 67 Pasang CDL Tunnels dengan Venografi Diagnostik - duplikat 1
+    - hal. 67 Pasang CDL Tunnels dengan Venografi Diagnostik - duplikat 2
+    - hal. 67 Trombolisis (Termasuk Percutaneus Catether Direct Trombolisis) - duplikat 1
+    - hal. 67 Trombolisis (Termasuk Percutaneus Catether Direct Trombolisis) - duplikat 2
+    - hal. 67 Angiografi - duplikat 1
+    - hal. 67 Angiografi - duplikat 2
+    - hal. 67 Embolisasi Kompleks - duplikat 1
+    - hal. 67 Embolisasi Kompleks - duplikat 2
+    - hal. 67 PTA Kompleks - duplikat 1
+    - hal. 67 PTA Kompleks - duplikat 2
+    - hal. 67 Trombektomi Kompleks - duplikat 1
+    - hal. 67 Trombektomi Kompleks - duplikat 2
+    - hal. 67 Coiling Embolisasi/ Vaskuler Plug pada Avm/ Vaskular Tumor - duplikat 1
+    - hal. 67 Coiling Embolisasi/ Vaskuler Plug pada Avm/ Vaskular Tumor - duplikat 2
+    - hal. 67 Coiling Embolisasi/ Vaskuler Plug pada Tumor Lainnya - duplikat 1
+    - hal. 67 Coiling Embolisasi/ Vaskuler Plug pada Tumor Lainnya - duplikat 2
+    - hal. 67 Evar/ Tevar Kompleks - duplikat 1
+    - hal. 67 Evar/ Tevar Kompleks - duplikat 2
+    - hal. 67 Aff CDL - duplikat 1
+    - hal. 67 Aff CDL - duplikat 2
+    - hal. 68 Digital Subtraction Angiography (DSA) Diagnostik - duplikat 1
+    - hal. 68 Digital Subtraction Angiography (DSA) Diagnostik - duplikat 2
+    - hal. 68 Digital Subtraction Angiography (DSA) Trombektomi - duplikat 1
+    - hal. 68 Digital Subtraction Angiography (DSA) Trombektomi - duplikat 2
+    - hal. 68 Digital Subtraction Angiography (DSA) Coiling - duplikat 1
+    - hal. 68 Digital Subtraction Angiography (DSA) Coiling - duplikat 2
+    - hal. 68 Digital Subtraction Angiography (DSA) Stenting - duplikat 1
+    - hal. 68 Digital Subtraction Angiography (DSA) Stenting - duplikat 2
+    - hal. 68 Digital Subtraction Angiography (DSA) + Embolisasi - duplikat 1
+    - hal. 68 Digital Subtraction Angiography (DSA) + Embolisasi - duplikat 2
+    - hal. 68 Coiling Kompleks (Stent, Multiple Kateter) - duplikat 1
+    - hal. 68 Coiling Kompleks (Stent, Multiple Kateter) - duplikat 2
+    - hal. 68 DSA + Angioplasty - duplikat 1
+    - hal. 68 DSA + Angioplasty - duplikat 2
+    - hal. 68 Digital Subtraction Angiography (DSA) Trombolitik - duplikat 1
+    - hal. 68 Digital Subtraction Angiography (DSA) Trombolitik - duplikat 2
+    - hal. 68 Neurotransplantasi Stemcell - duplikat 1
+    - hal. 68 Neurotransplantasi Stemcell - duplikat 2
+    - hal. 69 Evar/ Tevar - duplikat 1
+    - hal. 69 Evar/ Tevar - duplikat 2
+    - hal. 69 Implantasi Vena Cava Filter - duplikat 1
+    - hal. 69 Implantasi Vena Cava Filter - duplikat 2
+    - hal. 69 Percutaneous Transluminal Angioplasty (PTA) - duplikat 1
+    - hal. 69 Percutaneous Transluminal Angioplasty (PTA) - duplikat 2
+    - hal. 69 Tindakan Embolisasi + Angiografi (Endoleak) - duplikat 1
+    - hal. 69 Tindakan Embolisasi + Angiografi (Endoleak) - duplikat 2
+    - hal. 69 TIPS Endovaskuler - duplikat 1
+    - hal. 69 TIPS Endovaskuler - duplikat 2
+    - hal. 69 Trombektomi - duplikat 1
+    - hal. 69 Trombektomi - duplikat 2
+    - hal. 69 Pasang CDL Tunnels dengan Venografi Diagnostik - duplikat 1
+    - hal. 69 Pasang CDL Tunnels dengan Venografi Diagnostik - duplikat 2
+    - hal. 69 Trombolisis (Termasuk Percutaneus Catether Direct Trombolisis) - duplikat 1
+    - hal. 69 Trombolisis (Termasuk Percutaneus Catether Direct Trombolisis) - duplikat 2
+    - hal. 69 Angiografi - duplikat 1
+    - hal. 69 Angiografi - duplikat 2
+    - hal. 69 Embolisasi Kompleks - duplikat 1
+    - hal. 69 Embolisasi Kompleks - duplikat 2
+    - hal. 69 PTA Kompleks - duplikat 1
+    - hal. 69 PTA Kompleks - duplikat 2
+    - hal. 69 Trombektomi Kompleks - duplikat 1
+    - hal. 69 Trombektomi Kompleks - duplikat 2
+    - hal. 69 Coiling Embolisasi/ Vaskuler Plug pada Avm/ Vaskular Tumor - duplikat 1
+    - hal. 69 Coiling Embolisasi/ Vaskuler Plug pada Avm/ Vaskular Tumor - duplikat 2
+    - hal. 69 Coiling Embolisasi/ Vaskuler Plug pada Tumor Lainnya - duplikat 1
+    - hal. 69 Coiling Embolisasi/ Vaskuler Plug pada Tumor Lainnya - duplikat 2
+    - hal. 69 Evar/ Tevar Kompleks - duplikat 1
+    - hal. 69 Evar/ Tevar Kompleks - duplikat 2
+    - hal. 69 Aff CDL - duplikat 1
+    - hal. 69 Aff CDL - duplikat 2
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda (4):
+    - BEDAH SARAF | koreksi fraktur impresi kompleks → KHUSUS 1, KHUSUS 2 (hal. 88)
+    - BEDAH VASKULAR | eksisi luas dan rekonstruksi malformasi → BESAR, KHUSUS 1 (hal. 91)
+    - ORTHOPEDI | tendon lengthening → KHUSUS 1, KHUSUS 2 (hal. 94)
+    - ORTHOPEDI | eksisi tophus → BESAR, KHUSUS 1 (hal. 94)
+
+########################################################################
+# Mitra Keluarga Kenjeran  (Mitra Keluarga/output/2027_Mitra Keluarga Kenjeran.json)
+########################################################################
+  1. Perubahan sesuai arahan user: -
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N) (19):
+    - hal. 5 Konsultasi Spesialis - duplikat 1
+    - hal. 5 Konsultasi Spesialis - duplikat 2
+    - hal. 5 Konsultasi Spesialis - duplikat 3
+    - hal. 5 Konsultasi Umum - duplikat 1
+    - hal. 5 Konsultasi Umum - duplikat 2
+    - hal. 5 Telekonsultasi Dokter Spesialis - duplikat 1
+    - hal. 5 Telekonsultasi Dokter Spesialis - duplikat 2
+    - hal. 5 Telekonsultasi Dokter Spesialis - duplikat 3
+    - hal. 5 Konsultasi Spesialis OnCall di IGD (MN) - duplikat 1
+    - hal. 5 Konsultasi Spesialis OnCall di IGD (MN) - duplikat 2
+    - hal. 5 Konsultasi Spesialis OnCall di IGD (MN) - duplikat 3
+    - hal. 5 Konsultasi Spesialis OnCall di IGD (OS) - duplikat 1
+    - hal. 5 Konsultasi Spesialis OnCall di IGD (OS) - duplikat 2
+    - hal. 5 Konsultasi Spesialis OnCall di IGD (OS) - duplikat 3
+    - hal. 7 Konsultasi Spesialis Rawat Inap - duplikat 1
+    - hal. 7 Konsultasi Spesialis Rawat Inap - duplikat 2
+    - hal. 7 Konsultasi Spesialis Rawat Inap - duplikat 3
+    - hal. 29 Compomer Crown - GIGI070011
+    - hal. 29 Compomer Crown - GIGI070069
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda: -
+
+########################################################################
+# Mitra Keluarga Pamulang  (Mitra Keluarga/output/2027_Mitra Keluarga Pamulang.json)
+########################################################################
+  1. Perubahan sesuai arahan user: -
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N): -
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda (5):
+    - BEDAH UMUM | eksisi veruca → 1 (Kecil), M (Minor) (hal. 49)
+    - UROLOGI | debridement skroto perineal luas → 5 (Besar 1), 8 (Khusus 1) (hal. 51)
+    - UROLOGI | divertikulektomi buli → 5 (Besar 1), 8 (Khusus 1) (hal. 51)
+    - THT | adenoidektomi → 2 (Sedang), 5 (Besar 1) (hal. 54)
+    - THT | adenoidektomi dengan endoskopi → 5 (Besar 1), 6 (Besar 2) (hal. 54)
+
+########################################################################
+# Mitra Keluarga Pondok Tjandra  (Mitra Keluarga/output/2027_Mitra Keluarga Pondok Tjandra.json)
+########################################################################
+  1. Perubahan sesuai arahan user: -
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N): -
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda (2):
+    - BEDAH ORTHOPEDI | release kontraktur sendi besar → Besar 1, Besar 2 (hal. 39)
+    - BEDAH UMUM | debridement kecil → Kecil, kecil (hal. 39)
+
+########################################################################
+# Mitra Keluarga Sidoarjo  (Mitra Keluarga/output/2027_Mitra Keluarga Sidoarjo.json)
+########################################################################
+  1. Perubahan sesuai arahan user: -
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N) (16):
+    - hal. 6 Konsultasi Spesialis - duplikat 1
+    - hal. 6 Konsultasi Spesialis - duplikat 2
+    - hal. 6 Konsultasi Spesialis - duplikat 3
+    - hal. 6 Konsultasi Spesialis - duplikat 4
+    - hal. 6 Konsultasi Umum - duplikat 1
+    - hal. 6 Konsultasi Umum - duplikat 2
+    - hal. 6 Konsultasi Spesialis OnCall di IGD - duplikat 1
+    - hal. 6 Konsultasi Spesialis OnCall di IGD - duplikat 2
+    - hal. 6 Telekonsultasi Spesialis - duplikat 1
+    - hal. 6 Telekonsultasi Spesialis - duplikat 2
+    - hal. 6 Telekonsultasi Dokter Spesialis - duplikat 1
+    - hal. 6 Telekonsultasi Dokter Spesialis - duplikat 2
+    - hal. 8 Konsultasi Spesialis Rawat Inap - duplikat 1
+    - hal. 8 Konsultasi Spesialis Rawat Inap - duplikat 2
+    - hal. 8 Konsultasi Spesialis Rawat Inap - duplikat 3
+    - hal. 8 Konsultasi Spesialis Rawat Inap - duplikat 4
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda: -
+
+########################################################################
+# Mitra Keluarga Slawi  (Mitra Keluarga/output/2027_Mitra Keluarga Slawi.json)
+########################################################################
+  1. Perubahan sesuai arahan user: -
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N) (14):
+    - hal. 35 EGD - duplikat 1
+    - hal. 35 EGD - duplikat 2
+    - hal. 35 EGD + Biopsi - duplikat 1
+    - hal. 35 EGD + Biopsi - duplikat 2
+    - hal. 35 EGD + Polipektomi - duplikat 1
+    - hal. 35 EGD + Polipektomi - duplikat 2
+    - hal. 35 EGD + Aff Stent - duplikat 1
+    - hal. 35 EGD + Aff Stent - duplikat 2
+    - hal. 35 EGD + Ekstraksi Corpus Alienum - duplikat 1
+    - hal. 35 EGD + Ekstraksi Corpus Alienum - duplikat 2
+    - hal. 35 Skleroterapi Varices Esofagus - duplikat 1
+    - hal. 35 Skleroterapi Varices Esofagus - duplikat 2
+    - hal. 35 Ligasi Varices Esofagus - duplikat 1
+    - hal. 35 Ligasi Varices Esofagus - duplikat 2
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda: -
+
+########################################################################
+# Mitra Keluarga Surabaya  (Mitra Keluarga/output/2027_Mitra Keluarga Surabaya.json)
+########################################################################
+  1. Perubahan sesuai arahan user: -
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N) (24):
+    - hal. 29 Injeksi Kortikosteroid Intra Lesi (KIL) - KKLJ160009
+    - hal. 29 Injeksi Kortikosteroid Intra Lesi (KIL) - KKLJ160010
+    - hal. 29 Injeksi Kortikosteroid Intra Lesi (KIL) - KKLJ160011
+    - hal. 35 Penatalaksanaan Epistaksis dengan Kauter - THTJ020027
+    - hal. 35 Penatalaksanaan Epistaksis dengan Kauter - THTJ020040
+    - hal. 35 Penatalaksanaan Epistaksis dengan Tampon - THTJ020028
+    - hal. 35 Penatalaksanaan Epistaksis dengan Tampon - THTJ020029
+    - hal. 35 Penatalaksanaan Epistaksis dengan Tampon - THTJ020030
+    - hal. 35 Penatalaksanaan Epistaksis dengan Tampon - THTJ020031
+    - hal. 36 Occlusal Adjustment SP - GIGI020027
+    - hal. 36 Occlusal Adjustment SP - GIGI140010
+    - hal. 36 Occlusal Adjustment SP - GIGI160004
+    - hal. 36 Replantasi Per Gigi - GIGI020118
+    - hal. 36 Replantasi Per Gigi - GIGI030014
+    - hal. 36 Frenektomi SP - GIGI030018
+    - hal. 36 Frenektomi SP - GIGI140019
+    - hal. 36 Lepas SSC/ Space Maintainer - GIGI070013
+    - hal. 36 Lepas SSC/ Space Maintainer - GIGI070071
+    - hal. 39 Terapi Wicara - RHBD010000
+    - hal. 39 Terapi Wicara - RHBD010001
+    - hal. 44 Biopsi > 3 Tempat - ENDB010013
+    - hal. 44 Biopsi > 3 Tempat - ENDB040008
+    - hal. 47 Jasa Dokter Anestesi Pemeriksaan Konvens - RADA090001
+    - hal. 47 Jasa Dokter Anestesi Pemeriksaan Konvens - RADA090002
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda (1):
+    - BEDAH MULUT & GIGI ANAK | ekstraksi 6-10 gigi → 5 Besar 1, 8 Khusus 1 (hal. 51)
+
+########################################################################
+# Mitra Keluarga Tegal  (Mitra Keluarga/output/2027_Mitra Keluarga Tegal.json)
+########################################################################
+  1. Perubahan sesuai arahan user: -
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N): -
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda: -
+
+########################################################################
+# Mitra Keluarga Waru  (Mitra Keluarga/output/2027_Mitra Keluarga Waru.json)
+########################################################################
+  1. Perubahan sesuai arahan user: -
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N) (27):
+    - hal. 6 Konsultasi Spesialis - duplikat 1
+    - hal. 6 Konsultasi Spesialis - duplikat 2
+    - hal. 6 Konsultasi Spesialis - duplikat 3
+    - hal. 6 Konsultasi Umum - duplikat 1
+    - hal. 6 Konsultasi Umum - duplikat 2
+    - hal. 6 Asesmen dan Konsultasi Psikiatri - duplikat 1
+    - hal. 6 Asesmen dan Konsultasi Psikiatri - duplikat 2
+    - hal. 6 Konsultasi Spesialis OnCall di IGD - duplikat 1
+    - hal. 6 Konsultasi Spesialis OnCall di IGD - duplikat 2
+    - hal. 6 Konsultasi Spesialis OnCall di IGD - duplikat 3
+    - hal. 6 Telekonsultasi Spesialis - duplikat 1
+    - hal. 6 Telekonsultasi Spesialis - duplikat 2
+    - hal. 6 Telekonsultasi Spesialis - duplikat 3
+    - hal. 6 Konsultasi Spesialis OnCall di IGD (MN) - duplikat 1
+    - hal. 6 Konsultasi Spesialis OnCall di IGD (MN) - duplikat 2
+    - hal. 6 Konsultasi Spesialis OnCall di IGD (MN) - duplikat 3
+    - hal. 6 Konsultasi Dokter Gigi Spesialis - duplikat 1
+    - hal. 6 Konsultasi Dokter Gigi Spesialis - duplikat 2
+    - hal. 7 Konsultasi Spesialis Rawat Inap - duplikat 1
+    - hal. 7 Konsultasi Spesialis Rawat Inap - duplikat 2
+    - hal. 7 Konsultasi Spesialis Rawat Inap - duplikat 3
+    - hal. 8 Konsultasi Spesialis Rawat Jalan - duplikat 1
+    - hal. 8 Konsultasi Spesialis Rawat Jalan - duplikat 2
+    - hal. 8 Konsultasi Spesialis Rawat Jalan - duplikat 3
+    - hal. 8 Konsultasi Spesialis Rawat Inap - duplikat 1
+    - hal. 8 Konsultasi Spesialis Rawat Inap - duplikat 2
+    - hal. 8 Konsultasi Spesialis Rawat Inap - duplikat 3
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda: -
+
+########################################################################
+# Rs Mitra Keluarga Deltamas  (Mitra Keluarga/output/2027_Rs Mitra Keluarga Deltamas.json)
+########################################################################
+  1. Perubahan sesuai arahan user: -
+  2. Konflik tarif → nama dibedakan (kode item / duplikat N) (10):
+    - hal. 9 Jasa Perawatan - duplikat 1
+    - hal. 9 Jasa Perawatan - duplikat 2
+    - hal. 9 Jasa Perawatan - duplikat 3
+    - hal. 9 Jasa Perawatan - duplikat 4
+    - hal. 9 Jasa Perawatan - duplikat 5
+    - hal. 9 Kamar Bersalin - duplikat 1
+    - hal. 9 Kamar Bersalin - duplikat 2
+    - hal. 9 Kamar Bersalin - duplikat 3
+    - hal. 9 Kamar Bersalin - duplikat 4
+    - hal. 9 Kamar Bersalin - duplikat 5
+  3. Tindakan sama di >1 golongan → dibiarkan jadi baris berbeda: -
+
+########################################################################
+# Rs Mitra Keluarga Jatiasih  (Mitra Keluarga/output/2027_Rs Mitra Keluarga Jatiasih.json)
 ########################################################################
   1. Perubahan sesuai arahan user: -
   2. Konflik tarif → nama dibedakan (kode item / duplikat N): -

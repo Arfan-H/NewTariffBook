@@ -1,0 +1,724 @@
+﻿rumah_sakit;tahun;specialty;golongan;service_code;nama_layanan
+Mitra Keluarga Slawi;2027;UROLOGI;KECIL;UROD000002;Insisi Abses Skrotum
+Mitra Keluarga Slawi;2027;UROLOGI;KECIL;UROD000003;Meatotomi
+Mitra Keluarga Slawi;2027;UROLOGI;KECIL;UROD000004;Sirkumsisi
+Mitra Keluarga Slawi;2027;UROLOGI;KECIL;UROD000005;Sistostomi Perkutan
+Mitra Keluarga Slawi;2027;UROLOGI;KECIL;UROD000009;Biopsi Prostat
+Mitra Keluarga Slawi;2027;UROLOGI;KECIL;UROD000088;Businasi/ Dilatasi/ Kalibrasi Uretra
+Mitra Keluarga Slawi;2027;UROLOGI;KECIL;UROD000106;Insisi Abses Perineum
+Mitra Keluarga Slawi;2027;UROLOGI;KECIL;UROD000116;Masase Prostat
+Mitra Keluarga Slawi;2027;UROLOGI;KECIL;UROD000132;Pasang Kateter
+Mitra Keluarga Slawi;2027;UROLOGI;SEDANG;UROD000008;Biopsi Ginjal Terbuka
+Mitra Keluarga Slawi;2027;UROLOGI;SEDANG;UROD000010;Biopsi Skrotum
+Mitra Keluarga Slawi;2027;UROLOGI;SEDANG;UROD000012;Cabut Dj Stent
+Mitra Keluarga Slawi;2027;UROLOGI;SEDANG;UROD000035;Orkhidektomi
+Mitra Keluarga Slawi;2027;UROLOGI;SEDANG;UROD000041;Penektomi Total
+Mitra Keluarga Slawi;2027;UROLOGI;SEDANG;UROD000050;Pungsi Dan Sklerosing Kista Ginjal
+Mitra Keluarga Slawi;2027;UROLOGI;SEDANG;UROD000055;Reseksi - Anastomosis Uretra
+Mitra Keluarga Slawi;2027;UROLOGI;SEDANG;UROD000060;Sistoskopi
+Mitra Keluarga Slawi;2027;UROLOGI;SEDANG;UROD000071;Uretrolithotomi
+Mitra Keluarga Slawi;2027;UROLOGI;SEDANG;UROD000085;Biopsi Ginjal Perkutan
+Mitra Keluarga Slawi;2027;UROLOGI;SEDANG;UROD000086;Biopsi Penis
+Mitra Keluarga Slawi;2027;UROLOGI;SEDANG;UROD000100;Ekstraksi Batu
+Mitra Keluarga Slawi;2027;UROLOGI;SEDANG;UROD000104;Hipospadia Subkoronal
+Mitra Keluarga Slawi;2027;UROLOGI;SEDANG;UROD000121;Nefropeksi/ Renopeksi
+Mitra Keluarga Slawi;2027;UROLOGI;SEDANG;UROD000130;Operasi Urakhus/ Reseksi Urakhus
+Mitra Keluarga Slawi;2027;UROLOGI;SEDANG;UROD000135;Penektomi Parsial
+Mitra Keluarga Slawi;2027;UROLOGI;SEDANG;UROD000177;Uretroskopi
+Mitra Keluarga Slawi;2027;UROLOGI;SEDANG;UROD000205;Reseksi Partial Vesika
+Mitra Keluarga Slawi;2027;UROLOGI;SEDANG;UROD000215;Debridement
+Mitra Keluarga Slawi;2027;UROLOGI;SEDANG;UROD000206;Urethrotomi Eksternal
+Mitra Keluarga Slawi;2027;UROLOGI;SEDANG;UROD000265;Rehecting
+Mitra Keluarga Slawi;2027;UROLOGI;BESAR;UROD000015;Divertikulektomi Buli
+Mitra Keluarga Slawi;2027;UROLOGI;BESAR;UROD000023;Insersi Dj Stent
+Mitra Keluarga Slawi;2027;UROLOGI;BESAR;UROD000032;Nefrolitotomi
+Mitra Keluarga Slawi;2027;UROLOGI;BESAR;UROD000033;Nefrostomi Perkutan
+Mitra Keluarga Slawi;2027;UROLOGI;BESAR;UROD000034;Nefrostomi Terbuka
+Mitra Keluarga Slawi;2027;UROLOGI;BESAR;UROD000040;Orkidopeksi
+Mitra Keluarga Slawi;2027;UROLOGI;BESAR;UROD000048;Prostatektomi Terbuka
+Mitra Keluarga Slawi;2027;UROLOGI;BESAR;UROD000056;Rpg
+Mitra Keluarga Slawi;2027;UROLOGI;BESAR;UROD000057;Sectio Alta/ Vesikolithotomi
+Mitra Keluarga Slawi;2027;UROLOGI;BESAR;UROD000067;Uretero Renoskopi (Urs) Dilatasi
+Mitra Keluarga Slawi;2027;UROLOGI;BESAR;UROD000068;Ureterolitotomi
+Mitra Keluarga Slawi;2027;UROLOGI;BESAR;UROD000089;Deroofing/ Unroofing Kista
+Mitra Keluarga Slawi;2027;UROLOGI;BESAR;UROD000093;Divertikulektomi Uretra
+Mitra Keluarga Slawi;2027;UROLOGI;BESAR;UROD000102;Ekstended Pielolitotomi
+Mitra Keluarga Slawi;2027;UROLOGI;BESAR;UROD000127;Operasi Repair Buli Trauma
+Mitra Keluarga Slawi;2027;UROLOGI;BESAR;UROD000156;Sistostomi Terbuka
+Mitra Keluarga Slawi;2027;UROLOGI;BESAR;UROD000251;Rezum Prostat
+Mitra Keluarga Slawi;2027;UROLOGI;BESAR;UROD000271;Sistoskopi + Removal Dj Stent (Anestesi Lokal)
+Mitra Keluarga Slawi;2027;UROLOGI;BESAR;UROD000276;Sistoskopi Laser + Removal Dj Stent
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000014;Deroofing Kista Ginjal Per Laparoskopi
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000020;Hidrokelektomi Per Inguinal/ Ligasi Tinggi
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000021;Hidrokelektomi Per Skrotal
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000022;Ileal Conduit Urinary Diversion (Bricker)
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000025;Koreksi Horseshoe Kidney
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000029;Nefrektomi Komplit
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000031;Nefrektomi Radikal
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000043;Percutaneous Nephrolitotomi/ Nephrolitotripsi (Pcnl)
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000045;Pielolitotomi
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000046;Pieloplasti
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000047;Prostatektomi Radikal
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000049;Psoas Hitch/ Boari Flap
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000051;Repair Fistel Vesikovagina
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000052;Repair Fistel Vesikovagina Per Laparoskopi
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000063;Trans Uretral Resection (Tur) Tumor Buli
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000064;Trans Uretral Resection (Tur) Prostat
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000069;Ureterolitotomi Proksimal Per Laparoskopi
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000070;Uretero - Ureterostomi
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000072;Uretroplasti Hipospadia
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000074;Urs Lithotripsi/ Lithoclast Dengan Atau Tanpa Pasang Dj Stent
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000075;Varikokelektomi
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000077;Varikokelektomi Mikro
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000096;Eksisi Chordae/ Chordektomi
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000097;Eksisi Fibroma/ Rekonstruksi Penis
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000103;Fistulektomi/ Repair Fistel Uretra
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000113;Limfadenektomi Ilioinguinal
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000115;Lithotripsi
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000120;Nefrektomi Parsial
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000131;Orkhidopeksi Per Laparoskopi
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000134;Pasang Kateter Tenckhoff
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000145;Rekonstruksi Renovaskuler
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000146;Repair Fistel Enterovesika
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000150;Reparasi Penis
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000157;Skrotoplasti
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000164;Ureterokutaneostomi
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000165;Ureterolisis
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000167;Ureterosigmoidostomi (Coffey)
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000169;Uretrotomi Interna (Sachse)
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000171;Vasektomi (Narkose)
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000189;Orkiektomi Radikal
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000207;Eksisi Bladder Neck
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000214;Retrograde Intra Renal Surgery (Rirs)
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000236;Orchidectomy Per Laparoskopi
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000266;Laparoskopi Varikokelectomy/ Palomo
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000268;Retrograde Intra Renal Surgery (Rirs) + Insersi Dj Stent
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000269;Uretero Renoskopi (Urs) Laser + Insersi Dj Stent
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000272;Uretero Renoskopi (Urs) Diagnostik + Insersi Dj Stent
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000273;Uretero Renoskopi (Urs) Dilatasi + Insersi Dj Stent
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000274;Uretero Renoskopi (Urs) Laser + Removal Dj Stent
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000275;Uretero Renoskopi (Urs) Dilatasi + Removal Dj Stent
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000279;Uretero Renoskopi (Urs) Diagnostik + Rpg + Insersi Dj Stent
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 1;UROD000280;Uretero Renoskopi (Urs) Diagnostik + Removal Dj Stent
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 2;UROD000270;Retrograde Intra Renal Surgery (Rirs) + Removal Dj Stent
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 2;UROD000277;Urs Lithotripsi/ Lithoclast + Insersi Dj Stent
+Mitra Keluarga Slawi;2027;UROLOGI;KHUSUS 2;UROD000278;Urs Lithotripsi/ Lithoclast + Removal Dj Stent
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KECIL;BOTD010003;Aff K Wire 1 Jari
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KECIL;BOTD010005;Angkat Jahitan
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KECIL;BOTD010010;Disartikulasi 1 Jari
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KECIL;BOTD010033;Eksisi Soft Tissue Tumor Kecil
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KECIL;BOTD010050;Buka Gips
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KECIL;BOTD010055;Hecting Luka Ringan
+Mitra Keluarga Slawi;2027;ORTHOPEDI;SEDANG;BOTD010001;Aff Implant Simple
+Mitra Keluarga Slawi;2027;ORTHOPEDI;SEDANG;BOTD010002;Aff Implant Kompleks
+Mitra Keluarga Slawi;2027;ORTHOPEDI;SEDANG;BOTD010029;Eksisi Kista Poplitea (Kista Baker)
+Mitra Keluarga Slawi;2027;ORTHOPEDI;SEDANG;BOTD010006;Amputasi 1 Jari
+Mitra Keluarga Slawi;2027;ORTHOPEDI;SEDANG;BOTD010028;Eksisi Ganglion
+Mitra Keluarga Slawi;2027;ORTHOPEDI;SEDANG;BOTD010039;Eksplorasi Dan Ekstraksi Corpus Alienum
+Mitra Keluarga Slawi;2027;ORTHOPEDI;SEDANG;BOTD010045;Pasang Gips
+Mitra Keluarga Slawi;2027;ORTHOPEDI;SEDANG;BOTD010047;Pasang K Wire 1 Jari
+Mitra Keluarga Slawi;2027;ORTHOPEDI;SEDANG;BOTD010048;Pasang Skeletal Traksi
+Mitra Keluarga Slawi;2027;ORTHOPEDI;SEDANG;BOTD010051;Cross Finger Flap
+Mitra Keluarga Slawi;2027;ORTHOPEDI;SEDANG;BOTD010058;Insisi Abses Kecil
+Mitra Keluarga Slawi;2027;ORTHOPEDI;SEDANG;BOTD010106;Release Trigger Thumb
+Mitra Keluarga Slawi;2027;ORTHOPEDI;SEDANG;BOTD010062;Open Biopsi Soft Tissue
+Mitra Keluarga Slawi;2027;ORTHOPEDI;SEDANG;BOTD010063;Open Biopsi Bone Tumor
+Mitra Keluarga Slawi;2027;ORTHOPEDI;SEDANG;BOTD010069;Tendon Transfer 1 - 2 Buah
+Mitra Keluarga Slawi;2027;ORTHOPEDI;SEDANG;BOTD010096;Release De Quervain
+Mitra Keluarga Slawi;2027;ORTHOPEDI;SEDANG;BOTD010102;Release Sindaktili
+Mitra Keluarga Slawi;2027;ORTHOPEDI;SEDANG;BOTD010211;Biopsi
+Mitra Keluarga Slawi;2027;ORTHOPEDI;SEDANG;BOTD010216;Finger Tip Injury Single Digiti
+Mitra Keluarga Slawi;2027;ORTHOPEDI;SEDANG;BOTD010383;Remove Plate Screw
+Mitra Keluarga Slawi;2027;ORTHOPEDI;SEDANG;BOTD010387;Repair Tendon/ Syaraf/ Vaskular (Single)
+Mitra Keluarga Slawi;2027;ORTHOPEDI;SEDANG;BOTD010627;Eksisi Soft Tissue Tumor Sedang
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010004;Aff K Wire Multiple
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010009;Amputasi Transmedular
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010012;Artrodesis Sendi Kecil
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010013;Artrodesis Sendi Besar
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010020;Crush Injury Manus/ Pedis (Fracture > 2 Jari + Fracture + Ruptur Tendon)
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010021;Debridement + Nekrotomi
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010022;Debridement Of Infected Joint Replacement
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010023;Debridement Osteomielitis
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010025;Eksisi Bone For Graft
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010026;Eksisi Bursitis
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010027;Eksisi Clavus Multiple
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010030;Eksisi Osteochondroma
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010031;Eksisi Polidaktili
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010034;Eksisi Soft Tissue Tumor Besar
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010042;Fasciotomi
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010043;Fiksasi Eksterna
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010059;Insisi Abses Besar
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010060;Manipulasi Frozen Shoulder (Narkosis)
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010061;Open Achilles Tendon Lengthening
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010068;Tendon Lengthening
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010070;Tendon Transfer > 2 Buah
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010072;Orif Fracture Simple
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010086;Tibia Osteotomi
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010094;Release Carpal Tunnel
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010101;Release Plantar Fasciitis
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010103;Release Torticolis Unipolar
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010105;Release Trigger Finger
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010119;Repair Tendon Achilles
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010121;Repair Tendon Patella
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010122;Repair Tendon Simple Atau 1 - 2
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010126;Open Reduction Dislokasi Sendi Jari
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010127;Open Reduction Dislokasi Sendi Besar
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010128;Reposisi Tertutup Dislokasi Jari Kaki
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010129;Reposisi Tertutup Dislokasi Jari Tangan
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010130;Reposisi Tertutup Fraktur
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010131;Reposisi Tertutup Sendi Besar
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010136;Skin Graft Kecil
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010155;Hip Arthroscopy
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010184;Artrodesis Sendi Jari
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010186;Orif Dengan K Nail
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010188;Orif Dengan Interlocking Nail
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010192;Aff K Wire Close + Reduction
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010215;Amputasi Distal Dari Metatarsal (1 Jari)
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010217;Fasciotomi Dengan Penyulit
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010229;Amputasi Distal Dari Metacarpal 1 Jari Dengan Penyulit
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010256;Open Biopsi Tumor Vertebra
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010270;Orif Fracture Tulang Panjang Pada Anak
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010314;Multiple Nerve Repair Kompleks
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010320;Bone Graft
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010325;Closed Reduction Internal Fixation (Crif) K Wire Colles
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010346;Multiple Nerve Repair (Eg. Brachial, Plexus Injury)
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010359;Orif Fracture Base Metatarsal
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010361;Orif Fracture Malleoulus (Single)
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010364;Orif K Wire Supracondylar Humerus Simple
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010365;Orif K Wire Supracondylar Humerus + Penyulit
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010367;Orif Fracture Radius Ulna
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010368;Orif Fracture Tibia Fibula
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010380;Removal Implant Radius Ulna + Penyulit
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010381;Removal Implant Tibia Fibula + Penyulit
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010384;Remove Plate Screw + Penyulit
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010400;Orif Jari Miniplate
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010401;Orif With Wires And Screw
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010402;Orif Wire Manus (Phalang, Metacarpal)
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010404;Orif Fracture Ulna Dan Radius
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010406;Orif Fracture Intra Artikuler Sederhana
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010407;Orif Lcp Plate
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010417;Orif Jari Cominutif
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010418;Multiple Screwing Simple Collum Femur
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010428;Multiple Trauma Jari 1 Tangan
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010436;Multiple Open Fracture Metacarpal
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010445;Orif Wire Clavicula
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010602;Orif Fracture Fibula
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010614;Aspirasi Sendi
+Mitra Keluarga Slawi;2027;ORTHOPEDI;BESAR;BOTD010625;Manipulation Under Anestesi (Mua)
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010007;Amputasi Forequarter
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010008;Amputasi Hindquarter
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010073;Orif Fracture Kompleks/ K Nail/ Interlocking Nail
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010074;Orif Fracture Acetabulum
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010075;Orif Fracture Intertrochanter Femur
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010076;Orif Fracture Pelvis
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010077;Orif Fracture Lama/ Malunion/ Nonunion/ Neglected
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010087;Rekonstruksi Distal Radio Ulnar Joint
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010088;Rekonstruksi Polidaktili (Bilhaut Cloquet)
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010089;Rekonstruksi Tulang Ctev
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010090;Reseksi + Rekonstruksi Tumor Tulang Jari
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010091;Reseksi + Rekonstruksi Tumor Tulang Panjang
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010092;Reseksi Tumor Tulang Panjang + Fiksasi
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010093;Rekonstruksi Defect Tulang Dengan Bone Graft
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010104;Release Torticolis Bipolar
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010109;Soft Tissue Release Ctev
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010120;Rekonstruksi Tendon Achilles
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010123;Repair Tendon Kompleks Atau > 2
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010125;Open Reduction Dislokasi Sendi Besar Kasus Lama
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010137;Skin Graft Besar/ Luas
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010138;Synovectomy Major Joint
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010140;Arthroscopy Diagnostic Shoulder
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010147;Scoliosis Surgery
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010156;Arthroscopy Debridement
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010158;Meniscus Repair/ Menisectomy
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010161;Arthroscopic Fracture Fixation
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010176;Elbow Replacement
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010183;Replantasi Multiple Jari/ Single Tangan/ Lengan
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010185;Orif Fracture Kompleks
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010187;Orif Dengan Interlocking Nail Dengan Penyulit
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010190;Orif Fracture Plate Khusus Dengan Penyulit
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010198;Orif Pelvis Dengan Penyulit
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010202;Rekonstuksi Manus Dengan Penyulit
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010204;Rekonstruksi Dislokasi Shoulder Mini Open Dengan Penyulit
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010206;Hemiarthroplasty Bipolar Dengan Penyulit
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010207;Arthroscopy Ankle
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010208;Arthroscopy Wrist Joint
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010209;Arthroscopy Ankle Dengan Penyulit
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010210;Arthroscopy Wrist Joint Dengan Penyulit
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010237;Finger Tip Injury 2 Jari
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010238;Finger Tip Injury > 2 Jari
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010247;Crush Injury Jari
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010258;Crush Injury Lengan
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010271;Crush Injury Kompleks
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010283;Repair Tendon Multiple
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010284;Orif Calcaneus Dengan Penyulit
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010290;Rekonstruksi Patela Dengan Penyulit
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010302;Rekonstruksi Ankle Dengan Penyulit
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010310;Arthroplasty Small Joint Dengan Penyulit
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010311;Arthroscopy Partial Meniscectomy, Loose Bodies Removal Dengan Penyulit
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010316;Amputation Of The Arm, Fore Arm, Below Knee, And Above Knee
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010345;Multiple Digit Fingertip Injury > 2 Jari
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010348;Multiple Tendon Transfer
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010356;Operation Flat Foot
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010358;Orif Bimaleolus
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010360;Orif Fracture Intra Artikular Kompleks
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010362;Orif Fracture Plate Khusus
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010363;Orif Fracture Tulang Panjang Sederhana
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010366;Orif Fracture Pelvis Kompleks
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010376;Rekonstruksi Dislokasi Shoulder Mini Open
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010378;Rekonstruksi Rotator Cuff
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010390;Revisi Tkr/ Thr
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010395;Spinal Osteotomy For Ankylosing Spondylitis
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010403;Orif Fracture Tulang Panjang Kompleks
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010405;Orif Fracture Bimaleolar
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010408;Orif Intertrochanter With Severe Deformity
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010409;Orif Supracondylar Femur Single
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010410;Orif Tibial Plateau Single Plate
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010411;Orif Fracture Clavicula Comminutive
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010412;Orif Supracondylar Humerus Double Plate
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010416;Fracture Clavicula Cominutif
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010427;Fracture Distal Plateau Komplek
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010429;Fracture Tibial Plateau Condylus
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010437;Fraktur Pada Sendi Dengan Penyulit
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010441;Single Flexor Tendon Grafting
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010442;Orif Fracture Sendi
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 1;BOTD010446;Orif Plate And Screw Clavicula
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 2;BOTD010163;Lateral Collateral Ligament (Lcl) Reconstruction
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 2;BOTD010162;Anterior Cruciate Ligament (Acl) Reconstruction
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 2;BOTD010164;Medial Collateral Ligament (Mcl) Reconstruction
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 2;BOTD010174;Hemiarthroplasty
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 2;BOTD010178;Total Hip Replacement
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 2;BOTD010179;Total Knee Replacement
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 2;BOTD010189;Orif Fracture Acetabulum Dengan Penyulit
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 2;BOTD010347;Multiple Tendon Grafting
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 2;BOTD010357;Orif Acetabulum Dan Pelvis
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 2;BOTD010379;Rekonstruksi Panggul Pada Bladder Eksthropy
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 2;BOTD010413;Orif Tibial Plateau Cominutif
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 2;BOTD010451;Rekonstruksi Sendi
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 2;BOTD010626;Arthoscopy Recontruction
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 2;BOTD010676;Arthroscopy Debridement + Repair Meniscus
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 2;BOTD010677;Arthroscopic Rotator Cuff Repair With Reconstructive Shoulder Procedure
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 2;BOTD010678;Arthroscopic Rotator Cuff Repair With Acromioplasty
+Mitra Keluarga Slawi;2027;ORTHOPEDI;KHUSUS 2;BOTD010679;Arthroscopy Knee + Pcl Reconstruction
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KECIL;BUMD010013;Drainase Abses Kecil
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KECIL;BUMD010026;Eksisi Tumor Jinak Kecil
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KECIL;BUMD010032;Eksisi Veruca
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KECIL;BUMD010035;Ekstraksi Kuku
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KECIL;BUMD010102;Roser Plasty
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KECIL;BUMD010103;Sirkumsisi/ Dorsumsisi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KECIL;BUMD010134;Reposisi Dislokasi Akut TMJ
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KECIL;BUMD010164;Hecting Luka Ringan
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KECIL;BUMD010168;Ekstirpasi Tumor Jinak Kecil
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KECIL;BUMD010174;Ekstirpasi Kista Ateroma Tunggal
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KECIL;BUMD010263;Anuskopi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KECIL;BUMD010264;Eksisi Clavus Kecil/ Tunggal
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KECIL;BUMD010267;Diagnostic Peritoneal Lavage
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KECIL;BUMD010297;Pemasangan Drain Vacum
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010003;Appendektomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010004;Eksisi Biopsi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010005;Biopsi Kgb
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010012;Drainase Abses Besar
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010014;Drainase Abses Perianal
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010019;Eksisi Fam Single
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010020;Eksisi Ganglion
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010021;Eksisi Ginekomasti 1 Sisi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010022;Eksisi Hemangioma
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010023;Eksisi Kista Duktus Tiroglossus
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010024;Eksisi Limfangioma
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010025;Eksisi Mammae Aberans 1 Sisi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010027;Eksisi Tumor Jinak Sedang
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010028;Eksisi Tumor Jinak Multiple Kecil
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010033;Eksplorasi Dan Ekstraksi Corpus Alienum
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010048;Laparoskopi Diagnostik
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010088;Pasang Capd
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010090;Pasang Thoraks Drain/ Wsd 1 Sisi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010110;Trakeostomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010113;Vena Seksi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010118;Eksisi Burcitis
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010120;Cimino Shunt
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010121;Cytostomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010128;Repair Luka
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010133;Eksisi Keloid
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010136;Pemasangan Cdl
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010139;Amputasi Digiti Pada Gangrene Dm Pedis
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010187;Debridement Kecil
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010190;Ekstirpasi Kista Ateroma Multiple
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010192;Hecting Luka Kompleks
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010197;Amputasi Jari/ Repair Stump Finger Tip Injury
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010216;Orkhidektomi 1 Sisi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010226;Sklerotherapy Varises
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010239;Hecting + Eksplorasi Luka Sedang
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010240;Hecting + Eksplorasi Luka Besar
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010242;Herniotomi Anak Unilateral
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010253;Eksplorasi Corpus Alienum Dengan Penyulit
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010268;Eksisi Lipoma
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010269;Varikokelektomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;SEDANG;BUMD010271;Laparoskopi Kolesistektomi Dengan Penyulit
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010001;Anal Fistulektomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010008;Debridement Besar
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010009;Debridement + Nekrotomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010016;Duodenoduodenostomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010018;Eksisi Fam Multiple
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010029;Eksisi Tumor Jinak Multiple Sedang
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010030;Eksisi Tumor Jinak Multiple Besar
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010040;Hemoroidektomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010042;Hidrokelektomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010045;Kolesistostomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010057;Laparotomi Appendektomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010058;Laparotomi Eksplorasi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010059;Laparotomi Eksplorasi + Adhesiolisis
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010064;Laparotomi Eksplorasi + Ileostomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010065;Laparotomi Eksplorasi + Kolostomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010067;Laparotomi Eksplorasi + Repair Perforasi Usus
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010069;Laparotomi Eksplorasi + Reduksi Invaginasi Tanpa Reseksi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010072;Laparotomi Kolesistektomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010074;Left Lateral Anal Sphincterotomy
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010075;Ligasi Tinggi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010080;Mastektomi Simple Bilateral
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010081;Mastektomi Simple Unilateral
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010082;Mastektomi Subkutaneus
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010086;Parotidektomi Superfisial
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010091;Pasang Thoraks Drain/ Wsd 2 Sisi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010093;Pungsi Pleura - Torakosentesis
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010094;Quadrantektomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010097;Repair Hernia + Reseksi Omentum
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010098;Repair Hernia Inguinal 1 Sisi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010100;Repair Hernia Umbilikalis
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010105;Skin Graft Kecil
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010107;Tiroidektomi Subtotal
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010140;Eksisi Tumor Phylloides
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010147;Eksisi Fam Multiple/ Bilateral > 3 Buah
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010152;Amputasi Below Knee Pada Gangrene Dm Pedis
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010157;Appendektomi Dengan Komplikasi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010170;Sphinterectomi Ani
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010179;Herniotomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010183;Splenektomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010186;Herniotomi + Mesh
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010191;Cholesistektomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010193;Haemoroid Stappler
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010195;Vasektomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010200;Skleroterapi Hemoroid
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010207;Debridement Abses Submandibula/ Flegmon
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010213;Amputasi Mayor (Below Knee, Above Knee)
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010234;Adhesiolisis Kompleks
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010245;Eksisi Tumor Jinak Multiple (> 25 Buah)
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010246;Repair Omfalokel
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010248;Tutup Kolostomi/ Ileostomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010270;Hernioraphy
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010278;Fasciotomy
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010292;Fisurektomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010293;Eksisi Tumor Kulit
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010329;Arthroscopy Debridement
+Mitra Keluarga Slawi;2027;BEDAH UMUM;BESAR;BUMD010336;Eksisi Keloid Multiple
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010002;Anal Fistulektomi Multiple
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010015;Duhamel Pull - Through
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010017;Duodenojejunostomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010037;Gastrektomi Parsial (Billroth I)
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010038;Gastrektomi Parsial (Billroth II)
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010043;Isthmo - Lobektomi Tiroid
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010044;Kolektomi Total + Anastomosis Ileoanal
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010047;Laparoskopi Appendektomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010049;Laparoskopi Eksplorasi + Adhesiolisis
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010050;Laparoskopi Eksplorasi + Drainase
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010051;Laparoskopi Inguinal Hernia Repair 1 Sisi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010052;Laparoskopi Inguinal Hernia Repair 2 Sisi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010053;Laparoskopi Kolesistektomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010054;Laparoskopi Kolesistektomi + Eksplorasi Cbd
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010060;Laparotomi Eksplorasi + Adhesiolisis + Ileostomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010061;Laparotomi Eksplorasi + Adhesiolisis + Kolostomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010062;Laparotomi Eksplorasi + Hemikolektomi Dextra
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010063;Laparotomi Eksplorasi + Hemikolektomi Sinistra
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010066;Laparotomi Eksplorasi + Reseksi Anastomosis Sigmoid
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010068;Laparotomi Eksplorasi + Repair Ruptur Hepar
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010070;Laparotomi Eksplorasi + Splenektomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010073;Laparotomi Kolesistektomi + Eksplorasi Cbd + T Tube
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010076;Low Anterior Resection
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010079;Mastektomi Radikal Unilateral
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010083;Miles Procedure
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010085;Pankreatektomi Parsial
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010087;Parotidektomi Total
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010092;Pintasan Biliodigestif
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010095;Reduksi Invaginasi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010096;Repair Hernia + Re - Anastomosis Usus
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010101;Reseksi Hepar
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010104;Skin Graft Luas
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010108;Tiroidektomi Total
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010109;Tiroidektomi Total Dengan Berry Picking
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010111;Transeksi/ Reseksi Esofagus
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010114;Whipple Procedure (Pankreatiko - Doudenektomi)
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010137;Stripping Varises
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010144;Rekonstruksi Dengan Flap
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010148;Torakotomi Darurat
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010154;Mastektomi Radikal Unilateral + Diseksi Axilla
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010156;Laparotomi Eksplorasi + Reseksi Anastomosis Usus
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010158;Reseksi Gaster (Billroth 1-2)
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010159;Reseksi Usus Dan Anastomosis
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010178;Gastrostomi Witzel
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010180;Hernia Diafragmatika
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010217;Laparotomi Eksplorasi + Repair Perforasi Gaster/ Duodenum
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010219;Laparoskopi Appendektomi Dengan Penyulit (Perlengketan/ Infiltrat)
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010220;Laparotomi Kolesistektomi Dengan Penyulit (Perlengketan/ Empyema Gb)
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010229;Laser Haemorhoidoplasty
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010230;Reduksi Invaginasi + Reseksi Segmen Usus
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010233;Reseksi Kolektomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010236;Laparotomi Eksplorasi + Debulking/ Bypass
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010237;Eksisi Gynecomastia Bilateral/ 2 Sisi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010238;Laparotomi Eksplorasi Cbd
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010241;Hemoroidektomi Dengan Penyulit (Interna Dan Eksterna, Trombus Sirkuler)
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010243;Herniotomi Dewasa Bilateral
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010251;Ileostomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010252;Kolostomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010258;Gastrojejunostomi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010284;Plating Maxilofacial
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010291;Mastektomi Radikal Modifikasi
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010356;Laparotomi Eksplorasi + Laparoskopi Appendektomi Dengan Penyulit
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010358;Laparotomi Eksplorasi + Appendektomi + Adhesiolisis + Reseksi Anastomose
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 1;BUMD010359;Laparotomi Eksplorasi +Appendektomi + Adhesiolisis Kompleks
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 2;BUMD010078;Mastektomi Radikal Bilateral
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 2;BUMD010260;Laparotomi Hemikolektomi/ Sigmoidektomi Dengan Penyulit
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 2;BUMD010354;Laparoskopi Appendektomi + Laparoskopi Eksplorasi + Drainase
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 2;BUMD010355;Laparoskopi Appendektomi Dan Kolesistektomi (Dengan Penyulit)
+Mitra Keluarga Slawi;2027;BEDAH UMUM;KHUSUS 2;BUMD010357;Laparoskopi Appendektomi+Biopsi Kgb
+Mitra Keluarga Slawi;2027;THT;KECIL;THTD010001;Aff Tampon Nasal (Narkose)
+Mitra Keluarga Slawi;2027;THT;KECIL;THTD010004;Antrostomi (Sinus Maksilaris)
+Mitra Keluarga Slawi;2027;THT;KECIL;THTD010005;Biopsi Tumor
+Mitra Keluarga Slawi;2027;THT;KECIL;THTD010007;Biopsi Tumor Nasofaring
+Mitra Keluarga Slawi;2027;THT;KECIL;THTD010009;Debridement + Hecting Daun Telinga
+Mitra Keluarga Slawi;2027;THT;KECIL;THTD010015;Eksplorasi Nasofaring
+Mitra Keluarga Slawi;2027;THT;KECIL;THTD010018;Ekstirpasi Kista Bronkialis
+Mitra Keluarga Slawi;2027;THT;KECIL;THTD010027;Ekstraksi Polip
+Mitra Keluarga Slawi;2027;THT;KECIL;THTD010028;Ekstraksi Serumen
+Mitra Keluarga Slawi;2027;THT;KECIL;THTD010039;Insisi Abses Lobulus Telinga
+Mitra Keluarga Slawi;2027;THT;KECIL;THTD010040;Insisi Abses Peritonsil
+Mitra Keluarga Slawi;2027;THT;KECIL;THTD010043;Irigasi Sinus/ Dawo
+Mitra Keluarga Slawi;2027;THT;KECIL;THTD010058;Pemasangan T - Tube
+Mitra Keluarga Slawi;2027;THT;KECIL;THTD010059;Pembukaan Lubang Hidung
+Mitra Keluarga Slawi;2027;THT;KECIL;THTD010060;Regional Flap
+Mitra Keluarga Slawi;2027;THT;KECIL;THTD010074;Trakeoskopi
+Mitra Keluarga Slawi;2027;THT;KECIL;THTD010079;Ganti Kanul Trakea
+Mitra Keluarga Slawi;2027;THT;KECIL;THTD010095;Myringotomy/ Paracentesa
+Mitra Keluarga Slawi;2027;THT;KECIL;THTD010101;Esofagoskopi
+Mitra Keluarga Slawi;2027;THT;KECIL;THTD010113;Flexible Endoscopic Evaluation Of Swallowing
+Mitra Keluarga Slawi;2027;THT;KECIL;THTD010114;Kaustic Faring
+Mitra Keluarga Slawi;2027;THT;SEDANG;THTD010011;Eksisi Kista Duktus Tiroglossus
+Mitra Keluarga Slawi;2027;THT;SEDANG;THTD010012;Eksplorasi Abses Parafaring
+Mitra Keluarga Slawi;2027;THT;SEDANG;THTD010013;Eksplorasi Kista Tiroid
+Mitra Keluarga Slawi;2027;THT;SEDANG;THTD010014;Eksplorasi Laring
+Mitra Keluarga Slawi;2027;THT;SEDANG;THTD010017;Ekstirpasi Ateroma Lobulus Telinga
+Mitra Keluarga Slawi;2027;THT;SEDANG;THTD010019;Ekstirpasi Kista Sinus Paranasal
+Mitra Keluarga Slawi;2027;THT;SEDANG;THTD010021;Ekstirpasi Tumor Daun Telinga
+Mitra Keluarga Slawi;2027;THT;SEDANG;THTD010023;Ekstirpasi Tumor Nasofaring
+Mitra Keluarga Slawi;2027;THT;SEDANG;THTD010024;Ekstraksi Benda Asing
+Mitra Keluarga Slawi;2027;THT;SEDANG;THTD010025;Ekstraksi Benda Asing Laringofaring
+Mitra Keluarga Slawi;2027;THT;SEDANG;THTD010026;Ekstraksi Jaringan Granulasi
+Mitra Keluarga Slawi;2027;THT;SEDANG;THTD010033;Faringotomi
+Mitra Keluarga Slawi;2027;THT;SEDANG;THTD010041;Insisi Abses Septum
+Mitra Keluarga Slawi;2027;THT;SEDANG;THTD010044;Labioplasti
+Mitra Keluarga Slawi;2027;THT;SEDANG;THTD010046;Laringoskopi
+Mitra Keluarga Slawi;2027;THT;SEDANG;THTD010050;Mastoidektomi Sederhana
+Mitra Keluarga Slawi;2027;THT;SEDANG;THTD010055;Panendoskopi
+Mitra Keluarga Slawi;2027;THT;SEDANG;THTD010056;Pasang Tampon Bellocq
+Mitra Keluarga Slawi;2027;THT;SEDANG;THTD010078;Insisi Dan Drainase Abses Preaurikula
+Mitra Keluarga Slawi;2027;THT;SEDANG;THTD010083;Faringeal Flap
+Mitra Keluarga Slawi;2027;THT;SEDANG;THTD010084;Fore Head Flap
+Mitra Keluarga Slawi;2027;THT;SEDANG;THTD010085;Myocutaneus Flap (Pectoralis Mayor)
+Mitra Keluarga Slawi;2027;THT;SEDANG;THTD010086;Neurektomi Syaraf Vidian
+Mitra Keluarga Slawi;2027;THT;SEDANG;THTD010100;Debridement
+Mitra Keluarga Slawi;2027;THT;SEDANG;THTD010115;Nasofaringoskopi Diagnostik
+Mitra Keluarga Slawi;2027;THT;SEDANG;THTD010118;Pemasangan Ngt Via Endoskopi
+Mitra Keluarga Slawi;2027;THT;BESAR;THTD010002;Adenoidektomi
+Mitra Keluarga Slawi;2027;THT;BESAR;THTD010020;Ekstirpasi Preaurikuler Fistel
+Mitra Keluarga Slawi;2027;THT;BESAR;THTD010031;Ethmoidektomi (Intranasal)
+Mitra Keluarga Slawi;2027;THT;BESAR;THTD010032;Ethmoidektomi (Pe)
+Mitra Keluarga Slawi;2027;THT;BESAR;THTD010036;Fronto Ethmoidektomi
+Mitra Keluarga Slawi;2027;THT;BESAR;THTD010037;Glosektomi Total
+Mitra Keluarga Slawi;2027;THT;BESAR;THTD010038;Hemiglosektomi
+Mitra Keluarga Slawi;2027;THT;BESAR;THTD010042;Insisi Abses Septum + Tampon
+Mitra Keluarga Slawi;2027;THT;BESAR;THTD010047;Maksilektomi Parsial
+Mitra Keluarga Slawi;2027;THT;BESAR;THTD010053;Operasi Caldwell - Luc
+Mitra Keluarga Slawi;2027;THT;BESAR;THTD010054;Palatoplasti
+Mitra Keluarga Slawi;2027;THT;BESAR;THTD010062;Rinoplasti
+Mitra Keluarga Slawi;2027;THT;BESAR;THTD010064;Rnd - Radical Neck Dissection
+Mitra Keluarga Slawi;2027;THT;BESAR;THTD010065;Septoplasti
+Mitra Keluarga Slawi;2027;THT;BESAR;THTD010066;Septum Reseksi/ Smr
+Mitra Keluarga Slawi;2027;THT;BESAR;THTD010067;Stapedektomi
+Mitra Keluarga Slawi;2027;THT;BESAR;THTD010068;Temporal Bone Resection
+Mitra Keluarga Slawi;2027;THT;BESAR;THTD010069;Timpanoplasti
+Mitra Keluarga Slawi;2027;THT;BESAR;THTD010070;Tonsilektomi
+Mitra Keluarga Slawi;2027;THT;BESAR;THTD010071;Tonsilektomi + Adenoidektomi
+Mitra Keluarga Slawi;2027;THT;BESAR;THTD010075;Trakeostomi
+Mitra Keluarga Slawi;2027;THT;BESAR;THTD010076;Turbinektomi/ Konkotomi
+Mitra Keluarga Slawi;2027;THT;BESAR;THTD010104;Laringektomi
+Mitra Keluarga Slawi;2027;THT;BESAR;THTD010116;Konkoplasty
+Mitra Keluarga Slawi;2027;THT;BESAR;THTD010117;Ekstraksi Polip Multiple
+Mitra Keluarga Slawi;2027;THT;BESAR;THTD010136;Aff Implant
+Mitra Keluarga Slawi;2027;THT;BESAR;THTD010170;Pasang Arch Bar
+Mitra Keluarga Slawi;2027;THT;KHUSUS 1;THTD010010;Dekompresi Nervus Fasialis
+Mitra Keluarga Slawi;2027;THT;KHUSUS 1;THTD010016;Ekstirpasi Angiofibroma
+Mitra Keluarga Slawi;2027;THT;KHUSUS 1;THTD010022;Ekstirpasi Tumor Laring
+Mitra Keluarga Slawi;2027;THT;KHUSUS 1;THTD010034;Fess Unilateral
+Mitra Keluarga Slawi;2027;THT;KHUSUS 1;THTD010035;Fess Bilateral
+Mitra Keluarga Slawi;2027;THT;KHUSUS 1;THTD010045;Laringektomi + Rnd
+Mitra Keluarga Slawi;2027;THT;KHUSUS 1;THTD010048;Maksilektomi Total/ Radikal
+Mitra Keluarga Slawi;2027;THT;KHUSUS 1;THTD010049;Mastoidektomi Radikal
+Mitra Keluarga Slawi;2027;THT;KHUSUS 1;THTD010063;Rinotomi Lateralis
+Mitra Keluarga Slawi;2027;THT;KHUSUS 1;THTD010089;Rekontruksi Hidung Telinga
+Mitra Keluarga Slawi;2027;THT;KHUSUS 1;THTD010090;Diseksi Leher
+Mitra Keluarga Slawi;2027;THT;KHUSUS 1;THTD010166;Rekonstruksi Fraktur Maksila Le Fort II
+Mitra Keluarga Slawi;2027;THT;KHUSUS 1;THTD010167;Rekonstruksi Fraktur Zygoma
+Mitra Keluarga Slawi;2027;THT;KHUSUS 1;THTD010168;Rekonstruksi Fraktur Mandibula
+Mitra Keluarga Slawi;2027;THT;KHUSUS 1;THTD010169;Rekonstruksi Fraktur Maksila Le Fort I
+Mitra Keluarga Slawi;2027;THT;KHUSUS 2;THTD010240;Fess Unilateral + Turbinektomi/ Konkotomi
+Mitra Keluarga Slawi;2027;THT;KHUSUS 2;THTD010241;Fess Bilateral + Turbinektomi/ Konkotomi
+Mitra Keluarga Slawi;2027;THT;KHUSUS 2;THTD010242;Fess Bilateral + Turbinektomi/ Konkotomi + Septum Reseksi/ Smr
+Mitra Keluarga Slawi;2027;THT;KHUSUS 2;THTD010243;Fess Bilateral + Turbinektomi / Konkotomi Dengan Endoscopy + Septum Reseksi/ Smr
+Mitra Keluarga Slawi;2027;THT;KHUSUS 2;THTD010244;Fess Bilateral + Turbinektomi Dengan Endoscopy + Septoplasty Dengan Endoscopy
+Mitra Keluarga Slawi;2027;THT;KHUSUS 2;THTD010245;Fess Bilateral + Turbinektomi/ Konkotomi + Septum Reseksi/ Smr /Septoplasti + Ekstirpasi Kista Sinus Paranasal
+Mitra Keluarga Slawi;2027;THT;KHUSUS 2;THTD010246;Fess Bilateral + Turbinektomi/ Konkotomi + Septoplasti
+Mitra Keluarga Slawi;2027;THT;KHUSUS 2;THTD010247;Fess Unilateral + Konkotomi Bilateral
+Mitra Keluarga Slawi;2027;THT;KHUSUS 2;THTD010248;Fess Bilateral + Turbinoplasty
+Mitra Keluarga Slawi;2027;THT;KHUSUS 2;THTD010249;Fess Bilateral + Septoplasti
+Mitra Keluarga Slawi;2027;MATA;KECIL;MATD010008;Ekstraksi Corpus Alineum Cornea
+Mitra Keluarga Slawi;2027;MATA;KECIL;MATD010011;Insisi Chalazion
+Mitra Keluarga Slawi;2027;MATA;KECIL;MATD010012;Insisi Hordeolum
+Mitra Keluarga Slawi;2027;MATA;KECIL;MATD010018;Repair Ruptur Palpebra
+Mitra Keluarga Slawi;2027;MATA;KECIL;MATD010025;Anel Sondase
+Mitra Keluarga Slawi;2027;MATA;KECIL;MATD010027;Probing Duktus Nasolakrimalis
+Mitra Keluarga Slawi;2027;MATA;KECIL;MATD010028;Iridektomi
+Mitra Keluarga Slawi;2027;MATA;KECIL;MATD010037;Konjungtiva Flap
+Mitra Keluarga Slawi;2027;MATA;KECIL;MATD010082;Ektirpasi Granuloma
+Mitra Keluarga Slawi;2027;MATA;KECIL;MATD010056;Ekstraksi Corpus Alineum Konjungtiva
+Mitra Keluarga Slawi;2027;MATA;KECIL;MATD010139;Canaliculectomy
+Mitra Keluarga Slawi;2027;MATA;SEDANG;MATD010002;Aspirasi/ Irigasi/ Reformasi Coa
+Mitra Keluarga Slawi;2027;MATA;SEDANG;MATD010005;Eksisi Pterigium
+Mitra Keluarga Slawi;2027;MATA;SEDANG;MATD010006;Eksisi Pterigium + Clg
+Mitra Keluarga Slawi;2027;MATA;SEDANG;MATD010015;Repair Of Laceration, Cornea And/ Or Sclera, Perforating
+Mitra Keluarga Slawi;2027;MATA;SEDANG;MATD010032;Ekstirpasi Kista Konjungtiva
+Mitra Keluarga Slawi;2027;MATA;SEDANG;MATD010039;Blepharoplasti 1 Mata
+Mitra Keluarga Slawi;2027;MATA;SEDANG;MATD010045;Repair Strabismus
+Mitra Keluarga Slawi;2027;MATA;SEDANG;MATD010046;Trabekulektomi
+Mitra Keluarga Slawi;2027;MATA;SEDANG;MATD010048;Eviserasi Bulbi
+Mitra Keluarga Slawi;2027;MATA;SEDANG;MATD010049;Enukleasi Bulbi
+Mitra Keluarga Slawi;2027;MATA;SEDANG;MATD010052;Eksisi Tumor Konjungtiva + Pa
+Mitra Keluarga Slawi;2027;MATA;SEDANG;MATD010053;Eksisi Tumor Palpebra + Pa
+Mitra Keluarga Slawi;2027;MATA;SEDANG;MATD010065;Aspirasi Sisa Korteks
+Mitra Keluarga Slawi;2027;MATA;SEDANG;MATD010067;Eksisi Pterigium + Konjungtivaplasti
+Mitra Keluarga Slawi;2027;MATA;SEDANG;MATD010070;Ekstirpasi Granuloma Multiple
+Mitra Keluarga Slawi;2027;MATA;SEDANG;MATD010076;Repair Ruptur Palpebra Luas
+Mitra Keluarga Slawi;2027;MATA;SEDANG;MATD010080;Rekonstruksi Ptosis
+Mitra Keluarga Slawi;2027;MATA;SEDANG;MATD010096;Hecting Kornea > 0.5 Cm
+Mitra Keluarga Slawi;2027;MATA;SEDANG;MATD010141;Repair Canaliculi + Silicone Tube
+Mitra Keluarga Slawi;2027;MATA;BESAR;MATD010004;Ecce/ Icce/ Sics
+Mitra Keluarga Slawi;2027;MATA;BESAR;MATD010009;Eviserasi + Dfg
+Mitra Keluarga Slawi;2027;MATA;BESAR;MATD010010;Extended Eksenterasi
+Mitra Keluarga Slawi;2027;MATA;BESAR;MATD010064;Ablatio Retina
+Mitra Keluarga Slawi;2027;MATA;BESAR;MATD010068;Ekstraksi Corpus Alineum Dengan Komplikasi
+Mitra Keluarga Slawi;2027;MATA;BESAR;MATD010069;Enukleasi + Dfg
+Mitra Keluarga Slawi;2027;MATA;BESAR;MATD010079;Icce + Trabekulektomi (Double Procedure)
+Mitra Keluarga Slawi;2027;MATA;BESAR;MATD010132;Secondary Implan (Iris Claw Iol)
+Mitra Keluarga Slawi;2027;MATA;BESAR;MATD010140;Rekonstruksi Palpebra (Flap/ Graft)
+Mitra Keluarga Slawi;2027;MATA;KHUSUS 1;MATD010003;Dakriosistorinostomi
+Mitra Keluarga Slawi;2027;MATA;KHUSUS 1;MATD010013;Keratoplasti
+Mitra Keluarga Slawi;2027;MATA;KHUSUS 1;MATD010014;Orbital Dekompresi
+Mitra Keluarga Slawi;2027;MATA;KHUSUS 1;MATD010022;Vitrektomi
+Mitra Keluarga Slawi;2027;MATA;KHUSUS 1;MATD010023;Phacoemulsifikasi I
+Mitra Keluarga Slawi;2027;MATA;KHUSUS 1;MATD010047;Orbitotomi
+Mitra Keluarga Slawi;2027;MATA;KHUSUS 1;MATD010051;Ecce/ Sics + Trabekulektomi + Iol
+Mitra Keluarga Slawi;2027;MATA;KHUSUS 1;MATD010073;Vitrektomi + Ekstraksi Corpus Alineum Intra Ocular
+Mitra Keluarga Slawi;2027;MATA;KHUSUS 1;MATD010102;Rekonstruksi Fraktur Orbita
+Mitra Keluarga Slawi;2027;OBSGYN;KECIL;OBGD010002;Eksisi Biopsi Tumor Jinak Vulva
+Mitra Keluarga Slawi;2027;OBSGYN;KECIL;OBGD010004;Ekstirpasi Mioma Geburt Kecil
+Mitra Keluarga Slawi;2027;OBSGYN;KECIL;OBGD010006;Hidrotubasi/ Kromotubasi
+Mitra Keluarga Slawi;2027;OBSGYN;KECIL;OBGD010048;Operasi Kista Bartolini
+Mitra Keluarga Slawi;2027;OBSGYN;KECIL;OBGD010078;Ekstirpasi Polip Serviks
+Mitra Keluarga Slawi;2027;OBSGYN;KECIL;OBGD010116;Kauterisasi Condiloma Akuminata Luas
+Mitra Keluarga Slawi;2027;OBSGYN;KECIL;OBGD010117;Kauterisasi Perineum
+Mitra Keluarga Slawi;2027;OBSGYN;KECIL;OBGD010135;Loop Electrosurgical Excision Procedure (Leep)
+Mitra Keluarga Slawi;2027;OBSGYN;KECIL;OBGD010144;Insisi Drainase Abses Bartolini
+Mitra Keluarga Slawi;2027;OBSGYN;KECIL;OBGD010149;Kuldoplasti
+Mitra Keluarga Slawi;2027;OBSGYN;KECIL;OBGD010155;Management Hpp
+Mitra Keluarga Slawi;2027;OBSGYN;KECIL;OBGD010157;Marsupialisasi Kista Bartolini
+Mitra Keluarga Slawi;2027;OBSGYN;KECIL;OBGD010158;Repair Perineum Sedang
+Mitra Keluarga Slawi;2027;OBSGYN;KECIL;OBGD010162;Douglas Pungsi
+Mitra Keluarga Slawi;2027;OBSGYN;KECIL;OBGD010163;Ekstirpasi Kista Gardner
+Mitra Keluarga Slawi;2027;OBSGYN;KECIL;OBGD010164;Kolposkopi
+Mitra Keluarga Slawi;2027;OBSGYN;KECIL;OBGD010222;Eksisi Biopsi
+Mitra Keluarga Slawi;2027;OBSGYN;KECIL;OBGD010216;Pemasangan IUD Dengan Anestesi
+Mitra Keluarga Slawi;2027;OBSGYN;KECIL;OBGD010108;Aff IUD Dengan Anestesi
+Mitra Keluarga Slawi;2027;OBSGYN;SEDANG;OBGD010005;Ekstirpasi Mioma Geburt Besar
+Mitra Keluarga Slawi;2027;OBSGYN;SEDANG;OBGD010009;Hymenoplasty
+Mitra Keluarga Slawi;2027;OBSGYN;SEDANG;OBGD010010;Kolporafi Anterior/ Posterior
+Mitra Keluarga Slawi;2027;OBSGYN;SEDANG;OBGD010011;Kolporafi Anterior + Posterior
+Mitra Keluarga Slawi;2027;OBSGYN;SEDANG;OBGD010012;Konisasi Serviks
+Mitra Keluarga Slawi;2027;OBSGYN;SEDANG;OBGD010053;Tubektomi
+Mitra Keluarga Slawi;2027;OBSGYN;SEDANG;OBGD010061;Kuretase
+Mitra Keluarga Slawi;2027;OBSGYN;SEDANG;OBGD010063;Kuretase Mola
+Mitra Keluarga Slawi;2027;OBSGYN;SEDANG;OBGD010064;Kuretase Aub/ Hiperplasia Endometrium
+Mitra Keluarga Slawi;2027;OBSGYN;SEDANG;OBGD010072;Re - Hecting Besar
+Mitra Keluarga Slawi;2027;OBSGYN;SEDANG;OBGD010143;Kuretase Dengan Penyulit
+Mitra Keluarga Slawi;2027;OBSGYN;SEDANG;OBGD010151;Repair Perineum Besar
+Mitra Keluarga Slawi;2027;OBSGYN;SEDANG;OBGD010156;Hecting Ruptur Vagina
+Mitra Keluarga Slawi;2027;OBSGYN;BESAR;OBGD010001;Adhesiolisis Perlekatan Ringan
+Mitra Keluarga Slawi;2027;OBSGYN;BESAR;OBGD010032;Laparotomi Ket
+Mitra Keluarga Slawi;2027;OBSGYN;BESAR;OBGD010033;Laparotomi Kistektomi Bilateral
+Mitra Keluarga Slawi;2027;OBSGYN;BESAR;OBGD010034;Laparotomi Kistektomi Unilateral
+Mitra Keluarga Slawi;2027;OBSGYN;BESAR;OBGD010035;Laparotomi Miomektomi Multiple
+Mitra Keluarga Slawi;2027;OBSGYN;BESAR;OBGD010036;Laparotomi Miomektomi Tunggal
+Mitra Keluarga Slawi;2027;OBSGYN;BESAR;OBGD010037;Laparotomi Ooforektomi Bilateral
+Mitra Keluarga Slawi;2027;OBSGYN;BESAR;OBGD010038;Laparotomi Ooforektomi Unilateral
+Mitra Keluarga Slawi;2027;OBSGYN;BESAR;OBGD010041;Laparotomi Salpingektomi
+Mitra Keluarga Slawi;2027;OBSGYN;BESAR;OBGD010042;Laparotomi Salpingo Ooforektomi Unilateral
+Mitra Keluarga Slawi;2027;OBSGYN;BESAR;OBGD010043;Laparotomi Salpingo Ooforektomi Bilateral
+Mitra Keluarga Slawi;2027;OBSGYN;BESAR;OBGD010054;Sectio Caesaria
+Mitra Keluarga Slawi;2027;OBSGYN;BESAR;OBGD010058;Repair Perineum + Eksisi Adhesi
+Mitra Keluarga Slawi;2027;OBSGYN;BESAR;OBGD010094;Sctpp Dengan Steril
+Mitra Keluarga Slawi;2027;OBSGYN;BESAR;OBGD010103;Repair Vistula Kompleks
+Mitra Keluarga Slawi;2027;OBSGYN;BESAR;OBGD010109;Amputasi Cervik/ Trakelektomi
+Mitra Keluarga Slawi;2027;OBSGYN;BESAR;OBGD010152;Vaginectomi
+Mitra Keluarga Slawi;2027;OBSGYN;BESAR;OBGD010153;Vulvectomi
+Mitra Keluarga Slawi;2027;OBSGYN;BESAR;OBGD010159;Sectio Caesarea Transperitonealis Profunda (Sctp)
+Mitra Keluarga Slawi;2027;OBSGYN;BESAR;OBGD010160;Endometriektomi
+Mitra Keluarga Slawi;2027;OBSGYN;BESAR;OBGD010214;Laparotomi Eksplorasi
+Mitra Keluarga Slawi;2027;OBSGYN;BESAR;OBGD030001;Sectio Caesaria (Rb)
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010013;Laparoskopi Diagnostik
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010014;Laparoskopi Histerektomi Total
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010015;Laparoskopi Histerektomi Radikal
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010016;Laparoskopi Kehamilan Ektopik
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010017;Laparoskopi Kistektomi
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010018;Laparoskopi Miomektomi
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010019;Laparoskopi Miomektomi Multiple Besar
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010020;Laparoskopi Ovarian Drilling
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010021;Laparoskopi Ooforektomi
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010022;Laparoskopi Pungsi Kista
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010023;Laparoskopi Reseksi Adenomiosis
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010024;Laparoskopi Salpingektomi
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010025;Laparoskopi Salpingotomi
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010026;Laparoskopi Translokasi IUD
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010027;Laparoskopi Tubektomi
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010030;Laparotomi Histerektomi Subtotal/ Histerektomi Supravaginal (Hsv)
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010052;Repair Fistula Vesiko Vagina
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010057;Vaginal Histerektomi
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010060;Sectio Caesaria Dengan Penyulit
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010067;Sectio Caesaria Pada Bekas SC
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010068;Laparoskopi Operatif
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010069;Sectio Caesaria Dengan Obesitas Morbid
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010075;Vaginoplasty
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010079;Repair Robekan Forniks
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010081;Repair Prolaps Uteri
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010083;Histerektomi Radikal
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010084;Laparoskopi Steril
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010085;Repair Tuba/ Tuboplasty
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010086;Sctpp Dengan Ooforektomi
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010087;Sctpp Dengan Miomektomi
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010088;Sctpp Dengan Histerektomi
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010096;Sctpp Dengan Salpingo Ooforektomi
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010097;Histerektomi Dengan Salpingo Ooforektomi
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010124;Laparotomi Miomektomi Tunggal Dengan Penyulit
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010142;Himenektomi
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010154;Laparaskopi Patensi Tuba
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD010161;Sectio Caesaria Dengan Eracs
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 1;OBGD030006;Sectio Caesaria Eracs (Rb)
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 2;OBGD010228;Sectio Caesaria Pada Bekas SC + Tubektomi
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 2;OBGD010229;Sectio Caesaria Dengan Penyulit + Tubektomi
+Mitra Keluarga Slawi;2027;OBSGYN;KHUSUS 2;OBGD010230;Sectio Caesaria Dengan Eracs + Tubektomi
+Mitra Keluarga Slawi;2027;KULIT & KELAMIN;KECIL;KKLD000001;Eksisi
+Mitra Keluarga Slawi;2027;KULIT & KELAMIN;KHUSUS 1;KKLD000002;Condiloma Kauterisasi

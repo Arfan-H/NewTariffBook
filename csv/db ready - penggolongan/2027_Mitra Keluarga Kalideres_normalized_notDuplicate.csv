@@ -1,0 +1,1496 @@
+﻿rumah_sakit;tahun;specialty;golongan;service_code;nama_layanan
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;KECIL;GBMD000001;Alveolektomi 1 Segmen
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;SEDANG 1;GBMD000002;Alveolektomi 2 Segmen
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 2;GBMD000003;Alveolektomi > 2 Segmen
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;SEDANG 1;GBMD000004;Apex Resection 1 Akar
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 1;GBMD000005;Apex Resection 2 Akar
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 2;GBMD000006;Apex Resection > 2 Akar
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;SEDANG 1;GBMD000007;Biopsi Insisi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 1;GBMD000008;Blok Reseksi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 2;GBMD000009;Bone Graft
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;SEDANG 1;GBMD000010;Debridement
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;KHUSUS 1;GBMD000011;Dental Implant
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 1;GBMD000012;Eksisi Tumor Besar
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;SEDANG 1;GBMD000013;Eksisi Tumor Kecil
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;KECIL;GBMD000014;Ekstirpasi Mucocel
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;KECIL;GBMD000015;Ekstraksi 1 - 2 Gigi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;SEDANG 1;GBMD000016;Ektraksi 3 - 5 Gigi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 1;GBMD000017;Ekstraksi 6-10 Gigi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 2;GBMD000018;Ekstraksi >10 Gigi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 1;GBMD000019;Enukleasi Kista Sederhana
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 2;GBMD000020;Enukleasi Tumor Tulang
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;KECIL;GBMD000021;Frenektomi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 1;GBMD000022;Gingivektomi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 2;GBMD000025;Insisi Abses Dan Drainase Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;SEDANG 1;GBMD000026;Insisi Abses Ekstraoral
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;KECIL;GBMD000027;Insisi Abses Intra Oral
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;SEDANG 1;GBMD000028;Kuretase 1 Segmen
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;KHUSUS 1;GBMD000029;Malunion Dan Non Union Fraktur
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 1;GBMD000030;Marsupialisasi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 2;GBMD000031;Oaf (Oro-Antral Fistula) Closure
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;SEDANG 1;GBMD000032;Odontectomi 1 Gigi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 1;GBMD000033;Odontektomi 2 Gigi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 2;GBMD000034;Odontektomi 3 Gigi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 2;GBMD000035;Odontektomi 4 Gigi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 2;GBMD000036;Operasi Caldwell Luc
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;KECIL;GBMD000037;Operkulektomi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 2;GBMD000038;Replantasi Gigi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 2;GBMD000039;Reposisi Fiksasi Dengan Arch Bar
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;KHUSUS 1;GBMD000040;Reposisi Fiksasi Dengan Mini Plate
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;KHUSUS 1;GBMD000041;Reseksi Mandibula
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;KHUSUS 1;GBMD000043;Sinus Lift Surgery
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;KECIL;GBMD000044;Restorasi 1 - 2 Gigi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;KECIL;GBMD000045;Endondontik 1 - 2 Gigi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;SEDANG 1;GBMD000046;Restorasi 3 - 5 Gigi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;SEDANG 1;GBMD000047;Endodontik 3 - 5 Gigi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;SEDANG 1;GBMD000048;Stainless Steel Crown 1- 2 Gigi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;SEDANG 1;GBMD000049;Celluloid Crown 1 - 2 Gigi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 1;GBMD000050;Restorasi 6 - 10 Gigi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 1;GBMD000051;Endodontik 6 - 10 Gigi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 1;GBMD000052;Stainless Steel Crown 3 - 5 Gigi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 1;GBMD000053;Celluloid Crown 3 - 5 Gigi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 2;GBMD000054;Ekstraksi Batu Kelenjar Liur
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 2;GBMD000055;Restorasi > 10 Gigi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 2;GBMD000056;Endodontik > 10 Gigi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 2;GBMD000057;Stainless Steel Crown > 5 Gigi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 2;GBMD000058;Celluloid Crown > 5 Gigi
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;KHUSUS 1;GBMD000059;Enukleasi Kista Kompleks
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 1;GBMD000060;Odontektomi 1 Gigi Sulit
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;SEDANG 1;GBMD000078;Reposisi Temporomandibular Joint
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;KHUSUS 1;GBMD000080;Odontektomi Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;KHUSUS 1;GBMD000094;Labioplasti
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;KHUSUS 1;GBMD000095;Palatoplasti
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 2;GBMD000111;Debridement Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;BESAR 2;GBMD000113;Windowing
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;KHUSUS 1;GBMD000114;Windowing Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH MULUT;KHUSUS 1;GBMD000115;Blok Reseksi Dengan Penyulit
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 1;OBGD010001;Adhesiolisis Perlekatan Ringan
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);SEDANG 1;OBGD010003;Eksplorasi Robekan + Hecting
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);BESAR 1;OBGD010004;Ekstirpasi Mioma Geburt Kecil
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 1;OBGD010005;Ekstirpasi Mioma Geburt Besar
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);SEDANG 1;OBGD010007;Histeroskopi Diagnostik
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);BESAR 2;OBGD010008;Histeroskopi Operatif
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);SEDANG 1;OBGD010009;Hymenoplasty
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);SEDANG 1;OBGD010010;Kolporafi Anterior/ Posterior
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);SEDANG 1;OBGD010011;Kolporafi Anterior + Posterior
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 1;OBGD010012;Konisasi Serviks
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);BESAR 1;OBGD010013;Laparoskopi Diagnostik
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 2;OBGD010014;Laparoskopi Histerektomi Total
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 3;OBGD010015;Laparoskopi Histerektomi Radikal
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 2;OBGD010016;Laparoskopi Kehamilan Ektopik
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 2;OBGD010017;Laparoskopi Kistektomi
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 2;OBGD010018;Laparoskopi Miomektomi
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 2;OBGD010019;Laparoskopi Miomektomi Multiple Besar
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 2;OBGD010020;Laparoskopi Ovarian Drilling
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 2;OBGD010021;Laparoskopi Ooforektomi
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 2;OBGD010022;Laparoskopi Punksi Kista
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 3;OBGD010023;Laparoskopi Reseksi Adenomiosis
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 2;OBGD010024;Laparoskopi Salpingektomi
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 2;OBGD010025;Laparoskopi Salpingotomi
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 2;OBGD010026;Laparoskopi Translokasi IUD
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 2;OBGD010027;Laparoskopi Tubektomi
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 1;OBGD010028;Laparotomi B - Lynch
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 1;OBGD010029;Laparotomi Diagnostik
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 1;OBGD010030;Laparotomi Histerektomi Subtotal/ Histerektomi Supravaginal (Hsv)
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 1;OBGD010031;Laparotomi Histerektomi Total
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);BESAR 2;OBGD010032;Laparotomi Ket
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 1;OBGD010033;Laparotomi Kistektomi Bilateral
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 1;OBGD010034;Laparotomi Kistektomi Unilateral
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 1;OBGD010035;Laparotomi Miomektomi Multiple
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 1;OBGD010036;Laparotomi Miomektomi Tunggal
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 1;OBGD010037;Laparotomi Ooforektomi Bilateral
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 1;OBGD010038;Laparotomi Ooforektomi Unilateral
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 1;OBGD010039;Laparotomi Purandare
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 2;OBGD010040;Laparotomi Reseksi Adenomiosis
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 1;OBGD010041;Laparotomi Salpingektomi
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 1;OBGD010042;Laparotomi Salpingo Ooforektomi Unilateral
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 1;OBGD010043;Laparotomi Salpingo Ooforektomi Bilateral
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 3;OBGD010044;Operasi Surgical Staging (Operasi Tumor Ganas)
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 1;OBGD010045;Laparotomi Translokasi IUD
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);BESAR 2;OBGD010046;Ligasi Arteri Hipogastrica
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);BESAR 2;OBGD010047;Ligasi Arteri Uterina
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KECIL;OBGD010048;Operasi Kista Bartolini
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 3;OBGD010049;Radikal Vaginal Histerektomi
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 2;OBGD010050;Rekanalisasi Tuba
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 2;OBGD010051;Repair Fistula Simple
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 2;OBGD010052;Repair Fistula Vesiko Vagina
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);SEDANG 1;OBGD010053;Tubektomi
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);BESAR 1;OBGD010054;Sectio Caesaria
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 2;OBGD010055;Pasang Cervical Cerclage/ Shirodkard/ Mcdonalds
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 2;OBGD010057;Vaginal Histerektomi
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KECIL;OBGD010058;Repair Perineum + Eksisi Adhesi
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 1;OBGD010059;Sectio Caesaria (Gemeli)
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);BESAR 2;OBGD010060;Sectio Caesaria Dengan Penyulit
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KECIL;OBGD010061;Kuretase
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KECIL;OBGD010062;Kuretase Sisa Konsepsi
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KECIL;OBGD010063;Kuretase Mola
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KECIL;OBGD010064;Kuretase Aub/ Hiperplasia Endometrium
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);SEDANG 1;OBGD010066;Aff Cerclage
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);BESAR 2;OBGD010067;Sectio Caesaria Pada Bekas SC
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 2;OBGD010068;Laparoskopi Operatif
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);SEDANG 1;OBGD010070;Re - Hecting Kecil
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);BESAR 1;OBGD010071;Re - Hecting Sedang
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);BESAR 2;OBGD010072;Re - Hecting Besar
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);SEDANG 1;OBGD010074;Minilaparotomi (Polmeroy)
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);SEDANG 1;OBGD010075;Vaginoplasty
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KECIL;OBGD010078;Ekstirpasi Polip Serviks
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);SEDANG 1;OBGD010079;Repair Robekan Forniks
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 2;OBGD010081;Repair Prolaps Uteri
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 2;OBGD010082;Operasi Wertheim
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 3;OBGD010083;Histerektomi Radikal
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 2;OBGD010084;Laparoskopi Steril
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 2;OBGD010085;Repair Tuba/ Tuboplasty
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 2;OBGD010086;Sctpp Dengan Ooforektomi
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 2;OBGD010087;Sctpp Dengan Miomektomi
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 3;OBGD010088;Sctpp Dengan Histerektomi
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);BESAR 1;OBGD010090;Ovarektomi
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);BESAR 2;OBGD010094;Sctpp Dengan Steril
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 2;OBGD010096;Sctpp Dengan Salpingo Ooforektomi
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 2;OBGD010097;Histerektomi Dengan Salpingo Ooforektomi
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);SEDANG 1;OBGD010098;Debridement
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);SEDANG 1;OBGD010101;Labioplasty
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);SEDANG 1;OBGD010142;Himenektomi
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KECIL;OBGD010144;Insisi Drainase Abses Bartolini
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);BESAR 1;OBGD010161;Sectio Caesaria Dengan Eracs
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 1;OBGD010227;Transvaginal Radio Frequency Ablatio
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 1;OBGD010228;Sectio Caesaria Pada Bekas SC + Tubektomi
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);KHUSUS 1;OBGD010229;Sectio Caesaria Dengan Penyulit + Tubektomi
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);BESAR 2;OBGD010230;Sectio Caesaria Dengan Eracs + Tubektomi
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);MINOR;OBGD020003;Ekstraksi Dan Pasang IUD Bersama Operasi Lain (Minor)
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);MINOR;OBGD020005;Kauterisasi Kondiloma (Minor)
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);MINOR;OBGD020008;Eksisi Biopsi Tumor Jinak Vulva (Minor)
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);MINOR;OBGD020009;Hidrotubasi/ Kromotubasi (Minor)
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);MINOR;OBGD020011;Tubektomi Intra SC (Minor)
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);MINOR;OBGD020012;Biopsi Portio (Minor)
+Mitra Keluarga Kalideres;2027;KEBIDANAN KANDUNGAN (OBSGYN);MINOR;OBGD020013;Pasang Laminaria (Minor)
+Mitra Keluarga Kalideres;2027;THT;KECIL;THTD010001;Aff Tampon Nasal (Narkose)
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010002;Adenoidektomi
+Mitra Keluarga Kalideres;2027;THT;BESAR 2;THTD010003;Adenoidektomi Dengan Endoskopi
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010004;Antrostomi (Sinus Maksilaris)
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010005;Biopsi Tumor
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010006;Biopsi Tumor Laring
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010007;Biopsi Tumor Nasofaring
+Mitra Keluarga Kalideres;2027;THT;KHUSUS 1;THTD010008;Bsef/ Fess Lanjut Ekstirpasi Tumor, Penutupan Defek Intrakranial
+Mitra Keluarga Kalideres;2027;THT;MINOR;THTD010009;Debridement + Hecting Daun Telinga
+Mitra Keluarga Kalideres;2027;THT;KHUSUS 1;THTD010010;Dekompresi Nervus Fasialis
+Mitra Keluarga Kalideres;2027;THT;BESAR 2;THTD010011;Eksisi Kista Duktus Tiroglossus
+Mitra Keluarga Kalideres;2027;THT;BESAR 2;THTD010012;Eksplorasi Asbes Parafaring
+Mitra Keluarga Kalideres;2027;THT;BESAR 2;THTD010013;Eksplorasi Kista Tiroid
+Mitra Keluarga Kalideres;2027;THT;BESAR 2;THTD010014;Eksplorasi Laring
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010015;Eksplorasi Nasofaring
+Mitra Keluarga Kalideres;2027;THT;KHUSUS 1;THTD010016;Ekstirpasi Angiofibroma
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010017;Ekstirpasi Ateroma Lobulus Telinga
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010018;Ekstirpasi Kista Bronkialis
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010019;Ekstirpasi Kista Sinus Paranasal
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010020;Ekstirpasi Preaurikuler Fistel
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010021;Ekstirpasi Tumor Daun Telinga
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010022;Ekstirpasi Tumor Laring
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010023;Ekstirpasi Tumor Nasofaring
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010024;Ekstraksi Benda Asing
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010025;Ekstraksi Benda Asing Laringofaring
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010026;Ekstraksi Jaringan Granulasi
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010027;Ekstraksi Polip
+Mitra Keluarga Kalideres;2027;THT;KECIL;THTD010028;Ekstraksi Serumen
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010030;Esofagoskopi Fleksibel
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010031;Ethmoidektomi (Intranasal)
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010032;Ethmoidektomi (Pe)
+Mitra Keluarga Kalideres;2027;THT;BESAR 2;THTD010033;Faringotomi
+Mitra Keluarga Kalideres;2027;THT;KHUSUS 1;THTD010034;Fess Unilateral
+Mitra Keluarga Kalideres;2027;THT;KHUSUS 1;THTD010035;Fess Bilateral
+Mitra Keluarga Kalideres;2027;THT;BESAR 2;THTD010036;Fronto Ethmoidektomi
+Mitra Keluarga Kalideres;2027;THT;BESAR 2;THTD010037;Glosektomi Total
+Mitra Keluarga Kalideres;2027;THT;BESAR 2;THTD010038;Hemiglosektomi
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010039;Insisi Abses Lobulus Telinga
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010040;Insisi Abses Peritonsil
+Mitra Keluarga Kalideres;2027;THT;KECIL;THTD010041;Insisi Abses Septum
+Mitra Keluarga Kalideres;2027;THT;KECIL;THTD010042;Insisi Abses Septum + Tampon
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010043;Irigasi Sinus/ Dawo
+Mitra Keluarga Kalideres;2027;THT;BESAR 2;THTD010044;Labioplasti
+Mitra Keluarga Kalideres;2027;THT;KHUSUS 1;THTD010045;Laringektomi + Rnd
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010046;Laringoskopi
+Mitra Keluarga Kalideres;2027;THT;KHUSUS 1;THTD010049;Mastoidektomi Radikal
+Mitra Keluarga Kalideres;2027;THT;BESAR 2;THTD010050;Mastoidektomi Sederhana
+Mitra Keluarga Kalideres;2027;THT;BESAR 2;THTD010051;Miringoplasti
+Mitra Keluarga Kalideres;2027;THT;KECIL;THTD010052;Miringotomi
+Mitra Keluarga Kalideres;2027;THT;BESAR 2;THTD010053;Operasi Caldwell - Luc
+Mitra Keluarga Kalideres;2027;THT;KHUSUS 1;THTD010054;Palatoplasti
+Mitra Keluarga Kalideres;2027;THT;BESAR 2;THTD010055;Panendoskopi
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010056;Pasang Tampon Bellocq
+Mitra Keluarga Kalideres;2027;THT;BESAR 2;THTD010057;Pemasangan Grommet
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010058;Pemasangan T - Tube
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010059;Pembukaan Lubang Hidung
+Mitra Keluarga Kalideres;2027;THT;BESAR 2;THTD010060;Regional Flap
+Mitra Keluarga Kalideres;2027;THT;BESAR 2;THTD010061;Reposisi Tertutup Fraktur Os Nasal
+Mitra Keluarga Kalideres;2027;THT;KHUSUS 1;THTD010062;Rinoplasti
+Mitra Keluarga Kalideres;2027;THT;KHUSUS 1;THTD010064;Rnd - Radical Neck Dissection
+Mitra Keluarga Kalideres;2027;THT;BESAR 2;THTD010065;Septoplasti
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010066;Septum Reseksi/ Smr
+Mitra Keluarga Kalideres;2027;THT;KHUSUS 1;THTD010067;Stapedektomi
+Mitra Keluarga Kalideres;2027;THT;KHUSUS 1;THTD010068;Temporal Bone Resection
+Mitra Keluarga Kalideres;2027;THT;KHUSUS 1;THTD010069;Timpanoplasti
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010070;Tonsilektomi
+Mitra Keluarga Kalideres;2027;THT;BESAR 2;THTD010071;Tonsilektomi + Adenoidektomi
+Mitra Keluarga Kalideres;2027;THT;BESAR 2;THTD010072;Tonsilektomi + Adenoidektomi Dengan Endoskopi
+Mitra Keluarga Kalideres;2027;THT;BESAR 2;THTD010073;Tonsilektomi Dengan Endoskopi
+Mitra Keluarga Kalideres;2027;THT;BESAR 1;THTD010075;Trakeostomi
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010076;Turbinektomi/ Konkotomi
+Mitra Keluarga Kalideres;2027;THT;KHUSUS 1;THTD010077;Uppp (Uvulo Palatopharyngo Plasty)
+Mitra Keluarga Kalideres;2027;THT;KECIL;THTD010079;Ganti Kanul Trakea
+Mitra Keluarga Kalideres;2027;THT;KHUSUS 1;THTD010089;Rekontruksi Hidung Telinga
+Mitra Keluarga Kalideres;2027;THT;KECIL;THTD010095;Meningotomi/ Paracentesa
+Mitra Keluarga Kalideres;2027;THT;BESAR 2;THTD010096;Neurectomy Nervus Medianus
+Mitra Keluarga Kalideres;2027;THT;BESAR 2;THTD010097;Debridement Sinus Maxilaris
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010099;Uvuloplasti
+Mitra Keluarga Kalideres;2027;THT;KECIL;THTD010100;Debridement
+Mitra Keluarga Kalideres;2027;THT;BESAR 2;THTD010101;Esofagoskopi
+Mitra Keluarga Kalideres;2027;THT;BESAR 2;THTD010103;Middle Ear Procedure
+Mitra Keluarga Kalideres;2027;THT;SEDANG 1;THTD010112;Ekstirpasi Granuloma
+Mitra Keluarga Kalideres;2027;THT;KHUSUS 1;THTD010240;Fess Unilateral + Turbinektomi/ Konkotomi
+Mitra Keluarga Kalideres;2027;THT;KHUSUS 1;THTD010241;Fess Bilateral + Turbinektomi/ Konkotomi
+Mitra Keluarga Kalideres;2027;THT;KHUSUS 2;THTD010242;Fess Bilateral + Turbinektomi/ Konkotomi + Septum Reseksi/ Smr
+Mitra Keluarga Kalideres;2027;THT;KHUSUS 2;THTD010243;Fess Bilateral + Turbinektomi / Konkotomi Dengan Endoscopy + Septum Reseksi/ Smr
+Mitra Keluarga Kalideres;2027;THT;KHUSUS 2;THTD010244;Fess Bilateral + Turbinektomi Dengan Endoscopy + Septoplasty Dengan Endoscopy
+Mitra Keluarga Kalideres;2027;THT;KHUSUS 2;THTD010245;Fess Bilateral + Turbinektomi/ Konkotomi + Septum Reseksi/ Smr /Septoplasti + Ekstirpasi Kista Sinus Paranasal
+Mitra Keluarga Kalideres;2027;THT;KHUSUS 2;THTD010246;Fess Bilateral + Turbinektomi/ Konkotomi + Septoplasti
+Mitra Keluarga Kalideres;2027;THT;KHUSUS 2;THTD010247;Fess Unilateral + Konkotomi Bilateral
+Mitra Keluarga Kalideres;2027;THT;KHUSUS 2;THTD010248;Fess Bilateral + Turbinoplasty
+Mitra Keluarga Kalideres;2027;THT;KHUSUS 2;THTD010249;Fess Bilateral + Septoplasti
+Mitra Keluarga Kalideres;2027;THT;MINOR;THTD020001;Aff Tampon Bellocq (Minor)
+Mitra Keluarga Kalideres;2027;THT;MINOR;THTD020004;Pasang Tampon Bellocq (Minor)
+Mitra Keluarga Kalideres;2027;MATA;KECIL;MATD010001;Angkat Jahitan Anak Dengan Narkose
+Mitra Keluarga Kalideres;2027;MATA;KECIL;MATD010002;Aspirasi/ Irigasi/ Reformasi Coa
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;MATD010003;Dakriosistorinostomi
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;MATD010004;Ecce/ Icce/ Sics
+Mitra Keluarga Kalideres;2027;MATA;KECIL;MATD010005;Eksisi Pterigium
+Mitra Keluarga Kalideres;2027;MATA;KECIL;MATD010007;Ekstirpasi Xantelasma
+Mitra Keluarga Kalideres;2027;MATA;MINOR;MATD010008;Ekstraksi Corpus Alienum Cornea
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;MATD010009;Eviserasi + Dfg
+Mitra Keluarga Kalideres;2027;MATA;BESAR 2;MATD010010;Extended Eksenterasi
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;MATD010013;Keratoplasty
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;MATD010014;Orbital Dekompresi
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;MATD010015;Repair Of Laceration, Cornea And/Or Sclera, Perforating
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;MATD010016;Repair Of Laceration, Cornea, Non Perforating
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;MATD010017;Repair Ruptur Konjungtiva < 1 Cm
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;MATD010018;Repair Ruptur Palpebra
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;MATD010019;Repair Ruptur Palpebra (Dengan Rupture Canalis Lacrimalis)
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;MATD010020;Reposisi Iol
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;MATD010021;Sekunder Iol
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;MATD010022;Vitrektomi
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;MATD010023;Phacoemulsifikasi I
+Mitra Keluarga Kalideres;2027;MATA;MINOR;MATD010025;Anel Sondase
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;MATD010026;Iridektomi
+Mitra Keluarga Kalideres;2027;MATA;MINOR;MATD010027;Probing Duktus Nasolakrimalis
+Mitra Keluarga Kalideres;2027;MATA;KECIL;MATD010029;Paracentesis
+Mitra Keluarga Kalideres;2027;MATA;KECIL;MATD010032;Ekstirpasi Kista Konjungtiva
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;MATD010033;Enteropion
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;MATD010039;Blepharoplasti 1 Mata
+Mitra Keluarga Kalideres;2027;MATA;KECIL;MATD010042;Tatoage Kornea
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;MATD010044;Rekanalisasi Ruptur Transkanal
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;MATD010045;Repair Strabismus
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;MATD010046;Trabeculectomy
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;MATD010047;Orbitotomi
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;MATD010048;Eviserasi Bulbi
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;MATD010049;Enukleasi Bulbi
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;MATD010082;Ektirpasi Granuloma
+Mitra Keluarga Kalideres;2027;MATA;MINOR;MATD020001;Insisi Hordeolum
+Mitra Keluarga Kalideres;2027;MATA;MINOR;MATD020002;Insisi Chalazion
+Mitra Keluarga Kalideres;2027;MATA;KECIL;NYRD000001;Carpal Tunnel Syndrom Manual/ USG
+Mitra Keluarga Kalideres;2027;MATA;KECIL;NYRD000003;De Quervain Syndrom Manual/ USG
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;NYRD000004;Lumbar Intradiscal Laser C Arm
+Mitra Keluarga Kalideres;2027;MATA;KECIL;NYRD000005;Trigger Finger Manual/ USG
+Mitra Keluarga Kalideres;2027;MATA;KECIL;NYRD000007;Trigger Point Manual/ USG
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;NYRD000008;Acromio Clavicular Joint USG/ C Arm
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;NYRD000009;Baker's Cyst Manual/ USG
+Mitra Keluarga Kalideres;2027;MATA;KECIL;NYRD000010;Fascitis Plantaris Manual/ USG
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;NYRD000013;Lumbar Sympathetic Radiofrekwensi C Arm
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;NYRD000014;Fluid Collection Aspiration Manual/ USG
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;NYRD000016;Gleno Humeral USG/ C Arm
+Mitra Keluarga Kalideres;2027;MATA;KECIL;NYRD000017;Golfer Elbow Manual/ USG
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;NYRD000024;Peroneal Entrapment Manual/ USG
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;NYRD000025;Piriformis Syndrome USG
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;NYRD000026;Popliteal Entrapment Manual/ USG
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;NYRD000027;Supra Scapular USG/ C Arm
+Mitra Keluarga Kalideres;2027;MATA;KECIL;NYRD000028;Tarsal Tunnel Syndrome Manual/ USG
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;NYRD000029;Tendinitis Bicipitalis Manual/ USG
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;NYRD000030;Tendinitis Patella Manual/ USG/ C Arm
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;NYRD000031;Tennis Elbow Manual/ USG
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;NYRD000034;Lumbar Facet Joint Injection USG/ C Arm
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;NYRD000035;Lumbar Intralaminar Injection Manual/ USG/ C Arm
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;NYRD000036;Lumbar Intradiscal Injection USG
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;NYRD000038;Lumbar Transforaminal Injection USG/ C Arm
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;NYRD000040;Sacral Epidural Injection Manual/ USG/ C Arm
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;NYRD000041;Injeksi/ Ablasi Terapeutik - Sacroilliac Joint Block
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;NYRD000042;Thorakal Facet Joint Injection USG/ C Arm
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;NYRD000043;Thorakal Interlaminar Injection Manual/ USG/ C Arm
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;NYRD000045;Thorakal Transforaminal Injection USG/ C Arm
+Mitra Keluarga Kalideres;2027;MATA;BESAR 2;NYRD000046;Lumbar Median Branch Radiofrekuensi USG/ C Arm
+Mitra Keluarga Kalideres;2027;MATA;BESAR 2;NYRD000050;Radiofrekuensi Lumbosakral USG/ C Arm
+Mitra Keluarga Kalideres;2027;MATA;BESAR 2;NYRD000051;Radiofrekuensi Cervikal USG/ C Arm
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;NYRD000052;Cervikal Facet Joint Injection USG/ C Arm
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;NYRD000059;Blok Epidural
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;NYRD000079;Hidrodilatasi Glenohumeral Joint
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;NYRD000080;Hidrodilatasi Carpal Tunnel Syndrom
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;NYRD000081;Prolotheraphy USG Guided
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;NYRD000082;Platellet Rich Plasma USG Guided
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;NYRD000083;Knee Bursitis USG Guided
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;NYRD000084;Genicular Block USG/ C Arm
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;NYRD000086;Illiotibial Band Syndrome USG
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;NYRD000099;Sacro Iliac Joint Derajat 1
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;NYRD000100;Sacro Iliac Joint Derajat 2
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;NYRD000101;Sacro Iliac Joint Derajat 3
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;NYRD000105;Transforamen Epidural Derajat 1
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;NYRD000106;Transforamen Epidural Derajat 2
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;NYRD000107;Transforamen Epidural Derajat 3
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;NYRD000112;Facial Nerve Ablation Block
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;NYRD000114;Ganglion Impar Ablation Block
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;NYRD000115;Ganglion Impar Ablation Rf
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;NYRD000116;Gasserlan Ganglion Ablation Block
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;NYRD000120;Greater And Lesser Occipital Nerve Block
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;NYRD000121;Greater And Lesser Occipital Nerve Rf
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;NYRD000128;Lumbal Facet Injection
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;NYRD000129;Lumbal Facet Injection With Radiofrequency
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;NYRD000133;Pudendal Nerve Ablation Block
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;NYRD000135;Sacroiliac Joint With Radiofrequency
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;NYRD000138;Spinal Accessory Nerve Ablation Block
+Mitra Keluarga Kalideres;2027;MATA;SEDANG 1;NYRD000142;Stellate Ganglion Ablation Block
+Mitra Keluarga Kalideres;2027;MATA;BESAR 1;NYRD000150;Lumbar Median Branch Injection USG/ C Arm
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010001;Aff Implant Simple
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010002;Aff Implant Komplex
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010003;Aff K Wire 1 Jari
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010004;Aff K Wire Multiple
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KECIL;BOTD010005;Angkat Jahitan
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010006;Amputasi 1 Jari
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010007;Amputasi Forequarter
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010008;Amputasi Hindquarter
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010009;Amputasi Transmedular
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010010;Disartikulasi 1 Jari
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010011;Ray Amputasi
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010012;Artrodesis Sendi Kecil
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010013;Artrodesis Sendi Besar
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010014;Triple Artrodesis
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010015;Plasma Rich Protein (Prp) Injection
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010017;Spinal Facet Block
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010018;Spinal Epidural Injection
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010019;Spinal Nerve Block
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010020;Crush Injury Manus/Pedis (Fraktur >2 Jari + Fraktur + Ruptur Tendon )
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010021;Debridement + Nekrotomi
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010022;Debridement Of Infected Joint Replacement
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010023;Debridement Osteomielitis
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010024;Darrach Procedure
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010025;Eksisi Bone For Graft
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010026;Eksisi Bursitis
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010027;Eksisi Clavus Multiple
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010028;Eksisi Ganglion
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010029;Eksisi Kista Poplitea (Kista Baker)
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010030;Eksisi Osteochondroma
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010031;Eksisi Polidaktili
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010032;Eksisi Radial Head
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010033;Eksisi Soft Tissue Tumor Kecil
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010034;Eksisi Soft Tissue Tumor Besar
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KECIL;BOTD010035;Eksisi Tophus 1 Buah
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010036;Eksisi Tophus 2-3 Buah
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010037;Eksisi Tophus 4-5 Buah
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010038;Eksisi Tophus > 5 Buah
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KECIL;BOTD010039;Eksplorasi Dan Ekstraksi Corpus Alienum
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KECIL;BOTD010040;Ekstraksi Kuku
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KECIL;BOTD010041;Ekstraksi Loose Bodies
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010042;Fasciotomi
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010043;Fiksasi Eksterna
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010044;Pasang C Clamp Pelvis
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010045;Pasang Gips
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010047;Pasang K Wire 1 Jari
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010048;Pasang Skeletal Traksi
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010049;Pasang Skull Traction
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KECIL;BOTD010050;Buka Gips
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010051;Cross Finger Flap
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010052;Free Flap Transfer
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010053;Gastrocnemius Flap
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010054;Gluteal Flap
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010055;Hecting Luka Ringan
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010056;Inguinal Flap
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010057;Soleus Flap
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010058;Insisi Abses Kecil
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010059;Insisi Abses Besar
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010060;Manipulasi Frozen Shoulder (Narkosis)
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010061;Open Achilles Tendon Lengthening
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010062;Open Biopsi : Soft Tissue
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010063;Open Biopsi Bone Tumor
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010065;Medial Patello Femoral Ligament (Mpfl) Reconstruction
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010066;Muscle Transfer Or Transplantation
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010067;Patellofemoral Realignment
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010068;Tendon Lengthening
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010069;Tendon Transfer 1-2 Buah
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010070;Tendon Transfer > 2 Buah
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010071;Tenotomy Simple
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010072;Orif Fraktur Simple
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010073;Orif Fraktur Kompleks /K Nail/ Interlocking Nail
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010074;Orif Fraktur Acetabulum
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010075;Orif Fraktur Intertrochanter Femur
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010076;Orif Fraktur Pelvis
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010077;Orif Fraktur Lama/ Malunion/ Nonunion/ Neglected
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010080;Femur Osteotomi
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010081;Korektif Osteotomi
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010082;Kuretase Tumor Tulang Kecil
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010083;Kuretase Tumor Tulang Panjang
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010084;Patellectomy
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 3;BOTD010085;Pelvis Osteotomi
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010086;Tibia Osteotomi
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010087;Rekonstruksi Distal Radioulnar Joint
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010088;Rekonstruksi Polidaktili (Bilhaut Cloquet)
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010089;Rekonstruksi Tulang Ctev
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010090;Reseksi + Rekonstruksi Tumor Tulang Jari
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010091;Reseksi + Rekonstruksi Tumor Tulang Panjang
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010092;Reseksi Tumor Tulang Panjang + Fiksasi
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010093;Rekonstruksi Defek Tulang Dengan Bone Graft
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010094;Release Carpal Tunnel
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010095;Release Constriction Band
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010096;Release De Quervain
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010097;Release Dupuytren Contracture
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010098;Release Epicondylitis
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010099;Release Kontraktur Sendi Kecil
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010100;Release Kontraktur Sendi Besar
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010101;Release Plantar Fasciitis
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010102;Release Sindaktili
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010103;Release Torticolis Unipolar
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010104;Release Torticolis Bipolar
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010105;Release Trigger Finger
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010106;Release Trigger Thumb
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010107;Release/ Decompression Peripheral Nerve
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010108;Sciatic Nerve Release/ Decompression
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010109;Soft Tissue Release Ctev
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010110;Soft Tissue Release Kontraktur Jari
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010111;V-Y Flap For Finger Tip Injury
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010112;Repair Hallux Valgus
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010113;Repair Hammer Toe
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010114;Repair Lcl/ Mcl
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010115;Repair Mallet Finger
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010116;Repair Medial Patello Femoral Ligament (Mpfl)
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010117;Repair Nerve Perifer
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010118;Repair Peripheral Nerve Grafting
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010119;Repair Tendon Achilles
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010121;Repair Tendon Patella
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010122;Repair Tendon Simple Atau 1-2
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010123;Repair Tendon Kompleks Atau > 2
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010124;Repair Vaskuler Perifer
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010125;Open Reduction Dislokasi Sendi Besar Kasus Lama
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010126;Open Reduction Dislokasi Sendi Jari
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010127;Open Reduction Dislokasi Sendi Besar
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010128;Reposisi Tertutup Dislokasi Jari Kaki
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010129;Reposisi Tertutup Dislokasi Jari Tangan
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010130;Reposisi Tertutup Fraktur
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010131;Reposisi Tertutup Sendi Besar
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010132;Revisi Stump Sendi Besar
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010133;Revisi Stump Sendi Jari
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010134;Bankhart Procedure
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010135;Bristow Latarjet Procedure
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010136;Skin Graft Kecil
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010137;Skin Graft Besar/ Luas
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010138;Synovectomy Major Joint
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010139;Acromioplasty
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010140;Arthroscopy Diagnostic Shoulder
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010141;Acromioclavicular (Ac) Joint Reconstruction
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010143;Biceps Tendon Repair
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 3;BOTD010145;Rotator Cuff Repair By Arthroscopy
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010146;Slap (Superior Labrum Anterior And Posterior) Lesion Repair
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 3;BOTD010147;Scoliosis Surgery
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010148;Spine Anterior Debridement
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010149;Spine Posterior Debridement
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010150;Spine Discectomy
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010151;Spine Fusion
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010152;Spine Disc Replacement
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010153;Spine Decompression
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010154;Spine Instrumentation
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010155;Hip Arthroscopy
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010156;Arthroscopy Debridement
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010158;Meniscus Repair/Menisectomy
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010161;Arthroscopic Fracture Fixation
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010162;Anterior Cruciate Ligament (Acl) Reconstruction
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010163;Lateral Collateral Ligament (Lcl) Reconstruction
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010164;Medial Collateral Ligament (Mcl) Reconstruction
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010166;Posterior Cruciate Ligament (Pcl) Reconstruction
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010168;Reseksi Anterior Impingement
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010169;Reseksi Posterior Impingement
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010170;Derotational Arthroplasty
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010171;Girdlestone Arthroplasty
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010172;Acetabuloplasty
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010173;Debridement + Hardware Removal Of Infected Joint Replacement
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010174;Hemiarthroplasty
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010175;Mosaic Chondroplasty
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010178;Total Hip Replacement
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010179;Total Knee Replacement
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010180;Total Shoulder Replacement
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010182;Replantasi
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 3;BOTD010183;Replantasi Multiple Jari/Single Tangan/Lengan
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010184;Artrodesis Sendi Jari
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010185;Orif Fraktur Kompleks
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010186;Orif Dengan K Nail
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010187;Orif Dengan Interlocking Nail Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010188;Orif Dengan Interlocking Nail
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010189;Orif Fraktur Acetabulum Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010190;Orif Fraktur Plate Khusus Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KECIL;BOTD010191;Aff K Wire Tanpa Anestesi
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010192;Aff K Wire Close + Reduction
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010193;Major Desloughing, Wound Debridement
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010194;Revision Arthroscopic Surgery
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 3;BOTD010195;Revision Spine Surgery
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010196;Staged Local Flap Multipel Digit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 3;BOTD010197;Nerve Defect, Peripheral Graft
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010198;Orif Pelvis Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010199;Operasi Flat Foot Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010200;Operasi Plif Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010201;Operasi Posterolateral Fusion Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010202;Rekonstuksi Manus Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010203;Re Operasi Hemiartroplasty Amp Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010204;Rekonstruksi Dislokasi Shoulder Mini Open Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 3;BOTD010205;Bursektomi Mini Open Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010206;Hemiarthroplasty Bipolar Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010207;Arthroscopy Ankle
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010208;Arthroscopy Wrist Joint
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 3;BOTD010209;Arthroscopy Ankle Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 3;BOTD010210;Arthroscopy Wrist Joint Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010211;Biopsi
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010212;Reduksi Fraktur Simple & Dislokasi
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KECIL;BOTD010213;Aff Pin & Wire Dengan Lokal Prosedur
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010214;Gips Ekstremitas Dan Vertebra
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010215;Amputasi Distal Dari Metatarsal (1 Jari)
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010216;Finger Tip Injury - Single Digiti
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010217;Fasciotomi Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010218;Injeksi Botox Pada Kasus Cerebral Palsy
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010219;Aplikasi Plaster Ekstremitas Dan Vertebra
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010220;Major Desloughing, Wound Debridement Of Spine
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010221;Synovectomy Small Joint
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010222;Amputasi Distal Dari Metacarpal 1 Jari
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010223;Amputasi Distal Dari Metacarpal > 1 Jari
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010224;Debridement Fraktur Terbuka Pada Anak
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010225;Reduksi Fraktur Simple & Dislokasi Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010226;Closed Reduction Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010227;Finger Tip Injury - Single Digiti Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010228;Repair Nail Bed Laceration 1 Jari
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010229;Amputasi Distal Dari Metacarpal 1 Jari Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010230;Jaringan Granulasi + Stsg
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010231;Foraminal Block (1 Level)
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010232;Facet Block (1 Level)
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010233;Reduksi Fraktur Simple & Dislokasi Dengan Anestesi Umum
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010234;Biopsi Vertebra (1 Level)
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010235;Excision Arthroplasty Of Small Joint
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010237;Finger Tip Injury 2 Jari
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010238;Finger Tip Injury > 2 Jari
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010239;Total Patellectomy + Corrective Osteotomy + Eksisi Tumor Jinak + Bone Graft
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010241;Facet Block > 1
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010242;Foraminal Block > 1
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010243;Reposisi Tertutup + Gips Pada Anak
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010244;Debridement Digiti
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010245;Drainase Infeksi Superficial
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010246;Eksisi Clavus / Nevus
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010247;Crush Injury Jari
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010248;Tendon Sheath ( Ekstremitas Atas, Ganglion/Villo Nodular Synovitis, Excision)
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010249;Eksisi Tumor Jinak Digiti
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010250;Repair Ligamen
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010251;Repair Vaskuler Besar Dengan Graft
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010252;Syme's Amputation
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010253;Vertebroplasty
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010255;Repair Tendon Achilles Kompleks
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010256;Open Biopsy Tumor Vertebra
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010258;Crush Injury Lengan
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010259;Repair Nail Bed Laceration > 1 Jari
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010260;Jari, Foreign Body ( Superficial ), Removal With Mobilizatiion Of Neurovaskular Bundle
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010261;Tendon ( Extremitas Atas ), Bowstringing/ Entrapment, Pulley Rekonstruksi
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010262;Tendon Sheath ( ( Extremitas Atas, Tenosynovitis ( Multiple ), Drainage
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010263;Carpus, Fracture/ Dislocation, Reduksi Terbuka Dan Fiksasi Interna
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010264;Mipo Sederhana
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010265;Haglund Osteotomy
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010266;Tenotomy Dengan Kontraktur
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010267;Limb Ablation : Above/ Below Knee Dan Extremitas Atas Synovectomt
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010269;Debridement & Soft Tissue Release Pada Infeksi Sendi
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010270;Orif Fr Tulang Panjang Pada Anak
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010271;Crush Injury Kompleks
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010272;Hecting Vl Superficial > 7 Cm
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010273;Repair Ligamen Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010274;Repair Vaskuler Besar Dengan Graft Dan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010275;Repair Single Nerve Major
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010277;Vertebroplasty Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010279;Ftsg Single Digiti
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010280;Ray Amputasi Jari
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010281;Repair Arteri Besar Dengan Graft
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010282;Mozaic Plasty Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010283;Repair Tendon Multiple
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010284;Orif Calcaneus Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010285;Anterior & Posterior Surgery In Spinal Deformities With Stabilization + Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010286;Meniscektomi Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010287;Meniscoplasty Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010289;Shrinkage Acl Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010290;Rekonstruksi Patela Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010291;Ekstraksi Loose Bodies Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010292;Debridement Arhroscopy Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010293;Hemiarthroplasty Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010294;Less Invasive Stabilization System Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010295;Locking Proximal Humerus Plate Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010296;Major Excision Of Malignant Tumor Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010297;Major Soft Tissue Muscle & Tendon Release In Deformities Of Cerebral Plasty + Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010298;Reconstructive Procedure Of Shoulder + Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010299;Reconstructive Surgery Of Pattelar Habitual Dislocation + Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010301;Mipo Kompleks
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010304;Microsurgery Repair Digital Nerve (Multiple)
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010305;Microsurgery Repair Digital Nerve (Single)
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010306;Jari, Deformity, Intrinsic Muscle Release/ Tranfer/ Extensor Relocation
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010307;Jari, Deformities, Major Reconstructive Procedure
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010310;Arthroplasty Small Joint Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010311;Arthroscopy : Partial Meniscectomy, Loose Bodies Removal Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010312;Repair Acl
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010313;Repair Pcl
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010314;Multiple Nerve Repair
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 3;BOTD010315;Nerve Grafting, Interfascicular Repair & Neuromuscular Transfer
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010316;Amputation Of The Arm, Fore Arm, Below Knee, And Above Knee
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010325;Closed Reduction Internal Fixation ( Crif ) K Wire Colles
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010347;Multiple Tendon Grafting
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010352;Open Door Laminoplasty
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010359;Orif Fracture Base Metatarsal
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010360;Orif Fracture Intra Artikular Komplex
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010361;Orif Fracture Malleoulus ( Single )
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010362;Orif Fracture Plate Khusus
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010363;Orif Fracture Tulang Panjang Sederhana
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010364;Orif K Wire Supracondylar Humerus - Simple
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 3;BOTD010377;Reconstruction Shoulder Arthroscopy
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 3;BOTD010390;Revisi Tkr/ Thr
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 3;BOTD010395;Spinal Osteotomy For Ankylosing Spondylitis
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);SEDANG 1;BOTD010399;Manipulation / Reduction Of Simple Fracture & Dislocation
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010400;Orif Jari Miniplate
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010401;Orif With Wires And Screw
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010402;Orif Wire Manus (Phalang, Metacarpal)
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010403;Orif Fracture Tulang Panjang Kompleks
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010404;Orif Fracture Ulna & Radius
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010405;Orif Fracture Bimaleolar
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010406;Orif Fracture Intra Artikuler Sederhana
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010407;Orif Lcp Plate
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010408;Orif Intertrochanter With Severe Deformity
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010409;Orif Supracondylar Femur Single
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010410;Orif Tibial Plateau Single Plate
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010411;Orif Fracture Clavicula Comminutive
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010412;Orif Supracondylar Humerus Double Plate
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010413;Orif Tibial Plateau Cominutif
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010414;Fixasi ( Orif ) Double Plate
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010415;Operation On The Clavicle, Acromion, Ac Joint
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010416;Fracture Clavicula Cominutif
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010417;Orif Jari Cominutif
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010418;Multiple Screwing Simple Collum Femur
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010419;Radiofrekuensi Lumbal
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010420;Brachial Plexus Injury Seurgery
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010421;Debridement * Anterior Fusion In Tb Spine
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010422;Skin Flap Multiple
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010423;Bankhart Procedure Arthroscopy
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010424;Knee Joint Recontruction
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010425;Ligament Repair Ankle Joint Patella Shrinkage
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010426;Dynamic Hip Screw (Dhs) Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010427;Fracture Distal Plateau Komplek
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010428;Multiple Trauma Jari 1 Tangan
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010429;Fracture Tibial Plateau Condylus
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010430;Dynamic Hip Screw (Dhs)
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010431;Hemi Hip Replacement
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010432;Mozaic Plasty Surgery
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010433;Locking Nailing (Humerus, Femur, Tibia)
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 3;BOTD010434;Spine Debridement, Fusion And Stabilitation
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 3;BOTD010435;Acromioplasty Arthroscopy
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 3;BOTD010436;Multiple Open Fracture Metacarpal
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010437;Fraktur Pada Sendi Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 1;BOTD010438;Tens Single (Radius/Ulna/Maleolus)
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010439;Tens Double (Radius-Ulna, Tibia, Femur)
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010440;Corrective Surgery For Bone, Joint Deformities
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010441;Single Flexor Tendon Grafting
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010442;Orif Fraktur Sendi
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010443;Selective Nerve Root Block (Snrb)
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 1;BOTD010447;Other Arthrotomy
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);BESAR 2;BOTD010498;Orif Wire Pedis (Phalang, Metatarsal)
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 3;BOTD010676;Arthroscopy Debridement + Repair Meniscus
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 3;BOTD010677;Arthroscopic Rotator Cuff Repair With Reconstructive Shoulder Procedure
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 3;BOTD010678;Arthroscopic Rotator Cuff Repair With Acromioplasty
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);KHUSUS 2;BOTD010679;Arthroscopy Knee + Pcl Reconstruction
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);MINOR;BOTD020001;Eksisi Clavus (Minor)
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);MINOR;BOTD020002;Ekstraksi Kuku (Minor)
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);MINOR;BOTD020003;Hecting Luka Ringan (Minor)
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);MINOR;BOTD020004;Pasang Gips (Minor)
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);MINOR;BOTD020005;Release De Quervain (Minor)
+Mitra Keluarga Kalideres;2027;BEDAH TULANG (ORTHOPEDI);MINOR;BOTD020007;Release Trigger Thumb (Minor)
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;SEDANG 1;UROD000001;Cabut Dj Stent (Anestesi Lokal)
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KECIL;UROD000002;Insisi Abses Skrotum
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KECIL;UROD000003;Meatotomi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;SEDANG 1;UROD000004;Sirkumsisi (Anestesi Lokal)
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;SEDANG 1;UROD000005;Sistostomi Perkutan
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KECIL;UROD000006;Vasektomi (Anestesi Lokal)
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000007;Biopsi Buli Per Sistoskopi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000008;Biopsi Ginjal Terbuka
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;SEDANG 1;UROD000009;Biopsi Prostat
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;SEDANG 1;UROD000010;Biopsi Skrotum
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000011;Anatropic Nephrolithotomy (Bivalve)
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;SEDANG 1;UROD000012;Cabut Dj Stent
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000013;Debridement Skroto Perineal Luas
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000014;Deroofing Kista Ginjal Per Laparoskopi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000015;Divertikulektomi Buli
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000016;Eksisi Webbed Penis
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000017;Eksplorasi Trauma Skrotal
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000018;Eksplorasi Trauma Uretro-Penile
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;SEDANG 1;UROD000019;Funikokelektomi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000020;Hidrokelektomi Per Inguinal/ Ligasi Tinggi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000021;Hidrokelektomi Per Skrotal
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000022;Ileal Conduit Urinary Diversion (Bricker)
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000023;Insersi Dj Stent
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KECIL;UROD000024;Insisi Abses Skrotum + Debridement
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000025;Koreksi Horseshoe Kidney
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000026;Koreksi Priapismus
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000027;Laparotomi Eksplorasi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000028;Limfadenektomi Retroperitoneal/ Rplnd
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000029;Nefrektomi Komplit
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000030;Nefrektomi Per Laparoskopi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000031;Nefrektomi Radikal
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000032;Nefrolitotomi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000033;Nefrostomi Perkutan
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000034;Nefrostomi Terbuka
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;SEDANG 1;UROD000035;Orkhidektomi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000036;Orkhidektomi Extended
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000037;Orkhidektomi Ligasi Tinggi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000038;Orkhidektomi Subkapsuler
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000039;Orkhidopeksi (Torsio Testis)
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000040;Orkidopeksi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000041;Penektomi Total
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000042;Peno-Skrotoplasti
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000043;Percutaneus Nephrolitotripsi (Pcnl)
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000044;Perineostomi Diversi/ Perineal Uretrotomi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000045;Pielolitotomi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000046;Pieloplasti
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000047;Prostatektomi Radikal
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000048;Prostatektomi Terbuka
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000049;Psoas Hitch/ Boari Flap
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000050;Punksi Dan Sklerosing Kista Ginjal
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000051;Repair Fistel Vesikovagina
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000052;Repair Fistel Vesikovagina Per Laparoskopi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000053;Repair Peyronie's Disease
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000054;Repair Silikonoma Penis
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000055;Reseksi - Anastomosis Uretra
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;SEDANG 1;UROD000056;Rpg
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;SEDANG 1;UROD000057;Sectio Alta/ Vesikolithotomi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000058;Sistektomi Radikal
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000059;Sisto Lithotripsi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;SEDANG 1;UROD000060;Sistoskopi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000061;Trans Uretral Bladder Neck Insision
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000062;Trans Uretral Insisi (Tui) Prostat
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000063;Trans Uretral Resection (Tur) Tumor Buli
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000064;Trans Uretral Resection (Tur) Prostat
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000065;Uretero Renoskopi (Urs) Biopsi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;SEDANG 1;UROD000066;Uretero Renoskopi (Urs) Diagnostik
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KECIL;UROD000067;Uretero Renoskopi (Urs) Dilatasi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000068;Ureterolitotomi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000069;Ureterolitotomi Proksimal Per Laparoskopi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000070;Uretero - Ureterostomi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000071;Uretrolithotomi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000072;Uretroplasti Hipospadia
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000073;Uretroskopi Sachse
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000074;Urs Litotripsi/ Litoclast Dengan Atau Tanpa Pasang Dj Stent
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000075;Varikokelektomi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000077;Varikokelektomi Mikro
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;SEDANG 1;UROD000078;Ganti Nefrostomi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;SEDANG 1;UROD000080;ESWL
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000081;Adrenelektomi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000082;Adrenelektomi ( Abdominotorakal)
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000083;Anastomose End To End Ureter
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000084;Augmentasi Buli
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;SEDANG 1;UROD000085;Biopsi Ginjal Perkutan
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KECIL;UROD000086;Biopsi Penis
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000087;Buried Penis
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KECIL;UROD000088;Businasi/ Dilatasi/ Kalibrasi Uretra
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000089;Deroofing/ Unroofing Kista
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000090;Diseksi Kelenjar Getah Bening Inguinal
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000092;Diseksi Kelenjar Getah Bening Pelvis Per Laparoskopi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000093;Divertikulektomi Uretra
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;SEDANG 1;UROD000095;Drainase Periureter
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000096;Eksisi Chordae/ Chordektomi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000097;Eksisi Fibroma/ Rekonstruksi Penis
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000098;Eksisi Plaque (Peyronie Disease)
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000100;Ekstraksi Batu
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000101;Evakuasi Bekuan Darah (Clot)
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000102;Ekstended Pielolitotomi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000104;Hipospadia Subkoronal
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KECIL;UROD000106;Insisi Abses Perineum
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000107;Insisi Posterior Urethral Valve
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000108;Johanson II
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KECIL;UROD000110;Vulgurasi (Kauterisasi) Buli
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000111;Laparoskopi Adrenalektomi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000112;Ligasi V.Spermatika Interna (Microsurgery)
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000113;Limfadenektomi Ilioinguinal
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000114;Litolapaksi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KECIL;UROD000116;Masase Prostat
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KECIL;UROD000117;Meatoplasti
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000119;Nefrektomi (Donor Transplant)
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000120;Nefrektomi Parsial
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000121;Nefropeksi/ Renopeksi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000122;Nefroureterektomi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000123;Neobladder
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000124;Operasi Epispadia
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000125;Johanson I
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;SEDANG 1;UROD000126;Operasi Priapismus
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000127;Operasi Repair Buli Trauma
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000128;Operasi Sistokel
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000129;Operasi Trauma Ginjal
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000130;Operasi Urakhus/ Reseksi Urakhus
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000131;Orkhidopeksi Per Laparoskopi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KECIL;UROD000132;Pasang Kateter
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;SEDANG 1;UROD000133;Pasang Kateter Dengan Mandrain
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;SEDANG 1;UROD000134;Pasang Kateter Tenckhoff
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000135;Penektomi Parsial
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000136;Per (Primary Endoscopic Realignment)
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000137;Pielokalikotomi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000139;Prostatektomi Retropublik
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000140;Prostatektomi Terbuka Dan Sectio Alta
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000141;Railroading Ruptur Uretra
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000142;Reimplantasi Ureter Unilateral/ Ureteroneosistostomi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000143;Rekonstruksi Bladder Neck
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000144;Rekonstruksi Ekstrofia Buli
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000145;Rekonstruksi Renovaskuler
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000146;Repair Fistel Enterovesika
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000147;Repair Fistel Vesikokutan
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000148;Repair Fistel Vesikorektal
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000150;Reparasi Penis
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000151;Replantasi/ Reimplantasi Ureter Bilateral
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000153;Sistektomi Parsial/ Sistoplasti Reduksi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000154;Sistektomi Per Laparoskopi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;SEDANG 1;UROD000156;Sistostomi Terbuka
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000158;Spermatokelektomi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000159;Talloring Ureter
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000160;Tindakan Pembedahan Testis Untuk Pengambilan Spermatozoa (Tesa/Tese/Pesa/Mesa)
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000161;Transplantasi Resipien
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000162;Transuretero - Ureterostomi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000163;Tvp/ Tmp
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000164;Ureterokutaneostomi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000165;Ureterolisis
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000166;Ureterolitotomi Distal
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000167;Ureterosigmoidostomi (Coffey)
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000168;Ureterostomi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;SEDANG 1;UROD000171;Vasektomi ( Narkose)
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000172;Vasoepididimostomi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;SEDANG 1;UROD000173;Vasografi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000174;Vasovasostomi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;SEDANG 1;UROD000175;Repair Reinsersi Sistostomi-Nefrostomi (Guiding C-Arm)
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;SEDANG 1;UROD000177;Uretroskopi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000208;Epididymectomy
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000209;Robotic Biopsi Prostat
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000214;Retrograde Intrarenal Surgery (Rirs)
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 3;UROD000238;Holmium Laser Prostat
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000244;Blue Light Laser Prosat
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000251;Rezum Prostat
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000262;Pasang Capd
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000263;Pasang Capd Per Laparoskopi
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 3;UROD000268;Retrograde Intra Renal Surgery (Rirs) + Insersi Dj Stent
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000269;Uretero Renoskopi (Urs) Laser + Insersi Dj Stent
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000270;Retrograde Intra Renal Surgery (Rirs) + Removal Dj Stent
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000271;Sistoskopi + Removal Dj Stent (Anestesi Lokal)
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 2;UROD000272;Uretero Renoskopi (Urs) Diagnostik + Insersi Dj Stent
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 2;UROD000273;Uretero Renoskopi (Urs) Dilatasi + Insersi Dj Stent
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 2;UROD000274;Uretero Renoskopi (Urs) Laser + Removal Dj Stent
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 2;UROD000275;Uretero Renoskopi (Urs) Dilatasi + Removal Dj Stent
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 2;UROD000276;Sistoskopi Laser + Removal Dj Stent
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 2;UROD000277;Urs Lithotripsi/ Lithoclast + Insersi Dj Stent
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;KHUSUS 1;UROD000278;Urs Lithotripsi/ Lithoclast + Removal Dj Stent
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 2;UROD000279;Uretero Renoskopi (Urs) Diagnostik + Rpg + Insersi Dj Stent
+Mitra Keluarga Kalideres;2027;BEDAH UROLOGI;BESAR 1;UROD000280;Uretero Renoskopi (Urs) Diagnostik + Removal Dj Stent
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010001;Anal Fistulektomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010002;Anal Fistulektomi Multiple
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010003;Appendektomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;MINOR;BUMD010004;Biopsi Eksisi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;MINOR;BUMD010005;Biopsi Kgb
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010006;Breast Conserving Surgery
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010007;Compartement Eksision
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010008;Debridement Besar
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010009;Debridement + Nekrotomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010010;Diseksi Kgb Axilla
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010011;Diseksi Kgb Inguinal
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010012;Drainase Abses Besar
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;MINOR;BUMD010013;Drainase Abses Kecil
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010014;Drainase Abses Perianal
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010015;Duhamel Pull-Through
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010016;Duodenoduodenostomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 2;BUMD010017;Duodenojejunostomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010018;Eksisi Fam Multiple
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010019;Eksisi Fam Single
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010020;Eksisi Ganglion
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010021;Eksisi Ginekomasti 1 Sisi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010022;Eksisi Hemangioma
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010023;Eksisi Kista Duktus Tiroglossus
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010024;Eksisi Limfangioma
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010025;Eksisi Mamma Aberans 1 Sisi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010026;Eksisi Tumor Jinak Kecil
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010027;Eksisi Tumor Jinak Sedang
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010028;Eksisi Tumor Jinak Multipel Kecil
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010029;Eksisi Tumor Jinak Multipel Sedang
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010030;Eksisi Tumor Jinak Multipel Besar
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010031;Eksisi Tumor Jinak Rongga Mulut
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010032;Eksisi Veruca
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010033;Eksplorasi Dan Ekstraksi Corpus Alienum
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010034;Eksplorasi Luka
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;MINOR;BUMD010035;Ekstraksi Kuku
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010036;Fundoplication
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010037;Gastrektomi Parsial (Billroth I)
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010038;Gastrektomi Parsial (Billroth II)
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010039;Hartman Procedure
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010040;Hemoroidektomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010042;Hidrokelektomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010043;Isthmo-Lobektomi Tiroid
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010044;Kolektomi Total + Anastomosis Ileoanal
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010045;Kolesistostomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010046;Labioplasty
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010047;Laparoskopi Appendektomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010048;Laparoskopi Diagnostik
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 2;BUMD010049;Laparoskopi Eksplorasi + Adhesiolisis
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010050;Laparoskopi Eksplorasi + Drainage
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010051;Laparoskopi Inguinal Hernia Repair 1 Sisi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 2;BUMD010052;Laparoskopi Inguinal Hernia Repair 2 Sisi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010053;Laparoskopi Kolesistektomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 2;BUMD010054;Laparoskopi Kolesistektomi + Eksplorasi Cbd
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010055;Laparoskopi Kolorektal
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 2;BUMD010056;Laparoskopi Ventral Hernia Repair
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010057;Laparotomi Appendektomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 2;BUMD010058;Laparotomi Eksplorasi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010059;Laparotomi Eksplorasi + Adhesiolisis
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 2;BUMD010060;Laparotomi Eksplorasi + Adhesiolisis + Ileostomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 2;BUMD010061;Laparotomi Eksplorasi + Adhesiolisis + Kolostomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 2;BUMD010062;Laparotomi Eksplorasi + Hemikolektomi Dextra
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 2;BUMD010063;Laparotomi Eksplorasi + Hemikolektomi Sinistra
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 2;BUMD010064;Laparotomi Eksplorasi + Ileostomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 2;BUMD010065;Laparotomi Eksplorasi + Kolostomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010066;Laparotomi Eksplorasi + Reseksi Anastomosis Sigmoid
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 2;BUMD010067;Laparotomi Eksplorasi + Repair Perforasi Usus
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010068;Laparotomi Eksplorasi + Repair Ruptur Hepar
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 2;BUMD010069;Laparotomi Eksplorasi + Reduksi Invaginasi Tanpa Reseksi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 2;BUMD010070;Laparotomi Eksplorasi + Splenektomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010071;Laparotomi Eksplorasi + Splenoraphy
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 2;BUMD010072;Laparotomi Kolesistektomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010073;Laparotomi Kolesistektomi + Eksplorasi Cbd + T Tube
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010074;Left Lateral Anal Sphincterotomy
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010075;Ligasi Tinggi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 2;BUMD010076;Low Anterior Resection
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010077;Lumpektomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 2;BUMD010078;Mastektomi Radikal Bilateral
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010079;Mastektomi Radikal Unilateral
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010080;Mastektomi Simple Bilateral
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 2;BUMD010081;Mastektomi Simple Unilateral
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 2;BUMD010082;Mastektomi Subkutaneus
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 2;BUMD010083;Miles Procedure
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 2;BUMD010084;Modifikasi Rnd / Functional Neck Dissection
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 2;BUMD010085;Pankreatektomi Parsial
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010086;Parotidektomi Superfisial
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 2;BUMD010087;Parotidektomi Total
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010088;Pasang Capd
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010089;Pasang Capd Per Laparoskopi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010090;Pasang Thoraks Drain/ Wsd 1 Sisi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010091;Pasang Thoraks Drain/ Wsd 2 Sisi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010092;Pintasan Biliodigestif
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;MINOR;BUMD010093;Punksi Pleura - Torakosentesis
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 2;BUMD010094;Quadrantektomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010095;Reduksi Invaginasi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010096;Repair Hernia + Re-Anastomosis Usus
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 2;BUMD010097;Repair Hernia + Reseksi Omentum
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010098;Repair Hernia Inguinal 1 Sisi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 2;BUMD010099;Repair Hernia Inguinal 1 Sisi + Ligasi Tinggi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010100;Repair Hernia Umbilikalis
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010101;Reseksi Hepar
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;MINOR;BUMD010102;Roser Plasty
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;MINOR;BUMD010103;Sirkumsisi/ Dorsumsisi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 2;BUMD010104;Skin Graft Luas
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010105;Skin Graft Kecil
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010106;Stapled Hemoroidopexy
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 2;BUMD010107;Tiroidektomi Subtotal
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010108;Tiroidektomi Total
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010109;Tiroidektomi Total Dengan Berry Picking
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010110;Trakeostomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010111;Transeksi/ Reseksi Esofagus
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010112;Trombektomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010113;Vena Seksi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010115;Wide Eksisi Soft Tissue Tumor
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010116;Wide Eksisi Soft Tissue Tumor + Stsg
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010117;Dilatasi/Buginasi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010118;Eksisi Burcitis
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010119;Meatotomi Uretra
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010120;Cimino Shunt
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010121;Cytostomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010122;Cytoscopi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010123;Polydactily
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010124;Sectio Alta
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010125;Orchipodexi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010126;Pyloroplasty
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010127;Capd
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010128;Repair Luka
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010129;Subxiphoid Pericardiostomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010130;Subxiphoid Pericardial Window
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010131;Eksisi Varises
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010132;Ligasi Komunikan Varises
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010133;Eksisi Keloid
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010134;Reposisi Dislokasi Akut TMJ
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010135;Repair Vl Kompleks Mukosa Bibir / Rongga Mulut
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010136;Pemasangan Cdl
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010137;Stripping Varises
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010138;Repair Fraktur Nasal
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010139;Amputasi Digiti Pada Gangrene Dm Pedis
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010140;Eksisi Tumor Phylloides
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010141;Embolektomi Perifer
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010142;Eksisi Fam Besar > 5 Cm
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010143;Hemiglossektomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010144;Rekonstruksi Dengan Flap
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010145;Pemasangan Chemo Port
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010146;Laparotomi + Repair Hernia Diafragmatika
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010147;Eksisi Fam Multiple/ Bilateral > 3 Buah
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 2;BUMD010148;Torakotomi Darurat
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 2;BUMD010149;Torakoskopi + Dekortikasi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010150;Fiksasi Internal Iga
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010151;Rekonstruksi Vaskuler Perifer
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 2;BUMD010152;Amputasi Below Knee Pada Gangrene Dm Pedis
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010153;Eksisi Luas + Rekonstruksi Dengan Flap
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 2;BUMD010154;Mastektomi Radikal Unilateral + Diseksi Axilla
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010155;Tapping Pericardial Effusion
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010156;Laparatomi Eksplorasi + Reseksi Anastomosis Usus
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010157;Appendektomi Dengan Komplikasi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010159;Reseksi Usus Dan Anastomosis
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010162;Ekstirpasi Tumor Kulit
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010163;Rektosigmoidoskopi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;MINOR;BUMD010164;Hecting Luka Ringan
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010165;Close Reduction
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010166;Aff Plate Dan Screw
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010167;Eksartikulasi Jari
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010168;Ekstirpasi Tumor Jinak Kecil
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010169;Embolektomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010170;Sphinterectomi Ani
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010171;Syndactily
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010172;Sinevektomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010174;Ekstirpasi Kista Ateroma Tunggal
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010175;Lobuloplasti
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010176;Debridemen Fraktur
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010177;Bone Graft
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010178;Gastrostomi Witzel
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010179;Herniotomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010180;Hernia Diafragmatika
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010182;Prostatektomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 2;BUMD010183;Splenektomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 2;BUMD010184;Nefrektomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010186;Herniotomi + Mesh
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010187;Debridement Kecil
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010189;Repair Vl Simple Pada Mukosa Bibir
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010192;Hecting Luka Kompleks
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010195;Vasektomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010196;Tutup Defek Luas
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010197;Amputasi Jari/Repair Stump Finger Tip Injury
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010198;Reposisi Dislokasi Panggul
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010199;Mediastinostomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010200;Skleroterapi Hemoroid
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010201;Akses Vaskular Central Bayi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010202;Drainase Abses Hepar
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010203;Polipektomi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010204;Anastomosis/Rekonstruksi/Repair Pembuluh Darah Perifer
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010206;Fiksasi Fraktur Iga
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010207;Debridement Abses Submandibula/Flegmon
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 2;BUMD010208;Burr Hole Epidural Hematom
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 2;BUMD010213;Amputasi Mayor (Below Knee, Above Knee)
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010216;Orkhidektomi 1 Sisi
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010229;Laser Haemorhoidoplasty
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010249;Revision Of Intestinal Stoma Not Otherwise
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010265;Insisi Abses Dengan Anestesi Lokal
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 3;BUMD010266;Laparascopy Salping- Oovorektomi Bilateral
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;SEDANG 1;BUMD010295;Repair Tendon
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010296;Filac (Fistula Laser Closure) Kompleks/ Multiple
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010304;Abdominal Drainage
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KECIL;BUMD010325;Injeksi Sklerosan Tumor Jinak Vaskuler
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 1;BUMD010333;Ligation Of Intersphincteric Fistula Tract (Lift Procedure)
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 2;BUMD010350;Eksisi Ginekomastia Bilateral
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;BESAR 2;BUMD010351;Eksisi Mammae Aberans Bilateral
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 2;BUMD010354;Laparoskopi Appendektomi + Laparoskopi Eksplorasi + Drainase
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 2;BUMD010355;Laparoskopi Appendektomi Dan Kolesistektomi (Dengan Penyulit)
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 2;BUMD010356;Laparotomi Eksplorasi + Laparoskopi Appendektomi Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 1;BUMD010357;Laparoskopi Appendektomi+Biopsi Kgb
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 2;BUMD010358;Laparoskopi Appendektomi Dan Kolesistektomi (Dengan Penyulit)
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 2;BUMD010359;Laparotomi Eksplorasi + Appendektomi + Adhesiolisis + Reseksi Anastomose
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 2;BUMD010360;Laparotomi Eksplorasi + Laparoskopi Appendektomi Dengan Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;KHUSUS 2;BUMD010361;Laparotomi Eksplorasi +Appendektomi + Adhesiolisis Kompleks
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;MINOR;BUMD020001;Anuskopi (Minor)
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;MINOR;BUMD020002;Eksisi Clavus Kecil/ Tunggal (Minor)
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;MINOR;BUMD020006;Injeksi Keloid
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;MINOR;BUMD020008;Reposisi Dislokasi Bahu
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;MINOR;BUMD020009;Skleroterapi Varices
+Mitra Keluarga Kalideres;2027;BEDAH UMUM;MINOR;BUMD020010;Splinting/Casting
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;BESAR 2;BDVD000001;Amputasi Mayor Kaki Diabetik Atau Kasus
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;BESAR 1;BDVD000002;A - V Shunt Cubiti
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 1;BDVD000003;A - V Shunt Dengan Graft Vena/ Sintetis
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;SEDANG 1;BDVD000004;A - V Shunt Radial (Brescia Cimino)
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KECIL;BDVD000005;Cabut Cdl Semi - Permanen
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;MINOR;BDVD000006;Cabut Cdl Temporer
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;SEDANG 1;BDVD000007;Deberidement Dan Evakuasi Hematoma
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;SEDANG 1;BDVD000008;Deberidement Dengan Ultrasound
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 1;BDVD000009;Debridement Angkat Graft Intraabdomen
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;BESAR 1;BDVD000010;Debridement Angkat Graft Perifer
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;BESAR 1;BDVD000011;Debridement Dan Tutup Defek
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;BESAR 1;BDVD000012;Debridement Dan Tutup Defek Pada Gangren Diabetik/ Cvi Sederhana
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;BESAR 1;BDVD000013;Debridement Dengan Amputasi Kaki/ Tungka
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;SEDANG 1;BDVD000014;Debridement Gangren Diabetik
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;BESAR 1;BDVD000015;Debridement Kompleks
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;SEDANG 1;BDVD000016;Debridement Sederhana
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;BESAR 2;BDVD000017;Eksisi Ligasi Pseudoaneurisma Kompleks
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;BESAR 1;BDVD000018;Eksisi Ligasi Pseudoaneurisma Sederhana
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;BESAR 1;BDVD000019;Eksisi Limfadema
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 2;BDVD000020;Eksisi Luas Dan Rekonstruksi Malformasi Vaskuler
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 1;BDVD000021;Eksisi Luas Dan Rekonstruksi Malformasi Vaskuler Kompleks (Tanpa Graft)
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 3;BDVD000022;Eksplorasi Dan Rekonstruksi Vaskuler Arteri Vena Pada Kasus Trauma
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;BESAR 2;BDVD000023;Eksplorasi Dan Ligas Tinggi Vena Ovarica Pada Pcs
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 2;BDVD000024;Eksplorasi Dan Rekonstruksi Aorta Kasus Trauma
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 2;BDVD000025;Eksplorasi Dan Rekonstruksi Aorta Kasus Trauma Dengan Graft Sintetis
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 2;BDVD000026;Eksplorasi Dan Rekonstruksi Vena Cava Dengan Graft Sintetis
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 2;BDVD000027;Eksplorasi Dan Rekonstruksi Vena Cava Dengan Autograft
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 2;BDVD000028;Eksplorasi Dan Rekonstruksi Vena Iliaka Dengan Autograft
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 2;BDVD000029;Eksplorasi Dan Rekonstruksi Vena Iliaka Dengan Graft Sintetis
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;BESAR 1;BDVD000030;Eksplorasi Vaskular Intra - Abdomen Tanpa Rekonstruksi
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;BESAR 1;BDVD000031;Eksplorasi Vaskular Leher Tanpa Rekonstruksi
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;SEDANG 1;BDVD000032;Eksplorasi Vaskuler Ekstremitas Tanpa Rekonstruksi
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;BESAR 1;BDVD000033;Ekstremitas Angiografi Sederhana
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;SEDANG 1;BDVD000034;Fasciotomi Dekompresi
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;SEDANG 1;BDVD000035;Flebektomi 1 Tungkai
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;SEDANG 1;BDVD000036;Flebektomi 2 Tungkai
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KECIL;BDVD000037;Foam Skleroterapi USG Guided Dan Dengan Anestesi 2 Tungkai
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;MINOR;BDVD000038;Insisi Drainage Abses Sederhana
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KECIL;BDVD000039;Join Operasi/ Pendampingan Opersi Khusus Divisi Lain Tanpa Rekonstruksi Vaskuler
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 2;BDVD000040;Karotis Endarterektomi (CEA, Eea)
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 3;BDVD000041;Karotis Endarterektomi (CEA, Eea) Dengan Graft
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;BESAR 1;BDVD000042;Konsultan Pendamping Pada Operasi Khusus
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;BESAR 2;BDVD000043;Lumbal Simpatektomi Bilateral
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;BESAR 1;BDVD000044;Lumbal Simpatektomi Unilateral
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;SEDANG 1;BDVD000045;Pasang Cdl Semi Permanen
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KECIL;BDVD000046;Pasang Cdl Temporer
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;BESAR 1;BDVD000047;Pasang Implant - Able Akses Port (Celsit)
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KECIL;BDVD000048;Redebridement
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 2;BDVD000049;Rekonstruksi Aneurisma Aorta Abdominalis Dan Arteri Iliaka Per Laparotomi
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 2;BDVD000050;Rekonstruksi Aneurisma Aorta Abdominalis Per Laparotomi
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 3;BDVD000051;Rekonstruksi Aorta Abdominalis Per Laparotomi
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 2;BDVD000052;Rekonstruksi Aortoiliak/ Bifemoral Pada Kasus Leriche's Syndrome
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 2;BDVD000053;Rekonstruksi Karotid Body Tumor
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 2;BDVD000054;Rekonstruksi Kerusakan Katup Vena Dalam Tungkai
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 2;BDVD000055;Rekonstruksi Kompleks Arteri Ekstremitas Pada Cli Dengan Graft Autolog
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 2;BDVD000056;Rekonstruksi Kompleks Arteri Ekstremitas Pada Cli Dengan Graft Sintetis
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 2;BDVD000057;Rekonstruksi Komplikasi A - V Shunt (Pseudo - Aneurisma)
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 2;BDVD000058;Rekonstruksi Komplikasi Pascatrauma (A - V Fistel/ Pseudoaneurisma)
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;BESAR 2;BDVD000059;Rekonstruksi Komplikasi Pseudoaneurisma Dengan Graft
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;BESAR 1;BDVD000060;Rekonstruksi Komplikasi Pseudoaneurisma Repair Primer
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 3;BDVD000061;Rekonstruksi Vaskular Artei Vena
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 2;BDVD000062;Rekonstruksi Vaskular Arteri Inominata Atau Subklavia Dengan Graft Sintesis
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 2;BDVD000063;Rekonstruksi Vaskuler Aneurisma Perifer
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 3;BDVD000064;Rekonstruksi Vena Abdomen Dan Pelvis Per Laparotomi
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 2;BDVD000065;Rekonstruksi Vena Pada Kasus - Kasus Dvt Kronik
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 2;BDVD000066;Release Thoracic Outlet Syndrome
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;BESAR 1;BDVD000067;Second Look Laparotomi Pasca Tanpa Rekonstruksi
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 3;BDVD000068;Simpatektomi Per Laparoskopi/ Thoracoskopi
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;SEDANG 1;BDVD000069;Skeleroterapi Dengan Anasthesi
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;MINOR;BDVD000070;Skin Laser Varises 1 Tungkai
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KECIL;BDVD000071;Skin Laser Varises 2 Tungkai
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;MINOR;BDVD000072;Skleroterapi 1 Tungkai Kompleks
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;MINOR;BDVD000073;Skleroterapi 1 Tungkai Sederhana
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KECIL;BDVD000074;Skleroterapi 2 Tungkai Kompleks
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KECIL;BDVD000075;Skleroterapi 2 Tungkai Sederhana
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 2;BDVD000076;Splenektomi Dan Ligasi Vv Coronaria Serta Splenorenal Shunt Dengan Graft
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 2;BDVD000077;Splenektomi Dan Ligasi Vv Coronaria Serta Splenorenal Shunt Pada Hipertensi Portal
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 1;BDVD000078;Splenektomi Ec Hipertensi Portal/ Lain
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 3;BDVD000079;Splenorenal Shunt Pada Hipertensi Portal
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 2;BDVD000080;Splenorenal Shunt Warren Pada Hipertensi Portal Dengan Graft Sintesis
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;SEDANG 1;BDVD000081;Stripping Varises 1 Tungkai Sederhana
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;BESAR 1;BDVD000082;Stripping Varises 2 Tungkai Sederhana
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;BESAR 1;BDVD000083;Stripping Varises 1 Tungkai Kompleks (Flebektomi/ Debridemen Ulkus Vena)
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 1;BDVD000084;Stripping Varises 1 Tungkai Debridement Ligasi V.Perforantes/ Penyulit
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;BESAR 2;BDVD000085;Stripping Varises 2 Tungkai Kompleks (Flebektomi/ Debridement Ulkus Vena)
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 1;BDVD000086;Stripping Varises 2 Tungkai Dengan Multiple Flebektomi
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 1;BDVD000087;Stripping Varises 2 Tungkai Debridement Ligasi V.Perforantes
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KHUSUS 2;BDVD000088;Tips Endovaskular
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;BESAR 1;BDVD000089;Trombektomi 1 Ekstremitas
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;BESAR 2;BDVD000090;Trombektomi 1 Ekstremitas Dengan Debridement Dan Fasciotomi
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;BESAR 2;BDVD000091;Trombektomi 2 Ekstremitas
+Mitra Keluarga Kalideres;2027;BEDAH VASKULER;KECIL;BDVD000092;Vena Seksi
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;BESAR 1;BTKD000001;Bulectomy
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 1;BTKD000002;Cliping Costae <= 3
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 1;BTKD000003;Cliping Costae > 3
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;BESAR 1;BTKD000004;Core Biopsy Tumor Mediastinum
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;SEDANG 1;BTKD000005;Debridement Chest Wall Kecil
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;SEDANG 1;BTKD000006;Debridement Chest Wall Luas
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;SEDANG 1;BTKD000007;Debridement Mediastinitis
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 1;BTKD000008;Decortication Air/Muscle Plombage
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;BESAR 1;BTKD000009;Eksisi Hemangioma
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 2;BTKD000010;Ligasi Av Shunt
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 1;BTKD000011;Ligasi Chylothorax
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 1;BTKD000012;Ligasi Pembuluh Darah Besar
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 2;BTKD000013;Lobectomy/Pneumonectomy
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 1;BTKD000014;Operasi Pada A.Carotid/A.Subclavia/A.Vertebralis
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 2;BTKD000015;Open Biopsy Tumor Dinding Dada
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 2;BTKD000016;Open Pleural Windows
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;SEDANG 1;BTKD000017;Pasang Av Shunt/Cimino Shunt
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;SEDANG 1;BTKD000018;Pasang Cdl
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;BESAR 1;BTKD000019;Pasang Ipc (Indwelling Pleural Catheter)
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;BESAR 1;BTKD000020;Pasang Kemoport
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;SEDANG 1;BTKD000021;Pasang Thoraks Drain/ Wsd 1 Sisi
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;BESAR 1;BTKD000022;Pasang Thoraks Drain/ Wsd 2 Sisi
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 1;BTKD000023;Perikardiostomi
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;BESAR 1;BTKD000024;Pericardial Windows
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;BESAR 1;BTKD000025;Pleurektomi
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 2;BTKD000026;Repair Abdominal Aortic Aneurysm (Aaa)
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 2;BTKD000027;Repair Achalasia Esophagus ( Heler Myotomy)
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 2;BTKD000028;Repair Broncho Pleural Fistula
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;BESAR 1;BTKD000029;Repair Cimino Av Shunt
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 1;BTKD000030;Repair Hernia Diaphragmatica
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 2;BTKD000031;Repair Pectus Excavatum - Pectus Carinatum
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 1;BTKD000032;Repair Pseudo Aneurysm
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 1;BTKD000033;Repair Fraktur Sternal/Sternal Dehiscense
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 2;BTKD000034;Repair/ Rekonstruksi Sindrom Vena Cava Superior
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 1;BTKD000035;Repair Vascular
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 2;BTKD000036;Repair Vascular Dengan Transposisi Dan Interposisi Graft
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 2;BTKD000037;Reseksi Carotid Body Tumor
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 3;BTKD000038;Reseksi Esofagus
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 2;BTKD000039;Reseksi Paru Bilobectomy
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 2;BTKD000040;Reseksi Paru/Fungus Ball
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 1;BTKD000041;Reseksi Tumor Dinding Dada Dan Rekonstruksi
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 1;BTKD000042;Reseksi Tumor Mediastinum/Debulking
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 3;BTKD000043;Splenorenal Shunt
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;BESAR 1;BTKD000044;Stripping Varices
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 1;BTKD000045;Stripping Varices Bilateral
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KECIL;BTKD000046;Surgical Pleurodesis
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 3;BTKD000047;Simpatektomi Torakal Bilateral
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;BESAR 1;BTKD000048;Thrombo Embolectomy
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 1;BTKD000049;Torakotomi Eksplorasi
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 2;BTKD000050;Tracheoplasty/Bronchoplasty
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 1;BTKD000051;Vats
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 1;BTKD000052;Wedge Resection Tumor Paru
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KECIL;BTKD000053;Aff Drain
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 1;BTKD000054;Repair Fistula
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 1;BTKD000055;Eksisi Paru
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 2;BTKD000056;Torakoskopi
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 3;BTKD000057;Operasi Jantung
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;BESAR 2;BTKD000060;Endovenous Laser Ablation
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;SEDANG 1;BTKD000061;Tunneling Cdl
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;BESAR 1;BTKD000064;Debridement Luas
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;SEDANG 1;BTKD000065;Debridement Simple
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;BESAR 2;BTKD000071;Repair Trauma Pembuluh Darah Multiple
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;SEDANG 1;BTKD000079;Skleroterapi
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;BESAR 1;BTKD000092;Aff Kemoport
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;SEDANG 1;BTKD000093;Repair Cdl Tunneling
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;SEDANG 1;BTKD000094;Aff Tunneling Cdl
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;BESAR 1;BTKD000107;Skleroterapi 1 Tungkai Sederhana
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;BESAR 2;BTKD000108;Skleroterapi 2 Tungkai Sederhana
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 2;BTKD000110;Rekonstruksi Kerusakan Katup Vena Dalam Tungkai
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;SEDANG 1;BTKD000114;Cabut Cdl Semi - Permanen
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;SEDANG 1;BTKD000115;Cabut Cdl Temporer
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;SEDANG 1;BTKD000119;Insisi Drainase Abses
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;SEDANG 1;BTKD000120;Skin Laser Varises 2 Tungkai
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;SEDANG 1;BTKD000121;Vena Seksi
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;BESAR 2;BTKD000140;Amputasi Mayor Kaki Diabetik Atau Kasus Vaskular
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;BESAR 2;BTKD000144;Ligasi Av Fistula/ Tutup Av Fistula
+Mitra Keluarga Kalideres;2027;BEDAH THORAX;KHUSUS 2;BTKD000169;Endoablation Vena Kompleks (Evlt/ Rfa/ Venoseal/ Clarivein)
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;BESAR 1;BSRD000001;Biopsi Saraf Kutaneus/ Otot
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000002;Mikrovaskular Dekompresi (Trigeminal Neuralgia)
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000003;Endarterektomi Karotis
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;BESAR 2;BSRD000004;Eksplorasi Pleksus Brakhialis
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;BESAR 2;BSRD000005;Ekstirpasi Tumor Besar Ekstrakranial
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;BESAR 1;BSRD000006;Ekstirpasi Tumor Kecil Ekstrakranial
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;BESAR 2;BSRD000007;Epidural Neuroplasty
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;SEDANG 1;BSRD000008;Perkutaneus Facet Denervasi
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;SEDANG 2;BSRD000009;Perkutaneus Rhizotomi (Prgr)
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 1;BSRD000010;Operasi Stereotaktik
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 1;BSRD000011;Kranioplasti
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000012;Kraniotomi Abses Cerebri
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000014;Kraniotomi Dengan Evakuasi Hematoma
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000015;Intracerebral Hematoma
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000016;Kraniotomi Skullbase Tumor
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000017;Kraniotomi Tumor Removal
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;BESAR 2;BSRD000018;Neurektomie/ Neurolise
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 1;BSRD000019;Operasi Endoskopi
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 1;BSRD000020;Pasang Vp Shunt
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000021;Anterior Cervical Corpectomy + Fusion (Accf)
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000022;Anterior Cervical Discectomy + Fusion (Acdf ) 1 Level
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 3;BSRD000023;Anterior Cervical Discectomy + Fusion (Acdf ) >= 2 Level
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000024;Cervical Discectomy
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 1;BSRD000025;Craniocervical Fusion
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 1;BSRD000026;Diskektomi Microskopik 1 Level
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000027;Diskektomi Microskopik >= 2 Level
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000028;Laminektomi Dekompresi Hnp
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000029;Laminektomi + Fiksasi Interna
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000030;Posterior Cervical Interbody Fusion
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000031;Tumor Spinal
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;BESAR 1;BSRD000032;Punksi Suboksipital
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 1;BSRD000033;Rekonstruksi Meningoencephalocele Posterior (Mep)
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 1;BSRD000034;Rekonstruksi Meningoencephalocele Anterior (Mea) Simple
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 1;BSRD000035;Rekonstruksi Meningoencephalocele Anterior (Mea) Kompleks
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 1;BSRD000036;Rekonstruksi Spina Bifida
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;BESAR 2;BSRD000037;Release Carpal Tunnel
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 1;BSRD000038;Repair Meningokel
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 1;BSRD000039;Simpatektomi Lumbal
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 1;BSRD000040;Simpatektomi Lumbosacral
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000041;Transsphenoidal Hypophysectomy Partial
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 3;BSRD000042;Transsphenoidal Hypophysectomy Total
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;BESAR 2;BSRD000043;Ekstraksi Benda Asing Scalp
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;BESAR 2;BSRD000044;Rekonstruksi Scalp
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 1;BSRD000045;Koreksi Fraktur Impresi Sederhana
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000046;Koreksi Fraktur Fronto Basal
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000047;Koreksi Fraktur Impresi Kompleks
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 1;BSRD000048;Ventrikulostomi
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;BESAR 2;BSRD000050;Frl Dengan Radiofrekwensi
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;BESAR 2;BSRD000051;Release Tarsal Tunnel
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000052;Kraniotomi Dengan Evakuasi Intrakranial Hematoma
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;BESAR 1;BSRD000053;Rekonstuksi Defek Scalp
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;BESAR 1;BSRD000054;Biopsi Tumor Stereotaktik
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 1;BSRD000055;Flavektomi Simple
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 1;BSRD000056;Laminektomi Simple
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 1;BSRD000057;Nerve Transposition
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000058;Avm Tanpa Kliping
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000060;Kraniotomi Cavernoma Simple
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000062;Transnasal - Transphenoidal
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000063;Kraniotomi Cerebellum
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000064;Operasi Kraniosinostosis
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000065;Flavektomi Kompleks
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 3;BSRD000066;Laminektomi Kompleks
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000067;Dekompresi Foramen Magnum
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 3;BSRD000068;Klipping Aneurisma
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 3;BSRD000069;Kraniotomi Cavernoma Kompleks
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 3;BSRD000070;Revaskularisasi Cerebral
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 3;BSRD000071;Kraniotomi Dengan Sitting Position
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;BESAR 1;BSRD000072;Eksisi Simple Scalp Tumor
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;BESAR 1;BSRD000073;Eksternal Ventrikular Drainase
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000074;Kraniotomi Rekontruksi Frontobasal
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 3;BSRD000075;Reseksi Avm
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;SEDANG 1;BSRD000076;Debridement
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KECIL;BSRD000077;Injeksi Trans Foraminal
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;SEDANG 1;BSRD000081;Epidurolysis
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 1;BSRD000080;Kraniotomi Stroke Hemoragik
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;SEDANG 2;BSRD000083;Operasi Arteri Carotis
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;SEDANG 2;BSRD000084;Pemutusan Dan Eksisi Saraf ( Neurectomineurolisa)
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;BESAR 1;BSRD000085;Kraniotomi Burr Hole
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;BESAR 2;BSRD000139;Vertebroplasty
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;BESAR 2;BSRD000140;Kyphoplasty/Vertebroplasty
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;BESAR 3;BSRD000197;Removal Of Spine Implants
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;BESAR 2;BSRD000207;Percutaneous Laser Disc Decompression (Pldd)
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000208;Endoskopi Spine Procedure 1 Level
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 3;BSRD000209;Endoskopi Spine Procedure 2 Level
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000211;Endoscopic Decompression/ Discectomy Untuk Hnp/ Spinal Stenosis (1 Level)
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 3;BSRD000212;Endoscopic Decompression/ Discectomy Untuk Hnp/ Spinal Stenosis (>1 Level)
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 1;BSRD000213;Microscopic Discectomy (1 Level)
+Mitra Keluarga Kalideres;2027;BEDAH SARAF;KHUSUS 2;BSRD000214;Microscopic Discectomy (>1 Level)
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD010003;Aff Fiksasi Interna 1 Sisi
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KECIL;BPLD010004;Angkat Jahitan Di Wajah
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;SEDANG 1;BPLD010005;Debridement + Nekrotomi Kecil
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD010006;Debridement Luka Bakar Sedang
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD010007;Debridement Luka Bakar Luas
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD010008;Dermabrasi Luas
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;SEDANG 1;BPLD010009;Dermabrasi Kecil
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD010010;Dermabrasi Sedang
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD010011;Eksisi Basalioma
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010013;Eksisi Ginekomasti
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD010014;Eksisi Hemangioma Kecil
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD010015;Eksisi Hemangioma Sedang + Graft/ Flap
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010016;Eksisi Hemangioma Besar + Graft/ Flap
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD010017;Eksisi Keloid/ Hipertrofik Scar
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD010018;Eksisi Keloid + Graft/ Flap
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD010019;Eksisi Keloid Di Wajah
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD010020;Eksisi Polydactyli
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;SEDANG 1;BPLD010021;Eksisi Tragus Asesorius
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;SEDANG 1;BPLD010022;Eksisi Tumor Kecil
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD010023;Eksisi Tumor Kecil + Flap
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD010024;Eksisi Tumor Sedang
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD010028;Fiksasi Fraktur Dentoalveolar
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;SEDANG 1;BPLD010035;Injeksi Sklerosing Agent Atau Steroid Ri
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD010036;Injeksi Sklerosing Agent Atau Steroid Be
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;SEDANG 1;BPLD010038;Insisi Abses Besar
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD010039;Labioplasti
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;SEDANG 1;BPLD010040;Nailplasty
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD010041;Operasi Hipospadia Tahap I
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD010042;Operasi Hipospadia Tahap II
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010045;Operasi Rekonstruksi Hidung
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010046;Operasi Rekonstruksi Palpebra
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010047;Operasi Rekonstruksi Telinga
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010048;Operasi Rekonstruksi Wajah
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010049;Orif Fraktur Le Fort II-III
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010050;Orif Fraktur Mandibula Kompleks
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010051;Orif Fraktur Mandibula Simple
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010052;Orif Fraktur Zigomatikomaksilaris 1 Sisi
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD010054;Pasang Arch Bar + Imw
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;SEDANG 1;BPLD010055;Penutupan Piercing/Tindik
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD010057;Release Kontraktur Sendi Kecil
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD010058;Release Kontraktur Sendi Besar
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010059;Release Kontraktur Area Khusus
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;SEDANG 1;BPLD010060;Reposisi Tertutup Fraktur Os Nasal
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD010061;Revisi Stump Amputasi
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD010062;Rinoplasti Pada Sumbing
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;SEDANG 1;BPLD010063;Secondary Hecting Kecil
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD010064;Secondary Hecting Sedang
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD010065;Secondary Hecting Besar
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD010066;Separasi Syndactyli
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD010067;Buang Silikonoma 1 Area Lokal
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD010068;Skin Graft/ Flap Simple
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010069;Skin Graft/ Flap Kompleks
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;SEDANG 1;BPLD010074;Aff Arch Bar
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD010075;Debridement Luka / Nekrotomi Sedang
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD010080;Hecting Luka 2-5 Cm Atau Area Khusus
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD010084;Debridement Luka / Nekrotomi Besar
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD010087;Eksisi Tumor Besar
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD010089;Hecting Luka Kompleks
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD010090;Secondary Hecting Area Khusus
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010095;Skin Graft/ Flap Jauh
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010096;Skin Graft Luas Atau Area Sulit/ Khusus
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD010097;Augmentasi Cheek
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD010098;Augmentasi Mentoplasti
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD010099;Augmentasi Rinoplasti
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010100;Defek Jaringan Luas Flap Advanced
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD010101;Eksisi Tatto < 5 Cm
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD010102;Eksisi Tatto 5-10 Cm
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010103;Eksisi Tatto Multiple Uk > 15 Cm
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD010104;Flap Forehead
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD010105;Flap Latisimus Dorsi
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 3;BPLD010106;Flap Mikro Single
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 2;BPLD010107;Flap Pectoralis Mayor
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 2;BPLD010108;Flap Propeller
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 2;BPLD010109;Flap Suralis
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010111;Labioplasti Sekunder (Revisi)
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 3;BPLD010112;Liposuction Multipel
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 3;BPLD010113;Mammaplasty Augmentasi
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 2;BPLD010114;Mini Abdominoplasty (Tummy Tuck)
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 2;BPLD010115;Mini Face Lifting
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 2;BPLD010116;Neck Lifting
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010117;Orif Fraktur Multiple Tulang Muka (Undis
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 3;BPLD010118;Orif Panfacial Fracture + Trakeostomi
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 3;BPLD010119;Osteotomi + Orif Bimaksila
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD010120;Pengangkatan Implant Hidung/ Dagu
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 3;BPLD010121;Reduksi Mammaplasty Simple
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 3;BPLD010122;Reduksi Mammoplasti + Mastopexy + Augmentasi
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD010123;Release Kontraktur 1 Jari/ Siku/ Lutut
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010124;Release Syndactyli > 2 Jari Dengan Skin
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 3;BPLD010125;Replantasi Single
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 2;BPLD010126;Reversed Radial
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 3;BPLD010127;Silikonoma Multipel
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010150;Repair Rhinophima
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD010151;Alveolar Bone Graft
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD010152;Commisuruplasty
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD010153;Lip Reduction
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;SEDANG 1;BPLD010154;Lobuloplasty
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 3;BPLD020001;Abdominoplasti
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD020002;Augmentasi Dagu Dengan Implant
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD020005;Augmentasi Payudara
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 1;BPLD020006;Blepharoplasty Atas/ Bawah
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 2;BPLD020007;Brachioplasty
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD020008;Buang Mucossa Buccal Fat
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD020016;Brow Lift
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 2;BPLD020017;Face Lift
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 1;BPLD020018;Hymenoplasty
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 2;BPLD020019;Liposuction 1 Area
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 2;BPLD020020;Liposuction Abdominal
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD020021;Perbaikan Areola Mammae 1 Buah
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KECIL;BPLD020022;Revisi Scar Ringan Lokal
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;SEDANG 1;BPLD020023;Revisi Scar Sedang Lokal
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;SEDANG 1;BPLD020024;Revisi Scar Besar Lokal
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 1;BPLD020027;Vaginoplasti
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 2;BPLD020028;Face Lift Total
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD020029;Full Thickness Skin Graft
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 1;BPLD020030;Palatoplasti
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD020031;Rinoplasti Dengan Implant
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 1;BPLD020032;Rinoplasti Dengan Kartilago
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 1;BPLD020038;Mastopexy
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 3;BPLD020053;Liposuction All Body
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD020054;Fat Transfer Face/ Area
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD020055;Fat Transfer Whole Face
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD020056;Alarplasty
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;KHUSUS 1;BPLD020057;Liposuction Double Chin
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 1;BPLD020058;Fat Transfer Hand
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD020059;Fat Transfer Breast
+Mitra Keluarga Kalideres;2027;BEDAH PLASTIK;BESAR 2;BPLD020060;Fat Transfer Buttock

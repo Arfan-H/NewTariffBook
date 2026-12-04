@@ -1,6 +1,6 @@
 # NewTariffBook
 
-Ekstraksi buku tarif rumah sakit (PDF) → JSON → Excel lebar → Excel format panjang (normalized).
+Ekstraksi buku tarif rumah sakit (PDF; MIKA: Excel) → JSON → Excel lebar → Excel format panjang (normalized).
 
 ## Cara menjalankan
 
@@ -121,8 +121,40 @@ yang sama dengan tarif beda diberi pembeda nama (`common/tariff_rules.py: disamb
 Daftar lengkapnya ada di `alert.txt`. Beberapa harga tampak janggal tetapi memang tertulis
 begitu di PDF (Siloam Surabaya VVIP *Anti Leptospira* 178.000, Eka S430100209 VIP (B) 1.320.000).
 
+## Mitra Keluarga (MIKA) — sumber Excel
+
+22 buku tarif Excel (`Mitra Keluarga/Buku Tarif Batch 1-5 (excel)/*.xlsx`, banyak sheet per RS),
+dijalankan terpisah dari `run_all.py`:
+
+```bash
+python "Mitra Keluarga/parser/run_mika.py"              # semua workbook
+python "Mitra Keluarga/parser/run_mika.py" bekasi waru  # filter kata di nama file
+```
+
+| Hasil | Isi |
+|---|---|
+| `Mitra Keluarga/output/2027_<rumah_sakit>.json` | output `mika_excel_parser.py` (skema sama + `sheet`; `page` = nomor sheet) |
+| `Mitra Keluarga/output/log/2027_<rumah_sakit>.json` | sheet yang dilewati / catatan parser (masuk `alert.txt` bagian C) |
+| `…_normalized.xlsx`, `db ready/…_normalized_notDuplicate.xlsx` | sama seperti RS lain (format lebar tidak dibuat; sumbernya sudah Excel) |
+| root `db ready - Tarif/`, `db ready - Golongan/`, `csv/db ready - tarif/`, `csv/db ready - penggolongan/` | dipecah otomatis oleh `common/split_tarif_golongan.py` (hanya file 2027_*; file fase 5 tidak dibuat ulang) |
+
+- `tahun` 2027 (dari awalan nama file), `nama_group` MIKA, `rumah_sakit` = nama di database
+  (`RS_NAMES` di parser: Bekasi → Mitra Keluarga Bekasi Barat, Jati Asih → Rs Mitra Keluarga
+  Jatiasih, Deltamas → Rs Mitra Keluarga Deltamas, lainnya `Mitra Keluarga <kota>`).
+- Sheet tersembunyi & bukan tarif (cover, daftar isi, ketentuan/aturan, uang muka, perkiraan
+  biaya, surat, catatan, kenaikan/persen, fasilitas kamar, PBO, coba/SheetN) dilewati.
+- Per sheet: baris header dicari (KODE/SERVICE, NAMA/KETERANGAN/PELAYANAN, GOLONGAN, kolom kelas),
+  header 2 baris, tabel berdampingan, header ulangan, sel gabungan; judul sheet → `section`, baris
+  grup (kode …0000 / tebal / tanpa harga / judul di kolom kode atau kolom kelas) → `sales_item_type`.
+  Kolom pembanding di kanan (tarif tahun lalu, RS lain, "PERUBAHAN") diabaikan.
+- Kolom KELAS berisi nama kelas per baris (visit dokter) → satu item dengan harga per kelas.
+- Daftar penggolongan (tanpa harga) → `golongan` apa adanya + `specialty` (judul pita/sheet);
+  tabel tarif per golongan → nama `<tindakan> - <golongan>`; baris TOTAL paket →
+  `<paket> - Total`; angka kecil yang di-merge selebar kolom kelas (jumlah fraksi) bukan tarif.
+- File Tarif: baris yang kembar persis setelah `service_code` dibuang (kode beda di buku) disisakan satu.
+
 ## Tidak dikerjakan
 
-Folder `Mitra Keluarga`, `Siloam Hospitals/gambar` (Mampang), dan PDF yang perlu OCR.
+`Siloam Hospitals/gambar` (Mampang), dan PDF yang perlu OCR.
 Catatan: 23 nama item di Mayapada Bandung (hal. 62, 68, 70, 98, 100, 103) memakai font tanpa
 pemetaan Unicode; namanya dibaca dari gambar halaman (remarks "NAMA DARI OCR …"), harganya dari teks PDF.
