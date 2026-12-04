@@ -30,6 +30,7 @@ import difflib
 import re
 import glob
 import sys
+import time
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -126,18 +127,23 @@ def delete_ids(db, table: str, ids: list, bar=None) -> list:
     return failed
 
 
+MIN_CHUNK = 200      # potongan hapus terkecil
+MAX_TIMEOUTS = 10    # berhenti setelah sekian timeout berturut-turut
+
+
 def is_timeout(err: APIError) -> bool:
     return str(getattr(err, "code", "")) == "57014" or "timeout" in str(getattr(err, "message", "")).lower()
 
 
 def delete_in_chunks(db, rs_id: int, tahun: int, ids: list, label: str) -> None:
     """Hapus baris RS + tahun per potongan rentang id. Setiap DELETE memicu trigger
-    tarif_v2_refresh_filters_delete (hitung ulang filter), jadi satu DELETE besar kena
-    statement timeout API. Ukuran potongan menyesuaikan sendiri: diperkecil saat timeout,
-    diperbesar lagi saat lancar. Filter RS + tahun tetap dipakai, jadi rentang id tidak
-    pernah mengenai RS / tahun lain."""
+    tarif_v2_refresh_filters_delete (hitung ulang filter) yang waktunya dekat batas statement
+    timeout API, jadi kadang timeout walau potongannya kecil. Saat timeout: tunggu (5 s, naik
+    sampai 60 s) lalu coba lagi dengan potongan lebih kecil (minimal MIN_CHUNK). Berhenti
+    setelah MAX_TIMEOUTS kali timeout berturut-turut; menjalankan ulang script melanjutkan sisa.
+    Filter RS + tahun tetap dipakai, jadi rentang id tidak pernah mengenai RS / tahun lain."""
     ids = sorted(ids)
-    size, i, timeouts = 2000, 0, 0
+    size, i, streak, total_to = 2000, 0, 0, 0
     bar = Progress(label, len(ids))
     while i < len(ids):
         chunk = ids[i:i + size]
@@ -148,20 +154,23 @@ def delete_in_chunks(db, rs_id: int, tahun: int, ids: list, label: str) -> None:
         except APIError as err:
             if not is_timeout(err):
                 raise
-            timeouts += 1
-            if size == 1:
+            streak += 1
+            total_to += 1
+            if streak > MAX_TIMEOUTS:
                 print()
-                sys.exit("\n    Hapus 1 baris pun kena timeout: trigger refresh filter terlalu lama untuk\n"
-                         "    batas waktu API. Jalankan ulang nanti (baris yang sudah terhapus tidak diulang),\n"
-                         "    atau pakai hapus_tarif_2026.sql di SQL Editor.")
-            size = max(1, size // 4)
+                sys.exit(f"\n    {MAX_TIMEOUTS} kali timeout berturut-turut (database sedang sibuk).\n"
+                         "    Sudah terhapus: " + fmt_int(i) + " baris. Jalankan ulang perintah yang sama "
+                         "beberapa menit lagi;\n    script melanjutkan sisanya.")
+            size = max(MIN_CHUNK, size // 2)
+            time.sleep(min(60, 5 * 2 ** (streak - 1)))
             continue
+        streak = 0
         i += len(chunk)
         bar.add(len(chunk))
-        size = min(20000, int(size * 1.5) + 1)
+        size = min(5000, int(size * 1.25) + 1)
     bar.finish()
-    if timeouts:
-        print(f"    ({timeouts} kali timeout, potongan otomatis diperkecil)")
+    if total_to:
+        print(f"    ({total_to} kali timeout, dicoba ulang otomatis)")
 
 
 def delete_tarif_rows(db, rs_id: int, tahun: int) -> dict:
@@ -190,7 +199,27 @@ def orphan_ids(db, table: str, candidates: set) -> list:
     return out
 
 
-def execute_tarif(clients: dict, plan: list) -> None:
+def read_tarif_names(paths: list) -> dict:
+    """Nama kategori / kelas / layanan di CSV tarif (persis seperti yang di-upload).
+    Dipakai sebagai kandidat filter yang dibersihkan, supaya filter dari baris yang sudah
+    terhapus di percobaan sebelumnya (script terputus) tetap ikut dibersihkan."""
+    out = {"kategori_ref": set(), "kelas_kamar_ref": set(), "layanan_ref": set()}
+    cols = {"kategori_ref": "kategori_harga", "kelas_kamar_ref": "kelas_kamar", "layanan_ref": "nama_layanan"}
+    for path in expand_paths(paths):
+        df = read_table(path)
+        for table, col in cols.items():
+            if col in df.columns:
+                out[table] |= {str(v) for v in df[col].dropna()}
+    return out
+
+
+def ref_ids_by_name(db, table: str, names: set) -> set:
+    """id baris `table` yang namanya ada di `names` (dibaca seluruh tabel per 1000, dicocokkan
+    di sini; lebih aman daripada filter nama lewat URL)."""
+    return {r["id"] for r in fetch_all(db, table, "id,nama") if r["nama"] in names}
+
+
+def execute_tarif(clients: dict, plan: list, csv_names: dict = None) -> None:
     by_shard = defaultdict(list)
     for p in plan:
         by_shard[p[0]].append(p)
@@ -202,6 +231,10 @@ def execute_tarif(clients: dict, plan: list) -> None:
             print(f"  hapus {fmt_int(n)} baris  {rs}  tahun {tahun}")
             for col, ids in delete_tarif_rows(db, rs_id, tahun).items():
                 used[col] |= ids
+        if csv_names:
+            print("  mencocokkan filter dengan nama di CSV...")
+            for table, col in REF_TABLES.items():
+                used[col] |= ref_ids_by_name(db, table, csv_names.get(table, set()))
 
         print("  filter yang tidak dipakai lagi:")
         for table, col in REF_TABLES.items():
@@ -212,7 +245,7 @@ def execute_tarif(clients: dict, plan: list) -> None:
                 continue
             failed = delete_ids(db, table, orphans)
             print(f"    {table}: {fmt_int(len(orphans) - len(failed))} dihapus "
-                  f"(dari {fmt_int(len(used[col]))} yang dipakai RS ini)")
+                  f"(dari {fmt_int(len(used[col]))} kandidat)")
             for fid, msg in failed[:5]:
                 print(f"      id {fid} tidak bisa dihapus (masih dipakai tabel lain?): {msg}")
 
@@ -414,7 +447,7 @@ def main() -> None:
     if input("Ketik HAPUS untuk melanjutkan: ").strip() != "HAPUS":
         sys.exit("Dibatalkan, tidak ada yang dihapus.")
     try:
-        execute_tarif(clients, plan)
+        execute_tarif(clients, plan, read_tarif_names(args.cek or [str(TARIF_DIR)]) if args.cek is not None else None)
     except APIError as err:
         sys.exit(f"Gagal: {err.message}. Jalankan ulang script ini; baris yang sudah terhapus tidak dihapus dua kali.")
     print("\nSelesai. Upload ulang dengan:  python upload_tarif.py --dry-run  lalu  python upload_tarif.py")

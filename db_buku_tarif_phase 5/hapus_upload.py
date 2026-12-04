@@ -41,7 +41,7 @@ from pathlib import Path
 from postgrest.exceptions import APIError
 
 from hapus_tarif import (GOLONGAN_DIR, PAGE, TARIF_DIR, count, delete_eq, delete_ids, execute_tarif,
-                         expand_paths, fetch_all, norm, read_table)
+                         expand_paths, fetch_all, norm, read_table, read_tarif_names)
 from upload_tarif import fmt_int, load_env, shard_config
 
 
@@ -267,7 +267,7 @@ def main() -> None:
         sys.exit("Dibatalkan, tidak ada yang dihapus.")
 
     if tarif_plan:
-        execute_tarif(clients, tarif_plan)
+        execute_tarif(clients, tarif_plan, read_tarif_names(args.tarif))
     if gol_plan:
         execute_golongan(gol_db, gol_plan)
     print("\nSelesai.")
