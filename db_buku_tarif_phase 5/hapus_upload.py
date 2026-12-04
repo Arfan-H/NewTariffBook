@@ -21,21 +21,28 @@ Yang dihapus:
        rumahsakit (master RS) dihapus.
     4. refresh_filters() dipanggil supaya dropdown filter website ikut bersih.
   GOLONGAN (project GOLONGAN_URL):
-    golongan_operasi: baris dengan rumah_sakit = RS di CSV (+ tahun bila tabelnya
-    punya kolom tahun).
+    golongan_operasi: baris dengan rumah_sakit = RS di CSV DAN tahun = tahun di CSV.
+    Baris RS itu di tahun lain tidak dihapus (jumlahnya ditampilkan di rencana).
+    --tahun-kosong: baris RS itu yang tahunnya KOSONG (upload_golongan.py tidak mengirim
+    tahun) ikut dihapus, tetapi hanya yang isinya (specialty, golongan, nama_layanan,
+    service_code) ada di CSV; rencana menampilkan persentase cocok + contoh yang tidak cocok.
+        python hapus_upload.py --golongan --tahun-kosong            # cek
+        python hapus_upload.py --golongan --tahun-kosong --execute
 
 Kredensial sama dengan upload_tarif.py / upload_golongan.py (.env di folder yang sama).
 """
 import argparse
+import difflib
 import os
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 from postgrest.exceptions import APIError
 
-from hapus_tarif import count, delete_eq, delete_ids, execute_tarif, fetch_all
-from upload_tarif import GOLONGAN_DIR, TARIF_DIR, expand_paths, fmt_int, load_env, read_table, shard_config
+from hapus_tarif import (GOLONGAN_DIR, PAGE, TARIF_DIR, count, delete_eq, delete_ids, execute_tarif,
+                         expand_paths, fetch_all, norm, read_table)
+from upload_tarif import fmt_int, load_env, shard_config
 
 
 
@@ -57,6 +64,43 @@ def read_targets(paths: list, need_tahun: bool) -> dict:
                 targets[rs]
         print(f"  {Path(path).name}: {fmt_int(len(df))} baris, RS: {', '.join(sorted(df['rumah_sakit'].unique()))}")
     return dict(targets)
+
+
+GOL_COLS = ("specialty", "golongan", "nama_layanan", "service_code")
+
+
+def gol_key(r) -> tuple:
+    """Kunci pembanding isi baris golongan (sama dengan cara upload_golongan.py menyimpan:
+    awalan 'OPERASI ' pada golongan dibuang; service_code kosong = '')."""
+    g = str(r.get("golongan") or "").strip()
+    if g.upper().startswith("OPERASI "):
+        g = g[len("OPERASI "):]
+    return (norm(r.get("specialty")), norm(g), norm(r.get("nama_layanan")),
+            norm(r.get("service_code")).lstrip("'"))
+
+
+def read_golongan_keys(paths: list) -> dict:
+    """{nama RS: set(kunci isi baris)} dari CSV golongan."""
+    out = defaultdict(set)
+    for path in expand_paths(paths):
+        df = read_table(path)
+        for r in df.to_dict("records"):
+            r = {k: (None if isinstance(v, float) and v != v else v) for k, v in r.items()}
+            out[str(r["rumah_sakit"]).strip()].add(gol_key(r))
+    return dict(out)
+
+
+def fetch_null_tahun(db, rs: str) -> list:
+    """Baris golongan_operasi RS ini yang kolom tahunnya kosong (per 1000)."""
+    out, start = [], 0
+    cols = "id," + ",".join(GOL_COLS)
+    while True:
+        rows = (db.table("golongan_operasi").select(cols).eq("rumah_sakit", rs).is_("tahun", "null")
+                .order("id").range(start, start + PAGE - 1).execute().data)
+        out += rows
+        if len(rows) < PAGE:
+            return out
+        start += PAGE
 
 
 # ── TARIF ────────────────────────────────────────────────────────────────────
@@ -93,27 +137,74 @@ def golongan_has_tahun(db) -> bool:
         return False
 
 
-def plan_golongan(db, targets: dict) -> list:
+def golongan_rs_names(db) -> list:
+    """Nama RS yang ada di golongan_operasi (dari shard_stats; kalau gagal: daftar kosong)."""
+    try:
+        return [h["rumah_sakit"] for h in db.rpc("shard_stats").execute().data["hospitals"]]
+    except (APIError, KeyError, TypeError):
+        return []
+
+
+def plan_golongan(db, targets: dict, csv_keys: dict = None) -> list:
+    """Hanya baris golongan_operasi dengan nama RS DAN tahun yang sama dengan CSV.
+    Baris RS itu di tahun lain TIDAK dihapus, hanya ditampilkan. Baris bertahun KOSONG ikut
+    dihapus hanya bila csv_keys diberikan (--tahun-kosong) dan isinya ada di CSV."""
     has_tahun = golongan_has_tahun(db)
+    names = golongan_rs_names(db)
     plan = []
-    print("\nRencana GOLONGAN (golongan_operasi):")
+    print("\nRencana GOLONGAN (golongan_operasi, nama RS + tahun sesuai CSV):")
     if not has_tahun:
         print("  (tabel tidak punya kolom tahun: semua baris RS ini dihapus)")
     for rs in sorted(targets):
-        years = sorted(targets[rs]) if has_tahun and targets[rs] else [None]
-        for tahun in years:
-            eq = {"rumah_sakit": rs} if tahun is None else {"rumah_sakit": rs, "tahun": tahun}
-            n = count(db, "golongan_operasi", **eq)
-            print(f"  {fmt_int(n):>8} baris  {rs}" + (f"  tahun {tahun}" if tahun else "")
-                  + ("" if n else "  (tidak ditemukan)"))
+        total = count(db, "golongan_operasi", rumah_sakit=rs)
+        if not total:
+            close = difflib.get_close_matches(rs, names, n=3, cutoff=0.8)
+            print(f"         0 baris  {rs}  (tidak ditemukan)")
+            print(f"      nama mirip di database: {', '.join(map(repr, close))}" if close
+                  else "      belum pernah ter-upload (nama RS ini tidak ada di golongan_operasi)")
+            continue
+        if not has_tahun or not targets[rs]:
+            print(f"  {fmt_int(total):>8} baris  {rs}")
+            plan.append((rs, {"rumah_sakit": rs}, total))
+            continue
+        per = Counter(r.get("tahun") for r in fetch_all(db, "golongan_operasi", "id,tahun", rumah_sakit=rs))
+        for tahun in sorted(targets[rs]):
+            n = per.get(tahun, 0)
+            print(f"  {fmt_int(n):>8} baris  {rs}  tahun {tahun}" + ("" if n else "  (tidak ditemukan)"))
             if n:
-                plan.append((rs, eq, n))
+                plan.append((rs, {"rumah_sakit": rs, "tahun": tahun}, n))
+        if csv_keys is not None and per.get(None):
+            rows = fetch_null_tahun(db, rs)
+            want = csv_keys.get(rs, set())
+            match = [r for r in rows if gol_key(r) in want]
+            miss = [r for r in rows if gol_key(r) not in want]
+            pct = 100 * len(match) / len(rows) if rows else 0
+            print(f"  {fmt_int(len(match)):>8} baris  {rs}  tahun KOSONG, isinya ada di CSV "
+                  f"({pct:.0f}% dari {fmt_int(len(rows))} baris bertahun kosong)")
+            if miss:
+                print(f"      {fmt_int(len(miss))} baris bertahun kosong TIDAK cocok dengan CSV, tidak dihapus; contoh:")
+                for r in miss[:3]:
+                    print("        " + " | ".join(f"{c}={r.get(c)!r}" for c in GOL_COLS))
+            if match:
+                plan.append((rs, {"__ids__": [r["id"] for r in match]}, len(match)))
+            per.pop(None)
+        other = {t: c for t, c in per.items() if t not in targets[rs]}
+        if other:
+            print("      tidak disentuh: " + ", ".join(
+                f"tahun {'kosong' if t is None else t}: {fmt_int(c)} baris" for t, c in sorted(other.items(), key=str)))
+            if None in other and csv_keys is None:
+                print("      (tambahkan --tahun-kosong untuk ikut menghapus baris bertahun kosong yang isinya ada di CSV)")
     return plan
 
 
 def execute_golongan(db, plan: list) -> None:
     print("\ngolongan:")
     for rs, eq, n in plan:
+        if "__ids__" in eq:                                   # baris bertahun kosong yang cocok
+            failed = delete_ids(db, "golongan_operasi", eq["__ids__"])
+            print(f"  {rs} (tahun kosong): {fmt_int(n - len(failed))} dihapus"
+                  + (f", GAGAL {len(failed)}" if failed else ""))
+            continue
         try:
             delete_eq(db, "golongan_operasi", **eq)
         except APIError as err:
@@ -133,6 +224,9 @@ def main() -> None:
     ap = argparse.ArgumentParser(description="Hapus data upload sesuai RS + tahun di CSV")
     ap.add_argument("--tarif", nargs="*", help="CSV/Excel tarif (default folder 'db ready - tarif')")
     ap.add_argument("--golongan", nargs="*", help="CSV golongan (default folder 'db ready - penggolongan')")
+    ap.add_argument("--tahun-kosong", action="store_true",
+                    help="golongan: ikut hapus baris bertahun KOSONG milik RS di CSV, hanya yang isinya "
+                         "(specialty, golongan, nama_layanan, service_code) ada di CSV")
     ap.add_argument("--execute", action="store_true", help="benar-benar menghapus (tanpa ini: cek saja)")
     args = ap.parse_args()
     if args.tarif is None and args.golongan is None:
@@ -158,7 +252,8 @@ def main() -> None:
         if not url or not key:
             sys.exit("GOLONGAN_URL / GOLONGAN_SERVICE_KEY belum diisi di .env")
         gol_db = create_client(url, key)
-        gol_plan = plan_golongan(gol_db, targets)
+        gol_plan = plan_golongan(gol_db, targets,
+                                 read_golongan_keys(args.golongan) if args.tahun_kosong else None)
 
     total = sum(p[4] for p in tarif_plan) + sum(p[2] for p in gol_plan)
     print(f"\nTotal yang akan dihapus: {fmt_int(total)} baris")
