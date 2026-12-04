@@ -3901,16 +3901,31 @@
       "II": 115000000,
       "I, IMC, ICU, NICU, PERINA, ISOLASI": 115000000,
       "EKSEKUTIF, VIP": 115000000,
-      "SUITE": 115000000,
-      "OPT DAN ANESTESI (FIXED AMOUNT)": 64800000
+      "SUITE": 115000000
     },
     "raw_price_text": {
       "ODC/III": "115000000",
       "II": "115000000",
       "I, IMC, ICU, NICU, PERINA, ISOLASI": "115000000",
       "EKSEKUTIF, VIP": "115000000",
-      "SUITE": "115000000",
-      "OPT DAN ANESTESI (FIXED AMOUNT)": "64800000"
+      "SUITE": "115000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 13,
+    "sheet": "PAKET OPERASI BEDAH PLASTIK",
+    "section": "TARIF PAKET OPERASI BEDAH PLASTIK",
+    "sales_item_type": "",
+    "item_code": "PKTD090001",
+    "item_name": "Paket Augmentasi Payudara - OPT DAN ANESTESI (FIXED AMOUNT)",
+    "prices": {
+      "TARIF": 64800000
+    },
+    "raw_price_text": {
+      "TARIF": "64800000"
     },
     "remarks": ""
   },
@@ -3928,16 +3943,31 @@
       "II": 165000000,
       "I, IMC, ICU, NICU, PERINA, ISOLASI": 165000000,
       "EKSEKUTIF, VIP": 165000000,
-      "SUITE": 165000000,
-      "OPT DAN ANESTESI (FIXED AMOUNT)": 110835000
+      "SUITE": 165000000
     },
     "raw_price_text": {
       "ODC/III": "165000000",
       "II": "165000000",
       "I, IMC, ICU, NICU, PERINA, ISOLASI": "165000000",
       "EKSEKUTIF, VIP": "165000000",
-      "SUITE": "165000000",
-      "OPT DAN ANESTESI (FIXED AMOUNT)": "110835000"
+      "SUITE": "165000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 13,
+    "sheet": "PAKET OPERASI BEDAH PLASTIK",
+    "section": "TARIF PAKET OPERASI BEDAH PLASTIK",
+    "sales_item_type": "",
+    "item_code": "PKTD090002",
+    "item_name": "Paket Breast Lifting - OPT DAN ANESTESI (FIXED AMOUNT)",
+    "prices": {
+      "TARIF": 110835000
+    },
+    "raw_price_text": {
+      "TARIF": "110835000"
     },
     "remarks": ""
   },
@@ -3955,16 +3985,31 @@
       "II": 135000000,
       "I, IMC, ICU, NICU, PERINA, ISOLASI": 135000000,
       "EKSEKUTIF, VIP": 135000000,
-      "SUITE": 135000000,
-      "OPT DAN ANESTESI (FIXED AMOUNT)": 89100000
+      "SUITE": 135000000
     },
     "raw_price_text": {
       "ODC/III": "135000000",
       "II": "135000000",
       "I, IMC, ICU, NICU, PERINA, ISOLASI": "135000000",
       "EKSEKUTIF, VIP": "135000000",
-      "SUITE": "135000000",
-      "OPT DAN ANESTESI (FIXED AMOUNT)": "89100000"
+      "SUITE": "135000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 13,
+    "sheet": "PAKET OPERASI BEDAH PLASTIK",
+    "section": "TARIF PAKET OPERASI BEDAH PLASTIK",
+    "sales_item_type": "",
+    "item_code": "PKTD090003",
+    "item_name": "Paket Breast Reduction - OPT DAN ANESTESI (FIXED AMOUNT)",
+    "prices": {
+      "TARIF": 89100000
+    },
+    "raw_price_text": {
+      "TARIF": "89100000"
     },
     "remarks": ""
   },
@@ -3982,16 +4027,31 @@
       "II": 65000000,
       "I, IMC, ICU, NICU, PERINA, ISOLASI": 65000000,
       "EKSEKUTIF, VIP": 65000000,
-      "SUITE": 65000000,
-      "OPT DAN ANESTESI (FIXED AMOUNT)": 44550000
+      "SUITE": 65000000
     },
     "raw_price_text": {
       "ODC/III": "65000000",
       "II": "65000000",
       "I, IMC, ICU, NICU, PERINA, ISOLASI": "65000000",
       "EKSEKUTIF, VIP": "65000000",
-      "SUITE": "65000000",
-      "OPT DAN ANESTESI (FIXED AMOUNT)": "44550000"
+      "SUITE": "65000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 13,
+    "sheet": "PAKET OPERASI BEDAH PLASTIK",
+    "section": "TARIF PAKET OPERASI BEDAH PLASTIK",
+    "sales_item_type": "",
+    "item_code": "PKTD090004",
+    "item_name": "Paket Augmentasi Dagu dengan Implant - OPT DAN ANESTESI (FIXED AMOUNT)",
+    "prices": {
+      "TARIF": 44550000
+    },
+    "raw_price_text": {
+      "TARIF": "44550000"
     },
     "remarks": ""
   },
@@ -4009,16 +4069,31 @@
       "II": 75000000,
       "I, IMC, ICU, NICU, PERINA, ISOLASI": 75000000,
       "EKSEKUTIF, VIP": 75000000,
-      "SUITE": 75000000,
-      "OPT DAN ANESTESI (FIXED AMOUNT)": 46305000
+      "SUITE": 75000000
     },
     "raw_price_text": {
       "ODC/III": "75000000",
       "II": "75000000",
       "I, IMC, ICU, NICU, PERINA, ISOLASI": "75000000",
       "EKSEKUTIF, VIP": "75000000",
-      "SUITE": "75000000",
-      "OPT DAN ANESTESI (FIXED AMOUNT)": "46305000"
+      "SUITE": "75000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 13,
+    "sheet": "PAKET OPERASI BEDAH PLASTIK",
+    "section": "TARIF PAKET OPERASI BEDAH PLASTIK",
+    "sales_item_type": "",
+    "item_code": "PKTD090005",
+    "item_name": "Paket Liposuction Leher - OPT DAN ANESTESI (FIXED AMOUNT)",
+    "prices": {
+      "TARIF": 46305000
+    },
+    "raw_price_text": {
+      "TARIF": "46305000"
     },
     "remarks": ""
   },
@@ -4036,16 +4111,31 @@
       "II": 75000000,
       "I, IMC, ICU, NICU, PERINA, ISOLASI": 75000000,
       "EKSEKUTIF, VIP": 75000000,
-      "SUITE": 75000000,
-      "OPT DAN ANESTESI (FIXED AMOUNT)": 45798750
+      "SUITE": 75000000
     },
     "raw_price_text": {
       "ODC/III": "75000000",
       "II": "75000000",
       "I, IMC, ICU, NICU, PERINA, ISOLASI": "75000000",
       "EKSEKUTIF, VIP": "75000000",
-      "SUITE": "75000000",
-      "OPT DAN ANESTESI (FIXED AMOUNT)": "45798750"
+      "SUITE": "75000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 13,
+    "sheet": "PAKET OPERASI BEDAH PLASTIK",
+    "section": "TARIF PAKET OPERASI BEDAH PLASTIK",
+    "sales_item_type": "",
+    "item_code": "PKTD090006",
+    "item_name": "Paket Liposuction Lengan - OPT DAN ANESTESI (FIXED AMOUNT)",
+    "prices": {
+      "TARIF": 45798750
+    },
+    "raw_price_text": {
+      "TARIF": "45798750"
     },
     "remarks": ""
   },
@@ -4063,16 +4153,31 @@
       "II": 95000000,
       "I, IMC, ICU, NICU, PERINA, ISOLASI": 95000000,
       "EKSEKUTIF, VIP": 95000000,
-      "SUITE": 95000000,
-      "OPT DAN ANESTESI (FIXED AMOUNT)": 52312500
+      "SUITE": 95000000
     },
     "raw_price_text": {
       "ODC/III": "95000000",
       "II": "95000000",
       "I, IMC, ICU, NICU, PERINA, ISOLASI": "95000000",
       "EKSEKUTIF, VIP": "95000000",
-      "SUITE": "95000000",
-      "OPT DAN ANESTESI (FIXED AMOUNT)": "52312500"
+      "SUITE": "95000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 13,
+    "sheet": "PAKET OPERASI BEDAH PLASTIK",
+    "section": "TARIF PAKET OPERASI BEDAH PLASTIK",
+    "sales_item_type": "",
+    "item_code": "PKTD090007",
+    "item_name": "Paket Liposuction Paha - OPT DAN ANESTESI (FIXED AMOUNT)",
+    "prices": {
+      "TARIF": 52312500
+    },
+    "raw_price_text": {
+      "TARIF": "52312500"
     },
     "remarks": ""
   },
@@ -4090,16 +4195,31 @@
       "II": 115000000,
       "I, IMC, ICU, NICU, PERINA, ISOLASI": 115000000,
       "EKSEKUTIF, VIP": 115000000,
-      "SUITE": 115000000,
-      "OPT DAN ANESTESI (FIXED AMOUNT)": 68445000
+      "SUITE": 115000000
     },
     "raw_price_text": {
       "ODC/III": "115000000",
       "II": "115000000",
       "I, IMC, ICU, NICU, PERINA, ISOLASI": "115000000",
       "EKSEKUTIF, VIP": "115000000",
-      "SUITE": "115000000",
-      "OPT DAN ANESTESI (FIXED AMOUNT)": "68445000"
+      "SUITE": "115000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 13,
+    "sheet": "PAKET OPERASI BEDAH PLASTIK",
+    "section": "TARIF PAKET OPERASI BEDAH PLASTIK",
+    "sales_item_type": "",
+    "item_code": "PKTD090008",
+    "item_name": "Paket Liposuction Perut dan Pinggang - OPT DAN ANESTESI (FIXED AMOUNT)",
+    "prices": {
+      "TARIF": 68445000
+    },
+    "raw_price_text": {
+      "TARIF": "68445000"
     },
     "remarks": ""
   },
@@ -4117,16 +4237,31 @@
       "II": 55000000,
       "I, IMC, ICU, NICU, PERINA, ISOLASI": 55000000,
       "EKSEKUTIF, VIP": 55000000,
-      "SUITE": 55000000,
-      "OPT DAN ANESTESI (FIXED AMOUNT)": 32805000
+      "SUITE": 55000000
     },
     "raw_price_text": {
       "ODC/III": "55000000",
       "II": "55000000",
       "I, IMC, ICU, NICU, PERINA, ISOLASI": "55000000",
       "EKSEKUTIF, VIP": "55000000",
-      "SUITE": "55000000",
-      "OPT DAN ANESTESI (FIXED AMOUNT)": "32805000"
+      "SUITE": "55000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 13,
+    "sheet": "PAKET OPERASI BEDAH PLASTIK",
+    "section": "TARIF PAKET OPERASI BEDAH PLASTIK",
+    "sales_item_type": "",
+    "item_code": "PKTD090009",
+    "item_name": "Paket Midfacelifting - OPT DAN ANESTESI (FIXED AMOUNT)",
+    "prices": {
+      "TARIF": 32805000
+    },
+    "raw_price_text": {
+      "TARIF": "32805000"
     },
     "remarks": ""
   },
@@ -4144,16 +4279,31 @@
       "II": 75000000,
       "I, IMC, ICU, NICU, PERINA, ISOLASI": 75000000,
       "EKSEKUTIF, VIP": 75000000,
-      "SUITE": 75000000,
-      "OPT DAN ANESTESI (FIXED AMOUNT)": 50490000
+      "SUITE": 75000000
     },
     "raw_price_text": {
       "ODC/III": "75000000",
       "II": "75000000",
       "I, IMC, ICU, NICU, PERINA, ISOLASI": "75000000",
       "EKSEKUTIF, VIP": "75000000",
-      "SUITE": "75000000",
-      "OPT DAN ANESTESI (FIXED AMOUNT)": "50490000"
+      "SUITE": "75000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 13,
+    "sheet": "PAKET OPERASI BEDAH PLASTIK",
+    "section": "TARIF PAKET OPERASI BEDAH PLASTIK",
+    "sales_item_type": "",
+    "item_code": "PKTD090010",
+    "item_name": "Paket Penis Enlargement - OPT DAN ANESTESI (FIXED AMOUNT)",
+    "prices": {
+      "TARIF": 50490000
+    },
+    "raw_price_text": {
+      "TARIF": "50490000"
     },
     "remarks": ""
   },
@@ -4171,16 +4321,31 @@
       "II": 150000000,
       "I, IMC, ICU, NICU, PERINA, ISOLASI": 150000000,
       "EKSEKUTIF, VIP": 150000000,
-      "SUITE": 150000000,
-      "OPT DAN ANESTESI (FIXED AMOUNT)": 98550000
+      "SUITE": 150000000
     },
     "raw_price_text": {
       "ODC/III": "150000000",
       "II": "150000000",
       "I, IMC, ICU, NICU, PERINA, ISOLASI": "150000000",
       "EKSEKUTIF, VIP": "150000000",
-      "SUITE": "150000000",
-      "OPT DAN ANESTESI (FIXED AMOUNT)": "98550000"
+      "SUITE": "150000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 13,
+    "sheet": "PAKET OPERASI BEDAH PLASTIK",
+    "section": "TARIF PAKET OPERASI BEDAH PLASTIK",
+    "sales_item_type": "",
+    "item_code": "PKTD090011",
+    "item_name": "Paket Rhinoplasty Iga - OPT DAN ANESTESI (FIXED AMOUNT)",
+    "prices": {
+      "TARIF": 98550000
+    },
+    "raw_price_text": {
+      "TARIF": "98550000"
     },
     "remarks": ""
   },
@@ -4198,16 +4363,31 @@
       "II": 165000000,
       "I, IMC, ICU, NICU, PERINA, ISOLASI": 165000000,
       "EKSEKUTIF, VIP": 165000000,
-      "SUITE": 165000000,
-      "OPT DAN ANESTESI (FIXED AMOUNT)": 103410000
+      "SUITE": 165000000
     },
     "raw_price_text": {
       "ODC/III": "165000000",
       "II": "165000000",
       "I, IMC, ICU, NICU, PERINA, ISOLASI": "165000000",
       "EKSEKUTIF, VIP": "165000000",
-      "SUITE": "165000000",
-      "OPT DAN ANESTESI (FIXED AMOUNT)": "103410000"
+      "SUITE": "165000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 13,
+    "sheet": "PAKET OPERASI BEDAH PLASTIK",
+    "section": "TARIF PAKET OPERASI BEDAH PLASTIK",
+    "sales_item_type": "",
+    "item_code": "PKTD090012",
+    "item_name": "Paket Mini Abdominoplasty (Tummy Tuck) - OPT DAN ANESTESI (FIXED AMOUNT)",
+    "prices": {
+      "TARIF": 103410000
+    },
+    "raw_price_text": {
+      "TARIF": "103410000"
     },
     "remarks": ""
   },
@@ -4225,16 +4405,31 @@
       "II": 45000000,
       "I, IMC, ICU, NICU, PERINA, ISOLASI": 45000000,
       "EKSEKUTIF, VIP": 45000000,
-      "SUITE": 45000000,
-      "OPT DAN ANESTESI (FIXED AMOUNT)": 26460000
+      "SUITE": 45000000
     },
     "raw_price_text": {
       "ODC/III": "45000000",
       "II": "45000000",
       "I, IMC, ICU, NICU, PERINA, ISOLASI": "45000000",
       "EKSEKUTIF, VIP": "45000000",
-      "SUITE": "45000000",
-      "OPT DAN ANESTESI (FIXED AMOUNT)": "26460000"
+      "SUITE": "45000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 13,
+    "sheet": "PAKET OPERASI BEDAH PLASTIK",
+    "section": "TARIF PAKET OPERASI BEDAH PLASTIK",
+    "sales_item_type": "",
+    "item_code": "PKTD090013",
+    "item_name": "Paket Blepharoplasty Atas/Bawah - OPT DAN ANESTESI (FIXED AMOUNT)",
+    "prices": {
+      "TARIF": 26460000
+    },
+    "raw_price_text": {
+      "TARIF": "26460000"
     },
     "remarks": ""
   },
@@ -4252,16 +4447,31 @@
       "II": 135000000,
       "I, IMC, ICU, NICU, PERINA, ISOLASI": 135000000,
       "EKSEKUTIF, VIP": 135000000,
-      "SUITE": 135000000,
-      "OPT DAN ANESTESI (FIXED AMOUNT)": 64260000
+      "SUITE": 135000000
     },
     "raw_price_text": {
       "ODC/III": "135000000",
       "II": "135000000",
       "I, IMC, ICU, NICU, PERINA, ISOLASI": "135000000",
       "EKSEKUTIF, VIP": "135000000",
-      "SUITE": "135000000",
-      "OPT DAN ANESTESI (FIXED AMOUNT)": "64260000"
+      "SUITE": "135000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 13,
+    "sheet": "PAKET OPERASI BEDAH PLASTIK",
+    "section": "TARIF PAKET OPERASI BEDAH PLASTIK",
+    "sales_item_type": "",
+    "item_code": "PKTD090014",
+    "item_name": "Paket Rhinoplasty Kombinasi - OPT DAN ANESTESI (FIXED AMOUNT)",
+    "prices": {
+      "TARIF": 64260000
+    },
+    "raw_price_text": {
+      "TARIF": "64260000"
     },
     "remarks": ""
   },
@@ -4279,16 +4489,31 @@
       "II": 75000000,
       "I, IMC, ICU, NICU, PERINA, ISOLASI": 75000000,
       "EKSEKUTIF, VIP": 75000000,
-      "SUITE": 75000000,
-      "OPT DAN ANESTESI (FIXED AMOUNT)": 45798750
+      "SUITE": 75000000
     },
     "raw_price_text": {
       "ODC/III": "75000000",
       "II": "75000000",
       "I, IMC, ICU, NICU, PERINA, ISOLASI": "75000000",
       "EKSEKUTIF, VIP": "75000000",
-      "SUITE": "75000000",
-      "OPT DAN ANESTESI (FIXED AMOUNT)": "45798750"
+      "SUITE": "75000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 13,
+    "sheet": "PAKET OPERASI BEDAH PLASTIK",
+    "section": "TARIF PAKET OPERASI BEDAH PLASTIK",
+    "sales_item_type": "",
+    "item_code": "PKTD090015",
+    "item_name": "Paket Eksisi Ginekomasti - OPT DAN ANESTESI (FIXED AMOUNT)",
+    "prices": {
+      "TARIF": 45798750
+    },
+    "raw_price_text": {
+      "TARIF": "45798750"
     },
     "remarks": ""
   },
@@ -4306,16 +4531,31 @@
       "II": 75000000,
       "I, IMC, ICU, NICU, PERINA, ISOLASI": 75000000,
       "EKSEKUTIF, VIP": 75000000,
-      "SUITE": 75000000,
-      "OPT DAN ANESTESI (FIXED AMOUNT)": 53190000
+      "SUITE": 75000000
     },
     "raw_price_text": {
       "ODC/III": "75000000",
       "II": "75000000",
       "I, IMC, ICU, NICU, PERINA, ISOLASI": "75000000",
       "EKSEKUTIF, VIP": "75000000",
-      "SUITE": "75000000",
-      "OPT DAN ANESTESI (FIXED AMOUNT)": "53190000"
+      "SUITE": "75000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 13,
+    "sheet": "PAKET OPERASI BEDAH PLASTIK",
+    "section": "TARIF PAKET OPERASI BEDAH PLASTIK",
+    "sales_item_type": "",
+    "item_code": "PKTD090016",
+    "item_name": "Paket Vaginoplasti - OPT DAN ANESTESI (FIXED AMOUNT)",
+    "prices": {
+      "TARIF": 53190000
+    },
+    "raw_price_text": {
+      "TARIF": "53190000"
     },
     "remarks": ""
   },
@@ -4333,16 +4573,31 @@
       "II": 30000000,
       "I, IMC, ICU, NICU, PERINA, ISOLASI": 30000000,
       "EKSEKUTIF, VIP": 30000000,
-      "SUITE": 30000000,
-      "OPT DAN ANESTESI (FIXED AMOUNT)": 18090000
+      "SUITE": 30000000
     },
     "raw_price_text": {
       "ODC/III": "30000000",
       "II": "30000000",
       "I, IMC, ICU, NICU, PERINA, ISOLASI": "30000000",
       "EKSEKUTIF, VIP": "30000000",
-      "SUITE": "30000000",
-      "OPT DAN ANESTESI (FIXED AMOUNT)": "18090000"
+      "SUITE": "30000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 13,
+    "sheet": "PAKET OPERASI BEDAH PLASTIK",
+    "section": "TARIF PAKET OPERASI BEDAH PLASTIK",
+    "sales_item_type": "",
+    "item_code": "PKTD090017",
+    "item_name": "Paket Hymenoplasty - OPT DAN ANESTESI (FIXED AMOUNT)",
+    "prices": {
+      "TARIF": 18090000
+    },
+    "raw_price_text": {
+      "TARIF": "18090000"
     },
     "remarks": ""
   },
@@ -6556,20 +6811,95 @@
     "item_code": "MATD010023",
     "item_name": "Phacoemulsifikasi I",
     "prices": {
-      "TARIF PAKET": 13500000,
-      "PERINCIAN IOL": 1015000,
-      "PERINCIAN MESIN PHACO + BHP (ALAZ000001)": 3853000,
-      "PERINCIAN MIKROSKOP MATA (ALAZ000024)": 1250000,
-      "PERINCIAN JASA DOKTER": 4900000,
-      "PERINCIAN KAMAR OPERASI": 2482000
+      "TARIF": 13500000
     },
     "raw_price_text": {
-      "TARIF PAKET": "13500000",
-      "PERINCIAN IOL": "1015000",
-      "PERINCIAN MESIN PHACO + BHP (ALAZ000001)": "3853000",
-      "PERINCIAN MIKROSKOP MATA (ALAZ000024)": "1250000",
-      "PERINCIAN JASA DOKTER": "4900000",
-      "PERINCIAN KAMAR OPERASI": "2482000"
+      "TARIF": "13500000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 15,
+    "sheet": "TIND PHACOEMULSIFIKASI",
+    "section": "TARIF PHACOEMULSIFIKASI",
+    "sales_item_type": "",
+    "item_code": "MATD010023",
+    "item_name": "Phacoemulsifikasi I - IOL",
+    "prices": {
+      "TARIF": 1015000
+    },
+    "raw_price_text": {
+      "TARIF": "1015000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 15,
+    "sheet": "TIND PHACOEMULSIFIKASI",
+    "section": "TARIF PHACOEMULSIFIKASI",
+    "sales_item_type": "",
+    "item_code": "MATD010023",
+    "item_name": "Phacoemulsifikasi I - MESIN PHACO + BHP (ALAZ000001)",
+    "prices": {
+      "TARIF": 3853000
+    },
+    "raw_price_text": {
+      "TARIF": "3853000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 15,
+    "sheet": "TIND PHACOEMULSIFIKASI",
+    "section": "TARIF PHACOEMULSIFIKASI",
+    "sales_item_type": "",
+    "item_code": "MATD010023",
+    "item_name": "Phacoemulsifikasi I - MIKROSKOP MATA (ALAZ000024)",
+    "prices": {
+      "TARIF": 1250000
+    },
+    "raw_price_text": {
+      "TARIF": "1250000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 15,
+    "sheet": "TIND PHACOEMULSIFIKASI",
+    "section": "TARIF PHACOEMULSIFIKASI",
+    "sales_item_type": "",
+    "item_code": "MATD010023",
+    "item_name": "Phacoemulsifikasi I - JASA DOKTER",
+    "prices": {
+      "TARIF": 4900000
+    },
+    "raw_price_text": {
+      "TARIF": "4900000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 15,
+    "sheet": "TIND PHACOEMULSIFIKASI",
+    "section": "TARIF PHACOEMULSIFIKASI",
+    "sales_item_type": "",
+    "item_code": "MATD010023",
+    "item_name": "Phacoemulsifikasi I - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 2482000
+    },
+    "raw_price_text": {
+      "TARIF": "2482000"
     },
     "remarks": ""
   },
@@ -6583,20 +6913,95 @@
     "item_code": "MATD010024",
     "item_name": "Phacoemulsifikasi II",
     "prices": {
-      "TARIF PAKET": 15700000,
-      "PERINCIAN IOL": 2176000,
-      "PERINCIAN MESIN PHACO + BHP (ALAZ000001)": 3853000,
-      "PERINCIAN MIKROSKOP MATA (ALAZ000024)": 1250000,
-      "PERINCIAN JASA DOKTER": 5000000,
-      "PERINCIAN KAMAR OPERASI": 3421000
+      "TARIF": 15700000
     },
     "raw_price_text": {
-      "TARIF PAKET": "15700000",
-      "PERINCIAN IOL": "2176000",
-      "PERINCIAN MESIN PHACO + BHP (ALAZ000001)": "3853000",
-      "PERINCIAN MIKROSKOP MATA (ALAZ000024)": "1250000",
-      "PERINCIAN JASA DOKTER": "5000000",
-      "PERINCIAN KAMAR OPERASI": "3421000"
+      "TARIF": "15700000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 15,
+    "sheet": "TIND PHACOEMULSIFIKASI",
+    "section": "TARIF PHACOEMULSIFIKASI",
+    "sales_item_type": "",
+    "item_code": "MATD010024",
+    "item_name": "Phacoemulsifikasi II - IOL",
+    "prices": {
+      "TARIF": 2176000
+    },
+    "raw_price_text": {
+      "TARIF": "2176000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 15,
+    "sheet": "TIND PHACOEMULSIFIKASI",
+    "section": "TARIF PHACOEMULSIFIKASI",
+    "sales_item_type": "",
+    "item_code": "MATD010024",
+    "item_name": "Phacoemulsifikasi II - MESIN PHACO + BHP (ALAZ000001)",
+    "prices": {
+      "TARIF": 3853000
+    },
+    "raw_price_text": {
+      "TARIF": "3853000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 15,
+    "sheet": "TIND PHACOEMULSIFIKASI",
+    "section": "TARIF PHACOEMULSIFIKASI",
+    "sales_item_type": "",
+    "item_code": "MATD010024",
+    "item_name": "Phacoemulsifikasi II - MIKROSKOP MATA (ALAZ000024)",
+    "prices": {
+      "TARIF": 1250000
+    },
+    "raw_price_text": {
+      "TARIF": "1250000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 15,
+    "sheet": "TIND PHACOEMULSIFIKASI",
+    "section": "TARIF PHACOEMULSIFIKASI",
+    "sales_item_type": "",
+    "item_code": "MATD010024",
+    "item_name": "Phacoemulsifikasi II - JASA DOKTER",
+    "prices": {
+      "TARIF": 5000000
+    },
+    "raw_price_text": {
+      "TARIF": "5000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 15,
+    "sheet": "TIND PHACOEMULSIFIKASI",
+    "section": "TARIF PHACOEMULSIFIKASI",
+    "sales_item_type": "",
+    "item_code": "MATD010024",
+    "item_name": "Phacoemulsifikasi II - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 3421000
+    },
+    "raw_price_text": {
+      "TARIF": "3421000"
     },
     "remarks": ""
   },
@@ -6610,20 +7015,95 @@
     "item_code": "MATD010081",
     "item_name": "Phacoemulsifikasi III",
     "prices": {
-      "TARIF PAKET": 19500000,
-      "PERINCIAN IOL": 4096000,
-      "PERINCIAN MESIN PHACO + BHP (ALAZ000001)": 3853000,
-      "PERINCIAN MIKROSKOP MATA (ALAZ000024)": 1250000,
-      "PERINCIAN JASA DOKTER": 5450000,
-      "PERINCIAN KAMAR OPERASI": 4851000
+      "TARIF": 19500000
     },
     "raw_price_text": {
-      "TARIF PAKET": "19500000",
-      "PERINCIAN IOL": "4096000",
-      "PERINCIAN MESIN PHACO + BHP (ALAZ000001)": "3853000",
-      "PERINCIAN MIKROSKOP MATA (ALAZ000024)": "1250000",
-      "PERINCIAN JASA DOKTER": "5450000",
-      "PERINCIAN KAMAR OPERASI": "4851000"
+      "TARIF": "19500000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 15,
+    "sheet": "TIND PHACOEMULSIFIKASI",
+    "section": "TARIF PHACOEMULSIFIKASI",
+    "sales_item_type": "",
+    "item_code": "MATD010081",
+    "item_name": "Phacoemulsifikasi III - IOL",
+    "prices": {
+      "TARIF": 4096000
+    },
+    "raw_price_text": {
+      "TARIF": "4096000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 15,
+    "sheet": "TIND PHACOEMULSIFIKASI",
+    "section": "TARIF PHACOEMULSIFIKASI",
+    "sales_item_type": "",
+    "item_code": "MATD010081",
+    "item_name": "Phacoemulsifikasi III - MESIN PHACO + BHP (ALAZ000001)",
+    "prices": {
+      "TARIF": 3853000
+    },
+    "raw_price_text": {
+      "TARIF": "3853000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 15,
+    "sheet": "TIND PHACOEMULSIFIKASI",
+    "section": "TARIF PHACOEMULSIFIKASI",
+    "sales_item_type": "",
+    "item_code": "MATD010081",
+    "item_name": "Phacoemulsifikasi III - MIKROSKOP MATA (ALAZ000024)",
+    "prices": {
+      "TARIF": 1250000
+    },
+    "raw_price_text": {
+      "TARIF": "1250000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 15,
+    "sheet": "TIND PHACOEMULSIFIKASI",
+    "section": "TARIF PHACOEMULSIFIKASI",
+    "sales_item_type": "",
+    "item_code": "MATD010081",
+    "item_name": "Phacoemulsifikasi III - JASA DOKTER",
+    "prices": {
+      "TARIF": 5450000
+    },
+    "raw_price_text": {
+      "TARIF": "5450000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 15,
+    "sheet": "TIND PHACOEMULSIFIKASI",
+    "section": "TARIF PHACOEMULSIFIKASI",
+    "sales_item_type": "",
+    "item_code": "MATD010081",
+    "item_name": "Phacoemulsifikasi III - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 4851000
+    },
+    "raw_price_text": {
+      "TARIF": "4851000"
     },
     "remarks": ""
   },
@@ -13135,14 +13615,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010001",
-    "item_name": "Aff Implant dengan Anestesi",
+    "item_name": "Aff Implant dengan Anestesi - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 800000,
-      "SEWA VK": 633000
+      "TARIF": 800000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "800000",
-      "SEWA VK": "633000"
+      "TARIF": "800000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 20,
+    "sheet": "TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010001",
+    "item_name": "Aff Implant dengan Anestesi - SEWA VK",
+    "prices": {
+      "TARIF": 633000
+    },
+    "raw_price_text": {
+      "TARIF": "633000"
     },
     "remarks": ""
   },
@@ -13154,14 +13649,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010002",
-    "item_name": "Eksisi Papiloma",
+    "item_name": "Eksisi Papiloma - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 1486000,
-      "SEWA VK": 1186000
+      "TARIF": 1486000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "1486000",
-      "SEWA VK": "1186000"
+      "TARIF": "1486000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 20,
+    "sheet": "TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010002",
+    "item_name": "Eksisi Papiloma - SEWA VK",
+    "prices": {
+      "TARIF": 1186000
+    },
+    "raw_price_text": {
+      "TARIF": "1186000"
     },
     "remarks": ""
   },
@@ -13173,14 +13683,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010003",
-    "item_name": "Ekstirpasi Polip Serviks",
+    "item_name": "Ekstirpasi Polip Serviks - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 975000,
-      "SEWA VK": 779000
+      "TARIF": 975000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "975000",
-      "SEWA VK": "779000"
+      "TARIF": "975000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 20,
+    "sheet": "TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010003",
+    "item_name": "Ekstirpasi Polip Serviks - SEWA VK",
+    "prices": {
+      "TARIF": 779000
+    },
+    "raw_price_text": {
+      "TARIF": "779000"
     },
     "remarks": ""
   },
@@ -13192,14 +13717,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010004",
-    "item_name": "Ekstraksi dan Pasang IUD dengan anesthesi",
+    "item_name": "Ekstraksi dan Pasang IUD dengan anesthesi - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 1092000,
-      "SEWA VK": 873000
+      "TARIF": 1092000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "1092000",
-      "SEWA VK": "873000"
+      "TARIF": "1092000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 20,
+    "sheet": "TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010004",
+    "item_name": "Ekstraksi dan Pasang IUD dengan anesthesi - SEWA VK",
+    "prices": {
+      "TARIF": 873000
+    },
+    "raw_price_text": {
+      "TARIF": "873000"
     },
     "remarks": ""
   },
@@ -13211,14 +13751,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010005",
-    "item_name": "Ekstraksi Implant dengan anesthesi",
+    "item_name": "Ekstraksi Implant dengan anesthesi - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 692000,
-      "SEWA VK": 559000
+      "TARIF": 692000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "692000",
-      "SEWA VK": "559000"
+      "TARIF": "692000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 20,
+    "sheet": "TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010005",
+    "item_name": "Ekstraksi Implant dengan anesthesi - SEWA VK",
+    "prices": {
+      "TARIF": 559000
+    },
+    "raw_price_text": {
+      "TARIF": "559000"
     },
     "remarks": ""
   },
@@ -13230,14 +13785,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010006",
-    "item_name": "Hecting Laserisasi Vagina - Perineum",
+    "item_name": "Hecting Laserisasi Vagina - Perineum - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 1601000,
-      "SEWA VK": 1279000
+      "TARIF": 1601000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "1601000",
-      "SEWA VK": "1279000"
+      "TARIF": "1601000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 20,
+    "sheet": "TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010006",
+    "item_name": "Hecting Laserisasi Vagina - Perineum - SEWA VK",
+    "prices": {
+      "TARIF": 1279000
+    },
+    "raw_price_text": {
+      "TARIF": "1279000"
     },
     "remarks": ""
   },
@@ -13249,14 +13819,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010007",
-    "item_name": "Hecting Robekan Serviks / Forniks",
+    "item_name": "Hecting Robekan Serviks / Forniks - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 1601000,
-      "SEWA VK": 1279000
+      "TARIF": 1601000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "1601000",
-      "SEWA VK": "1279000"
+      "TARIF": "1601000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 20,
+    "sheet": "TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010007",
+    "item_name": "Hecting Robekan Serviks / Forniks - SEWA VK",
+    "prices": {
+      "TARIF": 1279000
+    },
+    "raw_price_text": {
+      "TARIF": "1279000"
     },
     "remarks": ""
   },
@@ -13268,14 +13853,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010008",
-    "item_name": "Hidrotubasi/Chromotubasi",
+    "item_name": "Hidrotubasi/Chromotubasi - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 1557000,
-      "SEWA VK": 1244000
+      "TARIF": 1557000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "1557000",
-      "SEWA VK": "1244000"
+      "TARIF": "1557000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 20,
+    "sheet": "TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010008",
+    "item_name": "Hidrotubasi/Chromotubasi - SEWA VK",
+    "prices": {
+      "TARIF": 1244000
+    },
+    "raw_price_text": {
+      "TARIF": "1244000"
     },
     "remarks": ""
   },
@@ -13287,14 +13887,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010009",
-    "item_name": "Hymenotomi",
+    "item_name": "Hymenotomi - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 1951000,
-      "SEWA VK": 1565000
+      "TARIF": 1951000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "1951000",
-      "SEWA VK": "1565000"
+      "TARIF": "1951000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 20,
+    "sheet": "TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010009",
+    "item_name": "Hymenotomi - SEWA VK",
+    "prices": {
+      "TARIF": 1565000
+    },
+    "raw_price_text": {
+      "TARIF": "1565000"
     },
     "remarks": ""
   },
@@ -13306,14 +13921,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010010",
-    "item_name": "Kauterisasi Kondiloma Akuminata",
+    "item_name": "Kauterisasi Kondiloma Akuminata - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 1557000,
-      "SEWA VK": 1244000
+      "TARIF": 1557000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "1557000",
-      "SEWA VK": "1244000"
+      "TARIF": "1557000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 20,
+    "sheet": "TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010010",
+    "item_name": "Kauterisasi Kondiloma Akuminata - SEWA VK",
+    "prices": {
+      "TARIF": 1244000
+    },
+    "raw_price_text": {
+      "TARIF": "1244000"
     },
     "remarks": ""
   },
@@ -13325,14 +13955,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010011",
-    "item_name": "Kuretase",
+    "item_name": "Kuretase - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 2215000,
-      "SEWA VK": 1773000
+      "TARIF": 2215000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "2215000",
-      "SEWA VK": "1773000"
+      "TARIF": "2215000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 20,
+    "sheet": "TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010011",
+    "item_name": "Kuretase - SEWA VK",
+    "prices": {
+      "TARIF": 1773000
+    },
+    "raw_price_text": {
+      "TARIF": "1773000"
     },
     "remarks": ""
   },
@@ -13344,14 +13989,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010012",
-    "item_name": "Manual Placenta",
+    "item_name": "Manual Placenta - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 1557000,
-      "SEWA VK": 1244000
+      "TARIF": 1557000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "1557000",
-      "SEWA VK": "1244000"
+      "TARIF": "1557000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 20,
+    "sheet": "TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010012",
+    "item_name": "Manual Placenta - SEWA VK",
+    "prices": {
+      "TARIF": 1244000
+    },
+    "raw_price_text": {
+      "TARIF": "1244000"
     },
     "remarks": ""
   },
@@ -13363,14 +14023,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010013",
-    "item_name": "Pasan dan Aff Implant dengan Anestesi",
+    "item_name": "Pasan dan Aff Implant dengan Anestesi - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 800000,
-      "SEWA VK": 633000
+      "TARIF": 800000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "800000",
-      "SEWA VK": "633000"
+      "TARIF": "800000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 20,
+    "sheet": "TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010013",
+    "item_name": "Pasan dan Aff Implant dengan Anestesi - SEWA VK",
+    "prices": {
+      "TARIF": 633000
+    },
+    "raw_price_text": {
+      "TARIF": "633000"
     },
     "remarks": ""
   },
@@ -13382,14 +14057,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010014",
-    "item_name": "Pasang dan Aff IUD bersama tindakan lain",
+    "item_name": "Pasang dan Aff IUD bersama tindakan lain - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 1951000,
-      "SEWA VK": 1565000
+      "TARIF": 1951000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "1951000",
-      "SEWA VK": "1565000"
+      "TARIF": "1951000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 20,
+    "sheet": "TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010014",
+    "item_name": "Pasang dan Aff IUD bersama tindakan lain - SEWA VK",
+    "prices": {
+      "TARIF": 1565000
+    },
+    "raw_price_text": {
+      "TARIF": "1565000"
     },
     "remarks": ""
   },
@@ -13401,14 +14091,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010015",
-    "item_name": "Pasang Implant dengan Anestesi",
+    "item_name": "Pasang Implant dengan Anestesi - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 800000,
-      "SEWA VK": 633000
+      "TARIF": 800000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "800000",
-      "SEWA VK": "633000"
+      "TARIF": "800000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 20,
+    "sheet": "TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010015",
+    "item_name": "Pasang Implant dengan Anestesi - SEWA VK",
+    "prices": {
+      "TARIF": 633000
+    },
+    "raw_price_text": {
+      "TARIF": "633000"
     },
     "remarks": ""
   },
@@ -13420,14 +14125,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010016",
-    "item_name": "Pasang IUD dengan Anestesi",
+    "item_name": "Pasang IUD dengan Anestesi - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 692000,
-      "SEWA VK": 559000
+      "TARIF": 692000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "692000",
-      "SEWA VK": "559000"
+      "TARIF": "692000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 20,
+    "sheet": "TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010016",
+    "item_name": "Pasang IUD dengan Anestesi - SEWA VK",
+    "prices": {
+      "TARIF": 559000
+    },
+    "raw_price_text": {
+      "TARIF": "559000"
     },
     "remarks": ""
   },
@@ -13439,14 +14159,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010017",
-    "item_name": "Pungsi Kavum Douglasi",
+    "item_name": "Pungsi Kavum Douglasi - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 1557000,
-      "SEWA VK": 1244000
+      "TARIF": 1557000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "1557000",
-      "SEWA VK": "1244000"
+      "TARIF": "1557000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 20,
+    "sheet": "TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010017",
+    "item_name": "Pungsi Kavum Douglasi - SEWA VK",
+    "prices": {
+      "TARIF": 1244000
+    },
+    "raw_price_text": {
+      "TARIF": "1244000"
     },
     "remarks": ""
   },
@@ -13458,14 +14193,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010018",
-    "item_name": "Repair Laserisasi Persalinan",
+    "item_name": "Repair Laserisasi Persalinan - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 2859000,
-      "SEWA VK": 2296000
+      "TARIF": 2859000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "2859000",
-      "SEWA VK": "2296000"
+      "TARIF": "2859000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 20,
+    "sheet": "TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010018",
+    "item_name": "Repair Laserisasi Persalinan - SEWA VK",
+    "prices": {
+      "TARIF": 2296000
+    },
+    "raw_price_text": {
+      "TARIF": "2296000"
     },
     "remarks": ""
   },
@@ -13477,14 +14227,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010019",
-    "item_name": "Induksi Persalinan",
+    "item_name": "Induksi Persalinan - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 1055000,
-      "SEWA VK": 846000
+      "TARIF": 1055000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "1055000",
-      "SEWA VK": "846000"
+      "TARIF": "1055000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 20,
+    "sheet": "TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010019",
+    "item_name": "Induksi Persalinan - SEWA VK",
+    "prices": {
+      "TARIF": 846000
+    },
+    "raw_price_text": {
+      "TARIF": "846000"
     },
     "remarks": ""
   },
@@ -13496,14 +14261,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010032",
-    "item_name": "Repair Perineum Ringan",
+    "item_name": "Repair Perineum Ringan - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 1256000,
-      "SEWA VK": 1003200
+      "TARIF": 1256000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "1256000",
-      "SEWA VK": "1003200"
+      "TARIF": "1256000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 20,
+    "sheet": "TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010032",
+    "item_name": "Repair Perineum Ringan - SEWA VK",
+    "prices": {
+      "TARIF": 1003200
+    },
+    "raw_price_text": {
+      "TARIF": "1003200"
     },
     "remarks": ""
   },
@@ -13515,14 +14295,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010033",
-    "item_name": "Repair Perineum Sedang",
+    "item_name": "Repair Perineum Sedang - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 1570000,
-      "SEWA VK": 1254000
+      "TARIF": 1570000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "1570000",
-      "SEWA VK": "1254000"
+      "TARIF": "1570000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 20,
+    "sheet": "TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010033",
+    "item_name": "Repair Perineum Sedang - SEWA VK",
+    "prices": {
+      "TARIF": 1254000
+    },
+    "raw_price_text": {
+      "TARIF": "1254000"
     },
     "remarks": ""
   },
@@ -13534,14 +14329,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010034",
-    "item_name": "Repair Perineum Besar",
+    "item_name": "Repair Perineum Besar - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 1950000,
-      "SEWA VK": 1504800
+      "TARIF": 1950000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "1950000",
-      "SEWA VK": "1504800"
+      "TARIF": "1950000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bintaro",
+    "file": "Buku Tarif Mitra Keluarga Bintaro 2027.xlsx",
+    "page": 20,
+    "sheet": "TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010034",
+    "item_name": "Repair Perineum Besar - SEWA VK",
+    "prices": {
+      "TARIF": 1504800
+    },
+    "raw_price_text": {
+      "TARIF": "1504800"
     },
     "remarks": ""
   },

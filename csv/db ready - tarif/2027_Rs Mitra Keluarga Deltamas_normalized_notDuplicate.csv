@@ -51,25 +51,25 @@ Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA 
 Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA VISIT RAWAT INAP;Konsultasi Sub Spesialis Atau Konsultan;ISOLASI;2027;312000
 Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA VISIT RAWAT INAP;Konsultasi Intensive Care;ICU;2027;441000
 Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA VISIT RAWAT INAP;Konsultasi Intensive Care;NICU;2027;441000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Umum;POLI;2027;135000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi IGD;POLI;2027;160000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Ahli Gizi;POLI;2027;42000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Laktasi;POLI;2027;351000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Spesialis;POLI;2027;200000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Sub Spesialis;POLI;2027;275000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Dokter Gigi Umum;POLI;2027;135000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Bidan;POLI;2027;12000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Psikologi Per Jam;POLI;2027;217000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Dokter Gigi Spesialis;POLI;2027;200000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Dokter Gigi Spesialis Oncalldi IGD;POLI;2027;265000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Dokter Umum MCU;POLI;2027;132000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Spesialis Oncall Di IGD;POLI;2027;265000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Telekonsultasi Spesialis;POLI;2027;133000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Dokter Spesialis MCU;POLI;2027;187000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Telekonsultasi Dokter Umum;POLI;2027;57000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Telekonsultasi Dokter Spesialis;POLI;2027;171000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Spesialis Oncall Di IGD (Mn);POLI;2027;454000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Spesialis Oncall Di IGD (Os);POLI;2027;454000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Umum - Poli;UMUM/NON-KELAS;2027;135000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi IGD - Poli;UMUM/NON-KELAS;2027;160000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Ahli Gizi - Poli;UMUM/NON-KELAS;2027;42000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Laktasi - Poli;UMUM/NON-KELAS;2027;351000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Spesialis - Poli;UMUM/NON-KELAS;2027;200000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Sub Spesialis - Poli;UMUM/NON-KELAS;2027;275000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Dokter Gigi Umum - Poli;UMUM/NON-KELAS;2027;135000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Bidan - Poli;UMUM/NON-KELAS;2027;12000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Psikologi Per Jam - Poli;UMUM/NON-KELAS;2027;217000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Dokter Gigi Spesialis - Poli;UMUM/NON-KELAS;2027;200000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Dokter Gigi Spesialis Oncalldi IGD - Poli;UMUM/NON-KELAS;2027;265000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Dokter Umum MCU - Poli;UMUM/NON-KELAS;2027;132000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Spesialis Oncall Di IGD - Poli;UMUM/NON-KELAS;2027;265000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Telekonsultasi Spesialis - Poli;UMUM/NON-KELAS;2027;133000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Dokter Spesialis MCU - Poli;UMUM/NON-KELAS;2027;187000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Telekonsultasi Dokter Umum - Poli;UMUM/NON-KELAS;2027;57000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Telekonsultasi Dokter Spesialis - Poli;UMUM/NON-KELAS;2027;171000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Spesialis Oncall Di IGD (Mn) - Poli;UMUM/NON-KELAS;2027;454000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Spesialis Oncall Di IGD (Os) - Poli;UMUM/NON-KELAS;2027;454000
 Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA DOKTER FORENSIK;Visum Et Repertum Dokter Forensik;SUITE;2027;567000
 Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA DOKTER FORENSIK;Visum Et Repertum Dokter Forensik;EXECUTIVE;2027;567000
 Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA DOKTER FORENSIK;Visum Et Repertum Dokter Forensik;I;2027;567000
@@ -80,7 +80,7 @@ Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA 
 Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA DOKTER FORENSIK;Visum Et Repertum Dokter Forensik;PERINA;2027;567000
 Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA DOKTER FORENSIK;Visum Et Repertum Dokter Forensik;NICU;2027;567000
 Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA DOKTER FORENSIK;Visum Et Repertum Dokter Forensik;ISOLASI;2027;567000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA DOKTER FORENSIK;Visum Et Repertum Dokter Forensik;POLI;2027;567000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA DOKTER FORENSIK;Visum Et Repertum Dokter Forensik - Poli;UMUM/NON-KELAS;2027;567000
 Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF OPERASI - JASA DOKTER OPERATOR;Kecil;SUITE;2027;6395000
 Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF OPERASI - JASA DOKTER OPERATOR;Kecil;EXECUTIVE;2027;5921000
 Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF OPERASI - JASA DOKTER OPERATOR;Kecil;I & R.KHUSUS;2027;5022000
@@ -241,48 +241,48 @@ Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF PERSALINAN - SEWA RUANG BERSALIN;Kam
 Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF PERSALINAN - SEWA RUANG BERSALIN;Kamar Bersalin;I/R. KHUSUS;2027;1014000
 Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF PERSALINAN - SEWA RUANG BERSALIN;Kamar Bersalin;II;2027;762000
 Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF PERSALINAN - SEWA RUANG BERSALIN;Kamar Bersalin;III;2027;725000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstraksi Dan Pasang IUD;JASA DOKTER OBSGYN;2027;1496000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstraksi Dan Pasang IUD;JASA DOKTER ANESTHESI;2027;495000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstraksi Dan Pasang IUD;RUANG VK;2027;850000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstraksi IUD;JASA DOKTER OBSGYN;2027;1138000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstraksi IUD;JASA DOKTER ANESTHESI;2027;384000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstraksi IUD;RUANG VK;2027;850000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hidrotubasi/ Chromotubasi;JASA DOKTER OBSGYN;2027;1063000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hidrotubasi/ Chromotubasi;JASA DOKTER ANESTHESI;2027;359000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hidrotubasi/ Chromotubasi;RUANG VK;2027;850000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Himenektomi;JASA DOKTER OBSGYN;2027;1224000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Himenektomi;JASA DOKTER ANESTHESI;2027;408000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Himenektomi;RUANG VK;2027;850000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Manual Plasenta;JASA DOKTER OBSGYN;2027;1261000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Manual Plasenta;JASA DOKTER ANESTHESI;2027;421000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Manual Plasenta;RUANG VK;2027;850000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Pasang IUD;JASA DOKTER OBSGYN;2027;1138000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Pasang IUD;JASA DOKTER ANESTHESI;2027;384000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Pasang IUD;RUANG VK;2027;850000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Repair Laserasi Persalinan;JASA DOKTER OBSGYN;2027;1459000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Repair Laserasi Persalinan;JASA DOKTER ANESTHESI;2027;495000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Repair Laserasi Persalinan;RUANG VK;2027;850000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hecting Laserasi Vagina Atau Perineum;JASA DOKTER OBSGYN;2027;1892000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hecting Laserasi Vagina Atau Perineum;JASA DOKTER ANESTHESI;2027;631000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hecting Laserasi Vagina Atau Perineum;RUANG VK;2027;850000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hecting Ruptur Portio;JASA DOKTER OBSGYN;2027;1459000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hecting Ruptur Portio;JASA DOKTER ANESTHESI;2027;495000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hecting Ruptur Portio;RUANG VK;2027;850000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Insisi Kista Bartholini;JASA DOKTER OBSGYN;2027;1459000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Insisi Kista Bartholini;JASA DOKTER ANESTHESI;2027;495000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Insisi Kista Bartholini;RUANG VK;2027;850000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Eksisi Granulasi;JASA DOKTER OBSGYN;2027;1459000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Eksisi Granulasi;JASA DOKTER ANESTHESI;2027;495000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Eksisi Granulasi;RUANG VK;2027;850000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstirpasi Myom Geburt;JASA DOKTER OBSGYN;2027;1459000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstirpasi Myom Geburt;JASA DOKTER ANESTHESI;2027;495000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstirpasi Myom Geburt;RUANG VK;2027;850000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Evakuasi Hematoma Vulva;JASA DOKTER OBSGYN;2027;1459000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Evakuasi Hematoma Vulva;JASA DOKTER ANESTHESI;2027;495000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Evakuasi Hematoma Vulva;RUANG VK;2027;850000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Biopsi Portio;JASA DOKTER OBSGYN;2027;1994000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Biopsi Portio;JASA DOKTER ANESTHESI;2027;699000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Biopsi Portio;RUANG VK;2027;850000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstraksi Dan Pasang IUD - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;1496000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstraksi Dan Pasang IUD - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;495000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstraksi Dan Pasang IUD - Ruang VK;UMUM/NON-KELAS;2027;850000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstraksi IUD - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;1138000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstraksi IUD - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;384000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstraksi IUD - Ruang VK;UMUM/NON-KELAS;2027;850000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hidrotubasi/ Chromotubasi - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;1063000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hidrotubasi/ Chromotubasi - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;359000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hidrotubasi/ Chromotubasi - Ruang VK;UMUM/NON-KELAS;2027;850000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Himenektomi - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;1224000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Himenektomi - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;408000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Himenektomi - Ruang VK;UMUM/NON-KELAS;2027;850000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Manual Plasenta - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;1261000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Manual Plasenta - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;421000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Manual Plasenta - Ruang VK;UMUM/NON-KELAS;2027;850000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Pasang IUD - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;1138000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Pasang IUD - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;384000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Pasang IUD - Ruang VK;UMUM/NON-KELAS;2027;850000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Repair Laserasi Persalinan - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;1459000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Repair Laserasi Persalinan - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;495000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Repair Laserasi Persalinan - Ruang VK;UMUM/NON-KELAS;2027;850000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hecting Laserasi Vagina Atau Perineum - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;1892000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hecting Laserasi Vagina Atau Perineum - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;631000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hecting Laserasi Vagina Atau Perineum - Ruang VK;UMUM/NON-KELAS;2027;850000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hecting Ruptur Portio - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;1459000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hecting Ruptur Portio - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;495000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hecting Ruptur Portio - Ruang VK;UMUM/NON-KELAS;2027;850000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Insisi Kista Bartholini - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;1459000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Insisi Kista Bartholini - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;495000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Insisi Kista Bartholini - Ruang VK;UMUM/NON-KELAS;2027;850000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Eksisi Granulasi - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;1459000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Eksisi Granulasi - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;495000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Eksisi Granulasi - Ruang VK;UMUM/NON-KELAS;2027;850000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstirpasi Myom Geburt - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;1459000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstirpasi Myom Geburt - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;495000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstirpasi Myom Geburt - Ruang VK;UMUM/NON-KELAS;2027;850000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Evakuasi Hematoma Vulva - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;1459000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Evakuasi Hematoma Vulva - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;495000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Evakuasi Hematoma Vulva - Ruang VK;UMUM/NON-KELAS;2027;850000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Biopsi Portio - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;1994000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Biopsi Portio - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;699000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Biopsi Portio - Ruang VK;UMUM/NON-KELAS;2027;850000
 Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF PEMAKAIAN ALAT DI RUANG OPERASI - OK-LAPARASKOPI TANPA DISSECTOR;Laparaskopi Tanpa Dissector Obgyn;SUITE;2027;4685000
 Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF PEMAKAIAN ALAT DI RUANG OPERASI - OK-LAPARASKOPI TANPA DISSECTOR;Laparaskopi Tanpa Dissector Obgyn;EXECUTIVE;2027;4685000
 Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF PEMAKAIAN ALAT DI RUANG OPERASI - OK-LAPARASKOPI TANPA DISSECTOR;Laparaskopi Tanpa Dissector Obgyn;KELAS I & R.KHUSUS;2027;4685000
@@ -1910,621 +1910,621 @@ Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK MATA;Ganti Verban Kecil;UMUM/
 Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK MATA;Ganti Verban Sedang;UMUM/NON-KELAS;2027;316000
 Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK MATA;Ganti Verban Besar;UMUM/NON-KELAS;2027;403000
 Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK MATA;Insisi Abses Palpebra;UMUM/NON-KELAS;2027;1277000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Premedikasi;TARIF TOTAL;2027;323000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Premedikasi;TARIF TINDAKAN;2027;209950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Premedikasi;TARIF SEWA ALAT;2027;113050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Labial Veneering Composite;TARIF TOTAL;2027;1187000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Labial Veneering Composite;TARIF TINDAKAN;2027;771550
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Labial Veneering Composite;TARIF SEWA ALAT;2027;415450
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Labial Veneering Porcelain;TARIF TOTAL;2027;4975000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Labial Veneering Porcelain;TARIF TINDAKAN;2027;3233750
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Labial Veneering Porcelain;TARIF SEWA ALAT;2027;1741250
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Glass Ionomer Cement Kecil;TARIF TOTAL;2027;555000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Glass Ionomer Cement Kecil;TARIF TINDAKAN;2027;360750
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Glass Ionomer Cement Kecil;TARIF SEWA ALAT;2027;194250
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Glass Ionomer Cement Besar;TARIF TOTAL;2027;611000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Glass Ionomer Cement Besar;TARIF TINDAKAN;2027;397150
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Glass Ionomer Cement Besar;TARIF SEWA ALAT;2027;213850
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Light Curing Composite Resin Kecil;TARIF TOTAL;2027;611000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Light Curing Composite Resin Kecil;TARIF TINDAKAN;2027;397150
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Light Curing Composite Resin Kecil;TARIF SEWA ALAT;2027;213850
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Light Curing Composite Resin Besar Tipei;TARIF TOTAL;2027;899000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Light Curing Composite Resin Besar Tipei;TARIF TINDAKAN;2027;584350
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Light Curing Composite Resin Besar Tipei;TARIF SEWA ALAT;2027;314650
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Kontrol/ Review Post Surgery;TARIF TOTAL;2027;421000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Kontrol/ Review Post Surgery;TARIF TINDAKAN;2027;273650
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Kontrol/ Review Post Surgery;TARIF SEWA ALAT;2027;147350
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Home Bleaching Ra + Rb;TARIF TOTAL;2027;3675000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Home Bleaching Ra + Rb;TARIF TINDAKAN;2027;2388750
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Home Bleaching Ra + Rb;TARIF SEWA ALAT;2027;1286250
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;In Office Bleaching Ra + Rb;TARIF TOTAL;2027;4200000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;In Office Bleaching Ra + Rb;TARIF TINDAKAN;2027;2730000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat In Office Bleaching Ra + Rb;TARIF SEWA ALAT;2027;1470000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Simple;TARIF TOTAL;2027;460000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Simple;TARIF TINDAKAN;2027;299000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Perawatan Saluran Akar Simple;TARIF SEWA ALAT;2027;161000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Kompleks;TARIF TOTAL;2027;541000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Kompleks;TARIF TINDAKAN;2027;351650
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Perawatan Saluran Akar Kompleks;TARIF SEWA ALAT;2027;189350
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pulp Capping;TARIF TOTAL;2027;572000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pulp Capping;TARIF TINDAKAN;2027;371800
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Pulp Capping;TARIF SEWA ALAT;2027;200200
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Fiber Post Sp;TARIF TOTAL;2027;759000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Fiber Post Sp;TARIF TINDAKAN;2027;493350
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Fiber Post Sp;TARIF SEWA ALAT;2027;265650
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Devitalisasi/ Depulpin;TARIF TOTAL;2027;424000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Devitalisasi/ Depulpin;TARIF TINDAKAN;2027;275600
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Devitalisasi/ Depulpin;TARIF SEWA ALAT;2027;148400
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pulpotomi;TARIF TOTAL;2027;837000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pulpotomi;TARIF TINDAKAN;2027;544050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Pulpotomi;TARIF SEWA ALAT;2027;292950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pin Ready Made;TARIF TOTAL;2027;656000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pin Ready Made;TARIF TINDAKAN;2027;426400
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Pin Ready Made;TARIF SEWA ALAT;2027;229600
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Occlusal Adjustment Sp;TARIF TOTAL;2027;312000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Occlusal Adjustment Sp;TARIF TINDAKAN;2027;202800
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Occlusal Adjustment Sp;TARIF SEWA ALAT;2027;109200
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Root Canal Treatment Tooth 1,2,3/ Visitsp;TARIF TOTAL;2027;734000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Root Canal Treatment Tooth 1,2,3/ Visitsp;TARIF TINDAKAN;2027;477100
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Root Canal Treatment Tooth 1,2,3/ Visitsp;TARIF SEWA ALAT;2027;256900
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Root Canal Treatment Tooth 4,5/ Visit Sp;TARIF TOTAL;2027;924000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Root Canal Treatment Tooth 4,5/ Visit Sp;TARIF TINDAKAN;2027;600600
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Root Canal Treatment Tooth 4,5/ Visit Sp;TARIF SEWA ALAT;2027;323400
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Root Canal Treatment Tooth 6,7,8/ Visitsp;TARIF TOTAL;2027;924000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Root Canal Treatment Tooth 6,7,8/ Visitsp;TARIF TINDAKAN;2027;600600
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Root Canal Treatment Tooth 6,7,8/ Visitsp;TARIF SEWA ALAT;2027;323400
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Retreatment PSA;TARIF TOTAL;2027;454000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Retreatment PSA;TARIF TINDAKAN;2027;295100
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Retreatment PSA;TARIF SEWA ALAT;2027;158900
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pengisian Saluran Akar Posterior;TARIF TOTAL;2027;667000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pengisian Saluran Akar Posterior;TARIF TINDAKAN;2027;433550
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Pengisian Saluran Akar Posterior;TARIF SEWA ALAT;2027;233450
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pengisian Saluran Akar Anterior;TARIF TOTAL;2027;576000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pengisian Saluran Akar Anterior;TARIF TINDAKAN;2027;374400
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Pengisian Saluran Akar Anterior;TARIF SEWA ALAT;2027;201600
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Inlay Composite;TARIF TOTAL;2027;3565000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Inlay Composite;TARIF TINDAKAN;2027;2317250
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Inlay Composite;TARIF SEWA ALAT;2027;1247750
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Apeks Reseksi Dengan Bonegraft;TARIF TOTAL;2027;4680000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Apeks Reseksi Dengan Bonegraft;TARIF TINDAKAN;2027;3042000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Apeks Reseksi Dengan Bonegraft;TARIF SEWA ALAT;2027;1638000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pencabutan Dengan Anestesi Zalf/ Spray (Gigi Susu);TARIF TOTAL;2027;335000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pencabutan Dengan Anestesi Zalf/ Spray (Gigi Susu);TARIF TINDAKAN;2027;217750
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Pencabutan Dengan Anestesi Zalf/ Spray (Gigi Susu);TARIF SEWA ALAT;2027;117250
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pencabutan Dengan Anestesi Injeksi (Gigisusu);TARIF TOTAL;2027;483000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pencabutan Dengan Anestesi Injeksi (Gigisusu);TARIF TINDAKAN;2027;313950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Pencabutan Dengan Anestesi Injeksi (Gigisusu);TARIF SEWA ALAT;2027;169050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pencabutan Gigi Permanen;TARIF TOTAL;2027;700000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pencabutan Gigi Permanen;TARIF TINDAKAN;2027;455000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Pencabutan Gigi Permanen;TARIF SEWA ALAT;2027;245000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pencabutan Gigi Dengan Komplikasi Gradei;TARIF TOTAL;2027;1257000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pencabutan Gigi Dengan Komplikasi Gradei;TARIF TINDAKAN;2027;817050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Pencabutan Gigi Dengan Komplikasi Gradei;TARIF SEWA ALAT;2027;439950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Odontektomi Sederhana;TARIF TOTAL;2027;2820000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Odontektomi Sederhana;TARIF TINDAKAN;2027;1833000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Odontektomi Sederhana;TARIF SEWA ALAT;2027;987000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Odontektomi Sulit;TARIF TOTAL;2027;5253000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Odontektomi Sulit;TARIF TINDAKAN;2027;3414450
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Odontektomi Sulit;TARIF SEWA ALAT;2027;1838550
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Alveolektomi Per Regio;TARIF TOTAL;2027;2023000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Alveolektomi Per Regio;TARIF TINDAKAN;2027;1314950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Alveolektomi Per Regio;TARIF SEWA ALAT;2027;708050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Apeks Reseksi (Per Gigi);TARIF TOTAL;2027;3622000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Apeks Reseksi (Per Gigi);TARIF TINDAKAN;2027;2354300
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Apex Reseksi Per Gigi;TARIF SEWA ALAT;2027;1267700
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ekstirpasi Mucocele/ Ranula Sp;TARIF TOTAL;2027;3699000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ekstirpasi Mucocele/ Ranula Sp;TARIF TINDAKAN;2027;2404350
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Ekstirpasi Mucocele/ Ranula Sp;TARIF SEWA ALAT;2027;1294650
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Flap (2-3 Gigi);TARIF TOTAL;2027;3900000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Flap (2-3 Gigi);TARIF TINDAKAN;2027;2535000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Flap (2-3 Gigi);TARIF SEWA ALAT;2027;1365000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Splint Relaksasi Atau Guard;TARIF TOTAL;2027;2692000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Splint Relaksasi Atau Guard;TARIF TINDAKAN;2027;1749800
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Splint Relaksasi Atau Guard;TARIF SEWA ALAT;2027;942200
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Enukleasi Kista;TARIF TOTAL;2027;7174000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Enukleasi Kista;TARIF TINDAKAN;2027;4663100
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Enukleasi Kista;TARIF SEWA ALAT;2027;2510900
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Reposisi Dan Fiksasi (Per Rahang);TARIF TOTAL;2027;3622000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Reposisi Dan Fiksasi (Per Rahang);TARIF TINDAKAN;2027;2354300
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Reposisi Dan Fiksasi (Per Rahang);TARIF SEWA ALAT;2027;1267700
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Eksisi Tumor;TARIF TOTAL;2027;6343000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Eksisi Tumor;TARIF TINDAKAN;2027;4122950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Eksisi Tumor;TARIF SEWA ALAT;2027;2220050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Windowing;TARIF TOTAL;2027;3280000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Windowing;TARIF TINDAKAN;2027;2132000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Windowing;TARIF SEWA ALAT;2027;1148000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Bone Graft + Bahan;TARIF TOTAL;2027;8969000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Bone Graft + Bahan;TARIF TINDAKAN;2027;5829850
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Bone Graft + Bahan;TARIF SEWA ALAT;2027;3139150
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Gingivektomi Simple Sp;TARIF TOTAL;2027;2117000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Gingivektomi Simple Sp;TARIF TINDAKAN;2027;1376050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Gingivektomi Simple Sp;TARIF SEWA ALAT;2027;740950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Operkulektomi;TARIF TOTAL;2027;1642000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Operkulektomi;TARIF TINDAKAN;2027;1067300
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Operkulektomi;TARIF SEWA ALAT;2027;574700
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sinus Lift;TARIF TOTAL;2027;11637000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sinus Lift;TARIF TINDAKAN;2027;7564050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Sinus Lift;TARIF SEWA ALAT;2027;4072950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Kontrol Splint;TARIF TOTAL;2027;1025000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Kontrol Splint;TARIF TINDAKAN;2027;666250
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Kontrol Splint;TARIF SEWA ALAT;2027;358750
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Penjahitan Luka;TARIF TOTAL;2027;988000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Penjahitan Luka;TARIF TINDAKAN;2027;642200
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Penjahitan Luka;TARIF SEWA ALAT;2027;345800
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Insisi/ Extirpasi/ Eksisi;TARIF TOTAL;2027;2228000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Insisi/ Extirpasi/ Eksisi;TARIF TINDAKAN;2027;1448200
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Insisi/ Extirpasi/ Eksisi;TARIF SEWA ALAT;2027;779800
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Hemiseksi;TARIF TOTAL;2027;2563000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Hemiseksi;TARIF TINDAKAN;2027;1665950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Hemiseksi;TARIF SEWA ALAT;2027;897050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Vestibuloplasty Per Regio;TARIF TOTAL;2027;2692000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Vestibuloplasty Per Regio;TARIF TINDAKAN;2027;1749800
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Vestibuloplasty Per Regio;TARIF SEWA ALAT;2027;942200
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Reposisi Dislokasi TMJ;TARIF TOTAL;2027;1692000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Reposisi Dislokasi TMJ;TARIF TINDAKAN;2027;1099800
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Reposisi Dislokasi TMJ;TARIF SEWA ALAT;2027;592200
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;End Block Reseksi;TARIF TOTAL;2027;12812000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;End Block Reseksi;TARIF TINDAKAN;2027;8327800
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat End Block Reseksi;TARIF SEWA ALAT;2027;4484200
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Tiruan Implant Nobell;TARIF TOTAL;2027;27850000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Tiruan Implant Nobell;TARIF TINDAKAN;2027;18102500
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Tiruan Implant Nobell;TARIF SEWA ALAT;2027;9747500
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Angkat Wire/ Aschbar;TARIF TOTAL;2027;964000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Angkat Wire/ Aschbar;TARIF TINDAKAN;2027;626600
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Angkat Wire/ Aschbar;TARIF SEWA ALAT;2027;337400
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Insisi/ Abses Intra Oral;TARIF TOTAL;2027;1411000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Insisi/ Abses Intra Oral;TARIF TINDAKAN;2027;917150
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Insisi/ Abses Intra Oral;TARIF SEWA ALAT;2027;493850
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Acrylic Lepasan Sederhana (Plat + 1 Gigi);TARIF TOTAL;2027;3404000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Acrylic Lepasan Sederhana (Plat + 1 Gigi);TARIF TINDAKAN;2027;2212600
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Acrylic Lepasan Sederhana (Plat + 1 Gigi);TARIF SEWA ALAT;2027;1191400
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Acrylic Lepasan Penambahan Elemen Gigi Per Elemen;TARIF TOTAL;2027;418000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Acrylic Lepasan Penambahan Elemen Gigi Per Elemen;TARIF TINDAKAN;2027;271700
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Acrylic Lepasan Penambahan Elemen Gigi Per Elemen;TARIF SEWA ALAT;2027;146300
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Metal Frame Dan Valplast (Plat + 1 Gigi);TARIF TOTAL;2027;5740000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Metal Frame Dan Valplast (Plat + 1 Gigi);TARIF TINDAKAN;2027;3731000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Metal Frame Dan Valplast (Plat + 1 Gigi);TARIF SEWA ALAT;2027;2009000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Metal Frame Dan Valplast Sulit (Plat + 1GIGI);TARIF TOTAL;2027;8104000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Metal Frame Dan Valplast Sulit (Plat + 1GIGI);TARIF TINDAKAN;2027;5267600
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Metal Frame Dan Valplast Sulit (Plat + 1GIGI);TARIF SEWA ALAT;2027;2836400
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Gigi Tiruan Val Plast/ Flexi;TARIF TOTAL;2027;4857000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Gigi Tiruan Val Plast/ Flexi;TARIF TINDAKAN;2027;3157050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Gigi Tiruan Val Plast/ Flexi;TARIF SEWA ALAT;2027;1699950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;All Acrylic;TARIF TOTAL;2027;2500000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;All Acrylic;TARIF TINDAKAN;2027;1625000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat All Acrylic;TARIF SEWA ALAT;2027;875000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;All Porcelain;TARIF TOTAL;2027;5478000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;All Porcelain;TARIF TINDAKAN;2027;3560700
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat All Porcelain;TARIF SEWA ALAT;2027;1917300
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Metal Porcelain;TARIF TOTAL;2027;4742000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Metal Porcelain;TARIF TINDAKAN;2027;3082300
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Metal Porcelain;TARIF SEWA ALAT;2027;1659700
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Crown Zirconia;TARIF TOTAL;2027;8946000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Crown Zirconia;TARIF TINDAKAN;2027;5814900
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Crown Zirconia;TARIF SEWA ALAT;2027;3131100
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Full Denture Acrylic Per Rahang Kasus Biasa;TARIF TOTAL;2027;7799000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Full Denture Acrylic Per Rahang Kasus Biasa;TARIF TINDAKAN;2027;5069350
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Full Denture Acrylic Per Rahang Kasus Biasa;TARIF SEWA ALAT;2027;2729650
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Crown Emax;TARIF TOTAL;2027;6202000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Crown Emax;TARIF TINDAKAN;2027;4031300
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Crown Emax;TARIF SEWA ALAT;2027;2170700
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Dowel;TARIF TOTAL;2027;1283000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Dowel;TARIF TINDAKAN;2027;833950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Dowel;TARIF SEWA ALAT;2027;449050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Plat Patah/ Klamer (Tergantung Jumlah Klamer);TARIF TOTAL;2027;1137000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Plat Patah/ Klamer (Tergantung Jumlah Klamer);TARIF TINDAKAN;2027;739050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Plat Patah/ Klamer (Tergantung Jumlah Klamer);TARIF SEWA ALAT;2027;397950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Rebasing;TARIF TOTAL;2027;2153000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Rebasing;TARIF TINDAKAN;2027;1399450
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Rebasing;TARIF SEWA ALAT;2027;753550
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Relining;TARIF TOTAL;2027;1226000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Relining;TARIF TINDAKAN;2027;796900
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Relining;TARIF SEWA ALAT;2027;429100
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Space Maintainer;TARIF TOTAL;2027;3009000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Space Maintainer;TARIF TINDAKAN;2027;1955850
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Space Maintainer;TARIF SEWA ALAT;2027;1053150
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Incline;TARIF TOTAL;2027;2228000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Incline;TARIF TINDAKAN;2027;1448200
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Incline;TARIF SEWA ALAT;2027;779800
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Resementasi Sp Kga;TARIF TOTAL;2027;623000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Resementasi Sp Kga;TARIF TINDAKAN;2027;404950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Resementasi Sp Kga;TARIF SEWA ALAT;2027;218050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pit And Fisure Sealant Anak Sp;TARIF TOTAL;2027;517000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pit And Fisure Sealant Anak Sp;TARIF TINDAKAN;2027;336050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Pit And Fisure Sealant Anak Sp;TARIF SEWA ALAT;2027;180950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Stainless Steel Crown;TARIF TOTAL;2027;1172000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Stainless Steel Crown;TARIF TINDAKAN;2027;761800
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Stainless Steel Crown;TARIF SEWA ALAT;2027;410200
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Orto Lepasan;TARIF TOTAL;2027;6489000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Orto Lepasan;TARIF TINDAKAN;2027;4217850
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Orto Lepasan;TARIF SEWA ALAT;2027;2271150
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Penambahan Klamer;TARIF TOTAL;2027;144000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Penambahan Klamer;TARIF TINDAKAN;2027;93600
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Penambahan Klamer;TARIF SEWA ALAT;2027;50400
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Kontrol Untuk Orto Lepasan;TARIF TOTAL;2027;335000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Kontrol Untuk Orto Lepasan;TARIF TINDAKAN;2027;217750
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Kontrol Untuk Orto Lepasan;TARIF SEWA ALAT;2027;117250
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Kontrol Untuk Orto Pasien Mutasi/ Luar;TARIF TOTAL;2027;676000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Kontrol Untuk Orto Pasien Mutasi/ Luar;TARIF TINDAKAN;2027;439400
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Kontrol Untuk Orto Pasien Mutasi/ Luar;TARIF SEWA ALAT;2027;236600
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Braket Lepas;TARIF TOTAL;2027;170000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Braket Lepas;TARIF TINDAKAN;2027;110500
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Braket Lepas;TARIF SEWA ALAT;2027;59500
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Band Lepas;TARIF TOTAL;2027;444000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Band Lepas;TARIF TINDAKAN;2027;288600
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Band Lepas;TARIF SEWA ALAT;2027;155400
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ganti Braket/ Button;TARIF TOTAL;2027;940000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ganti Braket/ Button;TARIF TINDAKAN;2027;611000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Ganti Braket/ Button;TARIF SEWA ALAT;2027;329000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ganti Band;TARIF TOTAL;2027;793000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ganti Band;TARIF TINDAKAN;2027;515450
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Ganti Band;TARIF SEWA ALAT;2027;277550
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ganti Kawat Patah Per Rahang;TARIF TOTAL;2027;587000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ganti Kawat Patah Per Rahang;TARIF TINDAKAN;2027;381550
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Ganti Kawat Patah Per Rahang;TARIF SEWA ALAT;2027;205450
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Braces Debonding;TARIF TOTAL;2027;706000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Braces Debonding;TARIF TINDAKAN;2027;458900
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Braces Debonding;TARIF SEWA ALAT;2027;247100
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Orthodontic Activation : Ceramic Braces;TARIF TOTAL;2027;39746000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Orthodontic Activation : Ceramic Braces;TARIF TINDAKAN;2027;25834900
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Orthodontic Activation : Ceramic Braces;TARIF SEWA ALAT;2027;13911100
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Orthodontic Activation : Self - Ligatingbraces/ Damon Q System;TARIF TOTAL;2027;29201000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Orthodontic Activation : Self - Ligatingbraces/ Damon Q System;TARIF TINDAKAN;2027;18980650
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Orthodontic Activation : Self - Ligatingbraces/ Damon Q System;TARIF SEWA ALAT;2027;10220350
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Gold Chain For Windowing Procedure;TARIF TOTAL;2027;2488000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Gold Chain For Windowing Procedure;TARIF TINDAKAN;2027;1617200
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Gold Chain For Windowing Procedure;TARIF SEWA ALAT;2027;870800
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Essix/ Invisible Retainer (1 Dental Arch);TARIF TOTAL;2027;3867000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Essix/ Invisible Retainer (1 Dental Arch);TARIF TINDAKAN;2027;2513550
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Essix/ Invisible Retainer (1 Dental Arch);TARIF SEWA ALAT;2027;1353450
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Fixed Retainer (1 Dental Arch);TARIF TOTAL;2027;3867000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Fixed Retainer (1 Dental Arch);TARIF TINDAKAN;2027;2513550
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Fixed Retainer (1 Dental Arch);TARIF SEWA ALAT;2027;1353450
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Hawley Retainer (1 Dental Arch);TARIF TOTAL;2027;3867000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Hawley Retainer (1 Dental Arch);TARIF TINDAKAN;2027;2513550
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Hawley Retainer (1 Dental Arch);TARIF SEWA ALAT;2027;1353450
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Qmc Retainer;TARIF TOTAL;2027;6925000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Qmc Retainer;TARIF TINDAKAN;2027;4501250
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Qmc Retainer;TARIF SEWA ALAT;2027;2423750
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Wraparound Retainer;TARIF TOTAL;2027;4165000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Wraparound Retainer;TARIF TINDAKAN;2027;2707250
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Wraparound Retainer;TARIF SEWA ALAT;2027;1457750
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Elastik;TARIF TOTAL;2027;200000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Elastik;TARIF TINDAKAN;2027;130000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Elastik;TARIF SEWA ALAT;2027;70000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Utility Arch/ Intrusion Arch;TARIF TOTAL;2027;1264000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Utility Arch/ Intrusion Arch;TARIF TINDAKAN;2027;821600
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Utility Arch/ Intrusion Arch;TARIF SEWA ALAT;2027;442400
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Rapid Palatal Expander;TARIF TOTAL;2027;4915000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Rapid Palatal Expander;TARIF TINDAKAN;2027;3194750
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Rapid Palatal Expander;TARIF SEWA ALAT;2027;1720250
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Additional Intraoral Orthodontic Appliance: Face Mask;TARIF TOTAL;2027;6848000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Additional Intraoral Orthodontic Appliance: Face Mask;TARIF TINDAKAN;2027;4451200
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Additional Intraoral Orthodontic Appliance: Face Mask;TARIF SEWA ALAT;2027;2396800
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Additional Extraoral Orthodontic Appliance: Head Gear;TARIF TOTAL;2027;4561000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Additional Extraoral Orthodontic Appliance: Head Gear;TARIF TINDAKAN;2027;2964650
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Additional Extraoral Orthodontic Appliance: Head Gear;TARIF SEWA ALAT;2027;1596350
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Posterior Bite Raiser;TARIF TOTAL;2027;1570000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Posterior Bite Raiser;TARIF TINDAKAN;2027;1020500
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Posterior Bite Raiser;TARIF SEWA ALAT;2027;549500
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Bi - Helix Expansion;TARIF TOTAL;2027;1298000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Bi - Helix Expansion;TARIF TINDAKAN;2027;843700
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Bi - Helix Expansion;TARIF SEWA ALAT;2027;454300
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Haas Palatal Expander;TARIF TOTAL;2027;2921000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Haas Palatal Expander;TARIF TINDAKAN;2027;1898650
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Haas Palatal Expander;TARIF SEWA ALAT;2027;1022350
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Myofunctional Appliance;TARIF TOTAL;2027;4100000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Myofunctional Appliance;TARIF TINDAKAN;2027;2665000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Myofunctional Appliance;TARIF SEWA ALAT;2027;1435000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Trainer;TARIF TOTAL;2027;2416000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Trainer;TARIF TINDAKAN;2027;1570400
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Trainer;TARIF SEWA ALAT;2027;845600
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Scalling Per Rahang;TARIF TOTAL;2027;455000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Scalling Per Rahang;TARIF TINDAKAN;2027;295750
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Scalling Per Rahang;TARIF SEWA ALAT;2027;159250
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Aplikasi Fluoride Topical/ Rahang GP;TARIF TOTAL;2027;271000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Aplikasi Fluoride Topical/ Rahang GP;TARIF TINDAKAN;2027;176150
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Aplikasi Fluoride Topical/ Rahang GP;TARIF SEWA ALAT;2027;94850
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Cetak Alginate Per Rahang;TARIF TOTAL;2027;290000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Cetak Alginate Per Rahang;TARIF TINDAKAN;2027;188500
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Cetak Alginate Per Rahang;TARIF SEWA ALAT;2027;101500
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Cetak Dengan Individual Tray;TARIF TOTAL;2027;751000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Cetak Dengan Individual Tray;TARIF TINDAKAN;2027;488150
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Cetak Dengan Individual Tray;TARIF SEWA ALAT;2027;262850
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Splint TMJ;TARIF TOTAL;2027;5791000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Splint TMJ;TARIF TINDAKAN;2027;3764150
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Splint TMJ;TARIF SEWA ALAT;2027;2026850
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Night Guard Per Rahang;TARIF TOTAL;2027;2115000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Night Guard Per Rahang;TARIF TINDAKAN;2027;1374750
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Night Guard Per Rahang;TARIF SEWA ALAT;2027;740250
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ganti Verban Besar;TARIF TOTAL;2027;443000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ganti Verban Besar;TARIF TINDAKAN;2027;287950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Ganti Verban Besar;TARIF SEWA ALAT;2027;155050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Cetak Double Impression Simple Sp;TARIF TOTAL;2027;580000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Cetak Double Impression Simple Sp;TARIF TINDAKAN;2027;377000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Cetak Double Impression Simple Sp;TARIF SEWA ALAT;2027;203000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Bongkar Crown Sp;TARIF TOTAL;2027;785000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Bongkar Crown Sp;TARIF TINDAKAN;2027;510250
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Bongkar Crown Sp;TARIF SEWA ALAT;2027;274750
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ridge Datar Atau Tipis;TARIF TOTAL;2027;14482000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ridge Datar Atau Tipis;TARIF TINDAKAN;2027;9413300
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Ridge Datar Atau Tipis;TARIF SEWA ALAT;2027;5068700
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Implant Mdi;TARIF TOTAL;2027;19555000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Implant Mdi;TARIF TINDAKAN;2027;12710750
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Implant Mdi;TARIF SEWA ALAT;2027;6844250
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Provisoris Akrilik Per Gigi;TARIF TOTAL;2027;976000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Provisoris Akrilik Per Gigi;TARIF TINDAKAN;2027;634400
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Provisoris Akrilik Per Gigi;TARIF SEWA ALAT;2027;341600
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Kuretase Simple/ Regio Sp Perio;TARIF TOTAL;2027;835000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Kuretase Simple/ Regio Sp Perio;TARIF TINDAKAN;2027;542750
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Kuretase Simple/ Regio Sp Perio;TARIF SEWA ALAT;2027;292250
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Frenektomi Sp;TARIF TOTAL;2027;3108000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Frenektomi Sp;TARIF TINDAKAN;2027;2020200
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Frenektomi Sp;TARIF SEWA ALAT;2027;1087800
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Crown Lengthening Sp Perio;TARIF TOTAL;2027;1692000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Crown Lengthening Sp Perio;TARIF TINDAKAN;2027;1099800
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Crown Lengthening Sp Perio;TARIF SEWA ALAT;2027;592200
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Lip Repositioning Sp Perio;TARIF TOTAL;2027;9464000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Lip Repositioning Sp Perio;TARIF TINDAKAN;2027;6151600
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Lip Repositioning Sp Perio;TARIF SEWA ALAT;2027;3312400
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Preservasi Socket Per Gigi;TARIF TOTAL;2027;3164000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Preservasi Socket Per Gigi;TARIF TINDAKAN;2027;2056600
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Preservasi Socket Per Gigi;TARIF SEWA ALAT;2027;1107400
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Splinting Dengan Fiber Komposite 2 - 3 Gigi;TARIF TOTAL;2027;2563000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Splinting Dengan Fiber Komposite 2 - 3 Gigi;TARIF TINDAKAN;2027;1665950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Splinting Dengan Fiber Komposite 2 - 3 Gigi;TARIF SEWA ALAT;2027;897050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Splinting Coronal (Wire + Komposite) Pergigi;TARIF TOTAL;2027;899000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Splinting Coronal (Wire + Komposite) Pergigi;TARIF TINDAKAN;2027;584350
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Splinting Coronal (Wire + Komposite) Pergigi;TARIF SEWA ALAT;2027;314650
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Inlay/ Onlay Logam;TARIF TOTAL;2027;2868000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Inlay/ Onlay Logam;TARIF TINDAKAN;2027;1864200
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Inlay/ Onlay Logam;TARIF SEWA ALAT;2027;1003800
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Inlay/ Onlay Porcelain;TARIF TOTAL;2027;4330000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Inlay/ Onlay Porcelain;TARIF TINDAKAN;2027;2814500
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Inlay/ Onlay Porcelain;TARIF SEWA ALAT;2027;1515500
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Full Denture Untuk Rampan Karies;TARIF TOTAL;2027;3460000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Full Denture Untuk Rampan Karies;TARIF TINDAKAN;2027;2249000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Full Denture Untuk Rampan Karies;TARIF SEWA ALAT;2027;1211000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Anak Khusus;TARIF TOTAL;2027;451000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Anak Khusus;TARIF TINDAKAN;2027;293150
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Anak Khusus;TARIF SEWA ALAT;2027;157850
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Crown Celluloid Anak Sp;TARIF TOTAL;2027;1059000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Crown Celluloid Anak Sp;TARIF TINDAKAN;2027;688350
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Crown Celluloid Anak Sp;TARIF SEWA ALAT;2027;370650
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pencabutan Gigi Molar 3 Nonodontektomi;TARIF TOTAL;2027;2050000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pencabutan Gigi Molar 3 Nonodontektomi;TARIF TINDAKAN;2027;1332500
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Pencabutan Gigi Molar 3 Nonodontektomi;TARIF SEWA ALAT;2027;717500
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Cauterisasi Gingiva Sp;TARIF TOTAL;2027;899000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Cauterisasi Gingiva Sp;TARIF TINDAKAN;2027;584350
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Cauterisasi Gingiva Sp;TARIF SEWA ALAT;2027;314650
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Gingivectomi + Plasty (Per Gigi);TARIF TOTAL;2027;865000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Gingivectomi + Plasty (Per Gigi);TARIF TINDAKAN;2027;562250
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Gingivectomi + Plasty (Per Gigi);TARIF SEWA ALAT;2027;302750
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Operasi Penutupan Sinus;TARIF TOTAL;2027;3900000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Operasi Penutupan Sinus;TARIF TINDAKAN;2027;2535000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Operasi Penutupan Sinus;TARIF SEWA ALAT;2027;1365000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Insisi Extra Oral Kompleks;TARIF TOTAL;2027;2115000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Insisi Extra Oral Kompleks;TARIF TINDAKAN;2027;1374750
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Insisi Extra Oral Kompleks;TARIF SEWA ALAT;2027;740250
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Extraksi Fragmen Fraktur;TARIF TOTAL;2027;563000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Extraksi Fragmen Fraktur;TARIF TINDAKAN;2027;365950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Extraksi Fragmen Fraktur;TARIF SEWA ALAT;2027;197050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Cekat / Fixed (A+B) Gol I;TARIF TOTAL;2027;11697000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Cekat / Fixed (A+B) Gol I;TARIF TINDAKAN;2027;7603050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Cekat / Fixed (A+B) Gol I;TARIF SEWA ALAT;2027;4093950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Cekat /Fixed (A+B) Gol II;TARIF TOTAL;2027;13781000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Cekat /Fixed (A+B) Gol II;TARIF TINDAKAN;2027;8957650
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Cekat /Fixed (A+B) Gol II;TARIF SEWA ALAT;2027;4823350
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ortho Fixed Self Lig Damon Clear;TARIF TOTAL;2027;38588000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ortho Fixed Self Lig Damon Clear;TARIF TINDAKAN;2027;25082200
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Ortho Fixed Self Lig Damon Clear;TARIF SEWA ALAT;2027;13505800
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Kontrol Untuk Damon Clear;TARIF TOTAL;2027;716000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Kontrol Untuk Damon Clear;TARIF TINDAKAN;2027;465400
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Kontrol Untuk Damon Clear;TARIF SEWA ALAT;2027;250600
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Lepas Ssc/ Space Maintainer;TARIF TOTAL;2027;2954000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Lepas Ssc/ Space Maintainer;TARIF TINDAKAN;2027;1920100
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Lepas Ssc/ Space Maintainer;TARIF SEWA ALAT;2027;1033900
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ganti Bracket Damon;TARIF TOTAL;2027;1623000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ganti Bracket Damon;TARIF TINDAKAN;2027;1054950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Ganti Bracket Damon;TARIF SEWA ALAT;2027;568050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Tpa/ Nance Holding Arch;TARIF TOTAL;2027;3397000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Tpa/ Nance Holding Arch;TARIF TINDAKAN;2027;2208050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Tpa/ Nance Holding Arch;TARIF SEWA ALAT;2027;1188950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Mini Implant;TARIF TOTAL;2027;4609000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Mini Implant;TARIF TINDAKAN;2027;2995850
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Mini Implant;TARIF SEWA ALAT;2027;1613150
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Forsus (Intermaxillary Additional Appliance);TARIF TOTAL;2027;6630000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Forsus (Intermaxillary Additional Appliance);TARIF TINDAKAN;2027;4309500
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Forsus (Intermaxillary Additional Appliance);TARIF SEWA ALAT;2027;2320500
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Splinting (Ligature Wire) 2 - 3 Gigi;TARIF TOTAL;2027;1348000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Splinting (Ligature Wire) 2 - 3 Gigi;TARIF TINDAKAN;2027;876200
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Splinting (Ligature Wire) 2 - 3 Gigi;TARIF SEWA ALAT;2027;471800
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Desensitisasi Per Gigi GP;TARIF TOTAL;2027;463000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Desensitisasi Per Gigi GP;TARIF TINDAKAN;2027;300950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Desensitisasi Per Gigi GP;TARIF SEWA ALAT;2027;162050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Operasi Flap;TARIF TOTAL;2027;3140000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Operasi Flap;TARIF TINDAKAN;2027;2041000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Operasi Flap;TARIF SEWA ALAT;2027;1099000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Operasi Flap Reposisi (Untuk Resesi Gigiva) Per Gigi;TARIF TOTAL;2027;2563000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Operasi Flap Reposisi (Untuk Resesi Gigiva) Per Gigi;TARIF TINDAKAN;2027;1665950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Operasi Flap Reposisi (Untuk Resesi Gigiva) Per Gigi;TARIF SEWA ALAT;2027;897050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Gingival Graft/ Connective Tissue Graft;TARIF TOTAL;2027;4569000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Gingival Graft/ Connective Tissue Graft;TARIF TINDAKAN;2027;2969850
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Gingival Graft/ Connective Tissue Graft;TARIF SEWA ALAT;2027;1599150
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Gingival Veneer;TARIF TOTAL;2027;3900000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Gingival Veneer;TARIF TINDAKAN;2027;2535000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Gingival Veneer;TARIF SEWA ALAT;2027;1365000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Operasi Flap + Bonegraft + Membran;TARIF TOTAL;2027;8142000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Operasi Flap + Bonegraft + Membran;TARIF TINDAKAN;2027;5292300
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Operasi Flap + Bonegraft + Membran;TARIF SEWA ALAT;2027;2849700
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Guin Bleaching;TARIF TOTAL;2027;3320000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Guin Bleaching;TARIF TINDAKAN;2027;2158000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Guin Bleaching;TARIF SEWA ALAT;2027;1162000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Root Coverage;TARIF TOTAL;2027;3320000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Root Coverage;TARIF TINDAKAN;2027;2158000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Root Coverage;TARIF SEWA ALAT;2027;1162000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Oral Profilaksis (Brushing) GP;TARIF TOTAL;2027;240000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Oral Profilaksis (Brushing) GP;TARIF TINDAKAN;2027;156000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Oral Profilaksis (Brushing) GP;TARIF SEWA ALAT;2027;84000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Intra Canal Bleaching;TARIF TOTAL;2027;784000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Intra Canal Bleaching;TARIF TINDAKAN;2027;509600
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Intra Canal Bleaching;TARIF SEWA ALAT;2027;274400
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Aplikasi Ti - Es Per Regio;TARIF TOTAL;2027;406000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Aplikasi Ti - Es Per Regio;TARIF TINDAKAN;2027;263900
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Aplikasi Ti - Es Per Regio;TARIF SEWA ALAT;2027;142100
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Insisi Sp Kga;TARIF TOTAL;2027;503000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Insisi Sp Kga;TARIF TINDAKAN;2027;326950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Insisi Sp Kga;TARIF SEWA ALAT;2027;176050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Eksisi/ Ekstirpasi Sp Kga;TARIF TOTAL;2027;503000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Eksisi/ Ekstirpasi Sp Kga;TARIF TINDAKAN;2027;326950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Eksisi/ Ekstirpasi Sp Kga;TARIF SEWA ALAT;2027;176050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Gtl Metal Frame Per Rahang;TARIF TOTAL;2027;12438000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Gtl Metal Frame Per Rahang;TARIF TINDAKAN;2027;8084700
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Gtl Metal Frame Per Rahang;TARIF SEWA ALAT;2027;4353300
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Resementasi Permanent Crown Sp;TARIF TOTAL;2027;611000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Resementasi Permanent Crown Sp;TARIF TINDAKAN;2027;397150
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Resementasi Permanent Crown Sp;TARIF SEWA ALAT;2027;213850
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sementasi Resin Cement;TARIF TOTAL;2027;810000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sementasi Resin Cement;TARIF TINDAKAN;2027;526500
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Sementasi Resin Cement;TARIF SEWA ALAT;2027;283500
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;PSA One Visit S/D 2 Saluran Akar;TARIF TOTAL;2027;2759000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;PSA One Visit S/D 2 Saluran Akar;TARIF TINDAKAN;2027;1793350
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat PSA One Visit S/D 2 Saluran Akar;TARIF SEWA ALAT;2027;965650
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;PSA One Visit > 2 Saluran Akar;TARIF TOTAL;2027;3395000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;PSA One Visit > 2 Saluran Akar;TARIF TINDAKAN;2027;2206750
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat PSA One Visit > 2 Saluran Akar;TARIF SEWA ALAT;2027;1188250
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pulp Capping Mta Sp;TARIF TOTAL;2027;624000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pulp Capping Mta Sp;TARIF TINDAKAN;2027;405600
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Pulp Capping Mta Sp;TARIF SEWA ALAT;2027;218400
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pangisian Saluran Akar Anak Dengan Pasta/ Cement;TARIF TOTAL;2027;478000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pangisian Saluran Akar Anak Dengan Pasta/ Cement;TARIF TINDAKAN;2027;310700
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Pangisian Saluran Akar Anak Dengan Pasta/ Cement;TARIF SEWA ALAT;2027;167300
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Apeksifikasi Dengan Mta Sp;TARIF TOTAL;2027;1804000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Apeksifikasi Dengan Mta Sp;TARIF TINDAKAN;2027;1172600
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Apeksifikasi Dengan Mta Sp;TARIF SEWA ALAT;2027;631400
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Onlay Zircon;TARIF TOTAL;2027;8356000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Onlay Zircon;TARIF TINDAKAN;2027;5431400
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Onlay Zircon;TARIF SEWA ALAT;2027;2924600
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Vertex/ Thermosen Per Rahang;TARIF TOTAL;2027;4754000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Vertex/ Thermosen Per Rahang;TARIF TINDAKAN;2027;3090100
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Vertex/ Thermosen Per Rahang;TARIF SEWA ALAT;2027;1663900
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Luksasi Mandibula;TARIF TOTAL;2027;1688000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Luksasi Mandibula;TARIF TINDAKAN;2027;1097200
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Luksasi Mandibula;TARIF SEWA ALAT;2027;590800
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Debridement Fraktur Dento Alveolar Per Rahang;TARIF TOTAL;2027;3661000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Debridement Fraktur Dento Alveolar Per Rahang;TARIF TINDAKAN;2027;2379650
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Debridement Fraktur Dento Alveolar Per Rahang;TARIF SEWA ALAT;2027;1281350
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Insignia;TARIF TOTAL;2027;57289000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Insignia;TARIF TINDAKAN;2027;37237850
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Insignia;TARIF SEWA ALAT;2027;20051150
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Deep Scaling (1-3 Gigi)/ Rahang Sp;TARIF TOTAL;2027;797000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Deep Scaling (1-3 Gigi)/ Rahang Sp;TARIF TINDAKAN;2027;518050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Deep Scaling (1-3 Gigi)/ Rahang Sp;TARIF SEWA ALAT;2027;278950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ligasi Mucocele;TARIF TOTAL;2027;797000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ligasi Mucocele;TARIF TINDAKAN;2027;518050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Ligasi Mucocele;TARIF SEWA ALAT;2027;278950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perbaikan Titik Kontak Komposit Per Gigi;TARIF TOTAL;2027;478000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perbaikan Titik Kontak Komposit Per Gigi;TARIF TINDAKAN;2027;310700
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Perbaikan Titik Kontak Komposit Per Gigi;TARIF SEWA ALAT;2027;167300
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Short Fiber Reinforced Composite;TARIF TOTAL;2027;1061000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Short Fiber Reinforced Composite;TARIF TINDAKAN;2027;689650
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Short Fiber Reinforced Composite;TARIF SEWA ALAT;2027;371350
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Fiber Reinforced Stress Reduced Direct Composite;TARIF TOTAL;2027;1592000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Fiber Reinforced Stress Reduced Direct Composite;TARIF TINDAKAN;2027;1034800
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Fiber Reinforced Stress Reduced Direct Composite;TARIF SEWA ALAT;2027;557200
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Crown Lengthening Estetik;TARIF TOTAL;2027;6896000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Crown Lengthening Estetik;TARIF TINDAKAN;2027;4482400
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Crown Lengthening Estetik;TARIF SEWA ALAT;2027;2413600
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Deprograming TMJ;TARIF TOTAL;2027;531000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Deprograming TMJ;TARIF TINDAKAN;2027;345150
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Deprograming TMJ;TARIF SEWA ALAT;2027;185850
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Stabilixation All TMJ;TARIF TOTAL;2027;5835000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Stabilixation All TMJ;TARIF TINDAKAN;2027;3792750
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Stabilixation All TMJ;TARIF SEWA ALAT;2027;2042250
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Acrylic Bite Plane;TARIF TOTAL;2027;2122000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Acrylic Bite Plane;TARIF TINDAKAN;2027;1379300
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Acrylic Bite Plane;TARIF SEWA ALAT;2027;742700
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Mock Up Direct Per Gigi;TARIF TOTAL;2027;425000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Mock Up Direct Per Gigi;TARIF TINDAKAN;2027;276250
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Mock Up Direct Per Gigi;TARIF SEWA ALAT;2027;148750
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Mock Up Indirect Per Gigi;TARIF TOTAL;2027;637000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Mock Up Indirect Per Gigi;TARIF TINDAKAN;2027;414050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Mock Up Indirect Per Gigi;TARIF SEWA ALAT;2027;222950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Cetak Alginate 2 Rahang;TARIF TOTAL;2027;306000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Cetak Alginate 2 Rahang;TARIF TINDAKAN;2027;198900
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Cetak Alginate 2 Rahang;TARIF SEWA ALAT;2027;107100
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Aplikasi Fluoride Topical 2 Rahang;TARIF TOTAL;2027;459000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Aplikasi Fluoride Topical 2 Rahang;TARIF TINDAKAN;2027;298350
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Aplikasi Fluoride Topical 2 Rahang;TARIF SEWA ALAT;2027;160650
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Scalling 2 Rahang;TARIF TOTAL;2027;459000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Scalling 2 Rahang;TARIF TINDAKAN;2027;298350
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Scalling 2 Rahang;TARIF SEWA ALAT;2027;160650
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Acrylic Lepasan Penambahan Elemen Gigi (Per Elemen ) 2 Gigi;TARIF TOTAL;2027;836000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Acrylic Lepasan Penambahan Elemen Gigi (Per Elemen ) 2 Gigi;TARIF TINDAKAN;2027;543400
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Acrylic Lepasan Penambahan Elemen Gigi (Per Elemen ) 2 Gigi;TARIF SEWA ALAT;2027;292600
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Acrylic Lepasan Penambahan Elemen Gigi (Per Elemen ) 3 Gigi;TARIF TOTAL;2027;1254000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Acrylic Lepasan Penambahan Elemen Gigi (Per Elemen ) 3 Gigi;TARIF TINDAKAN;2027;815100
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Acrylic Lepasan Penambahan Elemen Gigi (Per Elemen ) 3 Gigi;TARIF SEWA ALAT;2027;438900
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Light Curing Composite Resin Kecil 2 Gigi;TARIF TOTAL;2027;1222000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Light Curing Composite Resin Kecil 2 Gigi;TARIF TINDAKAN;2027;794300
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Light Curing Composite Resin Kecil 2 Gigi;TARIF SEWA ALAT;2027;427700
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Light Curing Composite Resin Kecil 3 Gigi;TARIF TOTAL;2027;1833000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Light Curing Composite Resin Kecil 3 Gigi;TARIF TINDAKAN;2027;1191450
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Light Curing Composite Resin Kecil 3 Gigi;TARIF SEWA ALAT;2027;641550
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Simple 2 Gigi;TARIF TOTAL;2027;920000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Simple 2 Gigi;TARIF TINDAKAN;2027;598000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Perawatan Saluran Akar Simple 2 Gigi;TARIF SEWA ALAT;2027;322000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Simple 3 Gigi;TARIF TOTAL;2027;1380000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Simple 3 Gigi;TARIF TINDAKAN;2027;897000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Perawatan Saluran Akar Simple 3 Gigi;TARIF SEWA ALAT;2027;483000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Simple 4 Gigi;TARIF TOTAL;2027;1840000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Simple 4 Gigi;TARIF TINDAKAN;2027;1196000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Perawatan Saluran Akar Simple 4 Gigi;TARIF SEWA ALAT;2027;644000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Kompleks 2 Gigi;TARIF TOTAL;2027;1082000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Kompleks 2 Gigi;TARIF TINDAKAN;2027;703300
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Perawatan Saluran Akar Kompleks 2 Gigi;TARIF SEWA ALAT;2027;378700
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Kompleks 3 Gigi;TARIF TOTAL;2027;1623000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Kompleks 3 Gigi;TARIF TINDAKAN;2027;1054950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Perawatan Saluran Akar Kompleks 3 Gigi;TARIF SEWA ALAT;2027;568050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Kompleks 4 Gigi;TARIF TOTAL;2027;2164000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Kompleks 4 Gigi;TARIF TINDAKAN;2027;1406600
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Perawatan Saluran Akar Kompleks 4 Gigi;TARIF SEWA ALAT;2027;757400
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Light Curing Composite Resin Besar Tipei 2 Gigi;TARIF TOTAL;2027;1798000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Light Curing Composite Resin Besar Tipei 2 Gigi;TARIF TINDAKAN;2027;1168700
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Light Curing Composite Resin Besar Tipei 2 Gigi;TARIF SEWA ALAT;2027;629300
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Light Curing Composite Resin Besar Tipei 3 Gigi;TARIF TOTAL;2027;2697000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Light Curing Composite Resin Besar Tipei 3 Gigi;TARIF TINDAKAN;2027;1753050
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Light Curing Composite Resin Besar Tipei 3 Gigi;TARIF SEWA ALAT;2027;943950
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Premedikasi 2 Gigi;TARIF TOTAL;2027;644000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Premedikasi 2 Gigi;TARIF TINDAKAN;2027;418600
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Premedikasi 2 Gigi;TARIF SEWA ALAT;2027;225400
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Premedikasi 3 Gigi;TARIF TOTAL;2027;966000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Premedikasi 3 Gigi;TARIF TINDAKAN;2027;627900
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Premedikasi 3 Gigi;TARIF SEWA ALAT;2027;338100
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Kontrol Ortho Fixed Rahang Atas + Bawah;TARIF TOTAL;2027;591000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Kontrol Ortho Fixed Rahang Atas + Bawah;TARIF TINDAKAN;2027;384150
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Kontrol Ortho Fixed Rahang Atas + Bawah;TARIF SEWA ALAT;2027;206850
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;PSA Vital Kompleks;TARIF TOTAL;2027;1030000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;PSA Vital Kompleks;TARIF TINDAKAN;2027;669500
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat PSA Vital Kompleks;TARIF SEWA ALAT;2027;360500
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Anesthesi Infiltrasi/Block;TARIF TOTAL;2027;206000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Anesthesi Infiltrasi/Block;TARIF TINDAKAN;2027;133900
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Anesthesi Infiltrasi/Block;TARIF SEWA ALAT;2027;72100
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Bongkar Tambalan GP;TARIF TOTAL;2027;309000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Bongkar Tambalan GP;TARIF TINDAKAN;2027;200850
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Bongkar Tambalan GP;TARIF SEWA ALAT;2027;108150
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Bongkar Tambalan Sp;TARIF TOTAL;2027;408000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Bongkar Tambalan Sp;TARIF TINDAKAN;2027;265200
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Bongkar Tambalan Sp;TARIF SEWA ALAT;2027;142800
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Fixasi Dengan Pemasangan Arch Bar;TARIF TOTAL;2027;5150000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Fixasi Dengan Pemasangan Arch Bar;TARIF TINDAKAN;2027;3347500
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Fixasi Dengan Pemasangan Arch Bar;TARIF SEWA ALAT;2027;1802500
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Splinting Extracoronal (Ligative Wire) + Composire Per Gigi;TARIF TOTAL;2027;872000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Splinting Extracoronal (Ligative Wire) + Composire Per Gigi;TARIF TINDAKAN;2027;566800
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Splinting Extracoronal (Ligative Wire) + Composire Per Gigi;TARIF SEWA ALAT;2027;305200
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Deprograming Periodontia;TARIF TOTAL;2027;515000
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Deprograming Periodontia;TARIF TINDAKAN;2027;334750
-Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Deprograming Periodontia;TARIF SEWA ALAT;2027;180250
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Premedikasi - Total;UMUM/NON-KELAS;2027;323000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Premedikasi - Tindakan;UMUM/NON-KELAS;2027;209950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Premedikasi;UMUM/NON-KELAS;2027;113050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Labial Veneering Composite - Total;UMUM/NON-KELAS;2027;1187000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Labial Veneering Composite - Tindakan;UMUM/NON-KELAS;2027;771550
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Labial Veneering Composite;UMUM/NON-KELAS;2027;415450
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Labial Veneering Porcelain - Total;UMUM/NON-KELAS;2027;4975000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Labial Veneering Porcelain - Tindakan;UMUM/NON-KELAS;2027;3233750
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Labial Veneering Porcelain;UMUM/NON-KELAS;2027;1741250
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Glass Ionomer Cement Kecil - Total;UMUM/NON-KELAS;2027;555000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Glass Ionomer Cement Kecil - Tindakan;UMUM/NON-KELAS;2027;360750
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Glass Ionomer Cement Kecil;UMUM/NON-KELAS;2027;194250
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Glass Ionomer Cement Besar - Total;UMUM/NON-KELAS;2027;611000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Glass Ionomer Cement Besar - Tindakan;UMUM/NON-KELAS;2027;397150
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Glass Ionomer Cement Besar;UMUM/NON-KELAS;2027;213850
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Light Curing Composite Resin Kecil - Total;UMUM/NON-KELAS;2027;611000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Light Curing Composite Resin Kecil - Tindakan;UMUM/NON-KELAS;2027;397150
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Light Curing Composite Resin Kecil;UMUM/NON-KELAS;2027;213850
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Light Curing Composite Resin Besar Tipei - Total;UMUM/NON-KELAS;2027;899000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Light Curing Composite Resin Besar Tipei - Tindakan;UMUM/NON-KELAS;2027;584350
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Light Curing Composite Resin Besar Tipei;UMUM/NON-KELAS;2027;314650
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Kontrol/ Review Post Surgery - Total;UMUM/NON-KELAS;2027;421000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Kontrol/ Review Post Surgery - Tindakan;UMUM/NON-KELAS;2027;273650
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Kontrol/ Review Post Surgery;UMUM/NON-KELAS;2027;147350
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Home Bleaching Ra + Rb - Total;UMUM/NON-KELAS;2027;3675000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Home Bleaching Ra + Rb - Tindakan;UMUM/NON-KELAS;2027;2388750
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Home Bleaching Ra + Rb;UMUM/NON-KELAS;2027;1286250
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;In Office Bleaching Ra + Rb - Total;UMUM/NON-KELAS;2027;4200000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;In Office Bleaching Ra + Rb - Tindakan;UMUM/NON-KELAS;2027;2730000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat In Office Bleaching Ra + Rb;UMUM/NON-KELAS;2027;1470000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Simple - Total;UMUM/NON-KELAS;2027;460000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Simple - Tindakan;UMUM/NON-KELAS;2027;299000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Perawatan Saluran Akar Simple;UMUM/NON-KELAS;2027;161000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Kompleks - Total;UMUM/NON-KELAS;2027;541000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Kompleks - Tindakan;UMUM/NON-KELAS;2027;351650
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Perawatan Saluran Akar Kompleks;UMUM/NON-KELAS;2027;189350
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pulp Capping - Total;UMUM/NON-KELAS;2027;572000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pulp Capping - Tindakan;UMUM/NON-KELAS;2027;371800
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Pulp Capping;UMUM/NON-KELAS;2027;200200
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Fiber Post Sp - Total;UMUM/NON-KELAS;2027;759000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Fiber Post Sp - Tindakan;UMUM/NON-KELAS;2027;493350
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Fiber Post Sp;UMUM/NON-KELAS;2027;265650
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Devitalisasi/ Depulpin - Total;UMUM/NON-KELAS;2027;424000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Devitalisasi/ Depulpin - Tindakan;UMUM/NON-KELAS;2027;275600
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Devitalisasi/ Depulpin;UMUM/NON-KELAS;2027;148400
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pulpotomi - Total;UMUM/NON-KELAS;2027;837000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pulpotomi - Tindakan;UMUM/NON-KELAS;2027;544050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Pulpotomi;UMUM/NON-KELAS;2027;292950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pin Ready Made - Total;UMUM/NON-KELAS;2027;656000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pin Ready Made - Tindakan;UMUM/NON-KELAS;2027;426400
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Pin Ready Made;UMUM/NON-KELAS;2027;229600
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Occlusal Adjustment Sp - Total;UMUM/NON-KELAS;2027;312000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Occlusal Adjustment Sp - Tindakan;UMUM/NON-KELAS;2027;202800
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Occlusal Adjustment Sp;UMUM/NON-KELAS;2027;109200
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Root Canal Treatment Tooth 1,2,3/ Visitsp - Total;UMUM/NON-KELAS;2027;734000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Root Canal Treatment Tooth 1,2,3/ Visitsp - Tindakan;UMUM/NON-KELAS;2027;477100
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Root Canal Treatment Tooth 1,2,3/ Visitsp;UMUM/NON-KELAS;2027;256900
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Root Canal Treatment Tooth 4,5/ Visit Sp - Total;UMUM/NON-KELAS;2027;924000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Root Canal Treatment Tooth 4,5/ Visit Sp - Tindakan;UMUM/NON-KELAS;2027;600600
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Root Canal Treatment Tooth 4,5/ Visit Sp;UMUM/NON-KELAS;2027;323400
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Root Canal Treatment Tooth 6,7,8/ Visitsp - Total;UMUM/NON-KELAS;2027;924000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Root Canal Treatment Tooth 6,7,8/ Visitsp - Tindakan;UMUM/NON-KELAS;2027;600600
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Root Canal Treatment Tooth 6,7,8/ Visitsp;UMUM/NON-KELAS;2027;323400
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Retreatment PSA - Total;UMUM/NON-KELAS;2027;454000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Retreatment PSA - Tindakan;UMUM/NON-KELAS;2027;295100
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Retreatment PSA;UMUM/NON-KELAS;2027;158900
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pengisian Saluran Akar Posterior - Total;UMUM/NON-KELAS;2027;667000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pengisian Saluran Akar Posterior - Tindakan;UMUM/NON-KELAS;2027;433550
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Pengisian Saluran Akar Posterior;UMUM/NON-KELAS;2027;233450
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pengisian Saluran Akar Anterior - Total;UMUM/NON-KELAS;2027;576000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pengisian Saluran Akar Anterior - Tindakan;UMUM/NON-KELAS;2027;374400
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Pengisian Saluran Akar Anterior;UMUM/NON-KELAS;2027;201600
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Inlay Composite - Total;UMUM/NON-KELAS;2027;3565000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Inlay Composite - Tindakan;UMUM/NON-KELAS;2027;2317250
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Inlay Composite;UMUM/NON-KELAS;2027;1247750
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Apeks Reseksi Dengan Bonegraft - Total;UMUM/NON-KELAS;2027;4680000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Apeks Reseksi Dengan Bonegraft - Tindakan;UMUM/NON-KELAS;2027;3042000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Apeks Reseksi Dengan Bonegraft;UMUM/NON-KELAS;2027;1638000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pencabutan Dengan Anestesi Zalf/ Spray (Gigi Susu) - Total;UMUM/NON-KELAS;2027;335000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pencabutan Dengan Anestesi Zalf/ Spray (Gigi Susu) - Tindakan;UMUM/NON-KELAS;2027;217750
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Pencabutan Dengan Anestesi Zalf/ Spray (Gigi Susu);UMUM/NON-KELAS;2027;117250
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pencabutan Dengan Anestesi Injeksi (Gigisusu) - Total;UMUM/NON-KELAS;2027;483000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pencabutan Dengan Anestesi Injeksi (Gigisusu) - Tindakan;UMUM/NON-KELAS;2027;313950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Pencabutan Dengan Anestesi Injeksi (Gigisusu);UMUM/NON-KELAS;2027;169050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pencabutan Gigi Permanen - Total;UMUM/NON-KELAS;2027;700000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pencabutan Gigi Permanen - Tindakan;UMUM/NON-KELAS;2027;455000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Pencabutan Gigi Permanen;UMUM/NON-KELAS;2027;245000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pencabutan Gigi Dengan Komplikasi Gradei - Total;UMUM/NON-KELAS;2027;1257000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pencabutan Gigi Dengan Komplikasi Gradei - Tindakan;UMUM/NON-KELAS;2027;817050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Pencabutan Gigi Dengan Komplikasi Gradei;UMUM/NON-KELAS;2027;439950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Odontektomi Sederhana - Total;UMUM/NON-KELAS;2027;2820000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Odontektomi Sederhana - Tindakan;UMUM/NON-KELAS;2027;1833000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Odontektomi Sederhana;UMUM/NON-KELAS;2027;987000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Odontektomi Sulit - Total;UMUM/NON-KELAS;2027;5253000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Odontektomi Sulit - Tindakan;UMUM/NON-KELAS;2027;3414450
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Odontektomi Sulit;UMUM/NON-KELAS;2027;1838550
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Alveolektomi Per Regio - Total;UMUM/NON-KELAS;2027;2023000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Alveolektomi Per Regio - Tindakan;UMUM/NON-KELAS;2027;1314950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Alveolektomi Per Regio;UMUM/NON-KELAS;2027;708050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Apeks Reseksi (Per Gigi) - Total;UMUM/NON-KELAS;2027;3622000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Apeks Reseksi (Per Gigi) - Tindakan;UMUM/NON-KELAS;2027;2354300
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Apex Reseksi Per Gigi;UMUM/NON-KELAS;2027;1267700
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ekstirpasi Mucocele/ Ranula Sp - Total;UMUM/NON-KELAS;2027;3699000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ekstirpasi Mucocele/ Ranula Sp - Tindakan;UMUM/NON-KELAS;2027;2404350
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Ekstirpasi Mucocele/ Ranula Sp;UMUM/NON-KELAS;2027;1294650
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Flap (2-3 Gigi) - Total;UMUM/NON-KELAS;2027;3900000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Flap (2-3 Gigi) - Tindakan;UMUM/NON-KELAS;2027;2535000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Flap (2-3 Gigi);UMUM/NON-KELAS;2027;1365000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Splint Relaksasi Atau Guard - Total;UMUM/NON-KELAS;2027;2692000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Splint Relaksasi Atau Guard - Tindakan;UMUM/NON-KELAS;2027;1749800
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Splint Relaksasi Atau Guard;UMUM/NON-KELAS;2027;942200
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Enukleasi Kista - Total;UMUM/NON-KELAS;2027;7174000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Enukleasi Kista - Tindakan;UMUM/NON-KELAS;2027;4663100
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Enukleasi Kista;UMUM/NON-KELAS;2027;2510900
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Reposisi Dan Fiksasi (Per Rahang) - Total;UMUM/NON-KELAS;2027;3622000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Reposisi Dan Fiksasi (Per Rahang) - Tindakan;UMUM/NON-KELAS;2027;2354300
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Reposisi Dan Fiksasi (Per Rahang);UMUM/NON-KELAS;2027;1267700
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Eksisi Tumor - Total;UMUM/NON-KELAS;2027;6343000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Eksisi Tumor - Tindakan;UMUM/NON-KELAS;2027;4122950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Eksisi Tumor;UMUM/NON-KELAS;2027;2220050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Windowing - Total;UMUM/NON-KELAS;2027;3280000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Windowing - Tindakan;UMUM/NON-KELAS;2027;2132000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Windowing;UMUM/NON-KELAS;2027;1148000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Bone Graft + Bahan - Total;UMUM/NON-KELAS;2027;8969000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Bone Graft + Bahan - Tindakan;UMUM/NON-KELAS;2027;5829850
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Bone Graft + Bahan;UMUM/NON-KELAS;2027;3139150
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Gingivektomi Simple Sp - Total;UMUM/NON-KELAS;2027;2117000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Gingivektomi Simple Sp - Tindakan;UMUM/NON-KELAS;2027;1376050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Gingivektomi Simple Sp;UMUM/NON-KELAS;2027;740950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Operkulektomi - Total;UMUM/NON-KELAS;2027;1642000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Operkulektomi - Tindakan;UMUM/NON-KELAS;2027;1067300
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Operkulektomi;UMUM/NON-KELAS;2027;574700
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sinus Lift - Total;UMUM/NON-KELAS;2027;11637000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sinus Lift - Tindakan;UMUM/NON-KELAS;2027;7564050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Sinus Lift;UMUM/NON-KELAS;2027;4072950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Kontrol Splint - Total;UMUM/NON-KELAS;2027;1025000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Kontrol Splint - Tindakan;UMUM/NON-KELAS;2027;666250
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Kontrol Splint;UMUM/NON-KELAS;2027;358750
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Penjahitan Luka - Total;UMUM/NON-KELAS;2027;988000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Penjahitan Luka - Tindakan;UMUM/NON-KELAS;2027;642200
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Penjahitan Luka;UMUM/NON-KELAS;2027;345800
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Insisi/ Extirpasi/ Eksisi - Total;UMUM/NON-KELAS;2027;2228000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Insisi/ Extirpasi/ Eksisi - Tindakan;UMUM/NON-KELAS;2027;1448200
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Insisi/ Extirpasi/ Eksisi;UMUM/NON-KELAS;2027;779800
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Hemiseksi - Total;UMUM/NON-KELAS;2027;2563000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Hemiseksi - Tindakan;UMUM/NON-KELAS;2027;1665950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Hemiseksi;UMUM/NON-KELAS;2027;897050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Vestibuloplasty Per Regio - Total;UMUM/NON-KELAS;2027;2692000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Vestibuloplasty Per Regio - Tindakan;UMUM/NON-KELAS;2027;1749800
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Vestibuloplasty Per Regio;UMUM/NON-KELAS;2027;942200
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Reposisi Dislokasi TMJ - Total;UMUM/NON-KELAS;2027;1692000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Reposisi Dislokasi TMJ - Tindakan;UMUM/NON-KELAS;2027;1099800
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Reposisi Dislokasi TMJ;UMUM/NON-KELAS;2027;592200
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;End Block Reseksi - Total;UMUM/NON-KELAS;2027;12812000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;End Block Reseksi - Tindakan;UMUM/NON-KELAS;2027;8327800
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat End Block Reseksi;UMUM/NON-KELAS;2027;4484200
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Tiruan Implant Nobell - Total;UMUM/NON-KELAS;2027;27850000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Tiruan Implant Nobell - Tindakan;UMUM/NON-KELAS;2027;18102500
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Tiruan Implant Nobell;UMUM/NON-KELAS;2027;9747500
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Angkat Wire/ Aschbar - Total;UMUM/NON-KELAS;2027;964000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Angkat Wire/ Aschbar - Tindakan;UMUM/NON-KELAS;2027;626600
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Angkat Wire/ Aschbar;UMUM/NON-KELAS;2027;337400
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Insisi/ Abses Intra Oral - Total;UMUM/NON-KELAS;2027;1411000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Insisi/ Abses Intra Oral - Tindakan;UMUM/NON-KELAS;2027;917150
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Insisi/ Abses Intra Oral;UMUM/NON-KELAS;2027;493850
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Acrylic Lepasan Sederhana (Plat + 1 Gigi) - Total;UMUM/NON-KELAS;2027;3404000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Acrylic Lepasan Sederhana (Plat + 1 Gigi) - Tindakan;UMUM/NON-KELAS;2027;2212600
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Acrylic Lepasan Sederhana (Plat + 1 Gigi);UMUM/NON-KELAS;2027;1191400
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Acrylic Lepasan Penambahan Elemen Gigi Per Elemen - Total;UMUM/NON-KELAS;2027;418000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Acrylic Lepasan Penambahan Elemen Gigi Per Elemen - Tindakan;UMUM/NON-KELAS;2027;271700
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Acrylic Lepasan Penambahan Elemen Gigi Per Elemen;UMUM/NON-KELAS;2027;146300
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Metal Frame Dan Valplast (Plat + 1 Gigi) - Total;UMUM/NON-KELAS;2027;5740000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Metal Frame Dan Valplast (Plat + 1 Gigi) - Tindakan;UMUM/NON-KELAS;2027;3731000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Metal Frame Dan Valplast (Plat + 1 Gigi);UMUM/NON-KELAS;2027;2009000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Metal Frame Dan Valplast Sulit (Plat + 1GIGI) - Total;UMUM/NON-KELAS;2027;8104000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Metal Frame Dan Valplast Sulit (Plat + 1GIGI) - Tindakan;UMUM/NON-KELAS;2027;5267600
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Metal Frame Dan Valplast Sulit (Plat + 1GIGI);UMUM/NON-KELAS;2027;2836400
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Gigi Tiruan Val Plast/ Flexi - Total;UMUM/NON-KELAS;2027;4857000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Gigi Tiruan Val Plast/ Flexi - Tindakan;UMUM/NON-KELAS;2027;3157050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Gigi Tiruan Val Plast/ Flexi;UMUM/NON-KELAS;2027;1699950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;All Acrylic - Total;UMUM/NON-KELAS;2027;2500000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;All Acrylic - Tindakan;UMUM/NON-KELAS;2027;1625000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat All Acrylic;UMUM/NON-KELAS;2027;875000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;All Porcelain - Total;UMUM/NON-KELAS;2027;5478000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;All Porcelain - Tindakan;UMUM/NON-KELAS;2027;3560700
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat All Porcelain;UMUM/NON-KELAS;2027;1917300
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Metal Porcelain - Total;UMUM/NON-KELAS;2027;4742000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Metal Porcelain - Tindakan;UMUM/NON-KELAS;2027;3082300
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Metal Porcelain;UMUM/NON-KELAS;2027;1659700
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Crown Zirconia - Total;UMUM/NON-KELAS;2027;8946000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Crown Zirconia - Tindakan;UMUM/NON-KELAS;2027;5814900
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Crown Zirconia;UMUM/NON-KELAS;2027;3131100
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Full Denture Acrylic Per Rahang Kasus Biasa - Total;UMUM/NON-KELAS;2027;7799000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Full Denture Acrylic Per Rahang Kasus Biasa - Tindakan;UMUM/NON-KELAS;2027;5069350
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Full Denture Acrylic Per Rahang Kasus Biasa;UMUM/NON-KELAS;2027;2729650
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Crown Emax - Total;UMUM/NON-KELAS;2027;6202000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Crown Emax - Tindakan;UMUM/NON-KELAS;2027;4031300
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Crown Emax;UMUM/NON-KELAS;2027;2170700
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Dowel - Total;UMUM/NON-KELAS;2027;1283000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Dowel - Tindakan;UMUM/NON-KELAS;2027;833950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Dowel;UMUM/NON-KELAS;2027;449050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Plat Patah/ Klamer (Tergantung Jumlah Klamer) - Total;UMUM/NON-KELAS;2027;1137000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Plat Patah/ Klamer (Tergantung Jumlah Klamer) - Tindakan;UMUM/NON-KELAS;2027;739050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Plat Patah/ Klamer (Tergantung Jumlah Klamer);UMUM/NON-KELAS;2027;397950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Rebasing - Total;UMUM/NON-KELAS;2027;2153000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Rebasing - Tindakan;UMUM/NON-KELAS;2027;1399450
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Rebasing;UMUM/NON-KELAS;2027;753550
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Relining - Total;UMUM/NON-KELAS;2027;1226000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Relining - Tindakan;UMUM/NON-KELAS;2027;796900
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Relining;UMUM/NON-KELAS;2027;429100
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Space Maintainer - Total;UMUM/NON-KELAS;2027;3009000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Space Maintainer - Tindakan;UMUM/NON-KELAS;2027;1955850
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Space Maintainer;UMUM/NON-KELAS;2027;1053150
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Incline - Total;UMUM/NON-KELAS;2027;2228000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Incline - Tindakan;UMUM/NON-KELAS;2027;1448200
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Incline;UMUM/NON-KELAS;2027;779800
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Resementasi Sp Kga - Total;UMUM/NON-KELAS;2027;623000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Resementasi Sp Kga - Tindakan;UMUM/NON-KELAS;2027;404950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Resementasi Sp Kga;UMUM/NON-KELAS;2027;218050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pit And Fisure Sealant Anak Sp - Total;UMUM/NON-KELAS;2027;517000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pit And Fisure Sealant Anak Sp - Tindakan;UMUM/NON-KELAS;2027;336050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Pit And Fisure Sealant Anak Sp;UMUM/NON-KELAS;2027;180950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Stainless Steel Crown - Total;UMUM/NON-KELAS;2027;1172000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Stainless Steel Crown - Tindakan;UMUM/NON-KELAS;2027;761800
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Stainless Steel Crown;UMUM/NON-KELAS;2027;410200
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Orto Lepasan - Total;UMUM/NON-KELAS;2027;6489000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Orto Lepasan - Tindakan;UMUM/NON-KELAS;2027;4217850
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Orto Lepasan;UMUM/NON-KELAS;2027;2271150
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Penambahan Klamer - Total;UMUM/NON-KELAS;2027;144000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Penambahan Klamer - Tindakan;UMUM/NON-KELAS;2027;93600
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Penambahan Klamer;UMUM/NON-KELAS;2027;50400
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Kontrol Untuk Orto Lepasan - Total;UMUM/NON-KELAS;2027;335000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Kontrol Untuk Orto Lepasan - Tindakan;UMUM/NON-KELAS;2027;217750
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Kontrol Untuk Orto Lepasan;UMUM/NON-KELAS;2027;117250
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Kontrol Untuk Orto Pasien Mutasi/ Luar - Total;UMUM/NON-KELAS;2027;676000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Kontrol Untuk Orto Pasien Mutasi/ Luar - Tindakan;UMUM/NON-KELAS;2027;439400
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Kontrol Untuk Orto Pasien Mutasi/ Luar;UMUM/NON-KELAS;2027;236600
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Braket Lepas - Total;UMUM/NON-KELAS;2027;170000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Braket Lepas - Tindakan;UMUM/NON-KELAS;2027;110500
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Braket Lepas;UMUM/NON-KELAS;2027;59500
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Band Lepas - Total;UMUM/NON-KELAS;2027;444000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Band Lepas - Tindakan;UMUM/NON-KELAS;2027;288600
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Band Lepas;UMUM/NON-KELAS;2027;155400
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ganti Braket/ Button - Total;UMUM/NON-KELAS;2027;940000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ganti Braket/ Button - Tindakan;UMUM/NON-KELAS;2027;611000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Ganti Braket/ Button;UMUM/NON-KELAS;2027;329000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ganti Band - Total;UMUM/NON-KELAS;2027;793000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ganti Band - Tindakan;UMUM/NON-KELAS;2027;515450
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Ganti Band;UMUM/NON-KELAS;2027;277550
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ganti Kawat Patah Per Rahang - Total;UMUM/NON-KELAS;2027;587000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ganti Kawat Patah Per Rahang - Tindakan;UMUM/NON-KELAS;2027;381550
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Ganti Kawat Patah Per Rahang;UMUM/NON-KELAS;2027;205450
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Braces Debonding - Total;UMUM/NON-KELAS;2027;706000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Braces Debonding - Tindakan;UMUM/NON-KELAS;2027;458900
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Braces Debonding;UMUM/NON-KELAS;2027;247100
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Orthodontic Activation : Ceramic Braces - Total;UMUM/NON-KELAS;2027;39746000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Orthodontic Activation : Ceramic Braces - Tindakan;UMUM/NON-KELAS;2027;25834900
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Orthodontic Activation : Ceramic Braces;UMUM/NON-KELAS;2027;13911100
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Orthodontic Activation : Self - Ligatingbraces/ Damon Q System - Total;UMUM/NON-KELAS;2027;29201000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Orthodontic Activation : Self - Ligatingbraces/ Damon Q System - Tindakan;UMUM/NON-KELAS;2027;18980650
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Orthodontic Activation : Self - Ligatingbraces/ Damon Q System;UMUM/NON-KELAS;2027;10220350
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Gold Chain For Windowing Procedure - Total;UMUM/NON-KELAS;2027;2488000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Gold Chain For Windowing Procedure - Tindakan;UMUM/NON-KELAS;2027;1617200
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Gold Chain For Windowing Procedure;UMUM/NON-KELAS;2027;870800
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Essix/ Invisible Retainer (1 Dental Arch) - Total;UMUM/NON-KELAS;2027;3867000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Essix/ Invisible Retainer (1 Dental Arch) - Tindakan;UMUM/NON-KELAS;2027;2513550
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Essix/ Invisible Retainer (1 Dental Arch);UMUM/NON-KELAS;2027;1353450
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Fixed Retainer (1 Dental Arch) - Total;UMUM/NON-KELAS;2027;3867000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Fixed Retainer (1 Dental Arch) - Tindakan;UMUM/NON-KELAS;2027;2513550
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Fixed Retainer (1 Dental Arch);UMUM/NON-KELAS;2027;1353450
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Hawley Retainer (1 Dental Arch) - Total;UMUM/NON-KELAS;2027;3867000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Hawley Retainer (1 Dental Arch) - Tindakan;UMUM/NON-KELAS;2027;2513550
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Hawley Retainer (1 Dental Arch);UMUM/NON-KELAS;2027;1353450
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Qmc Retainer - Total;UMUM/NON-KELAS;2027;6925000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Qmc Retainer - Tindakan;UMUM/NON-KELAS;2027;4501250
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Qmc Retainer;UMUM/NON-KELAS;2027;2423750
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Wraparound Retainer - Total;UMUM/NON-KELAS;2027;4165000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Wraparound Retainer - Tindakan;UMUM/NON-KELAS;2027;2707250
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Wraparound Retainer;UMUM/NON-KELAS;2027;1457750
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Elastik - Total;UMUM/NON-KELAS;2027;200000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Elastik - Tindakan;UMUM/NON-KELAS;2027;130000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Elastik;UMUM/NON-KELAS;2027;70000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Utility Arch/ Intrusion Arch - Total;UMUM/NON-KELAS;2027;1264000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Utility Arch/ Intrusion Arch - Tindakan;UMUM/NON-KELAS;2027;821600
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Utility Arch/ Intrusion Arch;UMUM/NON-KELAS;2027;442400
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Rapid Palatal Expander - Total;UMUM/NON-KELAS;2027;4915000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Rapid Palatal Expander - Tindakan;UMUM/NON-KELAS;2027;3194750
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Rapid Palatal Expander;UMUM/NON-KELAS;2027;1720250
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Additional Intraoral Orthodontic Appliance: Face Mask - Total;UMUM/NON-KELAS;2027;6848000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Additional Intraoral Orthodontic Appliance: Face Mask - Tindakan;UMUM/NON-KELAS;2027;4451200
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Additional Intraoral Orthodontic Appliance: Face Mask;UMUM/NON-KELAS;2027;2396800
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Additional Extraoral Orthodontic Appliance: Head Gear - Total;UMUM/NON-KELAS;2027;4561000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Additional Extraoral Orthodontic Appliance: Head Gear - Tindakan;UMUM/NON-KELAS;2027;2964650
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Additional Extraoral Orthodontic Appliance: Head Gear;UMUM/NON-KELAS;2027;1596350
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Posterior Bite Raiser - Total;UMUM/NON-KELAS;2027;1570000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Posterior Bite Raiser - Tindakan;UMUM/NON-KELAS;2027;1020500
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Posterior Bite Raiser;UMUM/NON-KELAS;2027;549500
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Bi - Helix Expansion - Total;UMUM/NON-KELAS;2027;1298000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Bi - Helix Expansion - Tindakan;UMUM/NON-KELAS;2027;843700
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Bi - Helix Expansion;UMUM/NON-KELAS;2027;454300
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Haas Palatal Expander - Total;UMUM/NON-KELAS;2027;2921000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Haas Palatal Expander - Tindakan;UMUM/NON-KELAS;2027;1898650
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Haas Palatal Expander;UMUM/NON-KELAS;2027;1022350
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Myofunctional Appliance - Total;UMUM/NON-KELAS;2027;4100000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Myofunctional Appliance - Tindakan;UMUM/NON-KELAS;2027;2665000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Myofunctional Appliance;UMUM/NON-KELAS;2027;1435000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Trainer - Total;UMUM/NON-KELAS;2027;2416000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Trainer - Tindakan;UMUM/NON-KELAS;2027;1570400
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Trainer;UMUM/NON-KELAS;2027;845600
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Scalling Per Rahang - Total;UMUM/NON-KELAS;2027;455000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Scalling Per Rahang - Tindakan;UMUM/NON-KELAS;2027;295750
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Scalling Per Rahang;UMUM/NON-KELAS;2027;159250
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Aplikasi Fluoride Topical/ Rahang GP - Total;UMUM/NON-KELAS;2027;271000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Aplikasi Fluoride Topical/ Rahang GP - Tindakan;UMUM/NON-KELAS;2027;176150
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Aplikasi Fluoride Topical/ Rahang GP;UMUM/NON-KELAS;2027;94850
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Cetak Alginate Per Rahang - Total;UMUM/NON-KELAS;2027;290000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Cetak Alginate Per Rahang - Tindakan;UMUM/NON-KELAS;2027;188500
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Cetak Alginate Per Rahang;UMUM/NON-KELAS;2027;101500
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Cetak Dengan Individual Tray - Total;UMUM/NON-KELAS;2027;751000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Cetak Dengan Individual Tray - Tindakan;UMUM/NON-KELAS;2027;488150
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Cetak Dengan Individual Tray;UMUM/NON-KELAS;2027;262850
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Splint TMJ - Total;UMUM/NON-KELAS;2027;5791000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Splint TMJ - Tindakan;UMUM/NON-KELAS;2027;3764150
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Splint TMJ;UMUM/NON-KELAS;2027;2026850
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Night Guard Per Rahang - Total;UMUM/NON-KELAS;2027;2115000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Night Guard Per Rahang - Tindakan;UMUM/NON-KELAS;2027;1374750
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Night Guard Per Rahang;UMUM/NON-KELAS;2027;740250
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ganti Verban Besar - Total;UMUM/NON-KELAS;2027;443000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ganti Verban Besar - Tindakan;UMUM/NON-KELAS;2027;287950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Ganti Verban Besar;UMUM/NON-KELAS;2027;155050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Cetak Double Impression Simple Sp - Total;UMUM/NON-KELAS;2027;580000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Cetak Double Impression Simple Sp - Tindakan;UMUM/NON-KELAS;2027;377000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Cetak Double Impression Simple Sp;UMUM/NON-KELAS;2027;203000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Bongkar Crown Sp - Total;UMUM/NON-KELAS;2027;785000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Bongkar Crown Sp - Tindakan;UMUM/NON-KELAS;2027;510250
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Bongkar Crown Sp;UMUM/NON-KELAS;2027;274750
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ridge Datar Atau Tipis - Total;UMUM/NON-KELAS;2027;14482000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ridge Datar Atau Tipis - Tindakan;UMUM/NON-KELAS;2027;9413300
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Ridge Datar Atau Tipis;UMUM/NON-KELAS;2027;5068700
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Implant Mdi - Total;UMUM/NON-KELAS;2027;19555000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Implant Mdi - Tindakan;UMUM/NON-KELAS;2027;12710750
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Implant Mdi;UMUM/NON-KELAS;2027;6844250
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Provisoris Akrilik Per Gigi - Total;UMUM/NON-KELAS;2027;976000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Provisoris Akrilik Per Gigi - Tindakan;UMUM/NON-KELAS;2027;634400
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Provisoris Akrilik Per Gigi;UMUM/NON-KELAS;2027;341600
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Kuretase Simple/ Regio Sp Perio - Total;UMUM/NON-KELAS;2027;835000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Kuretase Simple/ Regio Sp Perio - Tindakan;UMUM/NON-KELAS;2027;542750
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Kuretase Simple/ Regio Sp Perio;UMUM/NON-KELAS;2027;292250
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Frenektomi Sp - Total;UMUM/NON-KELAS;2027;3108000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Frenektomi Sp - Tindakan;UMUM/NON-KELAS;2027;2020200
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Frenektomi Sp;UMUM/NON-KELAS;2027;1087800
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Crown Lengthening Sp Perio - Total;UMUM/NON-KELAS;2027;1692000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Crown Lengthening Sp Perio - Tindakan;UMUM/NON-KELAS;2027;1099800
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Crown Lengthening Sp Perio;UMUM/NON-KELAS;2027;592200
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Lip Repositioning Sp Perio - Total;UMUM/NON-KELAS;2027;9464000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Lip Repositioning Sp Perio - Tindakan;UMUM/NON-KELAS;2027;6151600
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Lip Repositioning Sp Perio;UMUM/NON-KELAS;2027;3312400
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Preservasi Socket Per Gigi - Total;UMUM/NON-KELAS;2027;3164000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Preservasi Socket Per Gigi - Tindakan;UMUM/NON-KELAS;2027;2056600
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Preservasi Socket Per Gigi;UMUM/NON-KELAS;2027;1107400
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Splinting Dengan Fiber Komposite 2 - 3 Gigi - Total;UMUM/NON-KELAS;2027;2563000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Splinting Dengan Fiber Komposite 2 - 3 Gigi - Tindakan;UMUM/NON-KELAS;2027;1665950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Splinting Dengan Fiber Komposite 2 - 3 Gigi;UMUM/NON-KELAS;2027;897050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Splinting Coronal (Wire + Komposite) Pergigi - Total;UMUM/NON-KELAS;2027;899000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Splinting Coronal (Wire + Komposite) Pergigi - Tindakan;UMUM/NON-KELAS;2027;584350
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Splinting Coronal (Wire + Komposite) Pergigi;UMUM/NON-KELAS;2027;314650
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Inlay/ Onlay Logam - Total;UMUM/NON-KELAS;2027;2868000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Inlay/ Onlay Logam - Tindakan;UMUM/NON-KELAS;2027;1864200
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Inlay/ Onlay Logam;UMUM/NON-KELAS;2027;1003800
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Inlay/ Onlay Porcelain - Total;UMUM/NON-KELAS;2027;4330000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Inlay/ Onlay Porcelain - Tindakan;UMUM/NON-KELAS;2027;2814500
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Inlay/ Onlay Porcelain;UMUM/NON-KELAS;2027;1515500
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Full Denture Untuk Rampan Karies - Total;UMUM/NON-KELAS;2027;3460000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Full Denture Untuk Rampan Karies - Tindakan;UMUM/NON-KELAS;2027;2249000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Full Denture Untuk Rampan Karies;UMUM/NON-KELAS;2027;1211000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Anak Khusus - Total;UMUM/NON-KELAS;2027;451000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Anak Khusus - Tindakan;UMUM/NON-KELAS;2027;293150
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Anak Khusus;UMUM/NON-KELAS;2027;157850
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Crown Celluloid Anak Sp - Total;UMUM/NON-KELAS;2027;1059000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Crown Celluloid Anak Sp - Tindakan;UMUM/NON-KELAS;2027;688350
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Crown Celluloid Anak Sp;UMUM/NON-KELAS;2027;370650
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pencabutan Gigi Molar 3 Nonodontektomi - Total;UMUM/NON-KELAS;2027;2050000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pencabutan Gigi Molar 3 Nonodontektomi - Tindakan;UMUM/NON-KELAS;2027;1332500
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Pencabutan Gigi Molar 3 Nonodontektomi;UMUM/NON-KELAS;2027;717500
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Cauterisasi Gingiva Sp - Total;UMUM/NON-KELAS;2027;899000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Cauterisasi Gingiva Sp - Tindakan;UMUM/NON-KELAS;2027;584350
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Cauterisasi Gingiva Sp;UMUM/NON-KELAS;2027;314650
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Gingivectomi + Plasty (Per Gigi) - Total;UMUM/NON-KELAS;2027;865000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Gingivectomi + Plasty (Per Gigi) - Tindakan;UMUM/NON-KELAS;2027;562250
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Gingivectomi + Plasty (Per Gigi);UMUM/NON-KELAS;2027;302750
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Operasi Penutupan Sinus - Total;UMUM/NON-KELAS;2027;3900000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Operasi Penutupan Sinus - Tindakan;UMUM/NON-KELAS;2027;2535000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Operasi Penutupan Sinus;UMUM/NON-KELAS;2027;1365000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Insisi Extra Oral Kompleks - Total;UMUM/NON-KELAS;2027;2115000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Insisi Extra Oral Kompleks - Tindakan;UMUM/NON-KELAS;2027;1374750
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Insisi Extra Oral Kompleks;UMUM/NON-KELAS;2027;740250
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Extraksi Fragmen Fraktur - Total;UMUM/NON-KELAS;2027;563000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Extraksi Fragmen Fraktur - Tindakan;UMUM/NON-KELAS;2027;365950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Extraksi Fragmen Fraktur;UMUM/NON-KELAS;2027;197050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Cekat / Fixed (A+B) Gol I - Total;UMUM/NON-KELAS;2027;11697000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Cekat / Fixed (A+B) Gol I - Tindakan;UMUM/NON-KELAS;2027;7603050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Cekat / Fixed (A+B) Gol I;UMUM/NON-KELAS;2027;4093950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Cekat /Fixed (A+B) Gol II - Total;UMUM/NON-KELAS;2027;13781000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Cekat /Fixed (A+B) Gol II - Tindakan;UMUM/NON-KELAS;2027;8957650
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Cekat /Fixed (A+B) Gol II;UMUM/NON-KELAS;2027;4823350
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ortho Fixed Self Lig Damon Clear - Total;UMUM/NON-KELAS;2027;38588000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ortho Fixed Self Lig Damon Clear - Tindakan;UMUM/NON-KELAS;2027;25082200
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Ortho Fixed Self Lig Damon Clear;UMUM/NON-KELAS;2027;13505800
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Kontrol Untuk Damon Clear - Total;UMUM/NON-KELAS;2027;716000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Kontrol Untuk Damon Clear - Tindakan;UMUM/NON-KELAS;2027;465400
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Kontrol Untuk Damon Clear;UMUM/NON-KELAS;2027;250600
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Lepas Ssc/ Space Maintainer - Total;UMUM/NON-KELAS;2027;2954000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Lepas Ssc/ Space Maintainer - Tindakan;UMUM/NON-KELAS;2027;1920100
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Lepas Ssc/ Space Maintainer;UMUM/NON-KELAS;2027;1033900
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ganti Bracket Damon - Total;UMUM/NON-KELAS;2027;1623000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ganti Bracket Damon - Tindakan;UMUM/NON-KELAS;2027;1054950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Ganti Bracket Damon;UMUM/NON-KELAS;2027;568050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Tpa/ Nance Holding Arch - Total;UMUM/NON-KELAS;2027;3397000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Tpa/ Nance Holding Arch - Tindakan;UMUM/NON-KELAS;2027;2208050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Tpa/ Nance Holding Arch;UMUM/NON-KELAS;2027;1188950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Mini Implant - Total;UMUM/NON-KELAS;2027;4609000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Mini Implant - Tindakan;UMUM/NON-KELAS;2027;2995850
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Mini Implant;UMUM/NON-KELAS;2027;1613150
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Forsus (Intermaxillary Additional Appliance) - Total;UMUM/NON-KELAS;2027;6630000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Forsus (Intermaxillary Additional Appliance) - Tindakan;UMUM/NON-KELAS;2027;4309500
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Forsus (Intermaxillary Additional Appliance);UMUM/NON-KELAS;2027;2320500
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Splinting (Ligature Wire) 2 - 3 Gigi - Total;UMUM/NON-KELAS;2027;1348000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Splinting (Ligature Wire) 2 - 3 Gigi - Tindakan;UMUM/NON-KELAS;2027;876200
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Splinting (Ligature Wire) 2 - 3 Gigi;UMUM/NON-KELAS;2027;471800
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Desensitisasi Per Gigi GP - Total;UMUM/NON-KELAS;2027;463000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Desensitisasi Per Gigi GP - Tindakan;UMUM/NON-KELAS;2027;300950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Desensitisasi Per Gigi GP;UMUM/NON-KELAS;2027;162050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Operasi Flap - Total;UMUM/NON-KELAS;2027;3140000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Operasi Flap - Tindakan;UMUM/NON-KELAS;2027;2041000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Operasi Flap;UMUM/NON-KELAS;2027;1099000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Operasi Flap Reposisi (Untuk Resesi Gigiva) Per Gigi - Total;UMUM/NON-KELAS;2027;2563000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Operasi Flap Reposisi (Untuk Resesi Gigiva) Per Gigi - Tindakan;UMUM/NON-KELAS;2027;1665950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Operasi Flap Reposisi (Untuk Resesi Gigiva) Per Gigi;UMUM/NON-KELAS;2027;897050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Gingival Graft/ Connective Tissue Graft - Total;UMUM/NON-KELAS;2027;4569000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Gingival Graft/ Connective Tissue Graft - Tindakan;UMUM/NON-KELAS;2027;2969850
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Gingival Graft/ Connective Tissue Graft;UMUM/NON-KELAS;2027;1599150
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Gingival Veneer - Total;UMUM/NON-KELAS;2027;3900000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Gingival Veneer - Tindakan;UMUM/NON-KELAS;2027;2535000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Gingival Veneer;UMUM/NON-KELAS;2027;1365000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Operasi Flap + Bonegraft + Membran - Total;UMUM/NON-KELAS;2027;8142000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Operasi Flap + Bonegraft + Membran - Tindakan;UMUM/NON-KELAS;2027;5292300
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Operasi Flap + Bonegraft + Membran;UMUM/NON-KELAS;2027;2849700
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Guin Bleaching - Total;UMUM/NON-KELAS;2027;3320000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Guin Bleaching - Tindakan;UMUM/NON-KELAS;2027;2158000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Guin Bleaching;UMUM/NON-KELAS;2027;1162000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Root Coverage - Total;UMUM/NON-KELAS;2027;3320000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Root Coverage - Tindakan;UMUM/NON-KELAS;2027;2158000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Root Coverage;UMUM/NON-KELAS;2027;1162000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Oral Profilaksis (Brushing) GP - Total;UMUM/NON-KELAS;2027;240000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Oral Profilaksis (Brushing) GP - Tindakan;UMUM/NON-KELAS;2027;156000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Oral Profilaksis (Brushing) GP;UMUM/NON-KELAS;2027;84000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Intra Canal Bleaching - Total;UMUM/NON-KELAS;2027;784000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Intra Canal Bleaching - Tindakan;UMUM/NON-KELAS;2027;509600
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Intra Canal Bleaching;UMUM/NON-KELAS;2027;274400
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Aplikasi Ti - Es Per Regio - Total;UMUM/NON-KELAS;2027;406000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Aplikasi Ti - Es Per Regio - Tindakan;UMUM/NON-KELAS;2027;263900
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Aplikasi Ti - Es Per Regio;UMUM/NON-KELAS;2027;142100
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Insisi Sp Kga - Total;UMUM/NON-KELAS;2027;503000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Insisi Sp Kga - Tindakan;UMUM/NON-KELAS;2027;326950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Insisi Sp Kga;UMUM/NON-KELAS;2027;176050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Eksisi/ Ekstirpasi Sp Kga - Total;UMUM/NON-KELAS;2027;503000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Eksisi/ Ekstirpasi Sp Kga - Tindakan;UMUM/NON-KELAS;2027;326950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Eksisi/ Ekstirpasi Sp Kga;UMUM/NON-KELAS;2027;176050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Gtl Metal Frame Per Rahang - Total;UMUM/NON-KELAS;2027;12438000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Gtl Metal Frame Per Rahang - Tindakan;UMUM/NON-KELAS;2027;8084700
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Gtl Metal Frame Per Rahang;UMUM/NON-KELAS;2027;4353300
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Resementasi Permanent Crown Sp - Total;UMUM/NON-KELAS;2027;611000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Resementasi Permanent Crown Sp - Tindakan;UMUM/NON-KELAS;2027;397150
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Resementasi Permanent Crown Sp;UMUM/NON-KELAS;2027;213850
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sementasi Resin Cement - Total;UMUM/NON-KELAS;2027;810000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sementasi Resin Cement - Tindakan;UMUM/NON-KELAS;2027;526500
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Sementasi Resin Cement;UMUM/NON-KELAS;2027;283500
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;PSA One Visit S/D 2 Saluran Akar - Total;UMUM/NON-KELAS;2027;2759000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;PSA One Visit S/D 2 Saluran Akar - Tindakan;UMUM/NON-KELAS;2027;1793350
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat PSA One Visit S/D 2 Saluran Akar;UMUM/NON-KELAS;2027;965650
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;PSA One Visit > 2 Saluran Akar - Total;UMUM/NON-KELAS;2027;3395000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;PSA One Visit > 2 Saluran Akar - Tindakan;UMUM/NON-KELAS;2027;2206750
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat PSA One Visit > 2 Saluran Akar;UMUM/NON-KELAS;2027;1188250
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pulp Capping Mta Sp - Total;UMUM/NON-KELAS;2027;624000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pulp Capping Mta Sp - Tindakan;UMUM/NON-KELAS;2027;405600
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Pulp Capping Mta Sp;UMUM/NON-KELAS;2027;218400
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pangisian Saluran Akar Anak Dengan Pasta/ Cement - Total;UMUM/NON-KELAS;2027;478000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Pangisian Saluran Akar Anak Dengan Pasta/ Cement - Tindakan;UMUM/NON-KELAS;2027;310700
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Pangisian Saluran Akar Anak Dengan Pasta/ Cement;UMUM/NON-KELAS;2027;167300
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Apeksifikasi Dengan Mta Sp - Total;UMUM/NON-KELAS;2027;1804000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Apeksifikasi Dengan Mta Sp - Tindakan;UMUM/NON-KELAS;2027;1172600
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Apeksifikasi Dengan Mta Sp;UMUM/NON-KELAS;2027;631400
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Onlay Zircon - Total;UMUM/NON-KELAS;2027;8356000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Onlay Zircon - Tindakan;UMUM/NON-KELAS;2027;5431400
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Onlay Zircon;UMUM/NON-KELAS;2027;2924600
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Vertex/ Thermosen Per Rahang - Total;UMUM/NON-KELAS;2027;4754000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Vertex/ Thermosen Per Rahang - Tindakan;UMUM/NON-KELAS;2027;3090100
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Vertex/ Thermosen Per Rahang;UMUM/NON-KELAS;2027;1663900
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Luksasi Mandibula - Total;UMUM/NON-KELAS;2027;1688000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Luksasi Mandibula - Tindakan;UMUM/NON-KELAS;2027;1097200
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Luksasi Mandibula;UMUM/NON-KELAS;2027;590800
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Debridement Fraktur Dento Alveolar Per Rahang - Total;UMUM/NON-KELAS;2027;3661000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Debridement Fraktur Dento Alveolar Per Rahang - Tindakan;UMUM/NON-KELAS;2027;2379650
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Debridement Fraktur Dento Alveolar Per Rahang;UMUM/NON-KELAS;2027;1281350
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Insignia - Total;UMUM/NON-KELAS;2027;57289000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Insignia - Tindakan;UMUM/NON-KELAS;2027;37237850
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Insignia;UMUM/NON-KELAS;2027;20051150
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Deep Scaling (1-3 Gigi)/ Rahang Sp - Total;UMUM/NON-KELAS;2027;797000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Deep Scaling (1-3 Gigi)/ Rahang Sp - Tindakan;UMUM/NON-KELAS;2027;518050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Deep Scaling (1-3 Gigi)/ Rahang Sp;UMUM/NON-KELAS;2027;278950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ligasi Mucocele - Total;UMUM/NON-KELAS;2027;797000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Ligasi Mucocele - Tindakan;UMUM/NON-KELAS;2027;518050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Ligasi Mucocele;UMUM/NON-KELAS;2027;278950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perbaikan Titik Kontak Komposit Per Gigi - Total;UMUM/NON-KELAS;2027;478000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perbaikan Titik Kontak Komposit Per Gigi - Tindakan;UMUM/NON-KELAS;2027;310700
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Perbaikan Titik Kontak Komposit Per Gigi;UMUM/NON-KELAS;2027;167300
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Short Fiber Reinforced Composite - Total;UMUM/NON-KELAS;2027;1061000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Short Fiber Reinforced Composite - Tindakan;UMUM/NON-KELAS;2027;689650
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Short Fiber Reinforced Composite;UMUM/NON-KELAS;2027;371350
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Fiber Reinforced Stress Reduced Direct Composite - Total;UMUM/NON-KELAS;2027;1592000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Fiber Reinforced Stress Reduced Direct Composite - Tindakan;UMUM/NON-KELAS;2027;1034800
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Fiber Reinforced Stress Reduced Direct Composite;UMUM/NON-KELAS;2027;557200
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Crown Lengthening Estetik - Total;UMUM/NON-KELAS;2027;6896000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Crown Lengthening Estetik - Tindakan;UMUM/NON-KELAS;2027;4482400
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Crown Lengthening Estetik;UMUM/NON-KELAS;2027;2413600
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Deprograming TMJ - Total;UMUM/NON-KELAS;2027;531000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Deprograming TMJ - Tindakan;UMUM/NON-KELAS;2027;345150
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Deprograming TMJ;UMUM/NON-KELAS;2027;185850
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Stabilixation All TMJ - Total;UMUM/NON-KELAS;2027;5835000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Stabilixation All TMJ - Tindakan;UMUM/NON-KELAS;2027;3792750
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Stabilixation All TMJ;UMUM/NON-KELAS;2027;2042250
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Acrylic Bite Plane - Total;UMUM/NON-KELAS;2027;2122000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Acrylic Bite Plane - Tindakan;UMUM/NON-KELAS;2027;1379300
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Acrylic Bite Plane;UMUM/NON-KELAS;2027;742700
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Mock Up Direct Per Gigi - Total;UMUM/NON-KELAS;2027;425000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Mock Up Direct Per Gigi - Tindakan;UMUM/NON-KELAS;2027;276250
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Mock Up Direct Per Gigi;UMUM/NON-KELAS;2027;148750
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Mock Up Indirect Per Gigi - Total;UMUM/NON-KELAS;2027;637000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Mock Up Indirect Per Gigi - Tindakan;UMUM/NON-KELAS;2027;414050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Mock Up Indirect Per Gigi;UMUM/NON-KELAS;2027;222950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Cetak Alginate 2 Rahang - Total;UMUM/NON-KELAS;2027;306000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Cetak Alginate 2 Rahang - Tindakan;UMUM/NON-KELAS;2027;198900
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Cetak Alginate 2 Rahang;UMUM/NON-KELAS;2027;107100
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Aplikasi Fluoride Topical 2 Rahang - Total;UMUM/NON-KELAS;2027;459000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Aplikasi Fluoride Topical 2 Rahang - Tindakan;UMUM/NON-KELAS;2027;298350
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Aplikasi Fluoride Topical 2 Rahang;UMUM/NON-KELAS;2027;160650
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Scalling 2 Rahang - Total;UMUM/NON-KELAS;2027;459000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Scalling 2 Rahang - Tindakan;UMUM/NON-KELAS;2027;298350
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Scalling 2 Rahang;UMUM/NON-KELAS;2027;160650
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Acrylic Lepasan Penambahan Elemen Gigi (Per Elemen ) 2 Gigi - Total;UMUM/NON-KELAS;2027;836000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Acrylic Lepasan Penambahan Elemen Gigi (Per Elemen ) 2 Gigi - Tindakan;UMUM/NON-KELAS;2027;543400
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Acrylic Lepasan Penambahan Elemen Gigi (Per Elemen ) 2 Gigi;UMUM/NON-KELAS;2027;292600
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Acrylic Lepasan Penambahan Elemen Gigi (Per Elemen ) 3 Gigi - Total;UMUM/NON-KELAS;2027;1254000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Acrylic Lepasan Penambahan Elemen Gigi (Per Elemen ) 3 Gigi - Tindakan;UMUM/NON-KELAS;2027;815100
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Acrylic Lepasan Penambahan Elemen Gigi (Per Elemen ) 3 Gigi;UMUM/NON-KELAS;2027;438900
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Light Curing Composite Resin Kecil 2 Gigi - Total;UMUM/NON-KELAS;2027;1222000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Light Curing Composite Resin Kecil 2 Gigi - Tindakan;UMUM/NON-KELAS;2027;794300
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Light Curing Composite Resin Kecil 2 Gigi;UMUM/NON-KELAS;2027;427700
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Light Curing Composite Resin Kecil 3 Gigi - Total;UMUM/NON-KELAS;2027;1833000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Light Curing Composite Resin Kecil 3 Gigi - Tindakan;UMUM/NON-KELAS;2027;1191450
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Light Curing Composite Resin Kecil 3 Gigi;UMUM/NON-KELAS;2027;641550
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Simple 2 Gigi - Total;UMUM/NON-KELAS;2027;920000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Simple 2 Gigi - Tindakan;UMUM/NON-KELAS;2027;598000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Perawatan Saluran Akar Simple 2 Gigi;UMUM/NON-KELAS;2027;322000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Simple 3 Gigi - Total;UMUM/NON-KELAS;2027;1380000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Simple 3 Gigi - Tindakan;UMUM/NON-KELAS;2027;897000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Perawatan Saluran Akar Simple 3 Gigi;UMUM/NON-KELAS;2027;483000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Simple 4 Gigi - Total;UMUM/NON-KELAS;2027;1840000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Simple 4 Gigi - Tindakan;UMUM/NON-KELAS;2027;1196000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Perawatan Saluran Akar Simple 4 Gigi;UMUM/NON-KELAS;2027;644000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Kompleks 2 Gigi - Total;UMUM/NON-KELAS;2027;1082000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Kompleks 2 Gigi - Tindakan;UMUM/NON-KELAS;2027;703300
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Perawatan Saluran Akar Kompleks 2 Gigi;UMUM/NON-KELAS;2027;378700
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Kompleks 3 Gigi - Total;UMUM/NON-KELAS;2027;1623000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Kompleks 3 Gigi - Tindakan;UMUM/NON-KELAS;2027;1054950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Perawatan Saluran Akar Kompleks 3 Gigi;UMUM/NON-KELAS;2027;568050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Kompleks 4 Gigi - Total;UMUM/NON-KELAS;2027;2164000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Perawatan Saluran Akar Kompleks 4 Gigi - Tindakan;UMUM/NON-KELAS;2027;1406600
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Perawatan Saluran Akar Kompleks 4 Gigi;UMUM/NON-KELAS;2027;757400
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Light Curing Composite Resin Besar Tipei 2 Gigi - Total;UMUM/NON-KELAS;2027;1798000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Light Curing Composite Resin Besar Tipei 2 Gigi - Tindakan;UMUM/NON-KELAS;2027;1168700
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Light Curing Composite Resin Besar Tipei 2 Gigi;UMUM/NON-KELAS;2027;629300
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Light Curing Composite Resin Besar Tipei 3 Gigi - Total;UMUM/NON-KELAS;2027;2697000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Light Curing Composite Resin Besar Tipei 3 Gigi - Tindakan;UMUM/NON-KELAS;2027;1753050
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Light Curing Composite Resin Besar Tipei 3 Gigi;UMUM/NON-KELAS;2027;943950
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Premedikasi 2 Gigi - Total;UMUM/NON-KELAS;2027;644000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Premedikasi 2 Gigi - Tindakan;UMUM/NON-KELAS;2027;418600
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Premedikasi 2 Gigi;UMUM/NON-KELAS;2027;225400
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Premedikasi 3 Gigi - Total;UMUM/NON-KELAS;2027;966000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Premedikasi 3 Gigi - Tindakan;UMUM/NON-KELAS;2027;627900
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Premedikasi 3 Gigi;UMUM/NON-KELAS;2027;338100
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Kontrol Ortho Fixed Rahang Atas + Bawah - Total;UMUM/NON-KELAS;2027;591000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Kontrol Ortho Fixed Rahang Atas + Bawah - Tindakan;UMUM/NON-KELAS;2027;384150
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Kontrol Ortho Fixed Rahang Atas + Bawah;UMUM/NON-KELAS;2027;206850
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;PSA Vital Kompleks - Total;UMUM/NON-KELAS;2027;1030000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;PSA Vital Kompleks - Tindakan;UMUM/NON-KELAS;2027;669500
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat PSA Vital Kompleks;UMUM/NON-KELAS;2027;360500
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Anesthesi Infiltrasi/Block - Total;UMUM/NON-KELAS;2027;206000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Anesthesi Infiltrasi/Block - Tindakan;UMUM/NON-KELAS;2027;133900
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Anesthesi Infiltrasi/Block;UMUM/NON-KELAS;2027;72100
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Bongkar Tambalan GP - Total;UMUM/NON-KELAS;2027;309000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Bongkar Tambalan GP - Tindakan;UMUM/NON-KELAS;2027;200850
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Bongkar Tambalan GP;UMUM/NON-KELAS;2027;108150
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Bongkar Tambalan Sp - Total;UMUM/NON-KELAS;2027;408000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Bongkar Tambalan Sp - Tindakan;UMUM/NON-KELAS;2027;265200
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Bongkar Tambalan Sp;UMUM/NON-KELAS;2027;142800
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Fixasi Dengan Pemasangan Arch Bar - Total;UMUM/NON-KELAS;2027;5150000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Fixasi Dengan Pemasangan Arch Bar - Tindakan;UMUM/NON-KELAS;2027;3347500
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Fixasi Dengan Pemasangan Arch Bar;UMUM/NON-KELAS;2027;1802500
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Splinting Extracoronal (Ligative Wire) + Composire Per Gigi - Total;UMUM/NON-KELAS;2027;872000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Splinting Extracoronal (Ligative Wire) + Composire Per Gigi - Tindakan;UMUM/NON-KELAS;2027;566800
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Splinting Extracoronal (Ligative Wire) + Composire Per Gigi;UMUM/NON-KELAS;2027;305200
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Deprograming Periodontia - Total;UMUM/NON-KELAS;2027;515000
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Deprograming Periodontia - Tindakan;UMUM/NON-KELAS;2027;334750
+Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK GIGI;Sewa Alat Deprograming Periodontia;UMUM/NON-KELAS;2027;180250
 Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK SARAF;Aspirasi Sendi;UMUM/NON-KELAS;2027;182000
 Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK SARAF;Blok Saraf A;UMUM/NON-KELAS;2027;510000
 Rs Mitra Keluarga Deltamas;Group;MIKA;TARIF KLINIK SARAF;Funduskopi;UMUM/NON-KELAS;2027;141000

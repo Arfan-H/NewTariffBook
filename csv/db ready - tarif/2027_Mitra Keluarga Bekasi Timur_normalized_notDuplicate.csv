@@ -1,4 +1,55 @@
 ﻿rumah_sakit;group_non_group;nama_group;kategori_harga;nama_layanan;kelas_kamar;tahun;tarif
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Rawat - President Suite;UMUM/NON-KELAS;2027;2890000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Rawat - Suite;UMUM/NON-KELAS;2027;2630000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Rawat - Eksekutif;UMUM/NON-KELAS;2027;2210000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Rawat - VIP;UMUM/NON-KELAS;2027;2210000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Rawat - Junior Eksekutif;UMUM/NON-KELAS;2027;1890000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Rawat - Kelas I;UMUM/NON-KELAS;2027;1150000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Rawat - Kelas II;UMUM/NON-KELAS;2027;670000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Rawat - Kelas III;UMUM/NON-KELAS;2027;300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Rawat - Isolasi;UMUM/NON-KELAS;2027;1200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Rawat - Isolasi VIP;UMUM/NON-KELAS;2027;1550000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Rawat - Isolasi Radiasi;UMUM/NON-KELAS;2027;2250000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Rawat - ICU;UMUM/NON-KELAS;2027;2000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Rawat - ICCU;UMUM/NON-KELAS;2027;2000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Rawat - Intermediate;UMUM/NON-KELAS;2027;1680000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Rawat - Perina;UMUM/NON-KELAS;2027;840000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Rawat - NICU;UMUM/NON-KELAS;2027;1250000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Kamar Bersalin - President Suite;UMUM/NON-KELAS;2027;2300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Kamar Bersalin - Suite;UMUM/NON-KELAS;2027;2145000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Kamar Bersalin - Eksekutif;UMUM/NON-KELAS;2027;2085000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Kamar Bersalin - VIP;UMUM/NON-KELAS;2027;2085000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Kamar Bersalin - Junior Eksekutif;UMUM/NON-KELAS;2027;1880000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Kamar Bersalin - Kelas I;UMUM/NON-KELAS;2027;1750000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Kamar Bersalin - Kelas II;UMUM/NON-KELAS;2027;1450000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Kamar Bersalin - Kelas III;UMUM/NON-KELAS;2027;1000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Rawat Bayi - President Suite;UMUM/NON-KELAS;2027;1250000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Rawat Bayi - Suite;UMUM/NON-KELAS;2027;1200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Rawat Bayi - Eksekutif;UMUM/NON-KELAS;2027;1050000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Rawat Bayi - VIP;UMUM/NON-KELAS;2027;1050000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Rawat Bayi - Junior Eksekutif;UMUM/NON-KELAS;2027;800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Rawat Bayi - Kelas I;UMUM/NON-KELAS;2027;710000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Rawat Bayi - Kelas II;UMUM/NON-KELAS;2027;410000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Rawat Bayi - Kelas III;UMUM/NON-KELAS;2027;197000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Kemoterapi <= 6 Jam;UMUM/NON-KELAS;2027;580000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Kemoterapi > 6 Jam;UMUM/NON-KELAS;2027;1340000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Tambahan - Suite ( Non Pasien );UMUM/NON-KELAS;2027;1700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Tambahan - Eksekutif ( Non Pasien );UMUM/NON-KELAS;2027;1100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Recovery Room;UMUM/NON-KELAS;2027;540000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Tambahan Tindakan Prosedur - President Suite;UMUM/NON-KELAS;2027;1050000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Tambahan Tindakan Prosedur - Suite;UMUM/NON-KELAS;2027;1050000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Tambahan Tindakan Prosedur - Eksekutif & VIP;UMUM/NON-KELAS;2027;1050000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Tambahan Tindakan Prosedur - Junior Eksekutif;UMUM/NON-KELAS;2027;1050000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Tambahan Tindakan Prosedur - Kelas I & R. Khusus;UMUM/NON-KELAS;2027;1050000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Tambahan Tindakan Prosedur - Kelas II;UMUM/NON-KELAS;2027;1050000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Ruang Tambahan Tindakan Prosedur - Kelas III;UMUM/NON-KELAS;2027;1050000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Jasa Perawatan - President Suite;UMUM/NON-KELAS;2027;170000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Jasa Perawatan - Suite;UMUM/NON-KELAS;2027;170000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Jasa Perawatan - Eksekutif & VIP;UMUM/NON-KELAS;2027;170000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Jasa Perawatan - Junior Eksekutif;UMUM/NON-KELAS;2027;170000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Jasa Perawatan - Kelas I & R. Khusus;UMUM/NON-KELAS;2027;150000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Jasa Perawatan - Kelas II;UMUM/NON-KELAS;2027;120000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF & FASILITAS KAMAR PERAWATAN;Jasa Perawatan - Kelas III;UMUM/NON-KELAS;2027;80000
 Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF ADMINISTRASI RAWAT JALAN & RAWAT INAP - RAWAT JALAN;Administrasi Pasien Baru;RJ;2027;75000
 Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF ADMINISTRASI RAWAT JALAN & RAWAT INAP - RAWAT JALAN;Administrasi Pasien Lama;RJ;2027;75000
 Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF ADMINISTRASI RAWAT JALAN & RAWAT INAP - RAWAT INAP;Administrasi (5% Dari Total Tagihan);PRESIDENT SUITE;2027;0
@@ -28329,3 +28380,588 @@ Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF TINDAKAN JANTUNG & PEMBULUH DARAH;E
 Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF TINDAKAN JANTUNG & PEMBULUH DARAH;Ekspertise EKG Holter;KELAS II;2027;1580000
 Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF TINDAKAN JANTUNG & PEMBULUH DARAH;Ekspertise EKG Holter;ODC;2027;1580000
 Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF TINDAKAN JANTUNG & PEMBULUH DARAH;Ekspertise EKG Holter;RJ;2027;1580000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Kecil;PRESIDENT SUITE;2027;8900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Kecil;SUITE;2027;8900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Kecil;EKSEKUTIF VIP;2027;7800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Kecil;JUNIOR EKSEKUTIF;2027;7800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Kecil;R. KHUSUS;2027;6400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Kecil;KELAS II;2027;4700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Kecil;ODC;2027;2900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Sedang 1;PRESIDENT SUITE;2027;13500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Sedang 1;SUITE;2027;13500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Sedang 1;EKSEKUTIF VIP;2027;11200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Sedang 1;JUNIOR EKSEKUTIF;2027;11200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Sedang 1;R. KHUSUS;2027;8700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Sedang 1;KELAS II;2027;7200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Sedang 1;ODC;2027;5300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Besar 1;PRESIDENT SUITE;2027;16000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Besar 1;SUITE;2027;16000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Besar 1;EKSEKUTIF VIP;2027;13500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Besar 1;JUNIOR EKSEKUTIF;2027;13500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Besar 1;R. KHUSUS;2027;10300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Besar 1;KELAS II;2027;8400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Besar 1;ODC;2027;6300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Besar 2;PRESIDENT SUITE;2027;24400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Besar 2;SUITE;2027;24400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Besar 2;EKSEKUTIF VIP;2027;20700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Besar 2;JUNIOR EKSEKUTIF;2027;20700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Besar 2;R. KHUSUS;2027;16300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Besar 2;KELAS II;2027;12200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Besar 2;ODC;2027;9800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Khusus 1;PRESIDENT SUITE;2027;29300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Khusus 1;SUITE;2027;29400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Khusus 1;EKSEKUTIF VIP;2027;25700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Khusus 1;JUNIOR EKSEKUTIF;2027;25700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Khusus 1;R. KHUSUS;2027;21300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Khusus 1;KELAS II;2027;17900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Khusus 1;ODC;2027;14800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Khusus 2;PRESIDENT SUITE;2027;36500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Khusus 2;SUITE;2027;36600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Khusus 2;EKSEKUTIF VIP;2027;33300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Khusus 2;JUNIOR EKSEKUTIF;2027;33300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Khusus 2;R. KHUSUS;2027;28600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Khusus 2;KELAS II;2027;25000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Khusus 2;ODC;2027;21300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Khusus 3;PRESIDENT SUITE;2027;50200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Khusus 3;SUITE;2027;50200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Khusus 3;EKSEKUTIF VIP;2027;44400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Khusus 3;JUNIOR EKSEKUTIF;2027;44400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Khusus 3;R. KHUSUS;2027;38800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Khusus 3;KELAS II;2027;32900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Operator - Khusus 3;ODC;2027;29100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Kecil;PRESIDENT SUITE;2027;8100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Kecil;SUITE;2027;8100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Kecil;EKSEKUTIF VIP;2027;7700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Kecil;JUNIOR EKSEKUTIF;2027;7700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Kecil;R. KHUSUS;2027;5600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Kecil;KELAS II;2027;3800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Kecil;ODC;2027;2700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Sedang 1;PRESIDENT SUITE;2027;12100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Sedang 1;SUITE;2027;12100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Sedang 1;EKSEKUTIF VIP;2027;10700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Sedang 1;JUNIOR EKSEKUTIF;2027;10700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Sedang 1;R. KHUSUS;2027;7700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Sedang 1;KELAS II;2027;5400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Sedang 1;ODC;2027;4100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Besar 1;PRESIDENT SUITE;2027;14800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Besar 1;SUITE;2027;14800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Besar 1;EKSEKUTIF VIP;2027;11600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Besar 1;JUNIOR EKSEKUTIF;2027;11600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Besar 1;R. KHUSUS;2027;9200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Besar 1;KELAS II;2027;6900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Besar 1;ODC;2027;5000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Besar 2;PRESIDENT SUITE;2027;16100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Besar 2;SUITE;2027;16100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Besar 2;EKSEKUTIF VIP;2027;14500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Besar 2;JUNIOR EKSEKUTIF;2027;14500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Besar 2;R. KHUSUS;2027;11100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Besar 2;KELAS II;2027;9200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Besar 2;ODC;2027;6700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Khusus 1;PRESIDENT SUITE;2027;23100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Khusus 1;SUITE;2027;23100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Khusus 1;EKSEKUTIF VIP;2027;19300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Khusus 1;JUNIOR EKSEKUTIF;2027;19300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Khusus 1;R. KHUSUS;2027;14900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Khusus 1;KELAS II;2027;11400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Khusus 1;ODC;2027;9800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Khusus 2;PRESIDENT SUITE;2027;31400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Khusus 2;SUITE;2027;31400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Khusus 2;EKSEKUTIF VIP;2027;26600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Khusus 2;JUNIOR EKSEKUTIF;2027;26600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Khusus 2;R. KHUSUS;2027;20000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Khusus 2;KELAS II;2027;15000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Khusus 2;ODC;2027;12600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Khusus 3;PRESIDENT SUITE;2027;39300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Khusus 3;SUITE;2027;39300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Khusus 3;EKSEKUTIF VIP;2027;33300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Khusus 3;JUNIOR EKSEKUTIF;2027;33300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Khusus 3;R. KHUSUS;2027;27100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Khusus 3;KELAS II;2027;21200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Kamar Operasi - Khusus 3;ODC;2027;19000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Anak Melahirkan;PRESIDENT SUITE;2027;2100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Anak Melahirkan;SUITE;2027;2100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Anak Melahirkan;EKSEKUTIF VIP;2027;1950000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Anak Melahirkan;JUNIOR EKSEKUTIF;2027;1950000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Anak Melahirkan;R. KHUSUS;2027;1600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Anak Melahirkan;KELAS II;2027;1500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Anak Melahirkan;ODC;2027;1300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Anestesi (40 % Dari Dokter Operator);PRESIDENT SUITE;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Anestesi (40 % Dari Dokter Operator);SUITE;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Anestesi (40 % Dari Dokter Operator);EKSEKUTIF VIP;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Anestesi (40 % Dari Dokter Operator);JUNIOR EKSEKUTIF;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Anestesi (35 % Dari Dokter Operator);R. KHUSUS;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Anestesi (35 % Dari Dokter Operator);KELAS II;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Anestesi (30 % Dari Dokter Operator);ODC;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);SUITE;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);EKSEKUTIF VIP;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);JUNIOR EKSEKUTIF;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);R. KHUSUS;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);KELAS II;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO SPESIALIS;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);ODC;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Kecil;PRESIDENT SUITE;2027;8900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Kecil;SUITE;2027;8900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Kecil;EKSEKUTIF VIP;2027;7800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Kecil;JUNIOR EKSEKUTIF;2027;7800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Kecil;R. KHUSUS;2027;6400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Kecil;KELAS II;2027;4700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Kecil;ODC;2027;2900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Sedang 1;PRESIDENT SUITE;2027;13500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Sedang 1;SUITE;2027;13500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Sedang 1;EKSEKUTIF VIP;2027;11200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Sedang 1;JUNIOR EKSEKUTIF;2027;11200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Sedang 1;R. KHUSUS;2027;8700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Sedang 1;KELAS II;2027;7200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Sedang 1;ODC;2027;5300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Besar 1;PRESIDENT SUITE;2027;16000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Besar 1;SUITE;2027;16000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Besar 1;EKSEKUTIF VIP;2027;13500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Besar 1;JUNIOR EKSEKUTIF;2027;13500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Besar 1;R. KHUSUS;2027;10300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Besar 1;KELAS II;2027;8400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Besar 1;ODC;2027;6300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Besar 2;PRESIDENT SUITE;2027;24400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Besar 2;SUITE;2027;24400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Besar 2;EKSEKUTIF VIP;2027;20700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Besar 2;JUNIOR EKSEKUTIF;2027;20700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Besar 2;R. KHUSUS;2027;16300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Besar 2;KELAS II;2027;12200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Besar 2;ODC;2027;9800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Khusus 1;PRESIDENT SUITE;2027;29300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Khusus 1;SUITE;2027;29400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Khusus 1;EKSEKUTIF VIP;2027;25700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Khusus 1;JUNIOR EKSEKUTIF;2027;25700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Khusus 1;R. KHUSUS;2027;21300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Khusus 1;KELAS II;2027;17900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Khusus 1;ODC;2027;14800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Khusus 2;PRESIDENT SUITE;2027;36500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Khusus 2;SUITE;2027;36600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Khusus 2;EKSEKUTIF VIP;2027;33300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Khusus 2;JUNIOR EKSEKUTIF;2027;33300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Khusus 2;R. KHUSUS;2027;28600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Khusus 2;KELAS II;2027;25000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Khusus 2;ODC;2027;21300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Khusus 3;PRESIDENT SUITE;2027;50200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Khusus 3;SUITE;2027;50200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Khusus 3;EKSEKUTIF VIP;2027;44400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Khusus 3;JUNIOR EKSEKUTIF;2027;44400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Khusus 3;R. KHUSUS;2027;38800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Khusus 3;KELAS II;2027;32900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Operator - Khusus 3;ODC;2027;29100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Kecil;PRESIDENT SUITE;2027;8100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Kecil;SUITE;2027;8100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Kecil;EKSEKUTIF VIP;2027;7700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Kecil;JUNIOR EKSEKUTIF;2027;7700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Kecil;R. KHUSUS;2027;5600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Kecil;KELAS II;2027;3800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Kecil;ODC;2027;2700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Sedang 1;PRESIDENT SUITE;2027;12100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Sedang 1;SUITE;2027;12100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Sedang 1;EKSEKUTIF VIP;2027;10700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Sedang 1;JUNIOR EKSEKUTIF;2027;10700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Sedang 1;R. KHUSUS;2027;7700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Sedang 1;KELAS II;2027;5400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Sedang 1;ODC;2027;4100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Besar 1;PRESIDENT SUITE;2027;14800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Besar 1;SUITE;2027;14800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Besar 1;EKSEKUTIF VIP;2027;11600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Besar 1;JUNIOR EKSEKUTIF;2027;11600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Besar 1;R. KHUSUS;2027;9200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Besar 1;KELAS II;2027;6900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Besar 1;ODC;2027;5000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Besar 2;PRESIDENT SUITE;2027;16100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Besar 2;SUITE;2027;16100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Besar 2;EKSEKUTIF VIP;2027;14500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Besar 2;JUNIOR EKSEKUTIF;2027;14500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Besar 2;R. KHUSUS;2027;11100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Besar 2;KELAS II;2027;9200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Besar 2;ODC;2027;6700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Khusus 1;PRESIDENT SUITE;2027;23100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Khusus 1;SUITE;2027;23100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Khusus 1;EKSEKUTIF VIP;2027;19300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Khusus 1;JUNIOR EKSEKUTIF;2027;19300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Khusus 1;R. KHUSUS;2027;14900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Khusus 1;KELAS II;2027;11400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Khusus 1;ODC;2027;9800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Khusus 2;PRESIDENT SUITE;2027;31400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Khusus 2;SUITE;2027;31400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Khusus 2;EKSEKUTIF VIP;2027;26600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Khusus 2;JUNIOR EKSEKUTIF;2027;26600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Khusus 2;R. KHUSUS;2027;20000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Khusus 2;KELAS II;2027;15000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Khusus 2;ODC;2027;12600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Khusus 3;PRESIDENT SUITE;2027;39300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Khusus 3;SUITE;2027;39300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Khusus 3;EKSEKUTIF VIP;2027;33300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Khusus 3;JUNIOR EKSEKUTIF;2027;33300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Khusus 3;R. KHUSUS;2027;27100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Khusus 3;KELAS II;2027;21200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Kamar Operasi - Khusus 3;ODC;2027;19000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Asisten Operator (20 % Dari Dokter Operator);PRESIDENT SUITE;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Asisten Operator (20 % Dari Dokter Operator);SUITE;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Asisten Operator (20 % Dari Dokter Operator);EKSEKUTIF VIP;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Asisten Operator (20 % Dari Dokter Operator);JUNIOR EKSEKUTIF;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Asisten Operator (20 % Dari Dokter Operator);R. KHUSUS;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Asisten Operator (20 % Dari Dokter Operator);KELAS II;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Asisten Operator (20 % Dari Dokter Operator);ODC;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Anestesi (40 % Dari Dokter Operator);PRESIDENT SUITE;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Anestesi (40 % Dari Dokter Operator);SUITE;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Anestesi (40 % Dari Dokter Operator);EKSEKUTIF VIP;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Anestesi (40 % Dari Dokter Operator);JUNIOR EKSEKUTIF;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Anestesi (35 % Dari Dokter Operator);R. KHUSUS;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Anestesi (35 % Dari Dokter Operator);KELAS II;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Anestesi (30 % Dari Dokter Operator);ODC;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);SUITE;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);EKSEKUTIF VIP;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);JUNIOR EKSEKUTIF;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);R. KHUSUS;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);KELAS II;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);ODC;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Kecil;PRESIDENT SUITE;2027;8900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Kecil;SUITE;2027;8900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Kecil;EKSEKUTIF VIP;2027;7800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Kecil;JUNIOR EKSEKUTIF;2027;7800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Kecil;R. KHUSUS;2027;6400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Kecil;KELAS II;2027;4700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Kecil;ODC;2027;2900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Sedang 1;PRESIDENT SUITE;2027;14900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Sedang 1;SUITE;2027;14900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Sedang 1;EKSEKUTIF VIP;2027;12400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Sedang 1;JUNIOR EKSEKUTIF;2027;12400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Sedang 1;R. KHUSUS;2027;9600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Sedang 1;KELAS II;2027;8000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Sedang 1;ODC;2027;5900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Besar 1;PRESIDENT SUITE;2027;17700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Besar 1;SUITE;2027;17700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Besar 1;EKSEKUTIF VIP;2027;14900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Besar 1;JUNIOR EKSEKUTIF;2027;14900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Besar 1;R. KHUSUS;2027;11400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Besar 1;KELAS II;2027;9300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Besar 1;ODC;2027;7000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Besar 2;PRESIDENT SUITE;2027;26900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Besar 2;SUITE;2027;26900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Besar 2;EKSEKUTIF VIP;2027;22800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Besar 2;JUNIOR EKSEKUTIF;2027;22800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Besar 2;R. KHUSUS;2027;18000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Besar 2;KELAS II;2027;13500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Besar 2;ODC;2027;10800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Khusus 1;PRESIDENT SUITE;2027;32300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Khusus 1;SUITE;2027;32400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Khusus 1;EKSEKUTIF VIP;2027;28300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Khusus 1;JUNIOR EKSEKUTIF;2027;28300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Khusus 1;R. KHUSUS;2027;23500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Khusus 1;KELAS II;2027;19700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Khusus 1;ODC;2027;16300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Khusus 2;PRESIDENT SUITE;2027;40200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Khusus 2;SUITE;2027;40300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Khusus 2;EKSEKUTIF VIP;2027;36700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Khusus 2;JUNIOR EKSEKUTIF;2027;36700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Khusus 2;R. KHUSUS;2027;31500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Khusus 2;KELAS II;2027;27500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Khusus 2;ODC;2027;23500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Khusus 3;PRESIDENT SUITE;2027;55300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Khusus 3;SUITE;2027;55300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Khusus 3;EKSEKUTIF VIP;2027;48900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Khusus 3;JUNIOR EKSEKUTIF;2027;48900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Khusus 3;R. KHUSUS;2027;42700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Khusus 3;KELAS II;2027;36200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Operator - Khusus 3;ODC;2027;32100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Kecil;PRESIDENT SUITE;2027;8100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Kecil;SUITE;2027;8100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Kecil;EKSEKUTIF VIP;2027;7700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Kecil;JUNIOR EKSEKUTIF;2027;7700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Kecil;R. KHUSUS;2027;5600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Kecil;KELAS II;2027;3800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Kecil;ODC;2027;2700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Sedang 1;PRESIDENT SUITE;2027;13400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Sedang 1;SUITE;2027;13400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Sedang 1;EKSEKUTIF VIP;2027;11800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Sedang 1;JUNIOR EKSEKUTIF;2027;11800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Sedang 1;R. KHUSUS;2027;8500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Sedang 1;KELAS II;2027;6000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Sedang 1;ODC;2027;4600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Besar 1;PRESIDENT SUITE;2027;16300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Besar 1;SUITE;2027;16300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Besar 1;EKSEKUTIF VIP;2027;12800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Besar 1;JUNIOR EKSEKUTIF;2027;12800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Besar 1;R. KHUSUS;2027;10200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Besar 1;KELAS II;2027;7600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Besar 1;ODC;2027;5600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Besar 2;PRESIDENT SUITE;2027;17800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Besar 2;SUITE;2027;17800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Besar 2;EKSEKUTIF VIP;2027;16000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Besar 2;JUNIOR EKSEKUTIF;2027;16000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Besar 2;R. KHUSUS;2027;12300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Besar 2;KELAS II;2027;10200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Besar 2;ODC;2027;7400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Khusus 1;PRESIDENT SUITE;2027;25500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Khusus 1;SUITE;2027;25500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Khusus 1;EKSEKUTIF VIP;2027;21300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Khusus 1;JUNIOR EKSEKUTIF;2027;21300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Khusus 1;R. KHUSUS;2027;16400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Khusus 1;KELAS II;2027;12600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Khusus 1;ODC;2027;10800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Khusus 2;PRESIDENT SUITE;2027;34600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Khusus 2;SUITE;2027;34600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Khusus 2;EKSEKUTIF VIP;2027;29300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Khusus 2;JUNIOR EKSEKUTIF;2027;29300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Khusus 2;R. KHUSUS;2027;22100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Khusus 2;KELAS II;2027;16500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Khusus 2;ODC;2027;13900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Khusus 3;PRESIDENT SUITE;2027;43300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Khusus 3;SUITE;2027;43300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Khusus 3;EKSEKUTIF VIP;2027;36700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Khusus 3;JUNIOR EKSEKUTIF;2027;36700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Khusus 3;R. KHUSUS;2027;29900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Khusus 3;KELAS II;2027;23400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Kamar Operasi - Khusus 3;ODC;2027;21000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Asisten Operator (20 % Dari Dokter Operator);PRESIDENT SUITE;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Asisten Operator (20 % Dari Dokter Operator);SUITE;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Asisten Operator (20 % Dari Dokter Operator);EKSEKUTIF VIP;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Asisten Operator (20 % Dari Dokter Operator);JUNIOR EKSEKUTIF;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Asisten Operator (20 % Dari Dokter Operator);R. KHUSUS;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Asisten Operator (20 % Dari Dokter Operator);KELAS II;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Asisten Operator (20 % Dari Dokter Operator);ODC;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Anestesi (40 % Dari Dokter Operator);PRESIDENT SUITE;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Anestesi (40 % Dari Dokter Operator);SUITE;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Anestesi (40 % Dari Dokter Operator);EKSEKUTIF VIP;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Anestesi (40 % Dari Dokter Operator);JUNIOR EKSEKUTIF;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Anestesi (35 % Dari Dokter Operator);R. KHUSUS;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Anestesi (35 % Dari Dokter Operator);KELAS II;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Anestesi (30 % Dari Dokter Operator);ODC;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);SUITE;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);EKSEKUTIF VIP;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);JUNIOR EKSEKUTIF;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);R. KHUSUS;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);KELAS II;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH ORTHOPEDI SUBSP;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);ODC;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Sedang 2;PRESIDENT SUITE;2027;17700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Sedang 2;SUITE;2027;17700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Sedang 2;EKSEKUTIF VIP;2027;17700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Sedang 2;JUNIOR EKSEKUTIF;2027;17700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Sedang 2;R. KHUSUS;2027;16400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Sedang 2;KELAS II;2027;15100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Sedang 2;ODC;2027;13800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Sedang 3;PRESIDENT SUITE;2027;53200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Sedang 3;SUITE;2027;53200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Sedang 3;EKSEKUTIF VIP;2027;53200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Sedang 3;JUNIOR EKSEKUTIF;2027;53200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Sedang 3;R. KHUSUS;2027;46600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Sedang 3;KELAS II;2027;40100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Sedang 3;ODC;2027;33500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Besar 3;PRESIDENT SUITE;2027;59800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Besar 3;SUITE;2027;59800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Besar 3;EKSEKUTIF VIP;2027;59800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Besar 3;JUNIOR EKSEKUTIF;2027;59800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Besar 3;R. KHUSUS;2027;53200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Besar 3;KELAS II;2027;46600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Besar 3;ODC;2027;40100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Khusus 2;PRESIDENT SUITE;2027;66400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Khusus 2;SUITE;2027;66400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Khusus 2;EKSEKUTIF VIP;2027;66400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Khusus 2;JUNIOR EKSEKUTIF;2027;66400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Khusus 2;R. KHUSUS;2027;59800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Khusus 2;KELAS II;2027;53200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Khusus 2;ODC;2027;46600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Khusus 3;PRESIDENT SUITE;2027;72900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Khusus 3;SUITE;2027;72900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Khusus 3;EKSEKUTIF VIP;2027;72900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Khusus 3;JUNIOR EKSEKUTIF;2027;72900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Khusus 3;R. KHUSUS;2027;66400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Khusus 3;KELAS II;2027;59800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Operator - Khusus 3;ODC;2027;53200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Sedang 2;PRESIDENT SUITE;2027;5310000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Sedang 2;SUITE;2027;5310000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Sedang 2;EKSEKUTIF VIP;2027;5310000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Sedang 2;JUNIOR EKSEKUTIF;2027;5310000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Sedang 2;R. KHUSUS;2027;4920000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Sedang 2;KELAS II;2027;4530000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Sedang 2;ODC;2027;4140000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Sedang 3;PRESIDENT SUITE;2027;15960000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Sedang 3;SUITE;2027;15960000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Sedang 3;EKSEKUTIF VIP;2027;15960000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Sedang 3;JUNIOR EKSEKUTIF;2027;15960000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Sedang 3;R. KHUSUS;2027;13980000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Sedang 3;KELAS II;2027;12030000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Sedang 3;ODC;2027;10050000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Besar 3;PRESIDENT SUITE;2027;17940000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Besar 3;SUITE;2027;17940000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Besar 3;EKSEKUTIF VIP;2027;17940000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Besar 3;JUNIOR EKSEKUTIF;2027;17940000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Besar 3;R. KHUSUS;2027;15960000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Besar 3;KELAS II;2027;13980000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Besar 3;ODC;2027;12030000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Khusus 2;PRESIDENT SUITE;2027;19920000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Khusus 2;SUITE;2027;19920000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Khusus 2;EKSEKUTIF VIP;2027;19920000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Khusus 2;JUNIOR EKSEKUTIF;2027;19920000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Khusus 2;R. KHUSUS;2027;17940000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Khusus 2;KELAS II;2027;15960000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Khusus 2;ODC;2027;13980000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Khusus 3;PRESIDENT SUITE;2027;21870000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Khusus 3;SUITE;2027;21870000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Khusus 3;EKSEKUTIF VIP;2027;21870000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Khusus 3;JUNIOR EKSEKUTIF;2027;21870000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Khusus 3;R. KHUSUS;2027;19920000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Khusus 3;KELAS II;2027;17940000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Kamar Operasi ( 30% Dari Dokter Operator ) - Khusus 3;ODC;2027;15960000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Asisten Operator (30% Dari Dokter Operator);PRESIDENT SUITE;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Asisten Operator (30% Dari Dokter Operator);SUITE;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Asisten Operator (30% Dari Dokter Operator);EKSEKUTIF VIP;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Asisten Operator (30% Dari Dokter Operator);JUNIOR EKSEKUTIF;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Asisten Operator (30% Dari Dokter Operator);R. KHUSUS;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Asisten Operator (30% Dari Dokter Operator);KELAS II;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Asisten Operator (30% Dari Dokter Operator);ODC;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Anestesi (40 % Dari Dokter Operator);PRESIDENT SUITE;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Anestesi (40 % Dari Dokter Operator);SUITE;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Anestesi (40 % Dari Dokter Operator);EKSEKUTIF VIP;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Anestesi (40 % Dari Dokter Operator);JUNIOR EKSEKUTIF;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Anestesi (35 % Dari Dokter Operator);R. KHUSUS;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Anestesi (35 % Dari Dokter Operator);KELAS II;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Anestesi (30 % Dari Dokter Operator);ODC;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);PRESIDENT SUITE;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);SUITE;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);EKSEKUTIF VIP;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);JUNIOR EKSEKUTIF;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);R. KHUSUS;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);KELAS II;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH SARAF;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);ODC;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Kecil;PRESIDENT SUITE;2027;12700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Kecil;SUITE;2027;12700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Kecil;EKSEKUTIF VIP;2027;11300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Kecil;JUNIOR EKSEKUTIF;2027;11300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Kecil;R. KHUSUS;2027;9000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Kecil;KELAS II;2027;7200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Kecil;ODC;2027;5400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Sedang 1;PRESIDENT SUITE;2027;22700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Sedang 1;SUITE;2027;22700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Sedang 1;EKSEKUTIF VIP;2027;18800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Sedang 1;JUNIOR EKSEKUTIF;2027;18800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Sedang 1;R. KHUSUS;2027;14900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Sedang 1;KELAS II;2027;12300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Sedang 1;ODC;2027;9100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Besar 1;PRESIDENT SUITE;2027;39300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Besar 1;SUITE;2027;39300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Besar 1;EKSEKUTIF VIP;2027;33500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Besar 1;JUNIOR EKSEKUTIF;2027;33500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Besar 1;R. KHUSUS;2027;27600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Besar 1;KELAS II;2027;22600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Besar 1;ODC;2027;17000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Besar 2;PRESIDENT SUITE;2027;47500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Besar 2;SUITE;2027;47500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Besar 2;EKSEKUTIF VIP;2027;40500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Besar 2;JUNIOR EKSEKUTIF;2027;40500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Besar 2;R. KHUSUS;2027;32800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Besar 2;KELAS II;2027;24700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Besar 2;ODC;2027;19700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Khusus 1;PRESIDENT SUITE;2027;47200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Khusus 1;SUITE;2027;47200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Khusus 1;EKSEKUTIF VIP;2027;41400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Khusus 1;JUNIOR EKSEKUTIF;2027;41400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Khusus 1;R. KHUSUS;2027;34200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Khusus 1;KELAS II;2027;28700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Khusus 1;ODC;2027;23700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Khusus 2;PRESIDENT SUITE;2027;58200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Khusus 2;SUITE;2027;58200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Khusus 2;EKSEKUTIF VIP;2027;52900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Khusus 2;JUNIOR EKSEKUTIF;2027;52900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Khusus 2;R. KHUSUS;2027;45600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Khusus 2;KELAS II;2027;39600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Khusus 2;ODC;2027;33900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Khusus 3;PRESIDENT SUITE;2027;92400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Khusus 3;SUITE;2027;92400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Khusus 3;EKSEKUTIF VIP;2027;81700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Khusus 3;JUNIOR EKSEKUTIF;2027;81700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Khusus 3;R. KHUSUS;2027;72100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Khusus 3;KELAS II;2027;61100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Operator - Khusus 3;ODC;2027;54000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Kecil;PRESIDENT SUITE;2027;6400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Kecil;SUITE;2027;6400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Kecil;EKSEKUTIF VIP;2027;5700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Kecil;JUNIOR EKSEKUTIF;2027;5700000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Kecil;R. KHUSUS;2027;4900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Kecil;KELAS II;2027;3500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Kecil;ODC;2027;2600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Sedang 1;PRESIDENT SUITE;2027;9000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Sedang 1;SUITE;2027;9000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Sedang 1;EKSEKUTIF VIP;2027;7300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Sedang 1;JUNIOR EKSEKUTIF;2027;7300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Sedang 1;R. KHUSUS;2027;6200000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Sedang 1;KELAS II;2027;5100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Sedang 1;ODC;2027;4000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Besar 1;PRESIDENT SUITE;2027;15400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Besar 1;SUITE;2027;15400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Besar 1;EKSEKUTIF VIP;2027;13100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Besar 1;JUNIOR EKSEKUTIF;2027;13100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Besar 1;R. KHUSUS;2027;11500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Besar 1;KELAS II;2027;9900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Besar 1;ODC;2027;8300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Besar 2;PRESIDENT SUITE;2027;18600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Besar 2;SUITE;2027;18600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Besar 2;EKSEKUTIF VIP;2027;15900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Besar 2;JUNIOR EKSEKUTIF;2027;15900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Besar 2;R. KHUSUS;2027;13400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Besar 2;KELAS II;2027;11500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Besar 2;ODC;2027;9600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Khusus 1;PRESIDENT SUITE;2027;21900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Khusus 1;SUITE;2027;21900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Khusus 1;EKSEKUTIF VIP;2027;18600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Khusus 1;JUNIOR EKSEKUTIF;2027;18600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Khusus 1;R. KHUSUS;2027;15400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Khusus 1;KELAS II;2027;13100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Khusus 1;ODC;2027;11000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Khusus 2;PRESIDENT SUITE;2027;33100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Khusus 2;SUITE;2027;33100000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Khusus 2;EKSEKUTIF VIP;2027;27600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Khusus 2;JUNIOR EKSEKUTIF;2027;27600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Khusus 2;R. KHUSUS;2027;24800000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Khusus 2;KELAS II;2027;19400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Khusus 2;ODC;2027;16600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Khusus 3;PRESIDENT SUITE;2027;37000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Khusus 3;SUITE;2027;37000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Khusus 3;EKSEKUTIF VIP;2027;30900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Khusus 3;JUNIOR EKSEKUTIF;2027;30900000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Khusus 3;R. KHUSUS;2027;27400000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Khusus 3;KELAS II;2027;24000000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Kamar Operasi - Khusus 3;ODC;2027;20600000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Asisten Operator (20% Dari Dokter Operator);PRESIDENT SUITE;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Asisten Operator (20% Dari Dokter Operator);SUITE;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Asisten Operator (20% Dari Dokter Operator);EKSEKUTIF VIP;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Asisten Operator (20% Dari Dokter Operator);JUNIOR EKSEKUTIF;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Asisten Operator (20% Dari Dokter Operator);R. KHUSUS;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Asisten Operator (20% Dari Dokter Operator);KELAS II;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Asisten Operator (20% Dari Dokter Operator);ODC;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Asisten Operator - Perawat Bedah;PRESIDENT SUITE;2027;6500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Asisten Operator - Perawat Bedah;SUITE;2027;6500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Asisten Operator - Perawat Bedah;EKSEKUTIF VIP;2027;6500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Asisten Operator - Perawat Bedah;JUNIOR EKSEKUTIF;2027;6500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Asisten Operator - Perawat Bedah;R. KHUSUS;2027;6500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Asisten Operator - Perawat Bedah;KELAS II;2027;6500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Asisten Operator - Perawat Bedah;ODC;2027;6500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Asisten Operator - Perfusionis;PRESIDENT SUITE;2027;6500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Asisten Operator - Perfusionis;SUITE;2027;6500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Asisten Operator - Perfusionis;EKSEKUTIF VIP;2027;6500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Asisten Operator - Perfusionis;JUNIOR EKSEKUTIF;2027;6500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Asisten Operator - Perfusionis;R. KHUSUS;2027;6500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Asisten Operator - Perfusionis;KELAS II;2027;6500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Asisten Operator - Perfusionis;ODC;2027;6500000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Asisten Operator - Penata Anestesi;PRESIDENT SUITE;2027;3300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Asisten Operator - Penata Anestesi;SUITE;2027;3300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Asisten Operator - Penata Anestesi;EKSEKUTIF VIP;2027;3300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Asisten Operator - Penata Anestesi;JUNIOR EKSEKUTIF;2027;3300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Asisten Operator - Penata Anestesi;R. KHUSUS;2027;3300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Asisten Operator - Penata Anestesi;KELAS II;2027;3300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Asisten Operator - Penata Anestesi;ODC;2027;3300000
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Anestesi (40 % Dari Dokter Operator);PRESIDENT SUITE;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Anestesi (40 % Dari Dokter Operator);SUITE;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Anestesi (40 % Dari Dokter Operator);EKSEKUTIF VIP;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Anestesi (40 % Dari Dokter Operator);JUNIOR EKSEKUTIF;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Anestesi (35 % Dari Dokter Operator);R. KHUSUS;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Anestesi (35 % Dari Dokter Operator);KELAS II;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Anestesi (30 % Dari Dokter Operator);ODC;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);PRESIDENT SUITE;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);SUITE;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);EKSEKUTIF VIP;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);JUNIOR EKSEKUTIF;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);R. KHUSUS;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);KELAS II;2027;0
+Mitra Keluarga Bekasi Timur;Group;MIKA;TARIF PBO BEDAH THORAX;Dokter Anestesi - Dokter Anastesi < 1 Thn Dan > 70 Thn (50 % Dari Dokter Operator);ODC;2027;0

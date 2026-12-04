@@ -58052,16 +58052,46 @@
     "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn Di VK",
     "item_code": "KMBF010001",
-    "item_name": "Aff Implant",
+    "item_name": "Aff Implant - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 684000,
-      "DOKTER ANESTESI": 243000,
-      "KAMAR BERSALIN": 538000
+      "TARIF": 684000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "684000",
-      "DOKTER ANESTESI": "243000",
-      "KAMAR BERSALIN": "538000"
+      "TARIF": "684000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010001",
+    "item_name": "Aff Implant - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 243000
+    },
+    "raw_price_text": {
+      "TARIF": "243000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010001",
+    "item_name": "Aff Implant - KAMAR BERSALIN",
+    "prices": {
+      "TARIF": 538000
+    },
+    "raw_price_text": {
+      "TARIF": "538000"
     },
     "remarks": ""
   },
@@ -58073,16 +58103,46 @@
     "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn Di VK",
     "item_code": "KMBF010002",
-    "item_name": "Eksisi Papiloma",
+    "item_name": "Eksisi Papiloma - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 1277000,
-      "DOKTER ANESTESI": 449000,
-      "KAMAR BERSALIN": 994000
+      "TARIF": 1277000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "1277000",
-      "DOKTER ANESTESI": "449000",
-      "KAMAR BERSALIN": "994000"
+      "TARIF": "1277000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010002",
+    "item_name": "Eksisi Papiloma - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 449000
+    },
+    "raw_price_text": {
+      "TARIF": "449000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010002",
+    "item_name": "Eksisi Papiloma - KAMAR BERSALIN",
+    "prices": {
+      "TARIF": 994000
+    },
+    "raw_price_text": {
+      "TARIF": "994000"
     },
     "remarks": ""
   },
@@ -58094,16 +58154,46 @@
     "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn Di VK",
     "item_code": "KMBF010003",
-    "item_name": "Ekstirpasi Polip Serviks",
+    "item_name": "Ekstirpasi Polip Serviks - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 843000,
-      "DOKTER ANESTESI": 297000,
-      "KAMAR BERSALIN": 651000
+      "TARIF": 843000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "843000",
-      "DOKTER ANESTESI": "297000",
-      "KAMAR BERSALIN": "651000"
+      "TARIF": "843000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010003",
+    "item_name": "Ekstirpasi Polip Serviks - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 297000
+    },
+    "raw_price_text": {
+      "TARIF": "297000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010003",
+    "item_name": "Ekstirpasi Polip Serviks - KAMAR BERSALIN",
+    "prices": {
+      "TARIF": 651000
+    },
+    "raw_price_text": {
+      "TARIF": "651000"
     },
     "remarks": ""
   },
@@ -58115,16 +58205,46 @@
     "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn Di VK",
     "item_code": "KMBF010004",
-    "item_name": "Ekstraksi dan Pasang IUD",
+    "item_name": "Ekstraksi dan Pasang IUD - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 946000,
-      "DOKTER ANESTESI": 326000,
-      "KAMAR BERSALIN": 739000
+      "TARIF": 946000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "946000",
-      "DOKTER ANESTESI": "326000",
-      "KAMAR BERSALIN": "739000"
+      "TARIF": "946000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010004",
+    "item_name": "Ekstraksi dan Pasang IUD - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 326000
+    },
+    "raw_price_text": {
+      "TARIF": "326000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010004",
+    "item_name": "Ekstraksi dan Pasang IUD - KAMAR BERSALIN",
+    "prices": {
+      "TARIF": 739000
+    },
+    "raw_price_text": {
+      "TARIF": "739000"
     },
     "remarks": ""
   },
@@ -58136,16 +58256,46 @@
     "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn Di VK",
     "item_code": "KMBF010005",
-    "item_name": "Ekstraksi IUD",
+    "item_name": "Ekstraksi IUD - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 594000,
-      "DOKTER ANESTESI": 201000,
-      "KAMAR BERSALIN": 457000
+      "TARIF": 594000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "594000",
-      "DOKTER ANESTESI": "201000",
-      "KAMAR BERSALIN": "457000"
+      "TARIF": "594000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010005",
+    "item_name": "Ekstraksi IUD - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 201000
+    },
+    "raw_price_text": {
+      "TARIF": "201000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010005",
+    "item_name": "Ekstraksi IUD - KAMAR BERSALIN",
+    "prices": {
+      "TARIF": 457000
+    },
+    "raw_price_text": {
+      "TARIF": "457000"
     },
     "remarks": ""
   },
@@ -58157,16 +58307,46 @@
     "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn Di VK",
     "item_code": "KMBF010007",
-    "item_name": "Hecting Robekan Serviks/ Forniks",
+    "item_name": "Hecting Robekan Serviks/ Forniks - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 1339000,
-      "DOKTER ANESTESI": 471000,
-      "KAMAR BERSALIN": 1035000
+      "TARIF": 1339000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "1339000",
-      "DOKTER ANESTESI": "471000",
-      "KAMAR BERSALIN": "1035000"
+      "TARIF": "1339000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010007",
+    "item_name": "Hecting Robekan Serviks/ Forniks - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 471000
+    },
+    "raw_price_text": {
+      "TARIF": "471000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010007",
+    "item_name": "Hecting Robekan Serviks/ Forniks - KAMAR BERSALIN",
+    "prices": {
+      "TARIF": 1035000
+    },
+    "raw_price_text": {
+      "TARIF": "1035000"
     },
     "remarks": ""
   },
@@ -58178,16 +58358,46 @@
     "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn Di VK",
     "item_code": "KMBF010008",
-    "item_name": "Hidrotubasi/ Chromotubasi",
+    "item_name": "Hidrotubasi/ Chromotubasi - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 1339000,
-      "DOKTER ANESTESI": 471000,
-      "KAMAR BERSALIN": 1035000
+      "TARIF": 1339000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "1339000",
-      "DOKTER ANESTESI": "471000",
-      "KAMAR BERSALIN": "1035000"
+      "TARIF": "1339000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010008",
+    "item_name": "Hidrotubasi/ Chromotubasi - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 471000
+    },
+    "raw_price_text": {
+      "TARIF": "471000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010008",
+    "item_name": "Hidrotubasi/ Chromotubasi - KAMAR BERSALIN",
+    "prices": {
+      "TARIF": 1035000
+    },
+    "raw_price_text": {
+      "TARIF": "1035000"
     },
     "remarks": ""
   },
@@ -58199,16 +58409,46 @@
     "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn Di VK",
     "item_code": "KMBF010009",
-    "item_name": "Himenektomi",
+    "item_name": "Himenektomi - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 1685000,
-      "DOKTER ANESTESI": 594000,
-      "KAMAR BERSALIN": 1303000
+      "TARIF": 1685000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "1685000",
-      "DOKTER ANESTESI": "594000",
-      "KAMAR BERSALIN": "1303000"
+      "TARIF": "1685000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010009",
+    "item_name": "Himenektomi - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 594000
+    },
+    "raw_price_text": {
+      "TARIF": "594000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010009",
+    "item_name": "Himenektomi - KAMAR BERSALIN",
+    "prices": {
+      "TARIF": 1303000
+    },
+    "raw_price_text": {
+      "TARIF": "1303000"
     },
     "remarks": ""
   },
@@ -58220,16 +58460,46 @@
     "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn Di VK",
     "item_code": "KMBF010010",
-    "item_name": "Kauterisasi Kondiloma Akuminata",
+    "item_name": "Kauterisasi Kondiloma Akuminata - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 1339000,
-      "DOKTER ANESTESI": 471000,
-      "KAMAR BERSALIN": 1035000
+      "TARIF": 1339000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "1339000",
-      "DOKTER ANESTESI": "471000",
-      "KAMAR BERSALIN": "1035000"
+      "TARIF": "1339000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010010",
+    "item_name": "Kauterisasi Kondiloma Akuminata - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 471000
+    },
+    "raw_price_text": {
+      "TARIF": "471000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010010",
+    "item_name": "Kauterisasi Kondiloma Akuminata - KAMAR BERSALIN",
+    "prices": {
+      "TARIF": 1035000
+    },
+    "raw_price_text": {
+      "TARIF": "1035000"
     },
     "remarks": ""
   },
@@ -58241,16 +58511,46 @@
     "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn Di VK",
     "item_code": "KMBF010011",
-    "item_name": "Kuretase",
+    "item_name": "Kuretase - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 1858000,
-      "DOKTER ANESTESI": 657000,
-      "KAMAR BERSALIN": 1451000
+      "TARIF": 1858000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "1858000",
-      "DOKTER ANESTESI": "657000",
-      "KAMAR BERSALIN": "1451000"
+      "TARIF": "1858000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010011",
+    "item_name": "Kuretase - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 657000
+    },
+    "raw_price_text": {
+      "TARIF": "657000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010011",
+    "item_name": "Kuretase - KAMAR BERSALIN",
+    "prices": {
+      "TARIF": 1451000
+    },
+    "raw_price_text": {
+      "TARIF": "1451000"
     },
     "remarks": ""
   },
@@ -58262,16 +58562,46 @@
     "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn Di VK",
     "item_code": "KMBF010012",
-    "item_name": "Manual Plasenta",
+    "item_name": "Manual Plasenta - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 1339000,
-      "DOKTER ANESTESI": 471000,
-      "KAMAR BERSALIN": 1035000
+      "TARIF": 1339000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "1339000",
-      "DOKTER ANESTESI": "471000",
-      "KAMAR BERSALIN": "1035000"
+      "TARIF": "1339000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010012",
+    "item_name": "Manual Plasenta - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 471000
+    },
+    "raw_price_text": {
+      "TARIF": "471000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010012",
+    "item_name": "Manual Plasenta - KAMAR BERSALIN",
+    "prices": {
+      "TARIF": 1035000
+    },
+    "raw_price_text": {
+      "TARIF": "1035000"
     },
     "remarks": ""
   },
@@ -58283,16 +58613,46 @@
     "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn Di VK",
     "item_code": "KMBF010013",
-    "item_name": "Pasang dan Aff Implant",
+    "item_name": "Pasang dan Aff Implant - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 1090000,
-      "DOKTER ANESTESI": 382000,
-      "KAMAR BERSALIN": 846000
+      "TARIF": 1090000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "1090000",
-      "DOKTER ANESTESI": "382000",
-      "KAMAR BERSALIN": "846000"
+      "TARIF": "1090000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010013",
+    "item_name": "Pasang dan Aff Implant - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 382000
+    },
+    "raw_price_text": {
+      "TARIF": "382000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010013",
+    "item_name": "Pasang dan Aff Implant - KAMAR BERSALIN",
+    "prices": {
+      "TARIF": 846000
+    },
+    "raw_price_text": {
+      "TARIF": "846000"
     },
     "remarks": ""
   },
@@ -58304,16 +58664,46 @@
     "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn Di VK",
     "item_code": "KMBF010014",
-    "item_name": "Pasang dan Aff IUD Bersama Tindakan Lain",
+    "item_name": "Pasang dan Aff IUD Bersama Tindakan Lain - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 1685000,
-      "DOKTER ANESTESI": 594000,
-      "KAMAR BERSALIN": 1303000
+      "TARIF": 1685000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "1685000",
-      "DOKTER ANESTESI": "594000",
-      "KAMAR BERSALIN": "1303000"
+      "TARIF": "1685000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010014",
+    "item_name": "Pasang dan Aff IUD Bersama Tindakan Lain - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 594000
+    },
+    "raw_price_text": {
+      "TARIF": "594000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010014",
+    "item_name": "Pasang dan Aff IUD Bersama Tindakan Lain - KAMAR BERSALIN",
+    "prices": {
+      "TARIF": 1303000
+    },
+    "raw_price_text": {
+      "TARIF": "1303000"
     },
     "remarks": ""
   },
@@ -58325,16 +58715,46 @@
     "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn Di VK",
     "item_code": "KMBF010015",
-    "item_name": "Pasang Implant",
+    "item_name": "Pasang Implant - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 684000,
-      "DOKTER ANESTESI": 243000,
-      "KAMAR BERSALIN": 538000
+      "TARIF": 684000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "684000",
-      "DOKTER ANESTESI": "243000",
-      "KAMAR BERSALIN": "538000"
+      "TARIF": "684000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010015",
+    "item_name": "Pasang Implant - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 243000
+    },
+    "raw_price_text": {
+      "TARIF": "243000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010015",
+    "item_name": "Pasang Implant - KAMAR BERSALIN",
+    "prices": {
+      "TARIF": 538000
+    },
+    "raw_price_text": {
+      "TARIF": "538000"
     },
     "remarks": ""
   },
@@ -58346,16 +58766,46 @@
     "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn Di VK",
     "item_code": "KMBF010016",
-    "item_name": "Pasang IUD",
+    "item_name": "Pasang IUD - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 594000,
-      "DOKTER ANESTESI": 201000,
-      "KAMAR BERSALIN": 457000
+      "TARIF": 594000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "594000",
-      "DOKTER ANESTESI": "201000",
-      "KAMAR BERSALIN": "457000"
+      "TARIF": "594000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010016",
+    "item_name": "Pasang IUD - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 201000
+    },
+    "raw_price_text": {
+      "TARIF": "201000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010016",
+    "item_name": "Pasang IUD - KAMAR BERSALIN",
+    "prices": {
+      "TARIF": 457000
+    },
+    "raw_price_text": {
+      "TARIF": "457000"
     },
     "remarks": ""
   },
@@ -58367,16 +58817,46 @@
     "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn Di VK",
     "item_code": "KMBF010017",
-    "item_name": "Pungsi Kavum Douglasi",
+    "item_name": "Pungsi Kavum Douglasi - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 1339000,
-      "DOKTER ANESTESI": 471000,
-      "KAMAR BERSALIN": 1035000
+      "TARIF": 1339000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "1339000",
-      "DOKTER ANESTESI": "471000",
-      "KAMAR BERSALIN": "1035000"
+      "TARIF": "1339000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010017",
+    "item_name": "Pungsi Kavum Douglasi - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 471000
+    },
+    "raw_price_text": {
+      "TARIF": "471000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010017",
+    "item_name": "Pungsi Kavum Douglasi - KAMAR BERSALIN",
+    "prices": {
+      "TARIF": 1035000
+    },
+    "raw_price_text": {
+      "TARIF": "1035000"
     },
     "remarks": ""
   },
@@ -58388,16 +58868,46 @@
     "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn Di VK",
     "item_code": "KMBF010018",
-    "item_name": "Repair Laserasi Persalinan",
+    "item_name": "Repair Laserasi Persalinan - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 2402000,
-      "DOKTER ANESTESI": 843000,
-      "KAMAR BERSALIN": 1867000
+      "TARIF": 2402000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "2402000",
-      "DOKTER ANESTESI": "843000",
-      "KAMAR BERSALIN": "1867000"
+      "TARIF": "2402000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010018",
+    "item_name": "Repair Laserasi Persalinan - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 843000
+    },
+    "raw_price_text": {
+      "TARIF": "843000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010018",
+    "item_name": "Repair Laserasi Persalinan - KAMAR BERSALIN",
+    "prices": {
+      "TARIF": 1867000
+    },
+    "raw_price_text": {
+      "TARIF": "1867000"
     },
     "remarks": ""
   },
@@ -58409,16 +58919,46 @@
     "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn Di VK",
     "item_code": "KMBF010020",
-    "item_name": "Hecting Laserasi Vagina atau Perineum",
+    "item_name": "Hecting Laserasi Vagina atau Perineum - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 1339000,
-      "DOKTER ANESTESI": 471000,
-      "KAMAR BERSALIN": 1035000
+      "TARIF": 1339000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "1339000",
-      "DOKTER ANESTESI": "471000",
-      "KAMAR BERSALIN": "1035000"
+      "TARIF": "1339000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010020",
+    "item_name": "Hecting Laserasi Vagina atau Perineum - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 471000
+    },
+    "raw_price_text": {
+      "TARIF": "471000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010020",
+    "item_name": "Hecting Laserasi Vagina atau Perineum - KAMAR BERSALIN",
+    "prices": {
+      "TARIF": 1035000
+    },
+    "raw_price_text": {
+      "TARIF": "1035000"
     },
     "remarks": ""
   },
@@ -58430,16 +58970,46 @@
     "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn Di VK",
     "item_code": "KMBF010029",
-    "item_name": "Eksisi Tumor Jinak Vulva",
+    "item_name": "Eksisi Tumor Jinak Vulva - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 1277000,
-      "DOKTER ANESTESI": 449000,
-      "KAMAR BERSALIN": 994000
+      "TARIF": 1277000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "1277000",
-      "DOKTER ANESTESI": "449000",
-      "KAMAR BERSALIN": "994000"
+      "TARIF": "1277000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010029",
+    "item_name": "Eksisi Tumor Jinak Vulva - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 449000
+    },
+    "raw_price_text": {
+      "TARIF": "449000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010029",
+    "item_name": "Eksisi Tumor Jinak Vulva - KAMAR BERSALIN",
+    "prices": {
+      "TARIF": 994000
+    },
+    "raw_price_text": {
+      "TARIF": "994000"
     },
     "remarks": ""
   },
@@ -58451,16 +59021,46 @@
     "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn Di VK",
     "item_code": "KMBF010030",
-    "item_name": "Kuretase dengan Penyulit",
+    "item_name": "Kuretase dengan Penyulit - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 2789000,
-      "DOKTER ANESTESI": 988000,
-      "KAMAR BERSALIN": 2177000
+      "TARIF": 2789000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "2789000",
-      "DOKTER ANESTESI": "988000",
-      "KAMAR BERSALIN": "2177000"
+      "TARIF": "2789000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010030",
+    "item_name": "Kuretase dengan Penyulit - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 988000
+    },
+    "raw_price_text": {
+      "TARIF": "988000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010030",
+    "item_name": "Kuretase dengan Penyulit - KAMAR BERSALIN",
+    "prices": {
+      "TARIF": 2177000
+    },
+    "raw_price_text": {
+      "TARIF": "2177000"
     },
     "remarks": ""
   },
@@ -58472,16 +59072,46 @@
     "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn Di VK",
     "item_code": "KMBF010043",
-    "item_name": "Amnio Reduksi",
+    "item_name": "Amnio Reduksi - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 2890000,
-      "DOKTER ANESTESI": 1012000,
-      "KAMAR BERSALIN": 2276000
+      "TARIF": 2890000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "2890000",
-      "DOKTER ANESTESI": "1012000",
-      "KAMAR BERSALIN": "2276000"
+      "TARIF": "2890000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010043",
+    "item_name": "Amnio Reduksi - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 1012000
+    },
+    "raw_price_text": {
+      "TARIF": "1012000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010043",
+    "item_name": "Amnio Reduksi - KAMAR BERSALIN",
+    "prices": {
+      "TARIF": 2276000
+    },
+    "raw_price_text": {
+      "TARIF": "2276000"
     },
     "remarks": ""
   },
@@ -58493,16 +59123,46 @@
     "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn Di VK",
     "item_code": "KMBF010045",
-    "item_name": "Amnio Infusion",
+    "item_name": "Amnio Infusion - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 2890000,
-      "DOKTER ANESTESI": 1012000,
-      "KAMAR BERSALIN": 2276000
+      "TARIF": 2890000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "2890000",
-      "DOKTER ANESTESI": "1012000",
-      "KAMAR BERSALIN": "2276000"
+      "TARIF": "2890000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010045",
+    "item_name": "Amnio Infusion - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 1012000
+    },
+    "raw_price_text": {
+      "TARIF": "1012000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 51,
+    "sheet": "TINDAKAN VK",
+    "section": "TARIF TINDAKAN OBSGYN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn Di VK",
+    "item_code": "KMBF010045",
+    "item_name": "Amnio Infusion - KAMAR BERSALIN",
+    "prices": {
+      "TARIF": 2276000
+    },
+    "raw_price_text": {
+      "TARIF": "2276000"
     },
     "remarks": ""
   },
@@ -58514,14 +59174,29 @@
     "section": "TARIF TINDAKAN INSEMINASI",
     "sales_item_type": "",
     "item_code": "KMBF010037",
-    "item_name": "Inseminasi",
+    "item_name": "Inseminasi - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 2008000,
-      "KAMAR BERSALIN": 1205000
+      "TARIF": 2008000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "2008000",
-      "KAMAR BERSALIN": "1205000"
+      "TARIF": "2008000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 52,
+    "sheet": "INSEMINASI",
+    "section": "TARIF TINDAKAN INSEMINASI",
+    "sales_item_type": "",
+    "item_code": "KMBF010037",
+    "item_name": "Inseminasi - KAMAR BERSALIN",
+    "prices": {
+      "TARIF": 1205000
+    },
+    "raw_price_text": {
+      "TARIF": "1205000"
     },
     "remarks": ""
   },
@@ -92622,16 +93297,46 @@
     "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
     "sales_item_type": "Operasi Bedah Plastik",
     "item_code": "BPLD020001",
-    "item_name": "Abdominoplasti",
+    "item_name": "Abdominoplasti - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 36563000,
-      "KAMAR OPERASI": 11859000,
-      "DOKTER ANESTESI": 12798000
+      "TARIF": 36563000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "36563000",
-      "KAMAR OPERASI": "11859000",
-      "DOKTER ANESTESI": "12798000"
+      "TARIF": "36563000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020001",
+    "item_name": "Abdominoplasti - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 11859000
+    },
+    "raw_price_text": {
+      "TARIF": "11859000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020001",
+    "item_name": "Abdominoplasti - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 12798000
+    },
+    "raw_price_text": {
+      "TARIF": "12798000"
     },
     "remarks": ""
   },
@@ -92643,16 +93348,46 @@
     "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
     "sales_item_type": "Operasi Bedah Plastik",
     "item_code": "BPLD020002",
-    "item_name": "Augmentasi Dagu dengan Implant",
+    "item_name": "Augmentasi Dagu dengan Implant - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 26223000,
-      "KAMAR OPERASI": 8505000,
-      "DOKTER ANESTESI": 9177000
+      "TARIF": 26223000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "26223000",
-      "KAMAR OPERASI": "8505000",
-      "DOKTER ANESTESI": "9177000"
+      "TARIF": "26223000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020002",
+    "item_name": "Augmentasi Dagu dengan Implant - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 8505000
+    },
+    "raw_price_text": {
+      "TARIF": "8505000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020002",
+    "item_name": "Augmentasi Dagu dengan Implant - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 9177000
+    },
+    "raw_price_text": {
+      "TARIF": "9177000"
     },
     "remarks": ""
   },
@@ -92664,16 +93399,46 @@
     "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
     "sales_item_type": "Operasi Bedah Plastik",
     "item_code": "BPLD020003",
-    "item_name": "Augmentasi Hidung dengan Implant",
+    "item_name": "Augmentasi Hidung dengan Implant - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 26918000,
-      "KAMAR OPERASI": 8731000,
-      "DOKTER ANESTESI": 9421000
+      "TARIF": 26918000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "26918000",
-      "KAMAR OPERASI": "8731000",
-      "DOKTER ANESTESI": "9421000"
+      "TARIF": "26918000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020003",
+    "item_name": "Augmentasi Hidung dengan Implant - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 8731000
+    },
+    "raw_price_text": {
+      "TARIF": "8731000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020003",
+    "item_name": "Augmentasi Hidung dengan Implant - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 9421000
+    },
+    "raw_price_text": {
+      "TARIF": "9421000"
     },
     "remarks": ""
   },
@@ -92685,16 +93450,46 @@
     "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
     "sales_item_type": "Operasi Bedah Plastik",
     "item_code": "BPLD020004",
-    "item_name": "Augmentasi Hidung dengan Tulang Iga",
+    "item_name": "Augmentasi Hidung dengan Tulang Iga - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 33227000,
-      "KAMAR OPERASI": 10778000,
-      "DOKTER ANESTESI": 11631000
+      "TARIF": 33227000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "33227000",
-      "KAMAR OPERASI": "10778000",
-      "DOKTER ANESTESI": "11631000"
+      "TARIF": "33227000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020004",
+    "item_name": "Augmentasi Hidung dengan Tulang Iga - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 10778000
+    },
+    "raw_price_text": {
+      "TARIF": "10778000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020004",
+    "item_name": "Augmentasi Hidung dengan Tulang Iga - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 11631000
+    },
+    "raw_price_text": {
+      "TARIF": "11631000"
     },
     "remarks": ""
   },
@@ -92706,16 +93501,46 @@
     "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
     "sales_item_type": "Operasi Bedah Plastik",
     "item_code": "BPLD020005",
-    "item_name": "Augmentasi Payudara",
+    "item_name": "Augmentasi Payudara - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 12115000,
-      "KAMAR OPERASI": 3929000,
-      "DOKTER ANESTESI": 4239000
+      "TARIF": 12115000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "12115000",
-      "KAMAR OPERASI": "3929000",
-      "DOKTER ANESTESI": "4239000"
+      "TARIF": "12115000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020005",
+    "item_name": "Augmentasi Payudara - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 3929000
+    },
+    "raw_price_text": {
+      "TARIF": "3929000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020005",
+    "item_name": "Augmentasi Payudara - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 4239000
+    },
+    "raw_price_text": {
+      "TARIF": "4239000"
     },
     "remarks": ""
   },
@@ -92727,16 +93552,46 @@
     "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
     "sales_item_type": "Operasi Bedah Plastik",
     "item_code": "BPLD020006",
-    "item_name": "Blepharoplasty Atas/ Bawah",
+    "item_name": "Blepharoplasty Atas/ Bawah - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 23550000,
-      "KAMAR OPERASI": 7638000,
-      "DOKTER ANESTESI": 8243000
+      "TARIF": 23550000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "23550000",
-      "KAMAR OPERASI": "7638000",
-      "DOKTER ANESTESI": "8243000"
+      "TARIF": "23550000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020006",
+    "item_name": "Blepharoplasty Atas/ Bawah - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 7638000
+    },
+    "raw_price_text": {
+      "TARIF": "7638000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020006",
+    "item_name": "Blepharoplasty Atas/ Bawah - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 8243000
+    },
+    "raw_price_text": {
+      "TARIF": "8243000"
     },
     "remarks": ""
   },
@@ -92748,16 +93603,46 @@
     "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
     "sales_item_type": "Operasi Bedah Plastik",
     "item_code": "BPLD020007",
-    "item_name": "Brachioplasty",
+    "item_name": "Brachioplasty - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 37214000,
-      "KAMAR OPERASI": 12071000,
-      "DOKTER ANESTESI": 13025000
+      "TARIF": 37214000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "37214000",
-      "KAMAR OPERASI": "12071000",
-      "DOKTER ANESTESI": "13025000"
+      "TARIF": "37214000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020007",
+    "item_name": "Brachioplasty - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 12071000
+    },
+    "raw_price_text": {
+      "TARIF": "12071000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020007",
+    "item_name": "Brachioplasty - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 13025000
+    },
+    "raw_price_text": {
+      "TARIF": "13025000"
     },
     "remarks": ""
   },
@@ -92769,16 +93654,46 @@
     "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
     "sales_item_type": "Operasi Bedah Plastik",
     "item_code": "BPLD020008",
-    "item_name": "Buang Mucossa Buccal Fat",
+    "item_name": "Buang Mucossa Buccal Fat - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 9790000,
-      "KAMAR OPERASI": 3175000,
-      "DOKTER ANESTESI": 3427000
+      "TARIF": 9790000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "9790000",
-      "KAMAR OPERASI": "3175000",
-      "DOKTER ANESTESI": "3427000"
+      "TARIF": "9790000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020008",
+    "item_name": "Buang Mucossa Buccal Fat - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 3175000
+    },
+    "raw_price_text": {
+      "TARIF": "3175000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020008",
+    "item_name": "Buang Mucossa Buccal Fat - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 3427000
+    },
+    "raw_price_text": {
+      "TARIF": "3427000"
     },
     "remarks": ""
   },
@@ -92790,16 +93705,46 @@
     "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
     "sales_item_type": "Operasi Bedah Plastik",
     "item_code": "BPLD020009",
-    "item_name": "Eksisi Silikonoma",
+    "item_name": "Eksisi Silikonoma - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 18487000,
-      "KAMAR OPERASI": 5996000,
-      "DOKTER ANESTESI": 6469000
+      "TARIF": 18487000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "18487000",
-      "KAMAR OPERASI": "5996000",
-      "DOKTER ANESTESI": "6469000"
+      "TARIF": "18487000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020009",
+    "item_name": "Eksisi Silikonoma - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 5996000
+    },
+    "raw_price_text": {
+      "TARIF": "5996000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020009",
+    "item_name": "Eksisi Silikonoma - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 6469000
+    },
+    "raw_price_text": {
+      "TARIF": "6469000"
     },
     "remarks": ""
   },
@@ -92811,16 +93756,46 @@
     "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
     "sales_item_type": "Operasi Bedah Plastik",
     "item_code": "BPLD020010",
-    "item_name": "Eksisi Tatto Ringan",
+    "item_name": "Eksisi Tatto Ringan - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 8413000,
-      "KAMAR OPERASI": 2728000,
-      "DOKTER ANESTESI": 2945000
+      "TARIF": 8413000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "8413000",
-      "KAMAR OPERASI": "2728000",
-      "DOKTER ANESTESI": "2945000"
+      "TARIF": "8413000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020010",
+    "item_name": "Eksisi Tatto Ringan - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 2728000
+    },
+    "raw_price_text": {
+      "TARIF": "2728000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020010",
+    "item_name": "Eksisi Tatto Ringan - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 2945000
+    },
+    "raw_price_text": {
+      "TARIF": "2945000"
     },
     "remarks": ""
   },
@@ -92832,16 +93807,46 @@
     "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
     "sales_item_type": "Operasi Bedah Plastik",
     "item_code": "BPLD020011",
-    "item_name": "Eksisi Tatto Ringan dengan Skin Graft",
+    "item_name": "Eksisi Tatto Ringan dengan Skin Graft - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 19186000,
-      "KAMAR OPERASI": 6223000,
-      "DOKTER ANESTESI": 6715000
+      "TARIF": 19186000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "19186000",
-      "KAMAR OPERASI": "6223000",
-      "DOKTER ANESTESI": "6715000"
+      "TARIF": "19186000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020011",
+    "item_name": "Eksisi Tatto Ringan dengan Skin Graft - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 6223000
+    },
+    "raw_price_text": {
+      "TARIF": "6223000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020011",
+    "item_name": "Eksisi Tatto Ringan dengan Skin Graft - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 6715000
+    },
+    "raw_price_text": {
+      "TARIF": "6715000"
     },
     "remarks": ""
   },
@@ -92853,16 +93858,46 @@
     "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
     "sales_item_type": "Operasi Bedah Plastik",
     "item_code": "BPLD020012",
-    "item_name": "Eksisi Tatto Sedang",
+    "item_name": "Eksisi Tatto Sedang - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 13554000,
-      "KAMAR OPERASI": 4396000,
-      "DOKTER ANESTESI": 4745000
+      "TARIF": 13554000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "13554000",
-      "KAMAR OPERASI": "4396000",
-      "DOKTER ANESTESI": "4745000"
+      "TARIF": "13554000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020012",
+    "item_name": "Eksisi Tatto Sedang - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 4396000
+    },
+    "raw_price_text": {
+      "TARIF": "4396000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020012",
+    "item_name": "Eksisi Tatto Sedang - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 4745000
+    },
+    "raw_price_text": {
+      "TARIF": "4745000"
     },
     "remarks": ""
   },
@@ -92874,16 +93909,46 @@
     "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
     "sales_item_type": "Operasi Bedah Plastik",
     "item_code": "BPLD020013",
-    "item_name": "Eksisi Tatto Sedang dengan Skin Graft",
+    "item_name": "Eksisi Tatto Sedang dengan Skin Graft - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 28690000,
-      "KAMAR OPERASI": 9305000,
-      "DOKTER ANESTESI": 10040000
+      "TARIF": 28690000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "28690000",
-      "KAMAR OPERASI": "9305000",
-      "DOKTER ANESTESI": "10040000"
+      "TARIF": "28690000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020013",
+    "item_name": "Eksisi Tatto Sedang dengan Skin Graft - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 9305000
+    },
+    "raw_price_text": {
+      "TARIF": "9305000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020013",
+    "item_name": "Eksisi Tatto Sedang dengan Skin Graft - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 10040000
+    },
+    "raw_price_text": {
+      "TARIF": "10040000"
     },
     "remarks": ""
   },
@@ -92895,16 +93960,46 @@
     "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
     "sales_item_type": "Operasi Bedah Plastik",
     "item_code": "BPLD020014",
-    "item_name": "Eksisi Tatto Besar",
+    "item_name": "Eksisi Tatto Besar - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 17762000,
-      "KAMAR OPERASI": 5760000,
-      "DOKTER ANESTESI": 6216000
+      "TARIF": 17762000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "17762000",
-      "KAMAR OPERASI": "5760000",
-      "DOKTER ANESTESI": "6216000"
+      "TARIF": "17762000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020014",
+    "item_name": "Eksisi Tatto Besar - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 5760000
+    },
+    "raw_price_text": {
+      "TARIF": "5760000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020014",
+    "item_name": "Eksisi Tatto Besar - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 6216000
+    },
+    "raw_price_text": {
+      "TARIF": "6216000"
     },
     "remarks": ""
   },
@@ -92916,16 +94011,46 @@
     "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
     "sales_item_type": "Operasi Bedah Plastik",
     "item_code": "BPLD020015",
-    "item_name": "Eksisi Tatto Besar dengan Skin Graft",
+    "item_name": "Eksisi Tatto Besar dengan Skin Graft - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 37181000,
-      "KAMAR OPERASI": 12061000,
-      "DOKTER ANESTESI": 13015000
+      "TARIF": 37181000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "37181000",
-      "KAMAR OPERASI": "12061000",
-      "DOKTER ANESTESI": "13015000"
+      "TARIF": "37181000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020015",
+    "item_name": "Eksisi Tatto Besar dengan Skin Graft - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 12061000
+    },
+    "raw_price_text": {
+      "TARIF": "12061000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020015",
+    "item_name": "Eksisi Tatto Besar dengan Skin Graft - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 13015000
+    },
+    "raw_price_text": {
+      "TARIF": "13015000"
     },
     "remarks": ""
   },
@@ -92937,16 +94062,46 @@
     "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
     "sales_item_type": "Operasi Bedah Plastik",
     "item_code": "BPLD020016",
-    "item_name": "Brow Lift",
+    "item_name": "Brow Lift - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 23233000,
-      "KAMAR OPERASI": 7534000,
-      "DOKTER ANESTESI": 8131000
+      "TARIF": 23233000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "23233000",
-      "KAMAR OPERASI": "7534000",
-      "DOKTER ANESTESI": "8131000"
+      "TARIF": "23233000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020016",
+    "item_name": "Brow Lift - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 7534000
+    },
+    "raw_price_text": {
+      "TARIF": "7534000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020016",
+    "item_name": "Brow Lift - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 8131000
+    },
+    "raw_price_text": {
+      "TARIF": "8131000"
     },
     "remarks": ""
   },
@@ -92958,16 +94113,46 @@
     "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
     "sales_item_type": "Operasi Bedah Plastik",
     "item_code": "BPLD020017",
-    "item_name": "Face Lift",
+    "item_name": "Face Lift - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 37214000,
-      "KAMAR OPERASI": 12071000,
-      "DOKTER ANESTESI": 13025000
+      "TARIF": 37214000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "37214000",
-      "KAMAR OPERASI": "12071000",
-      "DOKTER ANESTESI": "13025000"
+      "TARIF": "37214000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020017",
+    "item_name": "Face Lift - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 12071000
+    },
+    "raw_price_text": {
+      "TARIF": "12071000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020017",
+    "item_name": "Face Lift - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 13025000
+    },
+    "raw_price_text": {
+      "TARIF": "13025000"
     },
     "remarks": ""
   },
@@ -92979,16 +94164,46 @@
     "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
     "sales_item_type": "Operasi Bedah Plastik",
     "item_code": "BPLD020018",
-    "item_name": "Hymenoplasty",
+    "item_name": "Hymenoplasty - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 19580000,
-      "KAMAR OPERASI": 6351000,
-      "DOKTER ANESTESI": 6853000
+      "TARIF": 19580000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "19580000",
-      "KAMAR OPERASI": "6351000",
-      "DOKTER ANESTESI": "6853000"
+      "TARIF": "19580000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020018",
+    "item_name": "Hymenoplasty - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 6351000
+    },
+    "raw_price_text": {
+      "TARIF": "6351000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020018",
+    "item_name": "Hymenoplasty - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 6853000
+    },
+    "raw_price_text": {
+      "TARIF": "6853000"
     },
     "remarks": ""
   },
@@ -93000,16 +94215,46 @@
     "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
     "sales_item_type": "Operasi Bedah Plastik",
     "item_code": "BPLD020019",
-    "item_name": "Liposuction 1 Area",
+    "item_name": "Liposuction 1 Area - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 9712000,
-      "KAMAR OPERASI": 3151000,
-      "DOKTER ANESTESI": 3400000
+      "TARIF": 9712000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "9712000",
-      "KAMAR OPERASI": "3151000",
-      "DOKTER ANESTESI": "3400000"
+      "TARIF": "9712000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020019",
+    "item_name": "Liposuction 1 Area - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 3151000
+    },
+    "raw_price_text": {
+      "TARIF": "3151000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020019",
+    "item_name": "Liposuction 1 Area - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 3400000
+    },
+    "raw_price_text": {
+      "TARIF": "3400000"
     },
     "remarks": ""
   },
@@ -93021,16 +94266,46 @@
     "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
     "sales_item_type": "Operasi Bedah Plastik",
     "item_code": "BPLD020020",
-    "item_name": "Liposuction Abdominal",
+    "item_name": "Liposuction Abdominal - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 33435000,
-      "KAMAR OPERASI": 10845000,
-      "DOKTER ANESTESI": 11703000
+      "TARIF": 33435000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "33435000",
-      "KAMAR OPERASI": "10845000",
-      "DOKTER ANESTESI": "11703000"
+      "TARIF": "33435000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020020",
+    "item_name": "Liposuction Abdominal - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 10845000
+    },
+    "raw_price_text": {
+      "TARIF": "10845000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020020",
+    "item_name": "Liposuction Abdominal - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 11703000
+    },
+    "raw_price_text": {
+      "TARIF": "11703000"
     },
     "remarks": ""
   },
@@ -93042,16 +94317,46 @@
     "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
     "sales_item_type": "Operasi Bedah Plastik",
     "item_code": "BPLD020021",
-    "item_name": "Perbaikan Areola Mammae 1 buah",
+    "item_name": "Perbaikan Areola Mammae 1 buah - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 13869000,
-      "KAMAR OPERASI": 4499000,
-      "DOKTER ANESTESI": 4855000
+      "TARIF": 13869000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "13869000",
-      "KAMAR OPERASI": "4499000",
-      "DOKTER ANESTESI": "4855000"
+      "TARIF": "13869000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020021",
+    "item_name": "Perbaikan Areola Mammae 1 buah - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 4499000
+    },
+    "raw_price_text": {
+      "TARIF": "4499000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020021",
+    "item_name": "Perbaikan Areola Mammae 1 buah - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 4855000
+    },
+    "raw_price_text": {
+      "TARIF": "4855000"
     },
     "remarks": ""
   },
@@ -93063,16 +94368,46 @@
     "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
     "sales_item_type": "Operasi Bedah Plastik",
     "item_code": "BPLD020022",
-    "item_name": "Revisi Scar Ringan Lokal",
+    "item_name": "Revisi Scar Ringan Lokal - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 10596000,
-      "KAMAR OPERASI": 3437000,
-      "DOKTER ANESTESI": 3709000
+      "TARIF": 10596000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "10596000",
-      "KAMAR OPERASI": "3437000",
-      "DOKTER ANESTESI": "3709000"
+      "TARIF": "10596000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020022",
+    "item_name": "Revisi Scar Ringan Lokal - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 3437000
+    },
+    "raw_price_text": {
+      "TARIF": "3437000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020022",
+    "item_name": "Revisi Scar Ringan Lokal - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 3709000
+    },
+    "raw_price_text": {
+      "TARIF": "3709000"
     },
     "remarks": ""
   },
@@ -93084,16 +94419,46 @@
     "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
     "sales_item_type": "Operasi Bedah Plastik",
     "item_code": "BPLD020023",
-    "item_name": "Revisi Scar Sedang Lokal",
+    "item_name": "Revisi Scar Sedang Lokal - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 18283000,
-      "KAMAR OPERASI": 5931000,
-      "DOKTER ANESTESI": 6399000
+      "TARIF": 18283000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "18283000",
-      "KAMAR OPERASI": "5931000",
-      "DOKTER ANESTESI": "6399000"
+      "TARIF": "18283000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020023",
+    "item_name": "Revisi Scar Sedang Lokal - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 5931000
+    },
+    "raw_price_text": {
+      "TARIF": "5931000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020023",
+    "item_name": "Revisi Scar Sedang Lokal - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 6399000
+    },
+    "raw_price_text": {
+      "TARIF": "6399000"
     },
     "remarks": ""
   },
@@ -93105,16 +94470,46 @@
     "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
     "sales_item_type": "Operasi Bedah Plastik",
     "item_code": "BPLD020024",
-    "item_name": "Revisi Scar Besar Lokal",
+    "item_name": "Revisi Scar Besar Lokal - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 22126000,
-      "KAMAR OPERASI": 7176000,
-      "DOKTER ANESTESI": 7744000
+      "TARIF": 22126000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "22126000",
-      "KAMAR OPERASI": "7176000",
-      "DOKTER ANESTESI": "7744000"
+      "TARIF": "22126000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020024",
+    "item_name": "Revisi Scar Besar Lokal - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 7176000
+    },
+    "raw_price_text": {
+      "TARIF": "7176000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020024",
+    "item_name": "Revisi Scar Besar Lokal - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 7744000
+    },
+    "raw_price_text": {
+      "TARIF": "7744000"
     },
     "remarks": ""
   },
@@ -93126,16 +94521,46 @@
     "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
     "sales_item_type": "Operasi Bedah Plastik",
     "item_code": "BPLD020025",
-    "item_name": "Silikonoma Penis",
+    "item_name": "Silikonoma Penis - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 24039000,
-      "KAMAR OPERASI": 7796000,
-      "DOKTER ANESTESI": 8413000
+      "TARIF": 24039000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "24039000",
-      "KAMAR OPERASI": "7796000",
-      "DOKTER ANESTESI": "8413000"
+      "TARIF": "24039000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020025",
+    "item_name": "Silikonoma Penis - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 7796000
+    },
+    "raw_price_text": {
+      "TARIF": "7796000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020025",
+    "item_name": "Silikonoma Penis - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 8413000
+    },
+    "raw_price_text": {
+      "TARIF": "8413000"
     },
     "remarks": ""
   },
@@ -93147,16 +94572,46 @@
     "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
     "sales_item_type": "Operasi Bedah Plastik",
     "item_code": "BPLD020026",
-    "item_name": "Silikonoma Penis + Skin Graft",
+    "item_name": "Silikonoma Penis + Skin Graft - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 38052000,
-      "KAMAR OPERASI": 12344000,
-      "DOKTER ANESTESI": 13319000
+      "TARIF": 38052000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "38052000",
-      "KAMAR OPERASI": "12344000",
-      "DOKTER ANESTESI": "13319000"
+      "TARIF": "38052000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020026",
+    "item_name": "Silikonoma Penis + Skin Graft - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 12344000
+    },
+    "raw_price_text": {
+      "TARIF": "12344000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020026",
+    "item_name": "Silikonoma Penis + Skin Graft - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 13319000
+    },
+    "raw_price_text": {
+      "TARIF": "13319000"
     },
     "remarks": ""
   },
@@ -93168,16 +94623,46 @@
     "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
     "sales_item_type": "Operasi Bedah Plastik",
     "item_code": "BPLD020027",
-    "item_name": "Vaginoplasti",
+    "item_name": "Vaginoplasti - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 33401000,
-      "KAMAR OPERASI": 10835000,
-      "DOKTER ANESTESI": 11692000
+      "TARIF": 33401000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "33401000",
-      "KAMAR OPERASI": "10835000",
-      "DOKTER ANESTESI": "11692000"
+      "TARIF": "33401000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020027",
+    "item_name": "Vaginoplasti - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 10835000
+    },
+    "raw_price_text": {
+      "TARIF": "10835000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020027",
+    "item_name": "Vaginoplasti - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 11692000
+    },
+    "raw_price_text": {
+      "TARIF": "11692000"
     },
     "remarks": ""
   },
@@ -93189,16 +94674,46 @@
     "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
     "sales_item_type": "Operasi Bedah Plastik",
     "item_code": "BPLD020046",
-    "item_name": "Breast Reduction",
+    "item_name": "Breast Reduction - DOKTER OPERATOR",
     "prices": {
-      "DOKTER OPERATOR": 40000000,
-      "KAMAR OPERASI": 26000000,
-      "DOKTER ANESTESI": 12000000
+      "TARIF": 40000000
     },
     "raw_price_text": {
-      "DOKTER OPERATOR": "40000000",
-      "KAMAR OPERASI": "26000000",
-      "DOKTER ANESTESI": "12000000"
+      "TARIF": "40000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020046",
+    "item_name": "Breast Reduction - KAMAR OPERASI",
+    "prices": {
+      "TARIF": 26000000
+    },
+    "raw_price_text": {
+      "TARIF": "26000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cibubur",
+    "file": "Buku Tarif Mitra Keluarga Cibubur 2027.xlsx",
+    "page": 75,
+    "sheet": "OPERASI BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN OPERASI BEDAH PLASTIK (ESTETIKA)",
+    "sales_item_type": "Operasi Bedah Plastik",
+    "item_code": "BPLD020046",
+    "item_name": "Breast Reduction - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 12000000
+    },
+    "raw_price_text": {
+      "TARIF": "12000000"
     },
     "remarks": ""
   },

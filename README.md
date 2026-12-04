@@ -151,6 +151,10 @@ python "Mitra Keluarga/parser/run_mika.py" bekasi waru  # filter kata di nama fi
 - Daftar penggolongan (tanpa harga) → `golongan` apa adanya + `specialty` (judul pita/sheet);
   tabel tarif per golongan → nama `<tindakan> - <golongan>`; baris TOTAL paket →
   `<paket> - Total`; angka kecil yang di-merge selebar kolom kelas (jumlah fraksi) bukan tarif.
+- Fasilitas Kamar dibaca hanya untuk Bekasi Timur & Jatiasih (tarif kamarnya tidak ada di sheet
+  lain); sheet `TARIF PBO ...` Bekasi Timur dibaca (`<sub header> - <item>`, kategori = nama sheet).
+- Kolom komponen biaya (DOKTER OBSGYN, SEWA VK, KAMAR OPERASI, TOTAL, ...) → `<nama> - <komponen>`,
+  kelas UMUM/NON-KELAS. Nama kelas lain apa adanya (tidak diseragamkan).
 - File Tarif: baris yang kembar persis setelah `service_code` dibuang (kode beda di buku) disisakan satu.
 
 ## Tidak dikerjakan

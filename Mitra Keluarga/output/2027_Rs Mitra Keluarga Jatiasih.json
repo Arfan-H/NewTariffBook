@@ -308,6 +308,329 @@
   {
     "hospital": "Rs Mitra Keluarga Jatiasih",
     "file": "Buku Tarif Mitra Keluarga Jati Asih 2027.xlsx",
+    "page": 4,
+    "sheet": "4. FASILITAS KAMAR PERAWATAN",
+    "section": "FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA010002",
+    "item_name": "Ruang Rawat - Eksekutif",
+    "prices": {
+      "TARIF": 1650000
+    },
+    "raw_price_text": {
+      "TARIF": "1650000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Rs Mitra Keluarga Jatiasih",
+    "file": "Buku Tarif Mitra Keluarga Jati Asih 2027.xlsx",
+    "page": 4,
+    "sheet": "4. FASILITAS KAMAR PERAWATAN",
+    "section": "FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA010003",
+    "item_name": "Ruang Rawat - VIP",
+    "prices": {
+      "TARIF": 1400000
+    },
+    "raw_price_text": {
+      "TARIF": "1400000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Rs Mitra Keluarga Jatiasih",
+    "file": "Buku Tarif Mitra Keluarga Jati Asih 2027.xlsx",
+    "page": 4,
+    "sheet": "4. FASILITAS KAMAR PERAWATAN",
+    "section": "FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA010004",
+    "item_name": "Ruang Rawat - Utama A",
+    "prices": {
+      "TARIF": 895000
+    },
+    "raw_price_text": {
+      "TARIF": "895000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Rs Mitra Keluarga Jatiasih",
+    "file": "Buku Tarif Mitra Keluarga Jati Asih 2027.xlsx",
+    "page": 4,
+    "sheet": "4. FASILITAS KAMAR PERAWATAN",
+    "section": "FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA010005",
+    "item_name": "Ruang Rawat - Utama B",
+    "prices": {
+      "TARIF": 760000
+    },
+    "raw_price_text": {
+      "TARIF": "760000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Rs Mitra Keluarga Jatiasih",
+    "file": "Buku Tarif Mitra Keluarga Jati Asih 2027.xlsx",
+    "page": 4,
+    "sheet": "4. FASILITAS KAMAR PERAWATAN",
+    "section": "FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA010006",
+    "item_name": "Ruang Rawat - Kelas I",
+    "prices": {
+      "TARIF": 600000
+    },
+    "raw_price_text": {
+      "TARIF": "600000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Rs Mitra Keluarga Jatiasih",
+    "file": "Buku Tarif Mitra Keluarga Jati Asih 2027.xlsx",
+    "page": 4,
+    "sheet": "4. FASILITAS KAMAR PERAWATAN",
+    "section": "FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA010007",
+    "item_name": "Ruang Rawat - Kelas II",
+    "prices": {
+      "TARIF": 550000
+    },
+    "raw_price_text": {
+      "TARIF": "550000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Rs Mitra Keluarga Jatiasih",
+    "file": "Buku Tarif Mitra Keluarga Jati Asih 2027.xlsx",
+    "page": 4,
+    "sheet": "4. FASILITAS KAMAR PERAWATAN",
+    "section": "FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA010008",
+    "item_name": "Ruang Rawat - Kelas III",
+    "prices": {
+      "TARIF": 275000
+    },
+    "raw_price_text": {
+      "TARIF": "275000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Rs Mitra Keluarga Jatiasih",
+    "file": "Buku Tarif Mitra Keluarga Jati Asih 2027.xlsx",
+    "page": 4,
+    "sheet": "4. FASILITAS KAMAR PERAWATAN",
+    "section": "FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA020001",
+    "item_name": "Ruang Rawat - Isolasi",
+    "prices": {
+      "TARIF": 940000
+    },
+    "raw_price_text": {
+      "TARIF": "940000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Rs Mitra Keluarga Jatiasih",
+    "file": "Buku Tarif Mitra Keluarga Jati Asih 2027.xlsx",
+    "page": 4,
+    "sheet": "4. FASILITAS KAMAR PERAWATAN",
+    "section": "FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA040002",
+    "item_name": "Ruang Rawat Bayi - Eksekutif",
+    "prices": {
+      "TARIF": 1103000
+    },
+    "raw_price_text": {
+      "TARIF": "1103000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Rs Mitra Keluarga Jatiasih",
+    "file": "Buku Tarif Mitra Keluarga Jati Asih 2027.xlsx",
+    "page": 4,
+    "sheet": "4. FASILITAS KAMAR PERAWATAN",
+    "section": "FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA040003",
+    "item_name": "Ruang Rawat Bayi - VIP",
+    "prices": {
+      "TARIF": 945000
+    },
+    "raw_price_text": {
+      "TARIF": "945000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Rs Mitra Keluarga Jatiasih",
+    "file": "Buku Tarif Mitra Keluarga Jati Asih 2027.xlsx",
+    "page": 4,
+    "sheet": "4. FASILITAS KAMAR PERAWATAN",
+    "section": "FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA040004",
+    "item_name": "Ruang Rawat Bayi - Utama A",
+    "prices": {
+      "TARIF": 725000
+    },
+    "raw_price_text": {
+      "TARIF": "725000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Rs Mitra Keluarga Jatiasih",
+    "file": "Buku Tarif Mitra Keluarga Jati Asih 2027.xlsx",
+    "page": 4,
+    "sheet": "4. FASILITAS KAMAR PERAWATAN",
+    "section": "FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA040005",
+    "item_name": "Ruang Rawat Bayi - Utama B",
+    "prices": {
+      "TARIF": 690000
+    },
+    "raw_price_text": {
+      "TARIF": "690000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Rs Mitra Keluarga Jatiasih",
+    "file": "Buku Tarif Mitra Keluarga Jati Asih 2027.xlsx",
+    "page": 4,
+    "sheet": "4. FASILITAS KAMAR PERAWATAN",
+    "section": "FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA040006",
+    "item_name": "Ruang Rawat Bayi - Kelas I",
+    "prices": {
+      "TARIF": 690000
+    },
+    "raw_price_text": {
+      "TARIF": "690000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Rs Mitra Keluarga Jatiasih",
+    "file": "Buku Tarif Mitra Keluarga Jati Asih 2027.xlsx",
+    "page": 4,
+    "sheet": "4. FASILITAS KAMAR PERAWATAN",
+    "section": "FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA040007",
+    "item_name": "Ruang Rawat Bayi - Kelas II",
+    "prices": {
+      "TARIF": 470000
+    },
+    "raw_price_text": {
+      "TARIF": "470000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Rs Mitra Keluarga Jatiasih",
+    "file": "Buku Tarif Mitra Keluarga Jati Asih 2027.xlsx",
+    "page": 4,
+    "sheet": "4. FASILITAS KAMAR PERAWATAN",
+    "section": "FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA040008",
+    "item_name": "Ruang Rawat Bayi - Kelas III",
+    "prices": {
+      "TARIF": 280000
+    },
+    "raw_price_text": {
+      "TARIF": "280000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Rs Mitra Keluarga Jatiasih",
+    "file": "Buku Tarif Mitra Keluarga Jati Asih 2027.xlsx",
+    "page": 4,
+    "sheet": "4. FASILITAS KAMAR PERAWATAN",
+    "section": "FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA020002",
+    "item_name": "Ruang Rawat - ICU",
+    "prices": {
+      "TARIF": 1320000
+    },
+    "raw_price_text": {
+      "TARIF": "1320000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Rs Mitra Keluarga Jatiasih",
+    "file": "Buku Tarif Mitra Keluarga Jati Asih 2027.xlsx",
+    "page": 4,
+    "sheet": "4. FASILITAS KAMAR PERAWATAN",
+    "section": "FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA020003",
+    "item_name": "Ruang Rawat - Intermediate",
+    "prices": {
+      "TARIF": 1210000
+    },
+    "raw_price_text": {
+      "TARIF": "1210000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Rs Mitra Keluarga Jatiasih",
+    "file": "Buku Tarif Mitra Keluarga Jati Asih 2027.xlsx",
+    "page": 4,
+    "sheet": "4. FASILITAS KAMAR PERAWATAN",
+    "section": "FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA020004",
+    "item_name": "Ruang Rawat - Perina",
+    "prices": {
+      "TARIF": 990000
+    },
+    "raw_price_text": {
+      "TARIF": "990000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Rs Mitra Keluarga Jatiasih",
+    "file": "Buku Tarif Mitra Keluarga Jati Asih 2027.xlsx",
+    "page": 4,
+    "sheet": "4. FASILITAS KAMAR PERAWATAN",
+    "section": "FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA020005",
+    "item_name": "Ruang Rawat - NICU",
+    "prices": {
+      "TARIF": 1100000
+    },
+    "raw_price_text": {
+      "TARIF": "1100000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Rs Mitra Keluarga Jatiasih",
+    "file": "Buku Tarif Mitra Keluarga Jati Asih 2027.xlsx",
     "page": 5,
     "sheet": "5. TARIF VISIT DOKTER RI & RJ",
     "section": "TARIF VISIT DOKTER RAWAT INAP DAN RAWAT JALAN",

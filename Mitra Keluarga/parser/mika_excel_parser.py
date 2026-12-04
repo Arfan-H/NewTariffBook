@@ -80,7 +80,11 @@ RS_NAMES = {
 SKIP_SHEET_RE = re.compile(
     r"COVER|DAFTAR\s*ISI|DAFTAR LAMPIRAN|KETENTUAN|ATURAN|PERATURAN|KRITERIA|UANG MUKA|"
     r"PERKIRAAN|^SURAT|PENGANTAR|CATATAN|KENAIKAN|PERSEN|PROSENTASI|^COBA|^SHEET\d+$|"
-    r"FASILITAS|NAMA OPERASI|TARIF PBO|^PBO", re.I)
+    r"FASILITAS|NAMA OPERASI", re.I)
+# keputusan user: sheet "TARIF PBO ..." (judul dalam: PERKIRAAN BIAYA OPERASI) dibaca sebagai tarif;
+# sheet Fasilitas Kamar dibaca hanya untuk RS yang tarif kamarnya tidak ada di sheet lain
+PBO_SHEET_RE = re.compile(r"^(TARIF\s+)?PBO\b", re.I)
+FASILITAS_RS = {"Bekasi Timur", "Jati Asih"}
 SKIP_TITLE_RE = re.compile(r"PERKIRAAN BIAYA|^KETENTUAN|^PERATURAN|FASILITAS (KAMAR|RUANG)|DAFTAR ISI", re.I)
 TITLE_NOISE_RE = re.compile(
     r"MITRA KELUARGA|^RS\b|^PER\s*\d|^PER\s+(JAN|1|01)|\bPER\s+\d{1,2}\s+\w+\s+20\d\d|^TAHUN\b|"
@@ -477,7 +481,9 @@ def parse_sheet(sh: Sheet, ws_title: str, sheet_no: int, hospital: str, filename
                     while len(titles) > 1 and re.search(r"(\bDAN|&|,|-)$", titles[0], re.I):
                         titles[:2] = [f"{titles[0]} {titles[1]}"]   # judul terpotong 2 baris (Cibubur)
                     section = titles[0] if titles else re.sub(r"^[\dA-Z]{0,3}\.\s*|^\d+\s*", "", ws_title).strip()
-                    if SKIP_TITLE_RE.search(section):
+                    if PBO_SHEET_RE.search(ws_title):
+                        section = ws_title                  # kategori = nama sheet (lebih jelas)
+                    elif SKIP_TITLE_RE.search(section):
                         log.append(f"{ws_title}: dilewati (judul '{section}')")
                         return []
                 band0 = _band_above(sh, r)
@@ -654,6 +660,77 @@ def rs_key(path: Path) -> str:
     return stem.strip()
 
 
+# kolom komponen biaya (bukan kelas kamar) → akhiran nama, kelas UMUM/NON-KELAS (keputusan user)
+COMPONENT_RE = re.compile(
+    r"^(JASA\s+)?(DOKTER|DR\.?)\b|KAMAR OPERASI|KAMAR BERSALIN|^SEWA\b|^RUANG VK$|^POLI$|^TOTAL$|"
+    r"^TARIF\s+(TOTAL|TINDAKAN|SEWA ALAT|GIGI|GIGM)$|^OPT DAN ANESTESI|^PERINCIAN\b|^MAX\.? BIAYA", re.I)
+MAIN_PRICE_RE = re.compile(r"^(TARIF|HARGA)(\s*\(RP\.?\))?$|^TARIF PAKET$", re.I)
+
+
+def _comp_label(lab: str) -> str:
+    x = re.sub(r"\s*\(RP\.?\)", "", norm(lab).strip(" *"), flags=re.I)
+    x = re.sub(r"^TARIF\s+(?=TOTAL|TINDAKAN|SEWA ALAT)", "", x, flags=re.I)   # Deltamas GIGI
+    return re.sub(r"^PERINCIAN\s+", "", x, flags=re.I).strip()
+
+
+def split_components(it: dict) -> list[dict]:
+    """Kolom DOKTER OBSGYN / SEWA VK / KAMAR OPERASI / TOTAL / ... → item '<nama> - <komponen>'
+    bertarif tunggal; kolom kelas asli & kolom TARIF utama tetap di item asal."""
+    labs = list(it["prices"])
+    comps = [k for k in labs if COMPONENT_RE.search(norm(k).strip(" *"))]
+    if not comps:
+        return [it]
+    out = []
+    keep = {k: v for k, v in it["prices"].items() if k not in comps}
+    if keep:
+        base = dict(it, prices={("TARIF" if MAIN_PRICE_RE.match(norm(k)) else k): v for k, v in keep.items()},
+                    raw_price_text={("TARIF" if MAIN_PRICE_RE.match(norm(k)) else k): v
+                                    for k, v in it["raw_price_text"].items() if k in keep})
+        out.append(base)
+    for k in comps:
+        if it["prices"].get(k) is None and it["raw_price_text"].get(k, "") in ("", *DASHES):
+            continue
+        lab = _comp_label(k)
+        nm = it["item_name"]
+        if not (len(lab.split()) >= 2 and lab.lower() in nm.lower()):   # "Sewa Alat Premedikasi"
+            nm = f"{nm} - {lab}"
+        out.append(dict(it, item_name=nm,
+                        prices={"TARIF": it["prices"][k]},
+                        raw_price_text={"TARIF": it["raw_price_text"].get(k, "")}))
+    return out
+
+
+def parse_fasilitas(sh: Sheet, ws_title: str, sheet_no: int, hospital: str, filename: str) -> list:
+    """Sheet Fasilitas Kamar: KODE | JENIS KAMAR | TARIF | FASILITAS (daftar fasilitas dibuang)."""
+    for hr in range(1, min(sh.max_row, 30) + 1):
+        row = {c: norm(v).upper() for c, v in sh.row_texts(hr).items() if isinstance(v, str)
+               and (hr, c) not in sh.merged}
+        cn = next((c for c, v in row.items() if "JENIS KAMAR" in v), None)
+        cp = next((c for c, v in row.items() if re.fullmatch(r"TARIF|HARGA", v)), None)
+        if cn and cp:
+            break
+    else:
+        return []
+    cc = next((c for c, v in row.items() if v in ("KODE", "SERVICE", "KODE SERVICE", "KODE SAP")), None)
+    titles = [clean_title(v) for r in range(1, hr) for v in sh.row_texts(r).values() if isinstance(v, str)]
+    section = next((t for t in titles if t), ws_title)
+    items, seen = [], set()
+    for r in range(hr + 1, sh.max_row + 1):
+        name = norm(sh.val(r, cn))
+        num, txt = parse_price(sh.val(r, cp), sh.cell(r, cp).number_format)
+        if not name or num is None:
+            continue
+        code = norm(sh.val(r, cc)) if cc else ""
+        key = (code, name, num)
+        if key in seen:
+            continue                                     # sel gabungan vertikal / baris fasilitas
+        seen.add(key)
+        items.append(dict(hospital=hospital, file=filename, page=sheet_no, sheet=ws_title,
+                          section=section, sales_item_type="", item_code=code if CODE_RE.match(code) else "",
+                          item_name=name, prices={"TARIF": num}, raw_price_text={"TARIF": txt}, remarks=""))
+    return items
+
+
 def parse_workbook(path: Path) -> tuple[list[dict], list[str]]:
     key = rs_key(path)
     hospital = RS_NAMES.get(key, f"Mitra Keluarga {key}")
@@ -663,10 +740,22 @@ def parse_workbook(path: Path) -> tuple[list[dict], list[str]]:
         if ws.sheet_state != "visible":
             log.append(f"{ws.title}: dilewati (sheet tersembunyi)")
             continue
+        if re.search(r"FASILITAS", ws.title, re.I) and key in FASILITAS_RS:
+            got = parse_fasilitas(Sheet(ws), ws.title.strip(), i, hospital, path.name)
+            log.append(f"{ws.title}: dibaca hanya tarif kamar ({len(got)} item; daftar fasilitas dibuang)")
+            items += got
+            continue
         if SKIP_SHEET_RE.search(ws.title.strip()):
             log.append(f"{ws.title}: dilewati (bukan tabel tarif)")
             continue
         got = parse_sheet(Sheet(ws), ws.title.strip(), i, hospital, path.name, log)
+        if PBO_SHEET_RE.search(ws.title.strip()):
+            for it in got:                              # "<sub header> - <item>", kategori = sheet
+                grp, nm = it["sales_item_type"], it["item_name"]
+                if grp and grp.lower() != nm.lower():
+                    it["item_name"] = f"{grp} - {nm}"
+                it["sales_item_type"] = ""
+        got = [x for it in got for x in split_components(it)]
         if not got and not any(l.startswith(ws.title.strip()) for l in log):
             log.append(f"{ws.title}: 0 item")
         items += got

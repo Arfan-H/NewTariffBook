@@ -55,6 +55,10 @@ pl.MAPPING_EXACT.update({
     "JUMLAH (RP)": "UMUM/NON-KELAS",
     "HARGA (RP)": "UMUM/NON-KELAS",
     "FEES": "UMUM/NON-KELAS",
+    # MIKA: kolom tarif tunggal
+    "TARIF (RP.)": "UMUM/NON-KELAS",
+    "TARIF(RP)": "UMUM/NON-KELAS",
+    "TARIF 2027": "UMUM/NON-KELAS",
 })
 pl.GROUP_NAMES.update({"Eka": "Eka", "Premier": "Premier"})
 

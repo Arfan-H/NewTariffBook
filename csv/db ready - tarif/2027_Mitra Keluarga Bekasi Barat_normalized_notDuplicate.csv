@@ -1,7 +1,7 @@
 ﻿rumah_sakit;group_non_group;nama_group;kategori_harga;nama_layanan;kelas_kamar;tahun;tarif
-Mitra Keluarga Bekasi Barat;Group;MIKA;TARIF BIAYA ADMINISTRASI REKANAN - RAWAT JALAN;Administrasi Pasien Baru;MAX. BIAYA ADM;2027;75000
-Mitra Keluarga Bekasi Barat;Group;MIKA;TARIF BIAYA ADMINISTRASI REKANAN - RAWAT JALAN;Administrasi Pasien Lama;MAX. BIAYA ADM;2027;75000
-Mitra Keluarga Bekasi Barat;Group;MIKA;TARIF BIAYA ADMINISTRASI REKANAN - RAWAT INAP;Administrasi (5% Dari Total Tagihan);MAX. BIAYA ADM;2027;0
+Mitra Keluarga Bekasi Barat;Group;MIKA;TARIF BIAYA ADMINISTRASI REKANAN - RAWAT JALAN;Administrasi Pasien Baru - Max. Biaya Adm;UMUM/NON-KELAS;2027;75000
+Mitra Keluarga Bekasi Barat;Group;MIKA;TARIF BIAYA ADMINISTRASI REKANAN - RAWAT JALAN;Administrasi Pasien Lama - Max. Biaya Adm;UMUM/NON-KELAS;2027;75000
+Mitra Keluarga Bekasi Barat;Group;MIKA;TARIF BIAYA ADMINISTRASI REKANAN - RAWAT INAP;Administrasi - Max. Biaya Adm (5% Dari Total Tagihan);UMUM/NON-KELAS;2027;0
 Mitra Keluarga Bekasi Barat;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA VISIT RAWAT INAP;Spesialis;SUITE;2027;465000
 Mitra Keluarga Bekasi Barat;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA VISIT RAWAT INAP;Spesialis;EXECUTIVE;2027;420000
 Mitra Keluarga Bekasi Barat;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA VISIT RAWAT INAP;Spesialis;I/ISOLASI;2027;365000

@@ -95,7 +95,10 @@ A. PERUBAHAN BESAR TERHADAP PDF
 B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   1. Harga janggal dalam satu item (<20% / >5x median kelas lain): -
   2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
-  3. Kode item sama untuk nama berbeda (halaman sama) (15):
+  3. Kode item sama untuk nama berbeda (halaman sama) (18):
+    - hal. 1 kode RUAB010001: Kamar Bersalin - Eksekutif / Kamar Bersalin - Junior Eksekutif / Kamar Bersalin - Kelas I / Kamar Bersalin - Kelas II / Kamar Bersalin - Kelas III / Kamar Bersalin - President Suite / Kamar Bersalin - Suite / Kamar Bersalin - VIP
+    - hal. 1 kode RUAB010007: Ruang Tambahan Tindakan Prosedur - Eksekutif & VIP / Ruang Tambahan Tindakan Prosedur - Junior Eksekutif / Ruang Tambahan Tindakan Prosedur - Kelas I & R. Khusus / Ruang Tambahan Tindakan Prosedur - Kelas II / Ruang Tambahan Tindakan Prosedur - Kelas III / Ruang Tambahan Tindakan Prosedur - President Suite / Ruang Tambahan Tindakan Prosedur - Suite
+    - hal. 1 kode RUAA050004: Jasa Perawatan - Eksekutif & VIP / Jasa Perawatan - Junior Eksekutif / Jasa Perawatan - Kelas I & R. Khusus / Jasa Perawatan - Kelas II / Jasa Perawatan - Kelas III / Jasa Perawatan - President Suite / Jasa Perawatan - Suite
     - hal. 4 kode KONA000001: Konsultasi Konsultan / Konsultasi Spesialis / Konsultasi Sub Spesialis
     - hal. 4 kode KONA000002: Konsultasi Umum IGD / Konsultasi Umum Poli Umum
     - hal. 4 kode KONA000004: Konsultasi Laktasi Bidan / Konsultasi Laktasi Spesialis
@@ -114,7 +117,7 @@ B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   4. Item tanpa tarif sama sekali ([NO TARIFF]): -
   5. Catatan pengecekan manual: -
 C. SHEET EXCEL DILEWATI / CATATAN PARSER
-  - TARIF & FASILITAS KAMAR RAWAT: dilewati (bukan tabel tarif)
+  - TARIF & FASILITAS KAMAR RAWAT: dibaca hanya tarif kamar (51 item; daftar fasilitas dibuang)
   - KETENTUAN UANG MUKA: dilewati (bukan tabel tarif)
   - PERKIRAAN BIAYA  PERSALINAN: dilewati (bukan tabel tarif)
   - PERKIRAAN BIAYA TIND OBSGYN VK : dilewati (bukan tabel tarif)
@@ -122,11 +125,6 @@ C. SHEET EXCEL DILEWATI / CATATAN PARSER
   - KETENTUAN TINDK ENDOSKOPI: dilewati (bukan tabel tarif)
   - KETENTUAN TINDK OBGYN DI VK: dilewati (bukan tabel tarif)
   - KETENTUAN TINDK ANGIOGRAFI: dilewati (bukan tabel tarif)
-  - TARIF PBO SPESIALIS: dilewati (bukan tabel tarif)
-  - TARIF PBO BEDAH ORTHOPEDI: dilewati (bukan tabel tarif)
-  - TARIF PBO BEDAH ORTHOPEDI SUBSP: dilewati (bukan tabel tarif)
-  - TARIF PBO BEDAH SARAF: dilewati (bukan tabel tarif)
-  - TARIF PBO BEDAH THORAX: dilewati (bukan tabel tarif)
   - TARIF ANGIOGRAFI JANTUNG: dilewati (judul 'PERKIRAAN BIAYA ANGIOGRAFI SPESIALIS JANTUNG')
   - TARIF ANGIOGRAFI SARAF: dilewati (judul 'PERKIRAAN BIAYA ANGIOGRAFI SPESIALIS SARAF')
   - TARIF ANGIOGRAFI BEDAH VASKULER: dilewati (judul 'PERKIRAAN BIAYA ANGIOGRAFI SPESIALIS BEDAH VASKULER')
@@ -168,7 +166,7 @@ A. PERUBAHAN BESAR TERHADAP PDF
 B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   1. Harga janggal dalam satu item (<20% / >5x median kelas lain): -
   2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
-  3. Kode item sama untuk nama berbeda (halaman sama) (14):
+  3. Kode item sama untuk nama berbeda (halaman sama) (56):
     - hal. 6 kode KONA000001: Konsultasi Spesialis / Konsultasi Spesialis (Konsulen) / Konsultasi Spesialis (Sub Spesialis) / Konsultasi Spesialis dr. Edwin P. H. Simatupang Sp.PD-KGH. / Konsultasi Spesialis dr. Yahya Berkahanto Sp.JP.
     - hal. 6 kode KONA000002: Konsultasi Umum (IGD) / Konsultasi Umum Poli Umum
     - hal. 6 kode KONA000006: Konsultasi Psikologi per Jam / Konsultasi Psikologi per Jam Liza Marielly Djaprie M.Psi.
@@ -178,6 +176,48 @@ B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
     - hal. 6 kode KOND000002: Konsultasi Intensive Care / Konsultasi NICU
     - hal. 7 kode KONA000001: Konsultasi Rawat Jalan / Konsultasi Rawat Jalan - dr. Teuku Adifitrian, Sp.BP-RE
     - hal. 7 kode KONA000008: Konsultasi Spesialis On Call IGD / Konsultasi Spesialis On Call IGD - dr. Teuku Adifitrian, Sp.BP-RE
+    - hal. 13 kode PKTD090001: Paket Augmentasi Payudara / Paket Augmentasi Payudara - OPT DAN ANESTESI (FIXED AMOUNT)
+    - hal. 13 kode PKTD090002: Paket Breast Lifting / Paket Breast Lifting - OPT DAN ANESTESI (FIXED AMOUNT)
+    - hal. 13 kode PKTD090003: Paket Breast Reduction / Paket Breast Reduction - OPT DAN ANESTESI (FIXED AMOUNT)
+    - hal. 13 kode PKTD090004: Paket Augmentasi Dagu dengan Implant / Paket Augmentasi Dagu dengan Implant - OPT DAN ANESTESI (FIXED AMOUNT)
+    - hal. 13 kode PKTD090005: Paket Liposuction Leher / Paket Liposuction Leher - OPT DAN ANESTESI (FIXED AMOUNT)
+    - hal. 13 kode PKTD090006: Paket Liposuction Lengan / Paket Liposuction Lengan - OPT DAN ANESTESI (FIXED AMOUNT)
+    - hal. 13 kode PKTD090007: Paket Liposuction Paha / Paket Liposuction Paha - OPT DAN ANESTESI (FIXED AMOUNT)
+    - hal. 13 kode PKTD090008: Paket Liposuction Perut dan Pinggang / Paket Liposuction Perut dan Pinggang - OPT DAN ANESTESI (FIXED AMOUNT)
+    - hal. 13 kode PKTD090009: Paket Midfacelifting / Paket Midfacelifting - OPT DAN ANESTESI (FIXED AMOUNT)
+    - hal. 13 kode PKTD090010: Paket Penis Enlargement / Paket Penis Enlargement - OPT DAN ANESTESI (FIXED AMOUNT)
+    - hal. 13 kode PKTD090011: Paket Rhinoplasty Iga / Paket Rhinoplasty Iga - OPT DAN ANESTESI (FIXED AMOUNT)
+    - hal. 13 kode PKTD090012: Paket Mini Abdominoplasty (Tummy Tuck) / Paket Mini Abdominoplasty (Tummy Tuck) - OPT DAN ANESTESI (FIXED AMOUNT)
+    - hal. 13 kode PKTD090013: Paket Blepharoplasty Atas/Bawah / Paket Blepharoplasty Atas/Bawah - OPT DAN ANESTESI (FIXED AMOUNT)
+    - hal. 13 kode PKTD090014: Paket Rhinoplasty Kombinasi / Paket Rhinoplasty Kombinasi - OPT DAN ANESTESI (FIXED AMOUNT)
+    - hal. 13 kode PKTD090015: Paket Eksisi Ginekomasti / Paket Eksisi Ginekomasti - OPT DAN ANESTESI (FIXED AMOUNT)
+    - hal. 13 kode PKTD090016: Paket Vaginoplasti / Paket Vaginoplasti - OPT DAN ANESTESI (FIXED AMOUNT)
+    - hal. 13 kode PKTD090017: Paket Hymenoplasty / Paket Hymenoplasty - OPT DAN ANESTESI (FIXED AMOUNT)
+    - hal. 15 kode MATD010023: Phacoemulsifikasi I / Phacoemulsifikasi I - IOL / Phacoemulsifikasi I - JASA DOKTER / Phacoemulsifikasi I - KAMAR OPERASI / Phacoemulsifikasi I - MESIN PHACO + BHP (ALAZ000001) / Phacoemulsifikasi I - MIKROSKOP MATA (ALAZ000024)
+    - hal. 15 kode MATD010024: Phacoemulsifikasi II / Phacoemulsifikasi II - IOL / Phacoemulsifikasi II - JASA DOKTER / Phacoemulsifikasi II - KAMAR OPERASI / Phacoemulsifikasi II - MESIN PHACO + BHP (ALAZ000001) / Phacoemulsifikasi II - MIKROSKOP MATA (ALAZ000024)
+    - hal. 15 kode MATD010081: Phacoemulsifikasi III / Phacoemulsifikasi III - IOL / Phacoemulsifikasi III - JASA DOKTER / Phacoemulsifikasi III - KAMAR OPERASI / Phacoemulsifikasi III - MESIN PHACO + BHP (ALAZ000001) / Phacoemulsifikasi III - MIKROSKOP MATA (ALAZ000024)
+    - hal. 20 kode KMBF010001: Aff Implant dengan Anestesi - DOKTER OBSGYN / Aff Implant dengan Anestesi - SEWA VK
+    - hal. 20 kode KMBF010002: Eksisi Papiloma - DOKTER OBSGYN / Eksisi Papiloma - SEWA VK
+    - hal. 20 kode KMBF010003: Ekstirpasi Polip Serviks - DOKTER OBSGYN / Ekstirpasi Polip Serviks - SEWA VK
+    - hal. 20 kode KMBF010004: Ekstraksi dan Pasang IUD dengan anesthesi - DOKTER OBSGYN / Ekstraksi dan Pasang IUD dengan anesthesi - SEWA VK
+    - hal. 20 kode KMBF010005: Ekstraksi Implant dengan anesthesi - DOKTER OBSGYN / Ekstraksi Implant dengan anesthesi - SEWA VK
+    - hal. 20 kode KMBF010006: Hecting Laserisasi Vagina - Perineum - DOKTER OBSGYN / Hecting Laserisasi Vagina - Perineum - SEWA VK
+    - hal. 20 kode KMBF010007: Hecting Robekan Serviks / Forniks - DOKTER OBSGYN / Hecting Robekan Serviks / Forniks - SEWA VK
+    - hal. 20 kode KMBF010008: Hidrotubasi/Chromotubasi - DOKTER OBSGYN / Hidrotubasi/Chromotubasi - SEWA VK
+    - hal. 20 kode KMBF010009: Hymenotomi - DOKTER OBSGYN / Hymenotomi - SEWA VK
+    - hal. 20 kode KMBF010010: Kauterisasi Kondiloma Akuminata - DOKTER OBSGYN / Kauterisasi Kondiloma Akuminata - SEWA VK
+    - hal. 20 kode KMBF010011: Kuretase - DOKTER OBSGYN / Kuretase - SEWA VK
+    - hal. 20 kode KMBF010012: Manual Placenta - DOKTER OBSGYN / Manual Placenta - SEWA VK
+    - hal. 20 kode KMBF010013: Pasan dan Aff Implant dengan Anestesi - DOKTER OBSGYN / Pasan dan Aff Implant dengan Anestesi - SEWA VK
+    - hal. 20 kode KMBF010014: Pasang dan Aff IUD bersama tindakan lain - DOKTER OBSGYN / Pasang dan Aff IUD bersama tindakan lain - SEWA VK
+    - hal. 20 kode KMBF010015: Pasang Implant dengan Anestesi - DOKTER OBSGYN / Pasang Implant dengan Anestesi - SEWA VK
+    - hal. 20 kode KMBF010016: Pasang IUD dengan Anestesi - DOKTER OBSGYN / Pasang IUD dengan Anestesi - SEWA VK
+    - hal. 20 kode KMBF010017: Pungsi Kavum Douglasi - DOKTER OBSGYN / Pungsi Kavum Douglasi - SEWA VK
+    - hal. 20 kode KMBF010018: Repair Laserisasi Persalinan - DOKTER OBSGYN / Repair Laserisasi Persalinan - SEWA VK
+    - hal. 20 kode KMBF010019: Induksi Persalinan - DOKTER OBSGYN / Induksi Persalinan - SEWA VK
+    - hal. 20 kode KMBF010032: Repair Perineum Ringan - DOKTER OBSGYN / Repair Perineum Ringan - SEWA VK
+    - hal. 20 kode KMBF010033: Repair Perineum Sedang - DOKTER OBSGYN / Repair Perineum Sedang - SEWA VK
+    - hal. 20 kode KMBF010034: Repair Perineum Besar - DOKTER OBSGYN / Repair Perineum Besar - SEWA VK
     - hal. 42 kode BDVJ000011: FNAB (Fine Needle Aspiration Biopsi) / FNAB (Fine Needle Aspiration Biopsy )
     - hal. 47 kode DIAA000010: USG Non Obsgyn Di Poli / USG Non Obsgyn Di Poli dr. Harris M Banadji Sp.U / USG Non Obsgyn Di Poli dr. Virly Nanda Muzellina Sp.PD-KGEH. / USG Non Obsgyn Di Poli dr. Yudhistira Pradnyan Kloping Sp.U,M.Ked.Klin
     - hal. 47 kode DIAA000011: USG Obsgyn / USG Obsgyn dr. Erdiyan Astato Sp.OG (K)FM
@@ -200,14 +240,65 @@ B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   1. Harga janggal dalam satu item (<20% / >5x median kelas lain) (1):
     - hal. 9 LABA371400 TSH Neonatus (R) | EKSEKUTIF = 125.000 (median kelas lain 1.024.500)
   2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
-  3. Kode item sama untuk nama berbeda (halaman sama) (7):
+  3. Kode item sama untuk nama berbeda (halaman sama) (58):
     - hal. 6 kode KONA000001: - Konsultasi Spesialis / - Konsultasi Spesialis (Konsultan)
     - hal. 6 kode KONA000002: - Konsultasi Umum (IGD) / - Konsultasi Umum (Poli Umum)
     - hal. 6 kode KONA000004: - Konsultasi Laktasi Bidan / - Konsultasi Laktasi Spesialis
     - hal. 6 kode KONA000008: - Konsultasi Spesialis OnCall di IGD / - Konsultasi Spesialis OnCall di IGD (Konsultan)
     - hal. 6 kode KOND000001: - Konsultasi Spesialis Neonatologi (NICU) / - Konsultasi Spesialis Rawat Inap / - Konsultasi Spesialis Rawat Inap (Konsultan)
+    - hal. 51 kode KMBF010001: Aff Implant - DOKTER ANESTESI / Aff Implant - DOKTER OPERATOR / Aff Implant - KAMAR BERSALIN
+    - hal. 51 kode KMBF010002: Eksisi Papiloma - DOKTER ANESTESI / Eksisi Papiloma - DOKTER OPERATOR / Eksisi Papiloma - KAMAR BERSALIN
+    - hal. 51 kode KMBF010003: Ekstirpasi Polip Serviks - DOKTER ANESTESI / Ekstirpasi Polip Serviks - DOKTER OPERATOR / Ekstirpasi Polip Serviks - KAMAR BERSALIN
+    - hal. 51 kode KMBF010004: Ekstraksi dan Pasang IUD - DOKTER ANESTESI / Ekstraksi dan Pasang IUD - DOKTER OPERATOR / Ekstraksi dan Pasang IUD - KAMAR BERSALIN
+    - hal. 51 kode KMBF010005: Ekstraksi IUD - DOKTER ANESTESI / Ekstraksi IUD - DOKTER OPERATOR / Ekstraksi IUD - KAMAR BERSALIN
+    - hal. 51 kode KMBF010007: Hecting Robekan Serviks/ Forniks - DOKTER ANESTESI / Hecting Robekan Serviks/ Forniks - DOKTER OPERATOR / Hecting Robekan Serviks/ Forniks - KAMAR BERSALIN
+    - hal. 51 kode KMBF010008: Hidrotubasi/ Chromotubasi - DOKTER ANESTESI / Hidrotubasi/ Chromotubasi - DOKTER OPERATOR / Hidrotubasi/ Chromotubasi - KAMAR BERSALIN
+    - hal. 51 kode KMBF010009: Himenektomi - DOKTER ANESTESI / Himenektomi - DOKTER OPERATOR / Himenektomi - KAMAR BERSALIN
+    - hal. 51 kode KMBF010010: Kauterisasi Kondiloma Akuminata - DOKTER ANESTESI / Kauterisasi Kondiloma Akuminata - DOKTER OPERATOR / Kauterisasi Kondiloma Akuminata - KAMAR BERSALIN
+    - hal. 51 kode KMBF010011: Kuretase - DOKTER ANESTESI / Kuretase - DOKTER OPERATOR / Kuretase - KAMAR BERSALIN
+    - hal. 51 kode KMBF010012: Manual Plasenta - DOKTER ANESTESI / Manual Plasenta - DOKTER OPERATOR / Manual Plasenta - KAMAR BERSALIN
+    - hal. 51 kode KMBF010013: Pasang dan Aff Implant - DOKTER ANESTESI / Pasang dan Aff Implant - DOKTER OPERATOR / Pasang dan Aff Implant - KAMAR BERSALIN
+    - hal. 51 kode KMBF010014: Pasang dan Aff IUD Bersama Tindakan Lain - DOKTER ANESTESI / Pasang dan Aff IUD Bersama Tindakan Lain - DOKTER OPERATOR / Pasang dan Aff IUD Bersama Tindakan Lain - KAMAR BERSALIN
+    - hal. 51 kode KMBF010015: Pasang Implant - DOKTER ANESTESI / Pasang Implant - DOKTER OPERATOR / Pasang Implant - KAMAR BERSALIN
+    - hal. 51 kode KMBF010016: Pasang IUD - DOKTER ANESTESI / Pasang IUD - DOKTER OPERATOR / Pasang IUD - KAMAR BERSALIN
+    - hal. 51 kode KMBF010017: Pungsi Kavum Douglasi - DOKTER ANESTESI / Pungsi Kavum Douglasi - DOKTER OPERATOR / Pungsi Kavum Douglasi - KAMAR BERSALIN
+    - hal. 51 kode KMBF010018: Repair Laserasi Persalinan - DOKTER ANESTESI / Repair Laserasi Persalinan - DOKTER OPERATOR / Repair Laserasi Persalinan - KAMAR BERSALIN
+    - hal. 51 kode KMBF010020: Hecting Laserasi Vagina atau Perineum - DOKTER ANESTESI / Hecting Laserasi Vagina atau Perineum - DOKTER OPERATOR / Hecting Laserasi Vagina atau Perineum - KAMAR BERSALIN
+    - hal. 51 kode KMBF010029: Eksisi Tumor Jinak Vulva - DOKTER ANESTESI / Eksisi Tumor Jinak Vulva - DOKTER OPERATOR / Eksisi Tumor Jinak Vulva - KAMAR BERSALIN
+    - hal. 51 kode KMBF010030: Kuretase dengan Penyulit - DOKTER ANESTESI / Kuretase dengan Penyulit - DOKTER OPERATOR / Kuretase dengan Penyulit - KAMAR BERSALIN
+    - hal. 51 kode KMBF010043: Amnio Reduksi - DOKTER ANESTESI / Amnio Reduksi - DOKTER OPERATOR / Amnio Reduksi - KAMAR BERSALIN
+    - hal. 51 kode KMBF010045: Amnio Infusion - DOKTER ANESTESI / Amnio Infusion - DOKTER OPERATOR / Amnio Infusion - KAMAR BERSALIN
+    - hal. 52 kode KMBF010037: Inseminasi - DOKTER OPERATOR / Inseminasi - KAMAR BERSALIN
     - hal. 60 kode RUAB010002: 1 ( KECIL ) / 10 ( KHUSUS 3 ) / 2 ( SEDANG ) / 5 ( BESAR 1 ) / 6 ( BESAR 2 ) / 8 ( KHUSUS 1 ) / 9 ( KHUSUS 2 ) / M (MINOR)
     - hal. 60 kode OPRD990007: 1 ( KECIL ) / 10 ( KHUSUS 3 ) / 2 ( SEDANG ) / 5 ( BESAR 1 ) / 6 ( BESAR 2 ) / 8 ( KHUSUS 1 ) / 9 ( KHUSUS 2 ) / M (MINOR)
+    - hal. 75 kode BPLD020001: Abdominoplasti - DOKTER ANESTESI / Abdominoplasti - DOKTER OPERATOR / Abdominoplasti - KAMAR OPERASI
+    - hal. 75 kode BPLD020002: Augmentasi Dagu dengan Implant - DOKTER ANESTESI / Augmentasi Dagu dengan Implant - DOKTER OPERATOR / Augmentasi Dagu dengan Implant - KAMAR OPERASI
+    - hal. 75 kode BPLD020003: Augmentasi Hidung dengan Implant - DOKTER ANESTESI / Augmentasi Hidung dengan Implant - DOKTER OPERATOR / Augmentasi Hidung dengan Implant - KAMAR OPERASI
+    - hal. 75 kode BPLD020004: Augmentasi Hidung dengan Tulang Iga - DOKTER ANESTESI / Augmentasi Hidung dengan Tulang Iga - DOKTER OPERATOR / Augmentasi Hidung dengan Tulang Iga - KAMAR OPERASI
+    - hal. 75 kode BPLD020005: Augmentasi Payudara - DOKTER ANESTESI / Augmentasi Payudara - DOKTER OPERATOR / Augmentasi Payudara - KAMAR OPERASI
+    - hal. 75 kode BPLD020006: Blepharoplasty Atas/ Bawah - DOKTER ANESTESI / Blepharoplasty Atas/ Bawah - DOKTER OPERATOR / Blepharoplasty Atas/ Bawah - KAMAR OPERASI
+    - hal. 75 kode BPLD020007: Brachioplasty - DOKTER ANESTESI / Brachioplasty - DOKTER OPERATOR / Brachioplasty - KAMAR OPERASI
+    - hal. 75 kode BPLD020008: Buang Mucossa Buccal Fat - DOKTER ANESTESI / Buang Mucossa Buccal Fat - DOKTER OPERATOR / Buang Mucossa Buccal Fat - KAMAR OPERASI
+    - hal. 75 kode BPLD020009: Eksisi Silikonoma - DOKTER ANESTESI / Eksisi Silikonoma - DOKTER OPERATOR / Eksisi Silikonoma - KAMAR OPERASI
+    - hal. 75 kode BPLD020010: Eksisi Tatto Ringan - DOKTER ANESTESI / Eksisi Tatto Ringan - DOKTER OPERATOR / Eksisi Tatto Ringan - KAMAR OPERASI
+    - hal. 75 kode BPLD020011: Eksisi Tatto Ringan dengan Skin Graft - DOKTER ANESTESI / Eksisi Tatto Ringan dengan Skin Graft - DOKTER OPERATOR / Eksisi Tatto Ringan dengan Skin Graft - KAMAR OPERASI
+    - hal. 75 kode BPLD020012: Eksisi Tatto Sedang - DOKTER ANESTESI / Eksisi Tatto Sedang - DOKTER OPERATOR / Eksisi Tatto Sedang - KAMAR OPERASI
+    - hal. 75 kode BPLD020013: Eksisi Tatto Sedang dengan Skin Graft - DOKTER ANESTESI / Eksisi Tatto Sedang dengan Skin Graft - DOKTER OPERATOR / Eksisi Tatto Sedang dengan Skin Graft - KAMAR OPERASI
+    - hal. 75 kode BPLD020014: Eksisi Tatto Besar - DOKTER ANESTESI / Eksisi Tatto Besar - DOKTER OPERATOR / Eksisi Tatto Besar - KAMAR OPERASI
+    - hal. 75 kode BPLD020015: Eksisi Tatto Besar dengan Skin Graft - DOKTER ANESTESI / Eksisi Tatto Besar dengan Skin Graft - DOKTER OPERATOR / Eksisi Tatto Besar dengan Skin Graft - KAMAR OPERASI
+    - hal. 75 kode BPLD020016: Brow Lift - DOKTER ANESTESI / Brow Lift - DOKTER OPERATOR / Brow Lift - KAMAR OPERASI
+    - hal. 75 kode BPLD020017: Face Lift - DOKTER ANESTESI / Face Lift - DOKTER OPERATOR / Face Lift - KAMAR OPERASI
+    - hal. 75 kode BPLD020018: Hymenoplasty - DOKTER ANESTESI / Hymenoplasty - DOKTER OPERATOR / Hymenoplasty - KAMAR OPERASI
+    - hal. 75 kode BPLD020019: Liposuction 1 Area - DOKTER ANESTESI / Liposuction 1 Area - DOKTER OPERATOR / Liposuction 1 Area - KAMAR OPERASI
+    - hal. 75 kode BPLD020020: Liposuction Abdominal - DOKTER ANESTESI / Liposuction Abdominal - DOKTER OPERATOR / Liposuction Abdominal - KAMAR OPERASI
+    - hal. 75 kode BPLD020021: Perbaikan Areola Mammae 1 buah - DOKTER ANESTESI / Perbaikan Areola Mammae 1 buah - DOKTER OPERATOR / Perbaikan Areola Mammae 1 buah - KAMAR OPERASI
+    - hal. 75 kode BPLD020022: Revisi Scar Ringan Lokal - DOKTER ANESTESI / Revisi Scar Ringan Lokal - DOKTER OPERATOR / Revisi Scar Ringan Lokal - KAMAR OPERASI
+    - hal. 75 kode BPLD020023: Revisi Scar Sedang Lokal - DOKTER ANESTESI / Revisi Scar Sedang Lokal - DOKTER OPERATOR / Revisi Scar Sedang Lokal - KAMAR OPERASI
+    - hal. 75 kode BPLD020024: Revisi Scar Besar Lokal - DOKTER ANESTESI / Revisi Scar Besar Lokal - DOKTER OPERATOR / Revisi Scar Besar Lokal - KAMAR OPERASI
+    - hal. 75 kode BPLD020025: Silikonoma Penis - DOKTER ANESTESI / Silikonoma Penis - DOKTER OPERATOR / Silikonoma Penis - KAMAR OPERASI
+    - hal. 75 kode BPLD020026: Silikonoma Penis + Skin Graft - DOKTER ANESTESI / Silikonoma Penis + Skin Graft - DOKTER OPERATOR / Silikonoma Penis + Skin Graft - KAMAR OPERASI
+    - hal. 75 kode BPLD020027: Vaginoplasti - DOKTER ANESTESI / Vaginoplasti - DOKTER OPERATOR / Vaginoplasti - KAMAR OPERASI
+    - hal. 75 kode BPLD020046: Breast Reduction - DOKTER ANESTESI / Breast Reduction - DOKTER OPERATOR / Breast Reduction - KAMAR OPERASI
   4. Item tanpa tarif sama sekali ([NO TARIFF]): -
   5. Catatan pengecekan manual: -
 C. SHEET EXCEL DILEWATI / CATATAN PARSER
@@ -224,11 +315,26 @@ A. PERUBAHAN BESAR TERHADAP PDF
 B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   1. Harga janggal dalam satu item (<20% / >5x median kelas lain): -
   2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
-  3. Kode item sama untuk nama berbeda (halaman sama) (4):
+  3. Kode item sama untuk nama berbeda (halaman sama) (19):
     - hal. 7 kode KOND000001: Konsultasi Spesialis Rawat Inap / Konsultasi Spesialis Rawat Inap (Bedah Syaraf) / Konsultasi Spesialis Rawat Inap (Sub spesialis & Konsultan)
-    - hal. 7 kode KONA000001: Konsultasi Spesialis / Konsultasi Spesialis (Sub Spesialis & Konsultan)
-    - hal. 7 kode KONA000002: Konsultasi Umum / Konsultasi Umum (IGD)
-    - hal. 7 kode KONA000015: Telekonsultasi Dokter Spesialis / Telekonsultasi Dokter Spesialis (Sub Spesialis)
+    - hal. 7 kode KONA000001: Konsultasi Spesialis (Sub Spesialis & Konsultan) - POLI / Konsultasi Spesialis - POLI
+    - hal. 7 kode KONA000002: Konsultasi Umum (IGD) - POLI / Konsultasi Umum - POLI
+    - hal. 7 kode KONA000015: Telekonsultasi Dokter Spesialis (Sub Spesialis) - POLI / Telekonsultasi Dokter Spesialis - POLI
+    - hal. 37 kode KMBF010004: Ekstraksi dan Pasang IUD - JASA DOKTER ANESTHESI / Ekstraksi dan Pasang IUD - JASA DOKTER OBSGYN / Ekstraksi dan Pasang IUD - RUANG VK
+    - hal. 37 kode KMBF010005: Ekstraksi IUD - JASA DOKTER ANESTHESI / Ekstraksi IUD - JASA DOKTER OBSGYN / Ekstraksi IUD - RUANG VK
+    - hal. 37 kode KMBF010008: Hidrotubasi/ Chromotubasi - JASA DOKTER ANESTHESI / Hidrotubasi/ Chromotubasi - JASA DOKTER OBSGYN / Hidrotubasi/ Chromotubasi - RUANG VK
+    - hal. 37 kode KMBF010009: Himenektomi - JASA DOKTER ANESTHESI / Himenektomi - JASA DOKTER OBSGYN / Himenektomi - RUANG VK
+    - hal. 37 kode KMBF010012: Manual plasenta - JASA DOKTER ANESTHESI / Manual plasenta - JASA DOKTER OBSGYN / Manual plasenta - RUANG VK
+    - hal. 37 kode KMBF010016: Pasang IUD - JASA DOKTER ANESTHESI / Pasang IUD - JASA DOKTER OBSGYN / Pasang IUD - RUANG VK
+    - hal. 37 kode KMBF010018: Repair Laserasi Persalinan - JASA DOKTER ANESTHESI / Repair Laserasi Persalinan - JASA DOKTER OBSGYN / Repair Laserasi Persalinan - RUANG VK
+    - hal. 37 kode KMBF010020: Hecting Laserasi Vagina atau Perineum - JASA DOKTER ANESTHESI / Hecting Laserasi Vagina atau Perineum - JASA DOKTER OBSGYN / Hecting Laserasi Vagina atau Perineum - RUANG VK
+    - hal. 37 kode KMBF010021: Hecting Ruptur Portio - JASA DOKTER ANESTHESI / Hecting Ruptur Portio - JASA DOKTER OBSGYN / Hecting Ruptur Portio - RUANG VK
+    - hal. 37 kode KMBF010024: Insisi Kista Bartholini - JASA DOKTER ANESTHESI / Insisi Kista Bartholini - JASA DOKTER OBSGYN / Insisi Kista Bartholini - RUANG VK
+    - hal. 37 kode KMBF010025: Kauterisasi - JASA DOKTER ANESTHESI / Kauterisasi - JASA DOKTER OBSGYN / Kauterisasi - RUANG VK
+    - hal. 37 kode KMBF010026: Eksisi Granulasi - JASA DOKTER ANESTHESI / Eksisi Granulasi - JASA DOKTER OBSGYN / Eksisi Granulasi - RUANG VK
+    - hal. 37 kode KMBF010027: Ekstirpasi Myom Geburt - JASA DOKTER ANESTHESI / Ekstirpasi Myom Geburt - JASA DOKTER OBSGYN / Ekstirpasi Myom Geburt - RUANG VK
+    - hal. 37 kode KMBF010028: Evakuasi Hematoma Vulva - JASA DOKTER ANESTHESI / Evakuasi Hematoma Vulva - JASA DOKTER OBSGYN / Evakuasi Hematoma Vulva - RUANG VK
+    - hal. 37 kode KMBF010036: Laminaria - JASA DOKTER ANESTHESI / Laminaria - JASA DOKTER OBSGYN / Laminaria - RUANG VK
   4. Item tanpa tarif sama sekali ([NO TARIFF]): -
   5. Catatan pengecekan manual: -
 C. SHEET EXCEL DILEWATI / CATATAN PARSER
@@ -257,11 +363,66 @@ B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   1. Harga janggal dalam satu item (<20% / >5x median kelas lain) (1):
     - hal. 12 LABA381300 Progesteron 17-OH Neonatus (R) | RAWAT JALAN / ODC / KELAS III = 299.000 (median kelas lain 1.515.000)
   2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
-  3. Kode item sama untuk nama berbeda (halaman sama) (6):
+  3. Kode item sama untuk nama berbeda (halaman sama) (61):
     - hal. 7 kode KOND000001: Konsultasi Spesialis Rawat Inap / Konsultasi Spesialis Rawat Inap (Subspesialis)
     - hal. 7 kode KOND000002: Konsultasi Intensive Care ICU / Konsultasi Intensive Care NICU
     - hal. 7 kode KONA000001: Konsultasi Spesialis / Konsultasi Spesialis (Subspesialis)
     - hal. 7 kode KONA000002: Konsultasi Umum / Konsultasi Umum IGD
+    - hal. 54 kode KMBF010001: Aff Implant - DOKTER OBSGYN / Aff Implant - SEWA VK
+    - hal. 54 kode KMBF010002: Eksisi Papiloma - DOKTER OBSGYN / Eksisi Papiloma - SEWA VK
+    - hal. 54 kode KMBF010003: Ekstirpasi Polip Serviks - DOKTER OBSGYN / Ekstirpasi Polip Serviks - SEWA VK
+    - hal. 54 kode KMBF010004: Ekstraksi dan Pasang IUD - DOKTER OBSGYN / Ekstraksi dan Pasang IUD - SEWA VK
+    - hal. 54 kode KMBF010005: Ekstraksi IUD - DOKTER OBSGYN / Ekstraksi IUD - SEWA VK
+    - hal. 54 kode KMBF010006: Hecting Laserasi Ringan - DOKTER OBSGYN / Hecting Laserasi Ringan - SEWA VK
+    - hal. 54 kode KMBF010007: Hecting Robekan Serviks/ Forniks - DOKTER OBSGYN / Hecting Robekan Serviks/ Forniks - SEWA VK
+    - hal. 54 kode KMBF010008: Hidrotubasi/ Chromotubasi - DOKTER OBSGYN / Hidrotubasi/ Chromotubasi - SEWA VK
+    - hal. 54 kode KMBF010009: Himenektomi - DOKTER OBSGYN / Himenektomi - SEWA VK
+    - hal. 54 kode KMBF010010: Kauterisasi Kondiloma Akuminata - DOKTER OBSGYN / Kauterisasi Kondiloma Akuminata - SEWA VK
+    - hal. 54 kode KMBF010011: Kuretase - DOKTER OBSGYN / Kuretase - SEWA VK
+    - hal. 54 kode KMBF010012: Manual Plasenta - DOKTER OBSGYN / Manual Plasenta - SEWA VK
+    - hal. 54 kode KMBF010013: Pasang dan Aff Implant - DOKTER OBSGYN / Pasang dan Aff Implant - SEWA VK
+    - hal. 54 kode KMBF010014: Pasang dan Aff IUD Bersama Tindakan Lain - DOKTER OBSGYN / Pasang dan Aff IUD Bersama Tindakan Lain - SEWA VK
+    - hal. 54 kode KMBF010015: Pasang Implant - DOKTER OBSGYN / Pasang Implant - SEWA VK
+    - hal. 54 kode KMBF010016: Pasang IUD - DOKTER OBSGYN / Pasang IUD - SEWA VK
+    - hal. 54 kode KMBF010017: Pungsi Kavum Douglasi - DOKTER OBSGYN / Pungsi Kavum Douglasi - SEWA VK
+    - hal. 54 kode KMBF010018: Repair Laserasi Persalinan - DOKTER OBSGYN / Repair Laserasi Persalinan - SEWA VK
+    - hal. 54 kode KMBF010019: Induksi Persalinan - DOKTER OBSGYN / Induksi Persalinan - SEWA VK
+    - hal. 54 kode KMBF010024: Insisi Kista Bartholini - DOKTER OBSGYN / Insisi Kista Bartholini - SEWA VK
+    - hal. 54 kode KMBF010036: Laminaria - DOKTER OBSGYN / Laminaria - SEWA VK
+    - hal. 54 kode KMBF010046: Mikrokuret/ Biopsi Endometrium - DOKTER OBSGYN / Mikrokuret/ Biopsi Endometrium - SEWA VK
+    - hal. 54 kode KMBF010048: Pasang Kondom Kateter Intrauterin - DOKTER OBSGYN / Pasang Kondom Kateter Intrauterin - SEWA VK
+    - hal. 54 kode KMBF010049: Pasang Folley Kateter Instrauterin - DOKTER OBSGYN / Pasang Folley Kateter Instrauterin - SEWA VK
+    - hal. 54 kode KMBF010045: Amnio Infusion - DOKTER OBSGYN / Amnio Infusion - SEWA VK
+    - hal. 54 kode KMBF010052: Evaluasi Vagina - DOKTER OBSGYN / Evaluasi Vagina - SEWA VK
+    - hal. 54 kode KMBF010053: Pasang DC dalam Narkose - DOKTER OBSGYN / Pasang DC dalam Narkose - SEWA VK
+    - hal. 54 kode KMBF990003: Dokter Anestesi - DOKTER OBSGYN / Dokter Anestesi - SEWA VK
+    - hal. 59 kode BPLD020001: Abdominoplasti - DOKTER ANESTESI / Abdominoplasti - DOKTER OPERATOR / Abdominoplasti - KAMAR OPERASI
+    - hal. 59 kode BPLD020002: Augmentasi Dagu dengan Implant - DOKTER ANESTESI / Augmentasi Dagu dengan Implant - DOKTER OPERATOR / Augmentasi Dagu dengan Implant - KAMAR OPERASI
+    - hal. 59 kode BPLD020003: Augmentasi Hidung dengan implant - DOKTER ANESTESI / Augmentasi Hidung dengan implant - DOKTER OPERATOR / Augmentasi Hidung dengan implant - KAMAR OPERASI
+    - hal. 59 kode BPLD020004: Augmentasi Hidung dengan Tulang Iga - DOKTER ANESTESI / Augmentasi Hidung dengan Tulang Iga - DOKTER OPERATOR / Augmentasi Hidung dengan Tulang Iga - KAMAR OPERASI
+    - hal. 59 kode BPLD020005: Augmentasi Payudara - DOKTER ANESTESI / Augmentasi Payudara - DOKTER OPERATOR / Augmentasi Payudara - KAMAR OPERASI
+    - hal. 59 kode BPLD020006: Blepharoplasty Atas/ Bawah - DOKTER ANESTESI / Blepharoplasty Atas/ Bawah - DOKTER OPERATOR / Blepharoplasty Atas/ Bawah - KAMAR OPERASI
+    - hal. 59 kode BPLD020007: Brachioplasty - DOKTER ANESTESI / Brachioplasty - DOKTER OPERATOR / Brachioplasty - KAMAR OPERASI
+    - hal. 59 kode BPLD020008: Buang Mucossa Buccal Fat - DOKTER ANESTESI / Buang Mucossa Buccal Fat - DOKTER OPERATOR / Buang Mucossa Buccal Fat - KAMAR OPERASI
+    - hal. 59 kode BPLD020010: Eksisi Tatto Ringan - DOKTER ANESTESI / Eksisi Tatto Ringan - DOKTER OPERATOR / Eksisi Tatto Ringan - KAMAR OPERASI
+    - hal. 59 kode BPLD020011: Eksisi Tatto Ringan dengan Skin Graft - DOKTER ANESTESI / Eksisi Tatto Ringan dengan Skin Graft - DOKTER OPERATOR / Eksisi Tatto Ringan dengan Skin Graft - KAMAR OPERASI
+    - hal. 59 kode BPLD020012: Eksisi Tatto Sedang - DOKTER ANESTESI / Eksisi Tatto Sedang - DOKTER OPERATOR / Eksisi Tatto Sedang - KAMAR OPERASI
+    - hal. 59 kode BPLD020013: Eksisi Tatto Sedang dengan Skin Graft - DOKTER ANESTESI / Eksisi Tatto Sedang dengan Skin Graft - DOKTER OPERATOR / Eksisi Tatto Sedang dengan Skin Graft - KAMAR OPERASI
+    - hal. 59 kode BPLD020014: Eksisi Tatto Besar - DOKTER ANESTESI / Eksisi Tatto Besar - DOKTER OPERATOR / Eksisi Tatto Besar - KAMAR OPERASI
+    - hal. 59 kode BPLD020015: Eksisi Tatto Besar dengan Skin Graft - DOKTER ANESTESI / Eksisi Tatto Besar dengan Skin Graft - DOKTER OPERATOR / Eksisi Tatto Besar dengan Skin Graft - KAMAR OPERASI
+    - hal. 59 kode BPLD020016: Brow Lift - DOKTER ANESTESI / Brow Lift - DOKTER OPERATOR / Brow Lift - KAMAR OPERASI
+    - hal. 59 kode BPLD020017: Face Lift - DOKTER ANESTESI / Face Lift - DOKTER OPERATOR / Face Lift - KAMAR OPERASI
+    - hal. 59 kode BPLD020018: Hymenoplasty - DOKTER ANESTESI / Hymenoplasty - DOKTER OPERATOR / Hymenoplasty - KAMAR OPERASI
+    - hal. 59 kode BPLD020019: Liposuction 1 Area - DOKTER ANESTESI / Liposuction 1 Area - DOKTER OPERATOR / Liposuction 1 Area - KAMAR OPERASI
+    - hal. 59 kode BPLD020020: Liposuction Abdominal - DOKTER ANESTESI / Liposuction Abdominal - DOKTER OPERATOR / Liposuction Abdominal - KAMAR OPERASI
+    - hal. 59 kode BPLD020021: Perbaikan Areola Mammae 1 buah - DOKTER ANESTESI / Perbaikan Areola Mammae 1 buah - DOKTER OPERATOR / Perbaikan Areola Mammae 1 buah - KAMAR OPERASI
+    - hal. 59 kode BPLD020022: Revisi Scar Ringan Lokal - DOKTER ANESTESI / Revisi Scar Ringan Lokal - DOKTER OPERATOR / Revisi Scar Ringan Lokal - KAMAR OPERASI
+    - hal. 59 kode BPLD020023: Revisi Scar Sedang Lokal - DOKTER ANESTESI / Revisi Scar Sedang Lokal - DOKTER OPERATOR / Revisi Scar Sedang Lokal - KAMAR OPERASI
+    - hal. 59 kode BPLD020024: Revisi Scar Besar Lokal - DOKTER ANESTESI / Revisi Scar Besar Lokal - DOKTER OPERATOR / Revisi Scar Besar Lokal - KAMAR OPERASI
+    - hal. 59 kode BPLD020025: Silikonoma Penis - DOKTER ANESTESI / Silikonoma Penis - DOKTER OPERATOR / Silikonoma Penis - KAMAR OPERASI
+    - hal. 59 kode BPLD020026: Silikonoma Penis + Skin Graft - DOKTER ANESTESI / Silikonoma Penis + Skin Graft - DOKTER OPERATOR / Silikonoma Penis + Skin Graft - KAMAR OPERASI
+    - hal. 59 kode BPLD020027: Vaginoplasti - DOKTER ANESTESI / Vaginoplasti - DOKTER OPERATOR / Vaginoplasti - KAMAR OPERASI
+    - hal. 59 kode BPLD020033: Reduksi Mamae - DOKTER ANESTESI / Reduksi Mamae - DOKTER OPERATOR / Reduksi Mamae - KAMAR OPERASI
     - hal. 62 kode RUAB010002: Golongan Besar 1 (Grade 5) / Golongan Besar 2 (Grade 6) / Golongan Kecil (Grade 1) / Golongan Khusus 1 (Grade 8) / Golongan Khusus 2 (Grade 9) / Golongan Khusus 3 (Grade 10) / Golongan Minor (Grade M) / Golongan Sedang 1 (Grade 2)
     - hal. 62 kode OPRD990001: Golongan Besar 1 (Grade 5) / Golongan Besar 2 (Grade 6) / Golongan Kecil (Grade 1) / Golongan Khusus 1 (Grade 8) / Golongan Khusus 2 (Grade 9) / Golongan Khusus 3 (Grade 10) / Golongan Minor (Grade M) / Golongan Sedang 1 (Grade 2)
   4. Item tanpa tarif sama sekali ([NO TARIFF]): -
@@ -282,10 +443,207 @@ A. PERUBAHAN BESAR TERHADAP PDF
 B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   1. Harga janggal dalam satu item (<20% / >5x median kelas lain): -
   2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
-  3. Kode item sama untuk nama berbeda (halaman sama) (4):
+  3. Kode item sama untuk nama berbeda (halaman sama) (201):
     - hal. 16 kode KONA000016: Konsultasi Spesialis OnCall di IGD (MN) / Konsultasi Sub Spesialis OnCall di IGD (MN)
     - hal. 16 kode KONA000017: Konsultasi Spesialis OnCall di IGD (OS) / Konsultasi SubSpesialis OnCall di IGD (OS)
     - hal. 16 kode KONA000008: Konsultasi Spesialis OnCall di IGD / Konsultasi SubSpesialis OnCall di IGD
+    - hal. 24 kode KMBF010001: Aff Implant - DOKTER ANESTESI / Aff Implant - DOKTER OBSGYN / Aff Implant - SEWA KAMAR BERSALIN / Aff Implant - TOTAL
+    - hal. 24 kode KMBF010016: Pasang IUD - DOKTER ANESTESI / Pasang IUD - DOKTER OBSGYN / Pasang IUD - SEWA KAMAR BERSALIN / Pasang IUD - TOTAL
+    - hal. 24 kode KMBF010013: Pasang dan Aff Implant - DOKTER ANESTESI / Pasang dan Aff Implant - DOKTER OBSGYN / Pasang dan Aff Implant - SEWA KAMAR BERSALIN / Pasang dan Aff Implant - TOTAL
+    - hal. 24 kode KMBF010003: Ekstirpasi Polip Serviks - DOKTER ANESTESI / Ekstirpasi Polip Serviks - DOKTER OBSGYN / Ekstirpasi Polip Serviks - SEWA KAMAR BERSALIN / Ekstirpasi Polip Serviks - TOTAL
+    - hal. 24 kode KMBF010020: Hecting Laserasi Vagina atau Perineum - DOKTER ANESTESI / Hecting Laserasi Vagina atau Perineum - DOKTER OBSGYN / Hecting Laserasi Vagina atau Perineum - SEWA KAMAR BERSALIN / Hecting Laserasi Vagina atau Perineum - TOTAL
+    - hal. 24 kode KMBF010021: Hecting Ruptur Portio - DOKTER ANESTESI / Hecting Ruptur Portio - DOKTER OBSGYN / Hecting Ruptur Portio - SEWA KAMAR BERSALIN / Hecting Ruptur Portio - TOTAL
+    - hal. 24 kode KMBF010008: Hidrotubasi/ Chromotubasi - DOKTER ANESTESI / Hidrotubasi/ Chromotubasi - DOKTER OBSGYN / Hidrotubasi/ Chromotubasi - SEWA KAMAR BERSALIN / Hidrotubasi/ Chromotubasi - TOTAL
+    - hal. 24 kode KMBF010010: Kauterisasi kondiloma akuminata - DOKTER ANESTESI / Kauterisasi kondiloma akuminata - DOKTER OBSGYN / Kauterisasi kondiloma akuminata - SEWA KAMAR BERSALIN / Kauterisasi kondiloma akuminata - TOTAL
+    - hal. 24 kode KMBF010012: Manual plasenta - DOKTER ANESTESI / Manual plasenta - DOKTER OBSGYN / Manual plasenta - SEWA KAMAR BERSALIN / Manual plasenta - TOTAL
+    - hal. 24 kode KMBF010017: Pungsi Kavum Douglasi - DOKTER ANESTESI / Pungsi Kavum Douglasi - DOKTER OBSGYN / Pungsi Kavum Douglasi - SEWA KAMAR BERSALIN / Pungsi Kavum Douglasi - TOTAL
+    - hal. 24 kode KMBF010014: Pasang dan Aff IUD Bersama Tindakan Lain - DOKTER ANESTESI / Pasang dan Aff IUD Bersama Tindakan Lain - DOKTER OBSGYN / Pasang dan Aff IUD Bersama Tindakan Lain - SEWA KAMAR BERSALIN / Pasang dan Aff IUD Bersama Tindakan Lain - TOTAL
+    - hal. 24 kode KMBF010009: Himenektomi - DOKTER ANESTESI / Himenektomi - DOKTER OBSGYN / Himenektomi - SEWA KAMAR BERSALIN / Himenektomi - TOTAL
+    - hal. 24 kode KMBF010022: Pasang Pessarium - DOKTER ANESTESI / Pasang Pessarium - DOKTER OBSGYN / Pasang Pessarium - SEWA KAMAR BERSALIN / Pasang Pessarium - TOTAL
+    - hal. 24 kode KMBF010023: Ekstirpasi Polip - DOKTER ANESTESI / Ekstirpasi Polip - DOKTER OBSGYN / Ekstirpasi Polip - SEWA KAMAR BERSALIN / Ekstirpasi Polip - TOTAL
+    - hal. 24 kode KMBF010024: Insisi Kista Bartholini - DOKTER ANESTESI / Insisi Kista Bartholini - DOKTER OBSGYN / Insisi Kista Bartholini - SEWA KAMAR BERSALIN / Insisi Kista Bartholini - TOTAL
+    - hal. 24 kode KMBF010036: Laminaria - DOKTER ANESTESI / Laminaria - DOKTER OBSGYN / Laminaria - SEWA KAMAR BERSALIN / Laminaria - TOTAL
+    - hal. 39 kode GIGI010001: Premedikasi / Premedikasi - TARIF GIGI / Premedikasi - TARIF GIGM
+    - hal. 39 kode GIGI010076: Glass Ionomer Cement Kecil / Glass Ionomer Cement Kecil - TARIF GIGI / Glass Ionomer Cement Kecil - TARIF GIGM
+    - hal. 39 kode GIGI010077: Glass Ionomer Cement Besar / Glass Ionomer Cement Besar - TARIF GIGI / Glass Ionomer Cement Besar - TARIF GIGM
+    - hal. 39 kode GIGI010004: Glass Ionomer Cement Alloy / Glass Ionomer Cement Alloy - TARIF GIGI / Glass Ionomer Cement Alloy - TARIF GIGM
+    - hal. 39 kode GIGI010078: Light Curing Composite Resin Kecil / Light Curing Composite Resin Kecil - TARIF GIGI / Light Curing Composite Resin Kecil - TARIF GIGM
+    - hal. 39 kode GIGI010079: Light Curing Composite Resin Sedang / Light Curing Composite Resin Sedang - TARIF GIGI / Light Curing Composite Resin Sedang - TARIF GIGM
+    - hal. 39 kode GIGI010080: Light Curing Composite Resin Besar Tipe I / Light Curing Composite Resin Besar Tipe I - TARIF GIGI / Light Curing Composite Resin Besar Tipe I - TARIF GIGM
+    - hal. 39 kode GIGI010008: Pit And Fissure Sealant/ Gigi GP / Pit And Fissure Sealant/ Gigi GP - TARIF GIGI / Pit And Fissure Sealant/ Gigi GP - TARIF GIGM
+    - hal. 39 kode GIGI010009: Labial Veneering Composite / Labial Veneering Composite - TARIF GIGI / Labial Veneering Composite - TARIF GIGM
+    - hal. 39 kode GIGI010010: Labial Veneering Porcelain / Labial Veneering Porcelain - TARIF GIGI / Labial Veneering Porcelain - TARIF GIGM
+    - hal. 39 kode GIGI010011: Onlay Composite / Onlay Composite - TARIF GIGI / Onlay Composite - TARIF GIGM
+    - hal. 39 kode GIGI010012: Inlay/ Onlay Logam / Inlay/ Onlay Logam - TARIF GIGI / Inlay/ Onlay Logam - TARIF GIGM
+    - hal. 39 kode GIGI010013: Inlay/ Onlay Porcelain / Inlay/ Onlay Porcelain - TARIF GIGI / Inlay/ Onlay Porcelain - TARIF GIGM
+    - hal. 39 kode GIGI010014: Inlay/ Onlay Adoro / Inlay/ Onlay Adoro - TARIF GIGI / Inlay/ Onlay Adoro - TARIF GIGM
+    - hal. 39 kode GIGI010015: Sementasi GIC / Sementasi GIC - TARIF GIGI / Sementasi GIC - TARIF GIGM
+    - hal. 39 kode GIGI010016: Sementasi Resin Cement / Sementasi Resin Cement - TARIF GIGI / Sementasi Resin Cement - TARIF GIGM
+    - hal. 39 kode GIGI010017: Compomer Crown / Compomer Crown - TARIF GIGI / Compomer Crown - TARIF GIGM
+    - hal. 39 kode GIGI010018: Poleshing Tambalan / Poleshing Tambalan - TARIF GIGI / Poleshing Tambalan - TARIF GIGM
+    - hal. 39 kode GIGI020001: Perawatan Saluran Akar Simple / Perawatan Saluran Akar Simple - TARIF GIGI / Perawatan Saluran Akar Simple - TARIF GIGM
+    - hal. 39 kode GIGI020002: Perawatan Saluran Akar Kompleks / Perawatan Saluran Akar Kompleks - TARIF GIGI / Perawatan Saluran Akar Kompleks - TARIF GIGM
+    - hal. 39 kode GIGI020003: Pengisian Saluran Akar Dewasa dengan Pasta/ Cement / Pengisian Saluran Akar Dewasa dengan Pasta/ Cement - TARIF GIGI / Pengisian Saluran Akar Dewasa dengan Pasta/ Cement - TARIF GIGM
+    - hal. 39 kode GIGI020004: Master Cone 1 saluran akar / Master Cone 1 saluran akar - TARIF GIGI / Master Cone 1 saluran akar - TARIF GIGM
+    - hal. 39 kode GIGI020005: Master Cone > 1 saluran akar / Master Cone > 1 saluran akar - TARIF GIGI / Master Cone > 1 saluran akar - TARIF GIGM
+    - hal. 39 kode GIGI020006: Perawatan Endondontic / Perawatan Endondontic - TARIF GIGI / Perawatan Endondontic - TARIF GIGM
+    - hal. 39 kode GIGI020007: Pangisian saluran Akar Anak dengan Pasta/ Cement / Pangisian saluran Akar Anak dengan Pasta/ Cement - TARIF GIGI / Pangisian saluran Akar Anak dengan Pasta/ Cement - TARIF GIGM
+    - hal. 39 kode GIGI020008: Tambalan Sementara SP / Tambalan Sementara SP - TARIF GIGI / Tambalan Sementara SP - TARIF GIGM
+    - hal. 39 kode GIGI020009: Pulp Capping / Pulp Capping - TARIF GIGI / Pulp Capping - TARIF GIGM
+    - hal. 39 kode GIGI020010: Fiber Post SP / Fiber Post SP - TARIF GIGI / Fiber Post SP - TARIF GIGM
+    - hal. 39 kode GIGI020011: Pulp Capping Mta SP / Pulp Capping Mta SP - TARIF GIGI / Pulp Capping Mta SP - TARIF GIGM
+    - hal. 39 kode GIGI020012: MTA Pengisian saluran akar / MTA Pengisian saluran akar - TARIF GIGI / MTA Pengisian saluran akar - TARIF GIGM
+    - hal. 39 kode GIGI020013: Aplikasi TI-ES (Per Regio) / Aplikasi TI-ES (Per Regio) - TARIF GIGI / Aplikasi TI-ES (Per Regio) - TARIF GIGM
+    - hal. 39 kode GIGI020014: Devitalisasi/ Depulpin / Devitalisasi/ Depulpin - TARIF GIGI / Devitalisasi/ Depulpin - TARIF GIGM
+    - hal. 39 kode GIGI020015: Pulpotomi / Pulpotomi - TARIF GIGI / Pulpotomi - TARIF GIGM
+    - hal. 39 kode GIGI020016: Dowel / Dowel - TARIF GIGI / Dowel - TARIF GIGM
+    - hal. 39 kode GIGI020017: Pin Ready Made / Pin Ready Made - TARIF GIGI / Pin Ready Made - TARIF GIGM
+    - hal. 39 kode GIGI020018: Cetak Dowel / Cetak Dowel - TARIF GIGI / Cetak Dowel - TARIF GIGM
+    - hal. 39 kode GIGI020019: Cauterisasi Gingiva SP / Cauterisasi Gingiva SP - TARIF GIGI / Cauterisasi Gingiva SP - TARIF GIGM
+    - hal. 39 kode GIGI010074: Bongkar Tambalan GP / Bongkar Tambalan GP - TARIF GIGI / Bongkar Tambalan GP - TARIF GIGM
+    - hal. 39 kode GIGI020071: Intra Canal Bleaching / Intra Canal Bleaching - TARIF GIGI / Intra Canal Bleaching - TARIF GIGM
+    - hal. 39 kode GIGI020072: Home Bleaching (per Rahang) / Home Bleaching (per Rahang) - TARIF GIGI / Home Bleaching (per Rahang) - TARIF GIGM
+    - hal. 39 kode GIGI020073: In Office Bleaching / In Office Bleaching - TARIF GIGI / In Office Bleaching - TARIF GIGM
+    - hal. 39 kode GIGI020025: All Porcelaine / All Porcelaine - TARIF GIGI / All Porcelaine - TARIF GIGM
+    - hal. 39 kode GIGI020026: Metal porcelaine / Metal porcelaine - TARIF GIGI / Metal porcelaine - TARIF GIGM
+    - hal. 39 kode GIGI020074: Koreksi Oklusal 8/8 / Koreksi Oklusal 8/8 - TARIF GIGI / Koreksi Oklusal 8/8 - TARIF GIGM
+    - hal. 39 kode GIGI020028: Open Bur tanpa Crown / Open Bur tanpa Crown - TARIF GIGI / Open Bur tanpa Crown - TARIF GIGM
+    - hal. 39 kode GIGI020075: PSA Rotary / PSA Rotary - TARIF GIGI / PSA Rotary - TARIF GIGM
+    - hal. 39 kode GIGI020080: Retreatment PSA / Retreatment PSA - TARIF GIGI / Retreatment PSA - TARIF GIGM
+    - hal. 39 kode GIGI020079: PSA Vital / PSA Vital - TARIF GIGI / PSA Vital - TARIF GIGM
+    - hal. 39 kode GIGI030001: Pencabutan dengan Anestesi Zalf/ Spray (Gigi Susu) / Pencabutan dengan Anestesi Zalf/ Spray (Gigi Susu) - TARIF GIGI / Pencabutan dengan Anestesi Zalf/ Spray (Gigi Susu) - TARIF GIGM
+    - hal. 39 kode GIGI030003: Pencabutan Gigi Permanen / Pencabutan Gigi Permanen - TARIF GIGI / Pencabutan Gigi Permanen - TARIF GIGM
+    - hal. 39 kode GIGI030004: Pencabutan Gigi dengan Komplikasi Grade I / Pencabutan Gigi dengan Komplikasi Grade I - TARIF GIGI / Pencabutan Gigi dengan Komplikasi Grade I - TARIF GIGM
+    - hal. 39 kode GIGI030005: Pencabutan Gigi dengan Komplikasi Grade II / Pencabutan Gigi dengan Komplikasi Grade II - TARIF GIGI / Pencabutan Gigi dengan Komplikasi Grade II - TARIF GIGM
+    - hal. 39 kode GIGI030006: Pencabutan Gigi dengan Komplikasi Grade III / Pencabutan Gigi dengan Komplikasi Grade III - TARIF GIGI / Pencabutan Gigi dengan Komplikasi Grade III - TARIF GIGM
+    - hal. 39 kode GIGI030007: Pencabutan Gigi Hipersementosis / Pencabutan Gigi Hipersementosis - TARIF GIGI / Pencabutan Gigi Hipersementosis - TARIF GIGM
+    - hal. 39 kode GIGI030008: Pencabutan Gigi Molar 3 NonOdontektomi / Pencabutan Gigi Molar 3 NonOdontektomi - TARIF GIGI / Pencabutan Gigi Molar 3 NonOdontektomi - TARIF GIGM
+    - hal. 39 kode GIGI030009: Odontektomi Sederhana / Odontektomi Sederhana - TARIF GIGI / Odontektomi Sederhana - TARIF GIGM
+    - hal. 39 kode GIGI030010: Odontektomi Sulit / Odontektomi Sulit - TARIF GIGI / Odontektomi Sulit - TARIF GIGM
+    - hal. 39 kode GIGI030080: Insisi/ Extirpasi/ Eksisi / Insisi/ Extirpasi/ Eksisi - TARIF GIGI / Insisi/ Extirpasi/ Eksisi - TARIF GIGM
+    - hal. 39 kode GIGI030012: Insisi Extra Oral + Drain / Insisi Extra Oral + Drain - TARIF GIGI / Insisi Extra Oral + Drain - TARIF GIGM
+    - hal. 39 kode GIGI030078: Insisi Biopsi / Insisi Biopsi - TARIF GIGI / Insisi Biopsi - TARIF GIGM
+    - hal. 39 kode GIGI030013: Insisi Intraoral / Insisi Intraoral - TARIF GIGI / Insisi Intraoral - TARIF GIGM
+    - hal. 39 kode GIGI030014: Replantasi Per Gigi / Replantasi Per Gigi - TARIF GIGI / Replantasi Per Gigi - TARIF GIGM
+    - hal. 39 kode GIGI030016: Alveolektomi (Per Regio) / Alveolektomi (Per Regio) - TARIF GIGI / Alveolektomi (Per Regio) - TARIF GIGM
+    - hal. 39 kode GIGI030017: Apex Reseksi (Per Gigi) / Apex Reseksi (Per Gigi) - TARIF GIGI / Apex Reseksi (Per Gigi) - TARIF GIGM
+    - hal. 39 kode GIGI030071: Operkulektomi / Operkulektomi - TARIF GIGI / Operkulektomi - TARIF GIGM
+    - hal. 39 kode GIGI030019: Frenektomi / Frenektomi - TARIF GIGI / Frenektomi - TARIF GIGM
+    - hal. 39 kode GIGI030072: Gingivektomi (per kuadran) / Gingivektomi (per kuadran) - TARIF GIGI / Gingivektomi (per kuadran) - TARIF GIGM
+    - hal. 39 kode GIGI030073: Sinus Lift / Sinus Lift - TARIF GIGI / Sinus Lift - TARIF GIGM
+    - hal. 39 kode GIGI030023: Flap (2-3 Gigi) / Flap (2-3 Gigi) - TARIF GIGI / Flap (2-3 Gigi) - TARIF GIGM
+    - hal. 39 kode GIGI030024: Splint Relaksasi atau Guard / Splint Relaksasi atau Guard - TARIF GIGI / Splint Relaksasi atau Guard - TARIF GIGM
+    - hal. 39 kode GIGI030025: Enukleasi Kista / Enukleasi Kista - TARIF GIGI / Enukleasi Kista - TARIF GIGM
+    - hal. 39 kode GIGI030026: Debridement Luka / Debridement Luka - TARIF GIGI / Debridement Luka - TARIF GIGM
+    - hal. 39 kode GIGI030027: Eksisi Mucolele / Eksisi Mucolele - TARIF GIGI / Eksisi Mucolele - TARIF GIGM
+    - hal. 39 kode GIGI030074: Kontrol Splint / Kontrol Splint - TARIF GIGI / Kontrol Splint - TARIF GIGM
+    - hal. 39 kode GIGI030029: Reposisi dan Fiksasi (per Rahang) / Reposisi dan Fiksasi (per Rahang) - TARIF GIGI / Reposisi dan Fiksasi (per Rahang) - TARIF GIGM
+    - hal. 39 kode GIGI030075: Penjahitan Luka / Penjahitan Luka - TARIF GIGI / Penjahitan Luka - TARIF GIGM
+    - hal. 39 kode GIGI030031: Penutupan Oroanthal Communication / Penutupan Oroanthal Communication - TARIF GIGI / Penutupan Oroanthal Communication - TARIF GIGM
+    - hal. 39 kode GIGI030032: Buka Fiksasi (per Rahang) / Buka Fiksasi (per Rahang) - TARIF GIGI / Buka Fiksasi (per Rahang) - TARIF GIGM
+    - hal. 39 kode GIGI030033: Eksisi Tumor / Eksisi Tumor - TARIF GIGI / Eksisi Tumor - TARIF GIGM
+    - hal. 39 kode GIGI030076: Angkat Jahitan Gusi / Angkat Jahitan Gusi - TARIF GIGI / Angkat Jahitan Gusi - TARIF GIGM
+    - hal. 39 kode GIGI030035: Windowing / Windowing - TARIF GIGI / Windowing - TARIF GIGM
+    - hal. 39 kode GIGI030036: Bone Graft + Bahan / Bone Graft + Bahan - TARIF GIGI / Bone Graft + Bahan - TARIF GIGM
+    - hal. 39 kode GIGI030037: Reposisi Dislokasi TMJ (Manual) / Reposisi Dislokasi TMJ (Manual) - TARIF GIGI / Reposisi Dislokasi TMJ (Manual) - TARIF GIGM
+    - hal. 39 kode GIGI030038: Splinting Periodontal (per Rahang) / Splinting Periodontal (per Rahang) - TARIF GIGI / Splinting Periodontal (per Rahang) - TARIF GIGM
+    - hal. 39 kode GIGI030077: Spinting Wire + Composite / Spinting Wire + Composite - TARIF GIGI / Spinting Wire + Composite - TARIF GIGM
+    - hal. 39 kode GIGI040001: Acrylic Lepasan Sederhana (Plat + 1 Gigi) / Acrylic Lepasan Sederhana (Plat + 1 Gigi) - TARIF GIGI / Acrylic Lepasan Sederhana (Plat + 1 Gigi) - TARIF GIGM
+    - hal. 39 kode GIGI040002: Acrylic Lepasan Sulit (Plat + 1 Gigi) / Acrylic Lepasan Sulit (Plat + 1 Gigi) - TARIF GIGI / Acrylic Lepasan Sulit (Plat + 1 Gigi) - TARIF GIGM
+    - hal. 39 kode GIGI040003: Acrylic Lepasan Penambahan Elemen Gigi (Per Elemen) / Acrylic Lepasan Penambahan Elemen Gigi (Per Elemen) - TARIF GIGI / Acrylic Lepasan Penambahan Elemen Gigi (Per Elemen) - TARIF GIGM
+    - hal. 39 kode GIGI040004: Metal Frame dan Valplast (Plat + 1 Gigi) / Metal Frame dan Valplast (Plat + 1 Gigi) - TARIF GIGI / Metal Frame dan Valplast (Plat + 1 Gigi) - TARIF GIGM
+    - hal. 39 kode GIGI040005: Metal Frame dan Valplast Sulit (Plat + 1 Gigi) / Metal Frame dan Valplast Sulit (Plat + 1 Gigi) - TARIF GIGI / Metal Frame dan Valplast Sulit (Plat + 1 Gigi) - TARIF GIGM
+    - hal. 39 kode GIGI040006: Metal Frame dan Valplast Penambahan Elemen Gigi (Per Elemen) / Metal Frame dan Valplast Penambahan Elemen Gigi (Per Elemen) - TARIF GIGI / Metal Frame dan Valplast Penambahan Elemen Gigi (Per Elemen) - TARIF GIGM
+    - hal. 39 kode GIGI050001: All Acrylic / All Acrylic - TARIF GIGI / All Acrylic - TARIF GIGM
+    - hal. 39 kode GIGI050002: Metal Acrylic / Metal Acrylic - TARIF GIGI / Metal Acrylic - TARIF GIGM
+    - hal. 39 kode GIGI020025: All Porcelaine / All Porcelaine - TARIF GIGI / All Porcelaine - TARIF GIGM
+    - hal. 39 kode GIGI050004: Metal Porcelain / Metal Porcelain - TARIF GIGI / Metal Porcelain - TARIF GIGM
+    - hal. 39 kode GIGI050005: Crown Sementara / Crown Sementara - TARIF GIGI / Crown Sementara - TARIF GIGM
+    - hal. 39 kode GIGI050006: Crown Zirconia / Crown Zirconia - TARIF GIGI / Crown Zirconia - TARIF GIGM
+    - hal. 39 kode GIGI050007: Attachement/ Coping / Attachement/ Coping - TARIF GIGI / Attachement/ Coping - TARIF GIGM
+    - hal. 39 kode GIGI050008: Bongkar Crown dengan Bur / Bongkar Crown dengan Bur - TARIF GIGI / Bongkar Crown dengan Bur - TARIF GIGM
+    - hal. 39 kode GIGI050009: Bongkar Crown tanpa Bur / Bongkar Crown tanpa Bur - TARIF GIGI / Bongkar Crown tanpa Bur - TARIF GIGM
+    - hal. 39 kode GIGI050010: Full Denture Acrylic (Per Rahang) Kasus Biasa / Full Denture Acrylic (Per Rahang) Kasus Biasa - TARIF GIGI / Full Denture Acrylic (Per Rahang) Kasus Biasa - TARIF GIGM
+    - hal. 39 kode GIGI050011: Full Denture Acrylic (Per Rahang) kasus Sulit / Full Denture Acrylic (Per Rahang) kasus Sulit - TARIF GIGI / Full Denture Acrylic (Per Rahang) kasus Sulit - TARIF GIGM
+    - hal. 39 kode GIGI050012: Full Denture dengan Frame (Per Rahang) / Full Denture dengan Frame (Per Rahang) - TARIF GIGI / Full Denture dengan Frame (Per Rahang) - TARIF GIGM
+    - hal. 39 kode GIGI050013: Implant / Implant - TARIF GIGI / Implant - TARIF GIGM
+    - hal. 39 kode GIGI050014: Metal Crown / Metal Crown - TARIF GIGI / Metal Crown - TARIF GIGM
+    - hal. 39 kode GIGI060001: Kontrol Gigi Tiruan / Kontrol Gigi Tiruan - TARIF GIGI / Kontrol Gigi Tiruan - TARIF GIGM
+    - hal. 39 kode GIGI060002: Plat Patah/ Klamer (Tergantung Jumlah Klamer) / Plat Patah/ Klamer (Tergantung Jumlah Klamer) - TARIF GIGI / Plat Patah/ Klamer (Tergantung Jumlah Klamer) - TARIF GIGM
+    - hal. 39 kode GIGI060003: Rebasing / Rebasing - TARIF GIGI / Rebasing - TARIF GIGM
+    - hal. 39 kode GIGI070066: Stainless Steel Crown / Stainless Steel Crown - TARIF GIGI / Stainless Steel Crown - TARIF GIGM
+    - hal. 39 kode GIGI070002: Full Denture Untuk Rampan Karies / Full Denture Untuk Rampan Karies - TARIF GIGI / Full Denture Untuk Rampan Karies - TARIF GIGM
+    - hal. 39 kode GIGI070003: Anak Khusus / Anak Khusus - TARIF GIGI / Anak Khusus - TARIF GIGM
+    - hal. 39 kode GIGI070004: Acrylic Bite Plane / Acrylic Bite Plane - TARIF GIGI / Acrylic Bite Plane - TARIF GIGM
+    - hal. 39 kode GIGI070005: T4K Trainer / T4K Trainer - TARIF GIGI / T4K Trainer - TARIF GIGM
+    - hal. 39 kode GIGI070006: Space Maintainer / Space Maintainer - TARIF GIGI / Space Maintainer - TARIF GIGM
+    - hal. 39 kode GIGI070007: Incline / Incline - TARIF GIGI / Incline - TARIF GIGM
+    - hal. 39 kode GIGI070008: MI Varnish per Rahang / MI Varnish per Rahang - TARIF GIGI / MI Varnish per Rahang - TARIF GIGM
+    - hal. 39 kode GIGI070009: Crown Compomer Anterior / Crown Compomer Anterior - TARIF GIGI / Crown Compomer Anterior - TARIF GIGM
+    - hal. 39 kode GIGI070010: Crown Compomer Posterior / Crown Compomer Posterior - TARIF GIGI / Crown Compomer Posterior - TARIF GIGM
+    - hal. 39 kode GIGI070070: Cabut Gigi Anak dengan Penyulit / Cabut Gigi Anak dengan Penyulit - TARIF GIGI / Cabut Gigi Anak dengan Penyulit - TARIF GIGM
+    - hal. 39 kode GIGI070012: Alat Ortho Lepasan Anak per Rahang / Alat Ortho Lepasan Anak per Rahang - TARIF GIGI / Alat Ortho Lepasan Anak per Rahang - TARIF GIGM
+    - hal. 39 kode GIGI080001: Orto Lepasan / Orto Lepasan - TARIF GIGI / Orto Lepasan - TARIF GIGM
+    - hal. 39 kode GIGI080002: Alat Orto Cekat Standar/ Twin Bracket / Alat Orto Cekat Standar/ Twin Bracket - TARIF GIGI / Alat Orto Cekat Standar/ Twin Bracket - TARIF GIGM
+    - hal. 39 kode GIGI080003: Alat Orto Cekat Ceramic/ Safir / Alat Orto Cekat Ceramic/ Safir - TARIF GIGI / Alat Orto Cekat Ceramic/ Safir - TARIF GIGM
+    - hal. 39 kode GIGI080004: Self Ligating Damon Q Bracket ( Metal ) / Self Ligating Damon Q Bracket ( Metal ) - TARIF GIGI / Self Ligating Damon Q Bracket ( Metal ) - TARIF GIGM
+    - hal. 39 kode GIGI080005: Self Ligating Damon Q Bracket ( Clear ) / Self Ligating Damon Q Bracket ( Clear ) - TARIF GIGI / Self Ligating Damon Q Bracket ( Clear ) - TARIF GIGM
+    - hal. 39 kode GIGI080006: Self Ligating Standar / Self Ligating Standar - TARIF GIGI / Self Ligating Standar - TARIF GIGM
+    - hal. 39 kode GIGI080007: Invisalign / Invisalign - TARIF GIGI / Invisalign - TARIF GIGM
+    - hal. 39 kode GIGI090001: Kontrol untuk Orto Lepasan / Kontrol untuk Orto Lepasan - TARIF GIGI / Kontrol untuk Orto Lepasan - TARIF GIGM
+    - hal. 39 kode GIGI090002: Kontrol untuk Orto Standar / Kontrol untuk Orto Standar - TARIF GIGI / Kontrol untuk Orto Standar - TARIF GIGM
+    - hal. 39 kode GIGI090003: Kontrol untuk Orto Pasien Mutasi/ Luar / Kontrol untuk Orto Pasien Mutasi/ Luar - TARIF GIGI / Kontrol untuk Orto Pasien Mutasi/ Luar - TARIF GIGM
+    - hal. 39 kode GIGI090004: Kontrol untuk Orto Damon Q / Kontrol untuk Orto Damon Q - TARIF GIGI / Kontrol untuk Orto Damon Q - TARIF GIGM
+    - hal. 39 kode GIGI090005: Kontrol untuk Invisalign / Kontrol untuk Invisalign - TARIF GIGI / Kontrol untuk Invisalign - TARIF GIGM
+    - hal. 39 kode GIGI090006: Braket Lepas / Braket Lepas - TARIF GIGI / Braket Lepas - TARIF GIGM
+    - hal. 39 kode GIGI090007: Band Lepas / Band Lepas - TARIF GIGI / Band Lepas - TARIF GIGM
+    - hal. 39 kode GIGI090008: Ganti Braket/ Button / Ganti Braket/ Button - TARIF GIGI / Ganti Braket/ Button - TARIF GIGM
+    - hal. 39 kode GIGI090009: Ganti Band / Ganti Band - TARIF GIGI / Ganti Band - TARIF GIGM
+    - hal. 39 kode GIGI090010: Ganti Kawat Patah ( Per Rahang ) / Ganti Kawat Patah ( Per Rahang ) - TARIF GIGI / Ganti Kawat Patah ( Per Rahang ) - TARIF GIGM
+    - hal. 39 kode GIGI090011: Replacement + Recementation : Molar Band / Replacement + Recementation : Molar Band - TARIF GIGI / Replacement + Recementation : Molar Band - TARIF GIGM
+    - hal. 39 kode GIGI090012: Braces Debonding / Braces Debonding - TARIF GIGI / Braces Debonding - TARIF GIGM
+    - hal. 39 kode GIGI090013: Bracket Placement Windowing / Bracket Placement Windowing - TARIF GIGI / Bracket Placement Windowing - TARIF GIGM
+    - hal. 39 kode GIGI090061: Bracket Standar Grade 1 / Bracket Standar Grade 1 - TARIF GIGI / Bracket Standar Grade 1 - TARIF GIGM
+    - hal. 39 kode GIGI090062: Bracket Standar Grade 2 / Bracket Standar Grade 2 - TARIF GIGI / Bracket Standar Grade 2 - TARIF GIGM
+    - hal. 39 kode GIGI090063: Bracket Standar Grade 3 / Bracket Standar Grade 3 - TARIF GIGI / Bracket Standar Grade 3 - TARIF GIGM
+    - hal. 39 kode GIGI090064: Bracket Estetik Grade A / Bracket Estetik Grade A - TARIF GIGI / Bracket Estetik Grade A - TARIF GIGM
+    - hal. 39 kode GIGI090065: Bracket Estetik Grade B / Bracket Estetik Grade B - TARIF GIGI / Bracket Estetik Grade B - TARIF GIGM
+    - hal. 39 kode GIGI090066: Bracket Self Ligating Non Damon / Bracket Self Ligating Non Damon - TARIF GIGI / Bracket Self Ligating Non Damon - TARIF GIGM
+    - hal. 39 kode GIGI090067: Bracket Self Ligating Non Q / Bracket Self Ligating Non Q - TARIF GIGI / Bracket Self Ligating Non Q - TARIF GIGM
+    - hal. 39 kode GIGI090068: Bracket Self Ligating Non Clear / Bracket Self Ligating Non Clear - TARIF GIGI / Bracket Self Ligating Non Clear - TARIF GIGM
+    - hal. 39 kode GIGI090069: Penggantian Bracket Danamon / Penggantian Bracket Danamon - TARIF GIGI / Penggantian Bracket Danamon - TARIF GIGM
+    - hal. 39 kode GIGI090070: Pemasangan Elastik / Pemasangan Elastik - TARIF GIGI / Pemasangan Elastik - TARIF GIGM
+    - hal. 39 kode GIGI100001: Essix/ Invisible Retainer (1 Dental Arch) / Essix/ Invisible Retainer (1 Dental Arch) - TARIF GIGI / Essix/ Invisible Retainer (1 Dental Arch) - TARIF GIGM
+    - hal. 39 kode GIGI100002: Fixed Retainer (1 Dental Arch) / Fixed Retainer (1 Dental Arch) - TARIF GIGI / Fixed Retainer (1 Dental Arch) - TARIF GIGM
+    - hal. 39 kode GIGI100003: Hawley Retainer (1 Dental Arch) / Hawley Retainer (1 Dental Arch) - TARIF GIGI / Hawley Retainer (1 Dental Arch) - TARIF GIGM
+    - hal. 39 kode GIGI100004: QMC Retainer / QMC Retainer - TARIF GIGI / QMC Retainer - TARIF GIGM
+    - hal. 39 kode GIGI100005: Wraparound Retainer / Wraparound Retainer - TARIF GIGI / Wraparound Retainer - TARIF GIGM
+    - hal. 39 kode GIGI110001: Elastik / Elastik - TARIF GIGI / Elastik - TARIF GIGM
+    - hal. 39 kode GIGI110014: Additional Intraoral Orthodontic Appliance: Lingual Holding Arch / Additional Intraoral Orthodontic Appliance: Lingual Holding Arch - TARIF GIGI / Additional Intraoral Orthodontic Appliance: Lingual Holding Arch - TARIF GIGM
+    - hal. 39 kode GIGI110003: Utility Arch/ Intrusion Arch / Utility Arch/ Intrusion Arch - TARIF GIGI / Utility Arch/ Intrusion Arch - TARIF GIGM
+    - hal. 39 kode GIGI110004: Rapid Palatal Expander / Rapid Palatal Expander - TARIF GIGI / Rapid Palatal Expander - TARIF GIGM
+    - hal. 39 kode GIGI110005: Additional Intraoral Orthodontic Appliance: Face Mask / Additional Intraoral Orthodontic Appliance: Face Mask - TARIF GIGI / Additional Intraoral Orthodontic Appliance: Face Mask - TARIF GIGM
+    - hal. 39 kode GIGI110006: Additional Extraoral Orthodontic Appliance: Head Gear / Additional Extraoral Orthodontic Appliance: Head Gear - TARIF GIGI / Additional Extraoral Orthodontic Appliance: Head Gear - TARIF GIGM
+    - hal. 39 kode GIGI110007: Posterior Bite Raiser / Posterior Bite Raiser - TARIF GIGI / Posterior Bite Raiser - TARIF GIGM
+    - hal. 39 kode GIGI110008: Bi - Helix Expansion / Bi - Helix Expansion - TARIF GIGI / Bi - Helix Expansion - TARIF GIGM
+    - hal. 39 kode GIGI110009: Haas Palatal Expander / Haas Palatal Expander - TARIF GIGI / Haas Palatal Expander - TARIF GIGM
+    - hal. 39 kode GIGI110010: Myofunctional Appliance / Myofunctional Appliance - TARIF GIGI / Myofunctional Appliance - TARIF GIGM
+    - hal. 39 kode GIGI110011: Orthodontic Miniscrew/ Mini Implant As Temporary Anchorage Device (1 Piece) / Orthodontic Miniscrew/ Mini Implant As Temporary Anchorage Device (1 Piece) - TARIF GIGI / Orthodontic Miniscrew/ Mini Implant As Temporary Anchorage Device (1 Piece) - TARIF GIGM
+    - hal. 39 kode GIGI110012: Trainer / Trainer - TARIF GIGI / Trainer - TARIF GIGM
+    - hal. 39 kode GIGI110013: Herb Appliance / Herb Appliance - TARIF GIGI / Herb Appliance - TARIF GIGM
+    - hal. 39 kode GIGI120017: Scalling RA + RB / Scalling RA + RB - TARIF GIGI / Scalling RA + RB - TARIF GIGM
+    - hal. 39 kode GIGI120001: Scalling (Per Rahang) / Scalling (Per Rahang) - TARIF GIGI / Scalling (Per Rahang) - TARIF GIGM
+    - hal. 39 kode GIGI120002: Kuretase (Per Segmen) / Kuretase (Per Segmen) - TARIF GIGI / Kuretase (Per Segmen) - TARIF GIGM
+    - hal. 39 kode GIGI120003: Aplikasi Fluoride Topical/ Rahang GP / Aplikasi Fluoride Topical/ Rahang GP - TARIF GIGI / Aplikasi Fluoride Topical/ Rahang GP - TARIF GIGM
+    - hal. 39 kode GIGI120004: Oral Profilaksis (Brushing) GP / Oral Profilaksis (Brushing) GP - TARIF GIGI / Oral Profilaksis (Brushing) GP - TARIF GIGM
+    - hal. 39 kode GIGI120005: Occlusal Adjustment GP / Occlusal Adjustment GP - TARIF GIGI / Occlusal Adjustment GP - TARIF GIGM
+    - hal. 39 kode GIGI120006: Cetak Alginate (Per Rahang) / Cetak Alginate (Per Rahang) - TARIF GIGI / Cetak Alginate (Per Rahang) - TARIF GIGM
+    - hal. 39 kode GIGI120007: Cetak Double Impression (Per Rahang) / Cetak Double Impression (Per Rahang) - TARIF GIGI / Cetak Double Impression (Per Rahang) - TARIF GIGM
+    - hal. 39 kode GIGI120008: Cetak dengan Individual Tray / Cetak dengan Individual Tray - TARIF GIGI / Cetak dengan Individual Tray - TARIF GIGM
+    - hal. 39 kode GIGI120009: Splint Dislokasi TMJ/ Reposisi / Splint Dislokasi TMJ/ Reposisi - TARIF GIGI / Splint Dislokasi TMJ/ Reposisi - TARIF GIGM
+    - hal. 39 kode GIGI120010: Splint TMJ / Splint TMJ - TARIF GIGI / Splint TMJ - TARIF GIGM
+    - hal. 39 kode GIGI120011: Kontrol Splint TMJ / Kontrol Splint TMJ - TARIF GIGI / Kontrol Splint TMJ - TARIF GIGM
+    - hal. 39 kode CSDA000064: Set Poliklinik Gigi / Set Poliklinik Gigi - TARIF GIGI
     - hal. 60 kode NYRJ000050: Radiofrekuensi Lumbosakral USG/ C Arm / Radiofrekuensi Lumbosakral USG/C Arm
   4. Item tanpa tarif sama sekali ([NO TARIFF]): -
   5. Catatan pengecekan manual: -
@@ -366,7 +724,7 @@ B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
     - hal. 83 LABA221500 Beta Keton Darah | President Suite / Suite = 2.630.000 (median kelas lain 300.000)
     - hal. 83 LABD405600 HapOnco Star Panel (R) | KELAS I / INT / IMC / IMA / NINT / PERINA / ISO = 3.400.000 (median kelas lain 33.500.000)
   2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
-  3. Kode item sama untuk nama berbeda (halaman sama) (9):
+  3. Kode item sama untuk nama berbeda (halaman sama) (163):
     - hal. 5 kode RUAA050004: Jasa Perawatan - Executive / Jasa Perawatan - Kelas I/INT/PE/INA/ISO / Jasa Perawatan - Kelas II / Jasa Perawatan - Kelas III / Jasa Perawatan - President Suite / Jasa Perawatan - Suite / Jasa Perawatan - VIP/ICU/NICU/PICU
     - hal. 7 kode KOND000001: Konsultasi Profesor Rawat Inap / Konsultasi Spesialis Rawat Inap / Konsultasi Spesialis Senior (>10 thn) / Konsultasi Sub Spesialis / Konsultan Rawat Inap / Konsultasi Sub Spesialis / Konsultan Senior (>10 thn)
     - hal. 7 kode KONA000001: Konsultasi Profesor / Konsultasi Spesialis / Konsultasi Spesialis Senior (>10 thn) / Konsultasi Sub Spesialis / Konsultan / Konsultasi Sub Spesialis / Konsultan Senior (>10 thn)
@@ -375,6 +733,160 @@ B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
     - hal. 7 kode KONC000005: Konsultasi Dokter Gigi Spesialis / Konsultasi Dokter Gigi Spesialis (drg. Masita)
     - hal. 8 kode KOND000001: Prof. Dr. Dante Saksono Harbuwono, Sp PD-KEMD, PhD / Prof. Dr. dr. H. Murdani A, SpPD KGEH
     - hal. 8 kode KONA000001: Dr. Andito Wibisono, Sp OT FICS / Prof. Dr. Dante Saksono Harbuwono, Sp PD-KEMD, PhD / Prof. Dr. dr. H. Murdani A, SpPD KGEH
+    - hal. 46 kode CATA020001: Angiografi Koroner / Angiografi Koroner - Sewa Ruang Angio
+    - hal. 46 kode CATA020002: Digital Subtraction Angiography (DSA) Diagnostik / Digital Subtraction Angiography (DSA) Diagnostik - Sewa Ruang Angio
+    - hal. 46 kode CATA020003: Pemasangan IABP / Pemasangan IABP - Sewa Ruang Angio
+    - hal. 46 kode CATA020004: Penyadapan Jantung kanan dan kiri / Penyadapan Jantung kanan dan kiri - Sewa Ruang Angio
+    - hal. 46 kode CATA020005: Percutaneous Transluminal Angioplasty (PTA) / Percutaneous Transluminal Angioplasty (PTA) - Sewa Ruang Angio
+    - hal. 46 kode CATA020011: Perikardiosintesis (pericardial tapping) / Perikardiosintesis (pericardial tapping) - Sewa Ruang Angio
+    - hal. 46 kode CATA020012: PPM Dual Chamber / PPM Dual Chamber - Sewa Ruang Angio
+    - hal. 46 kode CATA020013: PPM Single Chamber / PPM Single Chamber - Sewa Ruang Angio
+    - hal. 46 kode CATA020014: Primary Percutaneous Coronary Intervention (Primary PCI) / Primary Percutaneous Coronary Intervention (Primary PCI) - Sewa Ruang Angio
+    - hal. 46 kode CATA020015: Reposisi IABP / Reposisi IABP - Sewa Ruang Angio
+    - hal. 46 kode CATA020016: Reposisi TPM / Reposisi TPM - Sewa Ruang Angio
+    - hal. 46 kode CATA020017: Temporary Pace Maker (TPM) / Temporary Pace Maker (TPM) - Sewa Ruang Angio
+    - hal. 46 kode CATA020018: Trans Esophageal Echocardiogram / Trans Esophageal Echocardiogram - Sewa Ruang Angio
+    - hal. 46 kode CATA020019: PCI Coiling Fistula Coroner / PCI Coiling Fistula Coroner - Sewa Ruang Angio
+    - hal. 46 kode CATA020032: BMV (Balon Mitral Valvuloplasty) / BMV (Balon Mitral Valvuloplasty) - Sewa Ruang Angio
+    - hal. 47 kode CATA010001: Angiografi Koroner / Angiografi Koroner - Sewa Ruang Angio
+    - hal. 47 kode CATA010003: Digital Subtraction Angiography (DSA) Diagnostik / Digital Subtraction Angiography (DSA) Diagnostik - Sewa Ruang Angio
+    - hal. 47 kode CATA010008: Pemasangan IABP / Pemasangan IABP - Sewa Ruang Angio
+    - hal. 47 kode CATA010009: Penyadapan Jantung kanan dan kiri / Penyadapan Jantung kanan dan kiri - Sewa Ruang Angio
+    - hal. 47 kode CATA010011: Percutaneous Transluminal Angioplasty (PTA) / Percutaneous Transluminal Angioplasty (PTA) - Sewa Ruang Angio
+    - hal. 47 kode CATA010012: Perikardiosintesis (pericardial tapping) / Perikardiosintesis (pericardial tapping) - Sewa Ruang Angio
+    - hal. 47 kode CATA010013: PPM Dual Chamber / PPM Dual Chamber - Sewa Ruang Angio
+    - hal. 47 kode CATA010014: PPM Single Chamber / PPM Single Chamber - Sewa Ruang Angio
+    - hal. 47 kode CATA010015: Primary Percutaneous Coronary Intervention (Primary PCI) / Primary Percutaneous Coronary Intervention (Primary PCI) - Sewa Ruang Angio
+    - hal. 47 kode CATA010017: Reposisi IABP / Reposisi IABP - Sewa Ruang Angio
+    - hal. 47 kode CATA010018: Reposisi TPM / Reposisi TPM - Sewa Ruang Angio
+    - hal. 47 kode CATA010019: Temporary Pace Maker (TPM) / Temporary Pace Maker (TPM) - Sewa Ruang Angio
+    - hal. 47 kode CATA010020: Trans Esophageal Echocardiogram / Trans Esophageal Echocardiogram - Sewa Ruang Angio
+    - hal. 47 kode CATA010024: PCI Coiling Fistula Coroner / PCI Coiling Fistula Coroner - Sewa Ruang Angio
+    - hal. 47 kode CATA010025: BMV (Balon Mitral Valvuloplasty) / BMV (Balon Mitral Valvuloplasty) - Sewa Ruang Angio
+    - hal. 47 kode CATA010026: CRTP / CRTP - Sewa Ruang Angio
+    - hal. 47 kode CATA010027: CRTD / CRTD - Sewa Ruang Angio
+    - hal. 47 kode CATA010028: TTT (TILT TABLE TEST) / TTT (TILT TABLE TEST) - Sewa Ruang Angio
+    - hal. 47 kode CATA010034: Pemasangan ASO / Pemasangan ASO - Sewa Ruang Angio
+    - hal. 47 kode CATA010035: Pemasangan Amplatzer Ductal Occluder (ADO) / Pemasangan Amplatzer Ductal Occluder (ADO) - Sewa Ruang Angio
+    - hal. 47 kode CATA010036: Pemasangan Ventrikel Septal Occluder (VSO) / Pemasangan Ventrikel Septal Occluder (VSO) - Sewa Ruang Angio
+    - hal. 47 kode CATA010039: Alcohol Septal Ablation / Alcohol Septal Ablation - Sewa Ruang Angio
+    - hal. 47 kode CATA010040: Aff Permanent Pace Maker / Aff Permanent Pace Maker - Sewa Ruang Angio
+    - hal. 47 kode CATA010043: Evar/ Tevar Simple / Evar/ Tevar Simple - Sewa Ruang Angio
+    - hal. 47 kode CATA010044: Evar/ Tevar Complex / Evar/ Tevar Complex - Sewa Ruang Angio
+    - hal. 47 kode CATA010045: Aff Vena Cava Filter / Aff Vena Cava Filter - Sewa Ruang Angio
+    - hal. 47 kode CATA010046: Arteriografi / Arteriografi - Sewa Ruang Angio
+    - hal. 47 kode CATA010047: Venografi/ Plebografi / Venografi/ Plebografi - Sewa Ruang Angio
+    - hal. 47 kode CATA010049: Ablasi Atrial Fibrilation 3D / Ablasi Atrial Fibrilation 3D - Sewa Ruang Angio
+    - hal. 47 kode CATA010050: Ablasi Electrophysiologi ( Ep Study ) / Ablasi Electrophysiologi ( Ep Study ) - Sewa Ruang Angio
+    - hal. 47 kode CATA010051: Ablasi Konvensional AFL / Ablasi Konvensional AFL - Sewa Ruang Angio
+    - hal. 47 kode CATA010052: Ablasi Konvensional AT / Ablasi Konvensional AT - Sewa Ruang Angio
+    - hal. 47 kode CATA010053: Ablasi Konvensional SVT/ AVJ / Ablasi Konvensional SVT/ AVJ - Sewa Ruang Angio
+    - hal. 47 kode CATA010054: Ablasi Konvensional VT / Ablasi Konvensional VT - Sewa Ruang Angio
+    - hal. 47 kode CATA010055: Left Atrial Appendage Closure / Left Atrial Appendage Closure - Sewa Ruang Angio
+    - hal. 47 kode CATA010056: Renal Denervasi / Renal Denervasi - Sewa Ruang Angio
+    - hal. 47 kode CATA010059: Trans Esophageal Echocardiogram Khusus / Trans Esophageal Echocardiogram Khusus - Sewa Ruang Angio
+    - hal. 47 kode CATA010060: ANGIOGRAFI KORONER + PENYULIT (Anomali Anatomi atau Obesitas atau Kondisi Kritis atau Komplikasi) / ANGIOGRAFI KORONER + PENYULIT (Anomali Anatomi atau Obesitas atau Kondisi Kritis atau Komplikasi) - Sewa Ruang Angio
+    - hal. 47 kode CATA010064: Trombektomi / Trombektomi - Sewa Ruang Angio
+    - hal. 47 kode CATA010065: Renal Angioplasty/ Stenting / Renal Angioplasty/ Stenting - Sewa Ruang Angio
+    - hal. 47 kode CATA010066: Carotid Angioplasty/ Stenting / Carotid Angioplasty/ Stenting - Sewa Ruang Angio
+    - hal. 47 kode CATA010067: Catheter-Directed Thrombolysis / Catheter-Directed Thrombolysis - Sewa Ruang Angio
+    - hal. 47 kode CATA010068: Trombolysis Intravena / Trombolysis Intravena - Sewa Ruang Angio
+    - hal. 47 kode CATA010071: His Bundling Pacing / His Bundling Pacing - Sewa Ruang Angio
+    - hal. 47 kode CATA010072: OCT (Optical Coherence Tomography) / OCT (Optical Coherence Tomography) - Sewa Ruang Angio
+    - hal. 47 kode CATA010073: TAVI/ TAVR / TAVI/ TAVR - Sewa Ruang Angio
+    - hal. 47 kode CATA010074: Angiografi Koroner Pasca CABG / Angiografi Koroner Pasca CABG - Sewa Ruang Angio
+    - hal. 47 kode CATA010075: Atrial Flow Regulator (AFR) / Atrial Flow Regulator (AFR) - Sewa Ruang Angio
+    - hal. 47 kode CATA010076: ICD 1 Chamber / ICD 1 Chamber - Sewa Ruang Angio
+    - hal. 47 kode CATA010078: Stem Cell / Stem Cell - Sewa Ruang Angio
+    - hal. 47 kode CATA010082: FFR (Fractional Flow Reserve)/ DFR (Diastolic Hyperemia Free Ratio) / FFR (Fractional Flow Reserve)/ DFR (Diastolic Hyperemia Free Ratio) - Sewa Ruang Angio
+    - hal. 47 kode CATA010085: Ablasi Konvensional VPC / Ablasi Konvensional VPC - Sewa Ruang Angio
+    - hal. 47 kode CATA010086: Ablasi 3D HD Grid VPC/ VT / Ablasi 3D HD Grid VPC/ VT - Sewa Ruang Angio
+    - hal. 47 kode CATA010087: Ablasi 3D VPC / VT / Ablasi 3D VPC / VT - Sewa Ruang Angio
+    - hal. 47 kode CATA010088: Ablasi 3D HD Grid AF/ AT Kiri/ AFL Kiri / Ablasi 3D HD Grid AF/ AT Kiri/ AFL Kiri - Sewa Ruang Angio
+    - hal. 47 kode CATA010089: Ablasi 3D HD Grid AT / AFL /AF Kanan / Ablasi 3D HD Grid AT / AFL /AF Kanan - Sewa Ruang Angio
+    - hal. 47 kode CATA010090: Ablasi 3D AT Kanan / Ablasi 3D AT Kanan - Sewa Ruang Angio
+    - hal. 47 kode CATA010091: Ablasi 3D HD Grid AF / Ablasi 3D HD Grid AF - Sewa Ruang Angio
+    - hal. 47 kode CATA010092: Ablasi 3D HD Grid VT / Ablasi 3D HD Grid VT - Sewa Ruang Angio
+    - hal. 47 kode CATA010093: Ablasi 3D HD Grid Epicardial / Ablasi 3D HD Grid Epicardial - Sewa Ruang Angio
+    - hal. 47 kode CATA010094: S - ICD (Subcutaneous Implantable Cardioverter Defibrilator) / S - ICD (Subcutaneous Implantable Cardioverter Defibrilator) - Sewa Ruang Angio
+    - hal. 47 kode CATA010095: CSP (Conduction System Pacing) 1 Chamber / CSP (Conduction System Pacing) 1 Chamber - Sewa Ruang Angio
+    - hal. 47 kode CATA010096: CSP (Conduction System Pacing) 2 Chamber / CSP (Conduction System Pacing) 2 Chamber - Sewa Ruang Angio
+    - hal. 47 kode CATA010097: ASD Closure / ASD Closure - Sewa Ruang Angio
+    - hal. 47 kode CATA010098: PFO Closure / PFO Closure - Sewa Ruang Angio
+    - hal. 47 kode CATA010099: ICD 2 Chamber / ICD 2 Chamber - Sewa Ruang Angio
+    - hal. 47 kode CATA010100: Implantable Loop Recorder (ILR) / Implantable Loop Recorder (ILR) - Sewa Ruang Angio
+    - hal. 47 kode CATA010101: Other Replacement of Tricuspid Valve / Other Replacement of Tricuspid Valve - Sewa Ruang Angio
+    - hal. 47 kode CATA010104: MITRAL CLIP / MITRAL CLIP - Sewa Ruang Angio
+    - hal. 47 kode CATA010105: TRICUSPID CLIP / TRICUSPID CLIP - Sewa Ruang Angio
+    - hal. 47 kode CATA010106: Balloon Atrial Septostomy / Balloon Atrial Septostomy - Sewa Ruang Angio
+    - hal. 47 kode CATA010108: IVL (Intravaskular Lithotripsy) / IVL (Intravaskular Lithotripsy) - Sewa Ruang Angio
+    - hal. 47 kode CATA010109: Angiografi Koroner + PCI 1 Vessel / Angiografi Koroner + PCI 1 Vessel - Sewa Ruang Angio
+    - hal. 47 kode CATA010110: Angiografi Koroner + PCI 2 Vessel / Angiografi Koroner + PCI 2 Vessel - Sewa Ruang Angio
+    - hal. 47 kode CATA010111: Angiografi Koroner + PCI 3 Vessel / Angiografi Koroner + PCI 3 Vessel - Sewa Ruang Angio
+    - hal. 47 kode CATA010112: Angiografi Koroner + PCI Anomali Anatomi / Angiografi Koroner + PCI Anomali Anatomi - Sewa Ruang Angio
+    - hal. 47 kode CATA010113: Angiografi Koroner + PCI Diffuse/ Bifurkasi / Angiografi Koroner + PCI Diffuse/ Bifurkasi - Sewa Ruang Angio
+    - hal. 47 kode CATA010114: PAngiografi Koroner + PCI Klasifikasi Sedang / Berat / PAngiografi Koroner + PCI Klasifikasi Sedang / Berat - Sewa Ruang Angio
+    - hal. 47 kode CATA010115: Angiografi Koroner + PCI Left Main / Angiografi Koroner + PCI Left Main - Sewa Ruang Angio
+    - hal. 47 kode CATA010116: Angiografi Koroner + PCI Chronic Total Occlusion / Angiografi Koroner + PCI Chronic Total Occlusion - Sewa Ruang Angio
+    - hal. 47 kode CATA040001: DSA Diagnostik / DSA Diagnostik - Sewa Ruang Angio
+    - hal. 47 kode CATA040004: TACI/ TACE / TACI/ TACE - Sewa Ruang Angio
+    - hal. 47 kode CATA040006: Percutaneous Transhepatic Biliary Drainage / Percutaneous Transhepatic Biliary Drainage - Sewa Ruang Angio
+    - hal. 47 kode CATA040007: Percutaneous Transhepatic Biliary Stenting / Percutaneous Transhepatic Biliary Stenting - Sewa Ruang Angio
+    - hal. 47 kode CATA040008: Embolisasi / Embolisasi - Sewa Ruang Angio
+    - hal. 47 kode CATA040009: Stenting / Stenting - Sewa Ruang Angio
+    - hal. 47 kode CATA040010: Coiling / Coiling - Sewa Ruang Angio
+    - hal. 47 kode CATA040011: Arteriografi / Arteriografi - Sewa Ruang Angio
+    - hal. 47 kode CATA040012: Venografi/ Plebografi / Venografi/ Plebografi - Sewa Ruang Angio
+    - hal. 47 kode CATA040013: DSA Cerebral / DSA Cerebral - Sewa Ruang Angio
+    - hal. 47 kode CATA040014: DSA Balonisasi / DSA Balonisasi - Sewa Ruang Angio
+    - hal. 47 kode CATA040015: Ethanol Ablation / Ethanol Ablation - Sewa Ruang Angio
+    - hal. 47 kode CATA040016: Bariatric Treatment / Bariatric Treatment - Sewa Ruang Angio
+    - hal. 47 kode CATA040017: Emergency in Gastrointestinal Bleeding or Arterial Bleeding / Emergency in Gastrointestinal Bleeding or Arterial Bleeding - Sewa Ruang Angio
+    - hal. 47 kode CATA040018: Angioplasty & Stenting Perifer / Angioplasty & Stenting Perifer - Sewa Ruang Angio
+    - hal. 47 kode CATA040022: OA Endovascular Treatment / OA Endovascular Treatment - Sewa Ruang Angio
+    - hal. 47 kode CATA040023: Hemoroids Interna Endovascular Treatment / Hemoroids Interna Endovascular Treatment - Sewa Ruang Angio
+    - hal. 47 kode CATA040024: Brain Endovascular Simple Treatment / Brain Endovascular Simple Treatment - Sewa Ruang Angio
+    - hal. 47 kode CATA040025: BPH Embolization Treatment / BPH Embolization Treatment - Sewa Ruang Angio
+    - hal. 47 kode CATA040026: Frozen Shoulder Endovascular Treatment / Frozen Shoulder Endovascular Treatment - Sewa Ruang Angio
+    - hal. 47 kode CATA040027: Plantar Fascitis Vascular Treatment / Plantar Fascitis Vascular Treatment - Sewa Ruang Angio
+    - hal. 47 kode CATA040028: Head and Neck Tumor Treatment / Head and Neck Tumor Treatment - Sewa Ruang Angio
+    - hal. 64 kode KKLD000004: Eksisi Sedang / Eksisi Sedang - Sewa Ruang OK
+    - hal. 64 kode KKLD000005: Eksisi Besar / Eksisi Besar - Sewa Ruang OK
+    - hal. 64 kode KKLD000006: Biopsi Punch / Biopsi Punch - Sewa Ruang OK
+    - hal. 64 kode KKLD000007: Biopsi Eksisi / Biopsi Eksisi - Sewa Ruang OK
+    - hal. 64 kode KKLD000008: Ekstraksi Kuku / Ekstraksi Kuku - Sewa Ruang OK
+    - hal. 64 kode KKLD000009: Revisi Kuku Sedang / Revisi Kuku Sedang - Sewa Ruang OK
+    - hal. 64 kode KKLD000010: Revisi Kuku Besar / Revisi Kuku Besar - Sewa Ruang OK
+    - hal. 64 kode KKLD000011: Sirkumsisi / Sirkumsisi - Sewa Ruang OK
+    - hal. 64 kode KKLD000012: Marsupialisasi / Marsupialisasi - Sewa Ruang OK
+    - hal. 64 kode KKLD000042: Dermabrasi Kecil / Dermabrasi Kecil - Sewa Ruang OK
+    - hal. 64 kode KKLD000013: Dermabrasi Sedang / Dermabrasi Sedang - Sewa Ruang OK
+    - hal. 64 kode KKLD000014: Dermabrasi Besar / Dermabrasi Besar - Sewa Ruang OK
+    - hal. 64 kode KKLD000015: Bedah Flap Type A (Sedang) / Bedah Flap Type A (Sedang) - Sewa Ruang OK
+    - hal. 64 kode KKLD000016: Bedah Flap Type A (Besar) / Bedah Flap Type A (Besar) - Sewa Ruang OK
+    - hal. 64 kode KKLD000017: Bedah Flap Type B (Sedang) / Bedah Flap Type B (Sedang) - Sewa Ruang OK
+    - hal. 64 kode KKLD000018: Bedah Flap Type B (Besar) / Bedah Flap Type B (Besar) - Sewa Ruang OK
+    - hal. 64 kode KKLD000019: Bedah Flap Type C (Sedang) / Bedah Flap Type C (Sedang) - Sewa Ruang OK
+    - hal. 64 kode KKLD000020: Bedah Flap Type C (Besar) / Bedah Flap Type C (Besar) - Sewa Ruang OK
+    - hal. 64 kode KKLD000021: Revisi Scar Pasca Jerawat Type A (Sedang) / Revisi Scar Pasca Jerawat Type A (Sedang) - Sewa Ruang OK
+    - hal. 64 kode KKLD000022: Revisi Scar Pasca Jerawat Type A (Besar) / Revisi Scar Pasca Jerawat Type A (Besar) - Sewa Ruang OK
+    - hal. 64 kode KKLD000023: Revisi Scar Pasca Jerawat Type B (Sedang) / Revisi Scar Pasca Jerawat Type B (Sedang) - Sewa Ruang OK
+    - hal. 64 kode KKLD000024: Revisi Scar Pasca Jerawat Type B (Besar) / Revisi Scar Pasca Jerawat Type B (Besar) - Sewa Ruang OK
+    - hal. 64 kode KKLD000025: Bedah Sedot Lemak (Liposuction) Type A / Bedah Sedot Lemak (Liposuction) Type A - Sewa Ruang OK
+    - hal. 64 kode KKLD000026: Bedah Sedot Lemak (Liposuction) Type B / Bedah Sedot Lemak (Liposuction) Type B - Sewa Ruang OK
+    - hal. 64 kode KKLD000027: Bedah Sedot Lemak (Liposuction) Type C / Bedah Sedot Lemak (Liposuction) Type C - Sewa Ruang OK
+    - hal. 64 kode KKLD000028: Blefaroplasti Kelopak Mata Atas Atau Bawah / Blefaroplasti Kelopak Mata Atas Atau Bawah - Sewa Ruang OK
+    - hal. 64 kode KKLD000029: Blefaroplasti Kelopak Mata Atas Plus Bawah / Blefaroplasti Kelopak Mata Atas Plus Bawah - Sewa Ruang OK
+    - hal. 64 kode KKLD000030: Autologous Fat Transfer Sedang / Autologous Fat Transfer Sedang - Sewa Ruang OK
+    - hal. 64 kode KKLD000031: Autologous Fat Transfer Besar / Autologous Fat Transfer Besar - Sewa Ruang OK
+    - hal. 64 kode KKLD000032: Lipoinjection Sedang / Lipoinjection Sedang - Sewa Ruang OK
+    - hal. 64 kode KKLD000033: Lipoinjection Besar / Lipoinjection Besar - Sewa Ruang OK
+    - hal. 64 kode KKLD000034: Bedah Sedot Kelenjar Keringat Ketiak / Bedah Sedot Kelenjar Keringat Ketiak - Sewa Ruang OK
+    - hal. 64 kode KKLD000035: Bedah Graft Sedang / Bedah Graft Sedang - Sewa Ruang OK
+    - hal. 64 kode KKLD000036: Bedah Graft Besar / Bedah Graft Besar - Sewa Ruang OK
+    - hal. 64 kode KKLD000038: Revisi Scar Pasca Jerawat Type C (Besar) / Revisi Scar Pasca Jerawat Type C (Besar) - Sewa Ruang OK
+    - hal. 64 kode KKLD000039: Revisi Scar Pasca Jerawat Type C (Sedang) / Revisi Scar Pasca Jerawat Type C (Sedang) - Sewa Ruang OK
+    - hal. 64 kode KKLD000040: Revisi Scar Pasca Jerawat Type C (Kecil) / Revisi Scar Pasca Jerawat Type C (Kecil) - Sewa Ruang OK
     - hal. 102 kode BDGD010053: Laparoskopi Gastrostomi / Pasang Tenckhoff Kateter
   4. Item tanpa tarif sama sekali ([NO TARIFF]): -
   5. Catatan pengecekan manual: -
@@ -394,7 +906,7 @@ A. PERUBAHAN BESAR TERHADAP PDF
 B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   1. Harga janggal dalam satu item (<20% / >5x median kelas lain): -
   2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
-  3. Kode item sama untuk nama berbeda (halaman sama) (37):
+  3. Kode item sama untuk nama berbeda (halaman sama) (62):
     - hal. 6 kode RUAA050004: Jasa Perawatan - Executive / Jasa Perawatan - Kelas I / Jasa Perawatan - Kelas II / Jasa Perawatan - Kelas III / Jasa Perawatan - President Suite / Jasa Perawatan - Suite
     - hal. 8 kode KONA000001: Dr. dr. Alfiah Amiruddin, MD, MSurg / Konsultasi Spesialis / Konsultasi Spesialis (Konsultan) / Konsultasi Spesialis (Subspesialis) / Prof. Dr. dr. Maya Devita L, Sp.DV, FINS-DV, FAADV / dr. Andito Wibisono, Sp.OT(K) / dr. Fachrisal Ipang, Sp.OT(K) / dr. Roy Edward K, Sp.OT / dr. Sidharta Salim, Sp.PD
     - hal. 8 kode KONA000002: Konsultasi Umum (IGD) / Konsultasi Umum (Poli Umum)
@@ -406,6 +918,31 @@ B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
     - hal. 42 kode SRFJ000000: Canalith Repositioning Therapy / Pengukuran Motor Threshold TMS
     - hal. 45 kode RHBA000000: Dry Needling Area Besar / Dry Needling Area Kecil / Dry Needling Area Sedang
     - hal. 64 kode ENDB020000: ERCP + Spinterotomi + Ekstraksi Batu + Stent / ERCP + Stent Replacement
+    - hal. 66 kode CATA010001: Angiografi Koroner / Angiografi Koroner - SEWA RUANG ANGIOGRAFI
+    - hal. 66 kode CATA010002: Angiografi Koroner + PCI / Angiografi Koroner + PCI - SEWA RUANG ANGIOGRAFI
+    - hal. 66 kode CATA010006: PCI 2 vessel / PCI 2 vessel - SEWA RUANG ANGIOGRAFI
+    - hal. 66 kode CATA010007: PCI 3 vessel / PCI 3 vessel - SEWA RUANG ANGIOGRAFI
+    - hal. 66 kode CATA010008: Pemasangan IABP / Pemasangan IABP - SEWA RUANG ANGIOGRAFI
+    - hal. 66 kode CATA010010: Percutaneous Coronary Intervention (PCI) / Percutaneous Coronary Intervention (PCI) - SEWA RUANG ANGIOGRAFI
+    - hal. 66 kode CATA010012: Perikardiosintesis (pericardial tapping) / Perikardiosintesis (pericardial tapping) - SEWA RUANG ANGIOGRAFI
+    - hal. 66 kode CATA010013: PPM Dual Chamber / PPM Dual Chamber - SEWA RUANG ANGIOGRAFI
+    - hal. 66 kode CATA010014: PPM Single Chamber / PPM Single Chamber - SEWA RUANG ANGIOGRAFI
+    - hal. 66 kode CATA010015: Primary Percutaneous Coronary Intervention (Primary PCI) / Primary Percutaneous Coronary Intervention (Primary PCI) - SEWA RUANG ANGIOGRAFI
+    - hal. 66 kode CATA010019: Temporary Pace Maker (TPM) / Temporary Pace Maker (TPM) - SEWA RUANG ANGIOGRAFI
+    - hal. 66 kode CATA010023: PCI Complex (CTO, Rotabilator, Primary PCI, 2-3 VD, LMD) / PCI Complex (CTO, Rotabilator, Primary PCI, 2-3 VD, LMD) - SEWA RUANG ANGIOGRAFI
+    - hal. 66 kode CATA010040: Aff Permanent Pace Maker / Aff Permanent Pace Maker - SEWA RUANG ANGIOGRAFI
+    - hal. 66 kode CATA010042: Revisi Pelepasan IABP/ TPM / Revisi Pelepasan IABP/ TPM - SEWA RUANG ANGIOGRAFI
+    - hal. 66 kode CATA010048: PCI + Thrombosuction / PCI + Thrombosuction - SEWA RUANG ANGIOGRAFI
+    - hal. 66 kode CATA010059: Trans Esophageal Echocardiogram Khusus / Trans Esophageal Echocardiogram Khusus - SEWA RUANG ANGIOGRAFI
+    - hal. 66 kode CATA010082: FFR (Fractional Flow Reserve)/ DFR (Diastolic Hyperemia Free Ratio) / FFR (Fractional Flow Reserve)/ DFR (Diastolic Hyperemia Free Ratio) - SEWA RUANG ANGIOGRAFI
+    - hal. 66 kode CATA010108: IVL (Intravascular Lithotripsy) / IVL (Intravascular Lithotripsy) - SEWA RUANG ANGIOGRAFI
+    - hal. 66 kode CATA010076: ICD 1 Chamber / ICD 1 Chamber - SEWA RUANG ANGIOGRAFI
+    - hal. 66 kode CATA010119: Angiografi Vaskular / Angiografi Vaskular - SEWA RUANG ANGIOGRAFI
+    - hal. 66 kode CATA010123: Angiografi Koroner + Primary PCI / Angiografi Koroner + Primary PCI - SEWA RUANG ANGIOGRAFI
+    - hal. 66 kode CATA010124: Angiografi Koroner+ PCI 2 Vessel+IVUS / Angiografi Koroner+ PCI 2 Vessel+IVUS - SEWA RUANG ANGIOGRAFI
+    - hal. 66 kode CATA010125: Angiografi Koroner+ PCI 3 Vessel+IVUS / Angiografi Koroner+ PCI 3 Vessel+IVUS - SEWA RUANG ANGIOGRAFI
+    - hal. 66 kode CATA030001: Tambahan Jasa Dokter 1 Stent / Tambahan Jasa Dokter 1 Stent - SEWA RUANG ANGIOGRAFI
+    - hal. 66 kode CATA990003: DOKTER ANESTESI ANGIOGRAFI / DOKTER ANESTESI ANGIOGRAFI - SEWA RUANG ANGIOGRAFI
     - hal. 71 kode OPRD990001: BESAR / KECIL / KHUSUS I / KHUSUS II / KHUSUS III / SEDANG
     - hal. 71 kode RUAB010002: BESAR / KECIL / KHUSUS I / KHUSUS II / KHUSUS III / SEDANG
     - hal. 72 kode OPRD990001: BESAR / KHUSUS I / KHUSUS II / KHUSUS III / SEDANG
@@ -487,7 +1024,7 @@ A. PERUBAHAN BESAR TERHADAP PDF
 B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   1. Harga janggal dalam satu item (<20% / >5x median kelas lain): -
   2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
-  3. Kode item sama untuk nama berbeda (halaman sama) (7):
+  3. Kode item sama untuk nama berbeda (halaman sama) (28):
     - hal. 4 kode RUAA050004: Jasa Perawatan - Bronze / Jasa Perawatan - Diamond / Jasa Perawatan - Gold / Jasa Perawatan - Platinum / Jasa Perawatan - Silver
     - hal. 6 kode KOND000001: KONSULTASI RAWAT INAP / KONSULTASI RAWAT INAP (KONSULEN)
     - hal. 6 kode KOND000002: KONSULTASI INTENSIVE CARE / KONSULTASI NICU
@@ -495,6 +1032,27 @@ B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
     - hal. 6 kode KONA000002: KONSULTASI UMUM / KONSULTASI UMUM (UGD)
     - hal. 8 kode RUAB010002: GOL. I ( KECIL ) / GOL. II ( SEDANG ) / GOL. III. A ( BESAR 1 ) / GOL. III. B ( BESAR 2 ) / GOL. IV. A ( KHUSUS 1 ) / GOL. IV. B ( KHUSUS 2 ) / MINOR
     - hal. 8 kode OPRD990001: GOL. I ( KECIL ) / GOL. II ( SEDANG ) / GOL. III. A ( BESAR 1 ) / GOL. III. B ( BESAR 2 ) / GOL. IV. A ( KHUSUS 1 ) / GOL. IV. B ( KHUSUS 2 ) / MINOR
+    - hal. 11 kode KMBF010001: Aff Implant - DOKTER ANASTESI / Aff Implant - DOKTER OBGYN / Aff Implant - SEWA VK
+    - hal. 11 kode KMBF010002: Eksisi Papiloma - DOKTER ANASTESI / Eksisi Papiloma - DOKTER OBGYN / Eksisi Papiloma - SEWA VK
+    - hal. 11 kode KMBF010003: Ekstirpasi Polip Serviks - DOKTER ANASTESI / Ekstirpasi Polip Serviks - DOKTER OBGYN / Ekstirpasi Polip Serviks - SEWA VK
+    - hal. 11 kode KMBF010004: Ekstraksi dan Pasang IUD - DOKTER ANASTESI / Ekstraksi dan Pasang IUD - DOKTER OBGYN / Ekstraksi dan Pasang IUD - SEWA VK
+    - hal. 11 kode KMBF010005: Ekstraksi IUD - DOKTER ANASTESI / Ekstraksi IUD - DOKTER OBGYN / Ekstraksi IUD - SEWA VK
+    - hal. 11 kode KMBF010007: Hecting Robekan Serviks/ Forniks - DOKTER ANASTESI / Hecting Robekan Serviks/ Forniks - DOKTER OBGYN / Hecting Robekan Serviks/ Forniks - SEWA VK
+    - hal. 11 kode KMBF010008: Hidrotubasi/ Chromotubasi - DOKTER ANASTESI / Hidrotubasi/ Chromotubasi - DOKTER OBGYN / Hidrotubasi/ Chromotubasi - SEWA VK
+    - hal. 11 kode KMBF010009: Himenektomi - DOKTER ANASTESI / Himenektomi - DOKTER OBGYN / Himenektomi - SEWA VK
+    - hal. 11 kode KMBF010010: Kauterisasi Kondiloma Akuminata - DOKTER ANASTESI / Kauterisasi Kondiloma Akuminata - DOKTER OBGYN / Kauterisasi Kondiloma Akuminata - SEWA VK
+    - hal. 11 kode KMBF010011: Kuretase - DOKTER ANASTESI / Kuretase - DOKTER OBGYN / Kuretase - SEWA VK
+    - hal. 11 kode KMBF010012: Manual Plasenta - DOKTER ANASTESI / Manual Plasenta - DOKTER OBGYN / Manual Plasenta - SEWA VK
+    - hal. 11 kode KMBF010013: Pasang dan Aff Implant - DOKTER ANASTESI / Pasang dan Aff Implant - DOKTER OBGYN / Pasang dan Aff Implant - SEWA VK
+    - hal. 11 kode KMBF010014: Pasang dan Aff IUD Bersama Tindakan Lain - DOKTER ANASTESI / Pasang dan Aff IUD Bersama Tindakan Lain - DOKTER OBGYN / Pasang dan Aff IUD Bersama Tindakan Lain - SEWA VK
+    - hal. 11 kode KMBF010015: Pasang Implant - DOKTER ANASTESI / Pasang Implant - DOKTER OBGYN / Pasang Implant - SEWA VK
+    - hal. 11 kode KMBF010016: Pasang IUD - DOKTER ANASTESI / Pasang IUD - DOKTER OBGYN / Pasang IUD - SEWA VK
+    - hal. 11 kode KMBF010017: Pungsi Kavum Douglasi - DOKTER ANASTESI / Pungsi Kavum Douglasi - DOKTER OBGYN / Pungsi Kavum Douglasi - SEWA VK
+    - hal. 11 kode KMBF010018: Repair Laserasi Persalinan - DOKTER ANASTESI / Repair Laserasi Persalinan - DOKTER OBGYN / Repair Laserasi Persalinan - SEWA VK
+    - hal. 11 kode KMBF010020: Hecting Laserasi Vagina atau Perineum - DOKTER ANASTESI / Hecting Laserasi Vagina atau Perineum - DOKTER OBGYN / Hecting Laserasi Vagina atau Perineum - SEWA VK
+    - hal. 11 kode KMBF010029: Eksisi Tumor Jinak Vulva - DOKTER ANASTESI / Eksisi Tumor Jinak Vulva - DOKTER OBGYN / Eksisi Tumor Jinak Vulva - SEWA VK
+    - hal. 11 kode KMBF010030: Kuretase dengan Penyulit - DOKTER ANASTESI / Kuretase dengan Penyulit - DOKTER OBGYN / Kuretase dengan Penyulit - SEWA VK
+    - hal. 11 kode KMBF010036: Laminaria - DOKTER OBGYN / Laminaria - SEWA VK
   4. Item tanpa tarif sama sekali ([NO TARIFF]): -
   5. Catatan pengecekan manual: -
 C. SHEET EXCEL DILEWATI / CATATAN PARSER
@@ -721,11 +1279,231 @@ B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   1. Harga janggal dalam satu item (<20% / >5x median kelas lain) (1):
     - hal. 47 LABB103400 Swab Rectal (R) | EXECUTIVE = 106.000 (median kelas lain 1.111.000)
   2. Konflik tarif di db ready (nama+kategori+golongan+kelas sama, tarif beda): -
-  3. Kode item sama untuk nama berbeda (halaman sama) (7):
+  3. Kode item sama untuk nama berbeda (halaman sama) (227):
     - hal. 10 kode KOND000001: Konsultasi Spesialis Rawat Inap / Konsultasi Sub Spesialis atau Konsultan
-    - hal. 10 kode KONA000002: Konsultasi IGD / Konsultasi Umum
-    - hal. 10 kode KONA000001: Konsultasi Spesialis / Konsultasi Sub Spesialis
+    - hal. 10 kode KONA000002: Konsultasi IGD - Poli / Konsultasi Umum - Poli
+    - hal. 10 kode KONA000001: Konsultasi Spesialis - Poli / Konsultasi Sub Spesialis - Poli
+    - hal. 10 kode RKM0000003: Visum et Repertum Dokter Forensik / Visum et Repertum Dokter Forensik - Poli
     - hal. 14 kode KMBF990006: Dokter Anak (Persalinan) / Dokter Anak (Persalinan) Partus Bidan
+    - hal. 15 kode KMBF010004: Ekstraksi dan Pasang IUD - JASA DOKTER ANESTHESI / Ekstraksi dan Pasang IUD - JASA DOKTER OBSGYN / Ekstraksi dan Pasang IUD - RUANG VK
+    - hal. 15 kode KMBF010005: Ekstraksi IUD - JASA DOKTER ANESTHESI / Ekstraksi IUD - JASA DOKTER OBSGYN / Ekstraksi IUD - RUANG VK
+    - hal. 15 kode KMBF010008: Hidrotubasi/ Chromotubasi - JASA DOKTER ANESTHESI / Hidrotubasi/ Chromotubasi - JASA DOKTER OBSGYN / Hidrotubasi/ Chromotubasi - RUANG VK
+    - hal. 15 kode KMBF010009: Himenektomi - JASA DOKTER ANESTHESI / Himenektomi - JASA DOKTER OBSGYN / Himenektomi - RUANG VK
+    - hal. 15 kode KMBF010012: Manual plasenta - JASA DOKTER ANESTHESI / Manual plasenta - JASA DOKTER OBSGYN / Manual plasenta - RUANG VK
+    - hal. 15 kode KMBF010016: Pasang IUD - JASA DOKTER ANESTHESI / Pasang IUD - JASA DOKTER OBSGYN / Pasang IUD - RUANG VK
+    - hal. 15 kode KMBF010018: Repair Laserasi Persalinan - JASA DOKTER ANESTHESI / Repair Laserasi Persalinan - JASA DOKTER OBSGYN / Repair Laserasi Persalinan - RUANG VK
+    - hal. 15 kode KMBF010020: Hecting Laserasi Vagina atau Perineum - JASA DOKTER ANESTHESI / Hecting Laserasi Vagina atau Perineum - JASA DOKTER OBSGYN / Hecting Laserasi Vagina atau Perineum - RUANG VK
+    - hal. 15 kode KMBF010021: Hecting Ruptur Portio - JASA DOKTER ANESTHESI / Hecting Ruptur Portio - JASA DOKTER OBSGYN / Hecting Ruptur Portio - RUANG VK
+    - hal. 15 kode KMBF010024: Insisi Kista Bartholini - JASA DOKTER ANESTHESI / Insisi Kista Bartholini - JASA DOKTER OBSGYN / Insisi Kista Bartholini - RUANG VK
+    - hal. 15 kode KMBF010026: Eksisi Granulasi - JASA DOKTER ANESTHESI / Eksisi Granulasi - JASA DOKTER OBSGYN / Eksisi Granulasi - RUANG VK
+    - hal. 15 kode KMBF010027: Ekstirpasi Myom Geburt - JASA DOKTER ANESTHESI / Ekstirpasi Myom Geburt - JASA DOKTER OBSGYN / Ekstirpasi Myom Geburt - RUANG VK
+    - hal. 15 kode KMBF010028: Evakuasi Hematoma Vulva - JASA DOKTER ANESTHESI / Evakuasi Hematoma Vulva - JASA DOKTER OBSGYN / Evakuasi Hematoma Vulva - RUANG VK
+    - hal. 15 kode KMBF010042: Biopsi Portio - JASA DOKTER ANESTHESI / Biopsi Portio - JASA DOKTER OBSGYN / Biopsi Portio - RUANG VK
+    - hal. 36 kode GIGI010001: Premedikasi - TINDAKAN / Premedikasi - TOTAL
+    - hal. 36 kode GIGI010009: Labial Veneering Composite - TINDAKAN / Labial Veneering Composite - TOTAL
+    - hal. 36 kode GIGI010010: Labial Veneering Porcelain - TINDAKAN / Labial Veneering Porcelain - TOTAL
+    - hal. 36 kode GIGI010076: Glass Ionomer Cement Kecil - TINDAKAN / Glass Ionomer Cement Kecil - TOTAL
+    - hal. 36 kode GIGI010077: Glass Ionomer Cement Besar - TINDAKAN / Glass Ionomer Cement Besar - TOTAL
+    - hal. 36 kode GIGI010078: Light Curing Composite Resin Kecil - TINDAKAN / Light Curing Composite Resin Kecil - TOTAL
+    - hal. 36 kode GIGI010080: Light Curing Composite Resin Besar TipeI - TINDAKAN / Light Curing Composite Resin Besar TipeI - TOTAL
+    - hal. 36 kode GIGI010091: Kontrol/ Review post Surgery - TINDAKAN / Kontrol/ Review post Surgery - TOTAL
+    - hal. 36 kode GIGI010096: Home Bleaching RA + RB - TINDAKAN / Home Bleaching RA + RB - TOTAL
+    - hal. 36 kode GIGI010097: In Office Bleaching RA + RB - TINDAKAN / In Office Bleaching RA + RB - TOTAL
+    - hal. 36 kode GIGI020001: Perawatan Saluran Akar Simple - TINDAKAN / Perawatan Saluran Akar Simple - TOTAL
+    - hal. 36 kode GIGI020002: Perawatan Saluran Akar Kompleks - TINDAKAN / Perawatan Saluran Akar Kompleks - TOTAL
+    - hal. 36 kode GIGI020009: Pulp Capping - TINDAKAN / Pulp Capping - TOTAL
+    - hal. 36 kode GIGI020010: Fiber Post SP - TINDAKAN / Fiber Post SP - TOTAL
+    - hal. 36 kode GIGI020014: Devitalisasi/ Depulpin - TINDAKAN / Devitalisasi/ Depulpin - TOTAL
+    - hal. 36 kode GIGI020015: Pulpotomi - TINDAKAN / Pulpotomi - TOTAL
+    - hal. 36 kode GIGI020017: Pin Ready Made - TINDAKAN / Pin Ready Made - TOTAL
+    - hal. 36 kode GIGI020027: Occlusal Adjustment SP - TINDAKAN / Occlusal Adjustment SP - TOTAL
+    - hal. 36 kode GIGI020039: Root Canal Treatment Tooth 1,2,3/ VisitSP - TINDAKAN / Root Canal Treatment Tooth 1,2,3/ VisitSP - TOTAL
+    - hal. 36 kode GIGI020040: Root Canal Treatment Tooth 4,5/ Visit SP - TINDAKAN / Root Canal Treatment Tooth 4,5/ Visit SP - TOTAL
+    - hal. 36 kode GIGI020041: Root Canal Treatment Tooth 6,7,8/ VisitSP - TINDAKAN / Root Canal Treatment Tooth 6,7,8/ VisitSP - TOTAL
+    - hal. 36 kode GIGI020080: Retreatment PSA - TINDAKAN / Retreatment PSA - TOTAL
+    - hal. 36 kode GIGI020090: Pengisian Saluran Akar Posterior - TINDAKAN / Pengisian Saluran Akar Posterior - TOTAL
+    - hal. 36 kode GIGI020091: Pengisian Saluran Akar Anterior - TINDAKAN / Pengisian Saluran Akar Anterior - TOTAL
+    - hal. 36 kode GIGI020114: Inlay Composite - TINDAKAN / Inlay Composite - TOTAL
+    - hal. 36 kode GIGI020119: Apeks Reseksi dengan Bonegraft - TINDAKAN / Apeks Reseksi dengan Bonegraft - TOTAL
+    - hal. 36 kode GIGI030001: Pencabutan dengan Anestesi Zalf/ Spray (Gigi susu) - TINDAKAN / Pencabutan dengan Anestesi Zalf/ Spray (Gigi susu) - TOTAL
+    - hal. 36 kode GIGI030002: Pencabutan dengan Anestesi Injeksi (Gigisusu) - TINDAKAN / Pencabutan dengan Anestesi Injeksi (Gigisusu) - TOTAL
+    - hal. 36 kode GIGI030003: Pencabutan Gigi Permanen - TINDAKAN / Pencabutan Gigi Permanen - TOTAL
+    - hal. 36 kode GIGI030004: Pencabutan Gigi dengan Komplikasi GradeI - TINDAKAN / Pencabutan Gigi dengan Komplikasi GradeI - TOTAL
+    - hal. 36 kode GIGI030009: Odontektomi Sederhana - TINDAKAN / Odontektomi Sederhana - TOTAL
+    - hal. 36 kode GIGI030010: Odontektomi Sulit - TINDAKAN / Odontektomi Sulit - TOTAL
+    - hal. 36 kode GIGI030016: Alveolektomi per Regio - TINDAKAN / Alveolektomi per Regio - TOTAL
+    - hal. 36 kode GIGI030017: Apeks Reseksi (Per Gigi) - TINDAKAN / Apeks Reseksi (Per Gigi) - TOTAL
+    - hal. 36 kode GIGI030021: Ekstirpasi Mucocele/ Ranula SP - TINDAKAN / Ekstirpasi Mucocele/ Ranula SP - TOTAL
+    - hal. 36 kode GIGI030023: Flap (2-3 gigi) - TINDAKAN / Flap (2-3 gigi) - TOTAL
+    - hal. 36 kode GIGI030024: Splint Relaksasi atau Guard - TINDAKAN / Splint Relaksasi atau Guard - TOTAL
+    - hal. 36 kode GIGI030025: Enukleasi Kista - TINDAKAN / Enukleasi Kista - TOTAL
+    - hal. 36 kode GIGI030029: Reposisi dan Fiksasi (per Rahang) - TINDAKAN / Reposisi dan Fiksasi (per Rahang) - TOTAL
+    - hal. 36 kode GIGI030033: Eksisi Tumor - TINDAKAN / Eksisi Tumor - TOTAL
+    - hal. 36 kode GIGI030035: Windowing - TINDAKAN / Windowing - TOTAL
+    - hal. 36 kode GIGI030036: Bone Graft + Bahan - TINDAKAN / Bone Graft + Bahan - TOTAL
+    - hal. 36 kode GIGI030062: Gingivektomi Simple SP - TINDAKAN / Gingivektomi Simple SP - TOTAL
+    - hal. 36 kode GIGI030071: Operkulektomi - TINDAKAN / Operkulektomi - TOTAL
+    - hal. 36 kode GIGI030073: Sinus Lift - TINDAKAN / Sinus Lift - TOTAL
+    - hal. 36 kode GIGI030074: Kontrol Splint - TINDAKAN / Kontrol Splint - TOTAL
+    - hal. 36 kode GIGI030075: Penjahitan Luka - TINDAKAN / Penjahitan Luka - TOTAL
+    - hal. 36 kode GIGI030080: Insisi/ Extirpasi/ Eksisi - TINDAKAN / Insisi/ Extirpasi/ Eksisi - TOTAL
+    - hal. 36 kode GIGI030086: Hemiseksi - TINDAKAN / Hemiseksi - TOTAL
+    - hal. 36 kode GIGI030095: Vestibuloplasty per Regio - TINDAKAN / Vestibuloplasty per Regio - TOTAL
+    - hal. 36 kode GIGI030098: Reposisi Dislokasi TMJ - TINDAKAN / Reposisi Dislokasi TMJ - TOTAL
+    - hal. 36 kode GIGI030100: End Block Reseksi - TINDAKAN / End Block Reseksi - TOTAL
+    - hal. 36 kode GIGI030105: Tiruan Implant Nobell - TINDAKAN / Tiruan Implant Nobell - TOTAL
+    - hal. 36 kode GIGI030109: Angkat Wire/ Aschbar - TINDAKAN / Angkat Wire/ Aschbar - TOTAL
+    - hal. 36 kode GIGI030111: Insisi/ Abses Intra Oral - TINDAKAN / Insisi/ Abses Intra Oral - TOTAL
+    - hal. 36 kode GIGI040001: Acrylic Lepasan Sederhana (Plat + 1 Gigi) - TINDAKAN / Acrylic Lepasan Sederhana (Plat + 1 Gigi) - TOTAL
+    - hal. 36 kode GIGI040003: Acrylic Lepasan Penambahan Elemen Gigi per Elemen - TINDAKAN / Acrylic Lepasan Penambahan Elemen Gigi per Elemen - TOTAL
+    - hal. 36 kode GIGI040004: Metal Frame dan Valplast (Plat + 1 Gigi) - TINDAKAN / Metal Frame dan Valplast (Plat + 1 Gigi) - TOTAL
+    - hal. 36 kode GIGI040005: Metal Frame dan Valplast Sulit (Plat + 1Gigi) - TINDAKAN / Metal Frame dan Valplast Sulit (Plat + 1Gigi) - TOTAL
+    - hal. 36 kode GIGI040007: Gigi Tiruan Val Plast/ Flexi - TINDAKAN / Gigi Tiruan Val Plast/ Flexi - TOTAL
+    - hal. 36 kode GIGI050001: All Acrylic - TINDAKAN / All Acrylic - TOTAL
+    - hal. 36 kode GIGI050003: All Porcelain - TINDAKAN / All Porcelain - TOTAL
+    - hal. 36 kode GIGI050004: Metal Porcelain - TINDAKAN / Metal Porcelain - TOTAL
+    - hal. 36 kode GIGI050006: Crown Zirconia - TINDAKAN / Crown Zirconia - TOTAL
+    - hal. 36 kode GIGI050010: Full Denture Acrylic per Rahang Kasus Biasa - TINDAKAN / Full Denture Acrylic per Rahang Kasus Biasa - TOTAL
+    - hal. 36 kode GIGI050015: Crown Emax - TINDAKAN / Crown Emax - TOTAL
+    - hal. 36 kode GIGI050016: Dowel - TINDAKAN / Dowel - TOTAL
+    - hal. 36 kode GIGI060002: Plat Patah/ Klamer (Tergantung Jumlah Klamer) - TINDAKAN / Plat Patah/ Klamer (Tergantung Jumlah Klamer) - TOTAL
+    - hal. 36 kode GIGI060003: Rebasing - TINDAKAN / Rebasing - TOTAL
+    - hal. 36 kode GIGI060004: Relining - TINDAKAN / Relining - TOTAL
+    - hal. 36 kode GIGI070006: Space Maintainer - TINDAKAN / Space Maintainer - TOTAL
+    - hal. 36 kode GIGI070007: Incline - TINDAKAN / Incline - TOTAL
+    - hal. 36 kode GIGI070019: Resementasi SP KGA - TINDAKAN / Resementasi SP KGA - TOTAL
+    - hal. 36 kode GIGI070025: Pit And Fisure Sealant Anak SP - TINDAKAN / Pit And Fisure Sealant Anak SP - TOTAL
+    - hal. 36 kode GIGI070066: Stainless Steel Crown - TINDAKAN / Stainless Steel Crown - TOTAL
+    - hal. 36 kode GIGI080001: Orto Lepasan - TINDAKAN / Orto Lepasan - TOTAL
+    - hal. 36 kode GIGI080063: Penambahan Klamer - TINDAKAN / Penambahan Klamer - TOTAL
+    - hal. 36 kode GIGI090001: Kontrol untuk Orto Lepasan - TINDAKAN / Kontrol untuk Orto Lepasan - TOTAL
+    - hal. 36 kode GIGI090003: Kontrol untuk Orto Pasien Mutasi/ Luar - TINDAKAN / Kontrol untuk Orto Pasien Mutasi/ Luar - TOTAL
+    - hal. 36 kode GIGI090006: Braket Lepas - TINDAKAN / Braket Lepas - TOTAL
+    - hal. 36 kode GIGI090007: Band Lepas - TINDAKAN / Band Lepas - TOTAL
+    - hal. 36 kode GIGI090008: Ganti Braket/ Button - TINDAKAN / Ganti Braket/ Button - TOTAL
+    - hal. 36 kode GIGI090009: Ganti Band - TINDAKAN / Ganti Band - TOTAL
+    - hal. 36 kode GIGI090010: Ganti Kawat Patah per Rahang - TINDAKAN / Ganti Kawat Patah per Rahang - TOTAL
+    - hal. 36 kode GIGI090012: Braces Debonding - TINDAKAN / Braces Debonding - TOTAL
+    - hal. 36 kode GIGI090016: Orthodontic Activation : Ceramic Braces - TINDAKAN / Orthodontic Activation : Ceramic Braces - TOTAL
+    - hal. 36 kode GIGI090017: Orthodontic Activation : Self - LigatingBraces/ Damon Q System - TINDAKAN / Orthodontic Activation : Self - LigatingBraces/ Damon Q System - TOTAL
+    - hal. 36 kode GIGI090041: Gold Chain For Windowing Procedure - TINDAKAN / Gold Chain For Windowing Procedure - TOTAL
+    - hal. 36 kode GIGI100001: Essix/ Invisible Retainer (1 Dental Arch) - TINDAKAN / Essix/ Invisible Retainer (1 Dental Arch) - TOTAL
+    - hal. 36 kode GIGI100002: Fixed Retainer (1 Dental Arch) - TINDAKAN / Fixed Retainer (1 Dental Arch) - TOTAL
+    - hal. 36 kode GIGI100003: Hawley Retainer (1 Dental Arch) - TINDAKAN / Hawley Retainer (1 Dental Arch) - TOTAL
+    - hal. 36 kode GIGI100004: QMC Retainer - TINDAKAN / QMC Retainer - TOTAL
+    - hal. 36 kode GIGI100005: Wraparound Retainer - TINDAKAN / Wraparound Retainer - TOTAL
+    - hal. 36 kode GIGI110001: Elastik - TINDAKAN / Elastik - TOTAL
+    - hal. 36 kode GIGI110003: Utility Arch/ Intrusion Arch - TINDAKAN / Utility Arch/ Intrusion Arch - TOTAL
+    - hal. 36 kode GIGI110004: Rapid Palatal Expander - TINDAKAN / Rapid Palatal Expander - TOTAL
+    - hal. 36 kode GIGI110005: Additional Intraoral Orthodontic Appliance: Face Mask - TINDAKAN / Additional Intraoral Orthodontic Appliance: Face Mask - TOTAL
+    - hal. 36 kode GIGI110006: Additional Extraoral Orthodontic Appliance: Head Gear - TINDAKAN / Additional Extraoral Orthodontic Appliance: Head Gear - TOTAL
+    - hal. 36 kode GIGI110007: Posterior Bite Raiser - TINDAKAN / Posterior Bite Raiser - TOTAL
+    - hal. 36 kode GIGI110008: Bi - Helix Expansion - TINDAKAN / Bi - Helix Expansion - TOTAL
+    - hal. 36 kode GIGI110009: Haas Palatal Expander - TINDAKAN / Haas Palatal Expander - TOTAL
+    - hal. 36 kode GIGI110010: Myofunctional Appliance - TINDAKAN / Myofunctional Appliance - TOTAL
+    - hal. 36 kode GIGI110012: Trainer - TINDAKAN / Trainer - TOTAL
+    - hal. 36 kode GIGI120001: Scalling per Rahang - TINDAKAN / Scalling per Rahang - TOTAL
+    - hal. 36 kode GIGI120003: Aplikasi Fluoride Topical/ Rahang GP - TINDAKAN / Aplikasi Fluoride Topical/ Rahang GP - TOTAL
+    - hal. 36 kode GIGI120006: Cetak Alginate per Rahang - TINDAKAN / Cetak Alginate per Rahang - TOTAL
+    - hal. 36 kode GIGI120008: Cetak dengan Individual Tray - TINDAKAN / Cetak dengan Individual Tray - TOTAL
+    - hal. 36 kode GIGI120010: Splint TMJ - TINDAKAN / Splint TMJ - TOTAL
+    - hal. 36 kode GIGI120012: Night Guard per Rahang - TINDAKAN / Night Guard per Rahang - TOTAL
+    - hal. 36 kode GIGI120016: Ganti Verban Besar - TINDAKAN / Ganti Verban Besar - TOTAL
+    - hal. 36 kode GIGI130010: Cetak Double Impression Simple SP - TINDAKAN / Cetak Double Impression Simple SP - TOTAL
+    - hal. 36 kode GIGI130012: Bongkar Crown SP - TINDAKAN / Bongkar Crown SP - TOTAL
+    - hal. 36 kode GIGI130073: Ridge Datar atau Tipis - TINDAKAN / Ridge Datar atau Tipis - TOTAL
+    - hal. 36 kode GIGI130076: Implant MDI - TINDAKAN / Implant MDI - TOTAL
+    - hal. 36 kode GIGI130092: Provisoris Akrilik per Gigi - TINDAKAN / Provisoris Akrilik per Gigi - TOTAL
+    - hal. 36 kode GIGI140011: Kuretase Simple/ Regio SP Perio - TINDAKAN / Kuretase Simple/ Regio SP Perio - TOTAL
+    - hal. 36 kode GIGI140019: Frenektomi SP - TINDAKAN / Frenektomi SP - TOTAL
+    - hal. 36 kode GIGI140022: Crown Lengthening SP Perio - TINDAKAN / Crown Lengthening SP Perio - TOTAL
+    - hal. 36 kode GIGI140029: Lip Repositioning SP Perio - TINDAKAN / Lip Repositioning SP Perio - TOTAL
+    - hal. 36 kode GIGI140042: Preservasi Socket per Gigi - TINDAKAN / Preservasi Socket per Gigi - TOTAL
+    - hal. 36 kode GIGI140043: Splinting dengan Fiber Komposite 2 - 3 Gigi - TINDAKAN / Splinting dengan Fiber Komposite 2 - 3 Gigi - TOTAL
+    - hal. 36 kode GIGI140044: Splinting Coronal (Wire + Komposite) perGigi - TINDAKAN / Splinting Coronal (Wire + Komposite) perGigi - TOTAL
+    - hal. 36 kode GIGI010012: Inlay/ Onlay Logam - TINDAKAN / Inlay/ Onlay Logam - TOTAL
+    - hal. 36 kode GIGI010013: Inlay/ Onlay Porcelain - TINDAKAN / Inlay/ Onlay Porcelain - TOTAL
+    - hal. 36 kode GIGI070002: Full Denture Untuk Rampan Karies - TINDAKAN / Full Denture Untuk Rampan Karies - TOTAL
+    - hal. 36 kode GIGI070003: Anak Khusus - TINDAKAN / Anak Khusus - TOTAL
+    - hal. 36 kode GIGI070033: Crown Celluloid Anak SP - TINDAKAN / Crown Celluloid Anak SP - TOTAL
+    - hal. 36 kode GIGI030008: Pencabutan Gigi Molar 3 NonOdontektomi - TINDAKAN / Pencabutan Gigi Molar 3 NonOdontektomi - TOTAL
+    - hal. 36 kode GIGI020019: Cauterisasi Gingiva SP - TINDAKAN / Cauterisasi Gingiva SP - TOTAL
+    - hal. 36 kode GIGI140045: Gingivectomi + Plasty (Per Gigi) - TINDAKAN / Gingivectomi + Plasty (Per Gigi) - TOTAL
+    - hal. 36 kode GIGI030124: Operasi Penutupan Sinus - TINDAKAN / Operasi Penutupan Sinus - TOTAL
+    - hal. 36 kode GIGI030117: Insisi Extra Oral Kompleks - TINDAKAN / Insisi Extra Oral Kompleks - TOTAL
+    - hal. 36 kode GIGI030127: Extraksi Fragmen Fraktur - TINDAKAN / Extraksi Fragmen Fraktur - TOTAL
+    - hal. 36 kode GIGI010120: Cekat / Fixed (A+B) Gol I - TINDAKAN / Cekat / Fixed (A+B) Gol I - TOTAL
+    - hal. 36 kode GIGI010118: Cekat /Fixed (A+B) Gol II - TINDAKAN / Cekat /Fixed (A+B) Gol II - TOTAL
+    - hal. 36 kode GIGI140039: Ortho Fixed Self Lig Damon Clear - TINDAKAN / Ortho Fixed Self Lig Damon Clear - TOTAL
+    - hal. 36 kode GIGI090048: Kontrol untuk Damon clear - TINDAKAN / Kontrol untuk Damon clear - TOTAL
+    - hal. 36 kode GIGI070013: Lepas SSC/ Space Maintainer - TINDAKAN / Lepas SSC/ Space Maintainer - TOTAL
+    - hal. 36 kode GIGI090047: Ganti Bracket Damon - TINDAKAN / Ganti Bracket Damon - TOTAL
+    - hal. 36 kode GIGI110020: TPA/ Nance Holding Arch - TINDAKAN / TPA/ Nance Holding Arch - TOTAL
+    - hal. 36 kode GIGI110021: Mini implant - TINDAKAN / Mini implant - TOTAL
+    - hal. 36 kode GIGI080067: Forsus (Intermaxillary Additional Appliance) - TINDAKAN / Forsus (Intermaxillary Additional Appliance) - TOTAL
+    - hal. 36 kode GIGI140047: Splinting (Ligature Wire) 2 - 3 Gigi - TINDAKAN / Splinting (Ligature Wire) 2 - 3 Gigi - TOTAL
+    - hal. 36 kode GIGI010034: Desensitisasi Per Gigi GP - TINDAKAN / Desensitisasi Per Gigi GP - TOTAL
+    - hal. 36 kode GIGI140062: Operasi Flap - TINDAKAN / Operasi Flap - TOTAL
+    - hal. 36 kode GIGI140050: Operasi Flap Reposisi (Untuk Resesi Gigiva) per Gigi - TINDAKAN / Operasi Flap Reposisi (Untuk Resesi Gigiva) per Gigi - TOTAL
+    - hal. 36 kode GIGI140051: Gingival Graft/ Connective Tissue Graft - TINDAKAN / Gingival Graft/ Connective Tissue Graft - TOTAL
+    - hal. 36 kode GIGI140052: Gingival Veneer - TINDAKAN / Gingival Veneer - TOTAL
+    - hal. 36 kode GIGI140054: Operasi Flap + Bonegraft + Membran - TINDAKAN / Operasi Flap + Bonegraft + Membran - TOTAL
+    - hal. 36 kode GIGI020122: Guin Bleaching - TINDAKAN / Guin Bleaching - TOTAL
+    - hal. 36 kode GIGI140055: Root Coverage - TINDAKAN / Root Coverage - TOTAL
+    - hal. 36 kode GIGI120004: Oral Profilaksis (Brushing) GP - TINDAKAN / Oral Profilaksis (Brushing) GP - TOTAL
+    - hal. 36 kode GIGI020071: Intra Canal Bleaching - TINDAKAN / Intra Canal Bleaching - TOTAL
+    - hal. 36 kode GIGI020013: Aplikasi TI - ES per Regio - TINDAKAN / Aplikasi TI - ES per Regio - TOTAL
+    - hal. 36 kode GIGI070014: Insisi SP KGA - TINDAKAN / Insisi SP KGA - TOTAL
+    - hal. 36 kode GIGI070020: Eksisi/ Ekstirpasi SP KGA - TINDAKAN / Eksisi/ Ekstirpasi SP KGA - TOTAL
+    - hal. 36 kode GIGI130084: GTL Metal Frame per Rahang - TINDAKAN / GTL Metal Frame per Rahang - TOTAL
+    - hal. 36 kode GIGI130008: Resementasi Permanent Crown SP - TINDAKAN / Resementasi Permanent Crown SP - TOTAL
+    - hal. 36 kode GIGI010016: Sementasi Resin Cement - TINDAKAN / Sementasi Resin Cement - TOTAL
+    - hal. 36 kode GIGI020101: PSA One Visit s/d 2 Saluran Akar - TINDAKAN / PSA One Visit s/d 2 Saluran Akar - TOTAL
+    - hal. 36 kode GIGI020102: PSA One Visit > 2 Saluran Akar - TINDAKAN / PSA One Visit > 2 Saluran Akar - TOTAL
+    - hal. 36 kode GIGI020011: Pulp Capping Mta SP - TINDAKAN / Pulp Capping Mta SP - TOTAL
+    - hal. 36 kode GIGI020007: Pangisian saluran Akar Anak dengan Pasta/ Cement - TINDAKAN / Pangisian saluran Akar Anak dengan Pasta/ Cement - TOTAL
+    - hal. 36 kode GIGI020070: Apeksifikasi dengan Mta SP - TINDAKAN / Apeksifikasi dengan Mta SP - TOTAL
+    - hal. 36 kode GIGI020120: Onlay Zircon - TINDAKAN / Onlay Zircon - TOTAL
+    - hal. 36 kode GIGI040020: Vertex/ Thermosen per Rahang - TINDAKAN / Vertex/ Thermosen per Rahang - TOTAL
+    - hal. 36 kode GIGI030126: Luksasi Mandibula - TINDAKAN / Luksasi Mandibula - TOTAL
+    - hal. 36 kode GIGI030136: Debridement Fraktur Dento Alveolar per Rahang - TINDAKAN / Debridement Fraktur Dento Alveolar per Rahang - TOTAL
+    - hal. 36 kode GIGI080066: Insignia - TINDAKAN / Insignia - TOTAL
+    - hal. 36 kode GIGI140005: Deep Scaling (1-3 Gigi)/ Rahang SP - TINDAKAN / Deep Scaling (1-3 Gigi)/ Rahang SP - TOTAL
+    - hal. 36 kode GIGI070079: Ligasi Mucocele - TINDAKAN / Ligasi Mucocele - TOTAL
+    - hal. 36 kode GIGI020121: Perbaikan Titik Kontak Komposit per Gigi - TINDAKAN / Perbaikan Titik Kontak Komposit per Gigi - TOTAL
+    - hal. 36 kode GIGI020130: Short Fiber Reinforced Composite - TINDAKAN / Short Fiber Reinforced Composite - TOTAL
+    - hal. 36 kode GIGI020131: Fiber Reinforced Stress Reduced Direct Composite - TINDAKAN / Fiber Reinforced Stress Reduced Direct Composite - TOTAL
+    - hal. 36 kode GIGI030128: Crown Lengthening Estetik - TINDAKAN / Crown Lengthening Estetik - TOTAL
+    - hal. 36 kode GIGI030130: Deprograming Tmj - TINDAKAN / Deprograming Tmj - TOTAL
+    - hal. 36 kode GIGI030131: Stabilixation All Tmj - TINDAKAN / Stabilixation All Tmj - TOTAL
+    - hal. 36 kode GIGI070004: Acrylic bite Plane - TINDAKAN / Acrylic bite Plane - TOTAL
+    - hal. 36 kode GIGI040014: Mock Up Direct per Gigi - TINDAKAN / Mock Up Direct per Gigi - TOTAL
+    - hal. 36 kode GIGI040015: Mock Up Indirect per Gigi - TINDAKAN / Mock Up Indirect per Gigi - TOTAL
+    - hal. 36 kode GIGI120020: Cetak Alginate 2 Rahang - TINDAKAN / Cetak Alginate 2 Rahang - TOTAL
+    - hal. 36 kode GIGI120021: Aplikasi Fluoride Topical 2 Rahang - TINDAKAN / Aplikasi Fluoride Topical 2 Rahang - TOTAL
+    - hal. 36 kode GIGI120019: Scalling 2 Rahang - TINDAKAN / Scalling 2 Rahang - TOTAL
+    - hal. 36 kode GIGI040027: Acrylic Lepasan Penambahan Elemen Gigi (Per Elemen ) 2 Gigi - TINDAKAN / Acrylic Lepasan Penambahan Elemen Gigi (Per Elemen ) 2 Gigi - TOTAL
+    - hal. 36 kode GIGI040028: Acrylic Lepasan Penambahan Elemen Gigi (Per Elemen ) 3 Gigi - TINDAKAN / Acrylic Lepasan Penambahan Elemen Gigi (Per Elemen ) 3 Gigi - TOTAL
+    - hal. 36 kode GIGI010134: Light Curing Composite Resin Kecil 2 Gigi - TINDAKAN / Light Curing Composite Resin Kecil 2 Gigi - TOTAL
+    - hal. 36 kode GIGI010135: Light Curing Composite Resin Kecil 3 Gigi - TINDAKAN / Light Curing Composite Resin Kecil 3 Gigi - TOTAL
+    - hal. 36 kode GIGI020137: Perawatan Saluran Akar Simple 2 Gigi - TINDAKAN / Perawatan Saluran Akar Simple 2 Gigi - TOTAL
+    - hal. 36 kode GIGI020138: Perawatan Saluran Akar Simple 3 Gigi - TINDAKAN / Perawatan Saluran Akar Simple 3 Gigi - TOTAL
+    - hal. 36 kode GIGI020139: Perawatan Saluran Akar Simple 4 Gigi - TINDAKAN / Perawatan Saluran Akar Simple 4 Gigi - TOTAL
+    - hal. 36 kode GIGI020140: Perawatan Saluran Akar Kompleks 2 Gigi - TINDAKAN / Perawatan Saluran Akar Kompleks 2 Gigi - TOTAL
+    - hal. 36 kode GIGI020141: Perawatan Saluran Akar Kompleks 3 Gigi - TINDAKAN / Perawatan Saluran Akar Kompleks 3 Gigi - TOTAL
+    - hal. 36 kode GIGI020142: Perawatan Saluran Akar Kompleks 4 Gigi - TINDAKAN / Perawatan Saluran Akar Kompleks 4 Gigi - TOTAL
+    - hal. 36 kode GIGI010132: Light Curing Composite Resin Besar TipeI 2 Gigi - TINDAKAN / Light Curing Composite Resin Besar TipeI 2 Gigi - TOTAL
+    - hal. 36 kode GIGI010133: Light Curing Composite Resin Besar TipeI 3 Gigi - TINDAKAN / Light Curing Composite Resin Besar TipeI 3 Gigi - TOTAL
+    - hal. 36 kode GIGI010160: Premedikasi 2 Gigi - TINDAKAN / Premedikasi 2 Gigi - TOTAL
+    - hal. 36 kode GIGI010161: Premedikasi 3 Gigi - TINDAKAN / Premedikasi 3 Gigi - TOTAL
+    - hal. 36 kode GIGI010106: Kontrol Ortho Fixed Rahang Atas + Bawah - TINDAKAN / Kontrol Ortho Fixed Rahang Atas + Bawah - TOTAL
+    - hal. 36 kode GIGI020129: PSA Vital Kompleks - TINDAKAN / PSA Vital Kompleks - TOTAL
+    - hal. 36 kode GIGI010085: Anesthesi Infiltrasi/Block - TINDAKAN / Anesthesi Infiltrasi/Block - TOTAL
+    - hal. 36 kode GIGI010074: Bongkar Tambalan GP - TINDAKAN / Bongkar Tambalan GP - TOTAL
+    - hal. 36 kode GIGI020020: Bongkar Tambalan SP - TINDAKAN / Bongkar Tambalan SP - TOTAL
+    - hal. 36 kode GIGI030125: Fixasi dengan Pemasangan Arch Bar - TINDAKAN / Fixasi dengan Pemasangan Arch Bar - TOTAL
+    - hal. 36 kode GIGI140048: Splinting Extracoronal (Ligative Wire) + Composire Per Gigi - TINDAKAN / Splinting Extracoronal (Ligative Wire) + Composire Per Gigi - TOTAL
+    - hal. 36 kode GIGI140066: Deprograming Periodontia - TINDAKAN / Deprograming Periodontia - TOTAL
     - hal. 75 kode UROD: Biopsi Prostat MRI Fusion / Endoscopic Water Vapor Ablation of Prostat / Laser Prostat
     - hal. 80 kode BSRD: Pain Management dengan Nerve Block / Pain Management dengan Nerve Block >1 Titik
     - hal. 81 kode BTKD: ASD closure/ VSD closure / Ligasi PDA / TOF repair
@@ -777,7 +1555,7 @@ B. FLAG MENCURIGAKAN (dibiarkan sesuai PDF)
   5. Catatan pengecekan manual: -
 C. SHEET EXCEL DILEWATI / CATATAN PARSER
   - 1. PERATURAN TINDAKAN MEDIS: dilewati (bukan tabel tarif)
-  - 4. FASILITAS KAMAR PERAWATAN: dilewati (bukan tabel tarif)
+  - 4. FASILITAS KAMAR PERAWATAN: dibaca hanya tarif kamar (19 item; daftar fasilitas dibuang)
 
 ########################################################################
 # RS Premier Jatinegara  (Premier/output/2026_RS Premier Jatinegara.json)

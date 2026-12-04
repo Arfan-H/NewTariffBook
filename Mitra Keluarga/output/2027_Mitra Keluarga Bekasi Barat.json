@@ -30727,12 +30727,12 @@
     "section": "TARIF BIAYA ADMINISTRASI REKANAN",
     "sales_item_type": "RAWAT JALAN",
     "item_code": "ADMA000001",
-    "item_name": "Administrasi Pasien Baru",
+    "item_name": "Administrasi Pasien Baru - MAX. BIAYA ADM",
     "prices": {
-      "MAX. BIAYA ADM*": 75000
+      "TARIF": 75000
     },
     "raw_price_text": {
-      "MAX. BIAYA ADM*": "75000"
+      "TARIF": "75000"
     },
     "remarks": ""
   },
@@ -30744,12 +30744,12 @@
     "section": "TARIF BIAYA ADMINISTRASI REKANAN",
     "sales_item_type": "RAWAT JALAN",
     "item_code": "ADMA000002",
-    "item_name": "Administrasi Pasien Lama",
+    "item_name": "Administrasi Pasien Lama - MAX. BIAYA ADM",
     "prices": {
-      "MAX. BIAYA ADM*": 75000
+      "TARIF": 75000
     },
     "raw_price_text": {
-      "MAX. BIAYA ADM*": "75000"
+      "TARIF": "75000"
     },
     "remarks": ""
   },
@@ -30761,12 +30761,12 @@
     "section": "TARIF BIAYA ADMINISTRASI REKANAN",
     "sales_item_type": "RAWAT INAP",
     "item_code": "ADMB000001",
-    "item_name": "Administrasi",
+    "item_name": "Administrasi - MAX. BIAYA ADM",
     "prices": {
-      "MAX. BIAYA ADM*": null
+      "TARIF": null
     },
     "raw_price_text": {
-      "MAX. BIAYA ADM*": "5% dari total Tagihan"
+      "TARIF": "5% dari total Tagihan"
     },
     "remarks": ""
   },

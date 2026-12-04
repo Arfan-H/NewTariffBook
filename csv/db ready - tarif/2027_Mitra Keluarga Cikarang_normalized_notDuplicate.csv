@@ -79,26 +79,26 @@ Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA VIS
 Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA VISIT RAWAT INAP;Konsultasi Dokter Umum Rawat Inap;PERINA;2027;110000
 Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA VISIT RAWAT INAP;Konsultasi Dokter Umum Rawat Inap;NICU;2027;110000
 Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA VISIT RAWAT INAP;Konsultasi Dokter Umum Rawat Inap;ISOLASI;2027;110000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Spesialis;POLI;2027;220000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Spesialis (Sub Spesialis & Konsultan);POLI;2027;345000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Umum;POLI;2027;150000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Umum (IGD);POLI;2027;205000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Ahli Gizi;POLI;2027;45000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Bidan;POLI;2027;20000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Psikologi Per Jam;POLI;2027;220000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Dokter Umum MCU;POLI;2027;150000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Spesialis Oncall Di IGD;POLI;2027;290000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Telekonsultasi Spesialis;POLI;2027;120000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Dokter Spesialis MCU;POLI;2027;220000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Dokter Umum - Vaksin Covid;POLI;2027;105000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Telekonsultasi Dokter Umum;POLI;2027;65000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Telekonsultasi Dokter Spesialis;POLI;2027;190000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Telekonsultasi Dokter Spesialis (Sub Spesialis);POLI;2027;295000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Spesialis Oncall Di IGD (Mn);POLI;2027;561000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Spesialis Oncall Di IGD (Os);POLI;2027;561000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Dokter Gigi Umum;POLI;2027;205000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Dokter Gigi Spesialis;POLI;2027;220000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Dokter Gigi Spesialis Oncall Di IGD;POLI;2027;290000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Spesialis - Poli;UMUM/NON-KELAS;2027;220000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Spesialis (Sub Spesialis & Konsultan) - Poli;UMUM/NON-KELAS;2027;345000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Umum - Poli;UMUM/NON-KELAS;2027;150000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Umum (IGD) - Poli;UMUM/NON-KELAS;2027;205000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Ahli Gizi - Poli;UMUM/NON-KELAS;2027;45000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Bidan - Poli;UMUM/NON-KELAS;2027;20000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Psikologi Per Jam - Poli;UMUM/NON-KELAS;2027;220000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Dokter Umum MCU - Poli;UMUM/NON-KELAS;2027;150000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Spesialis Oncall Di IGD - Poli;UMUM/NON-KELAS;2027;290000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Telekonsultasi Spesialis - Poli;UMUM/NON-KELAS;2027;120000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Dokter Spesialis MCU - Poli;UMUM/NON-KELAS;2027;220000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Dokter Umum - Vaksin Covid - Poli;UMUM/NON-KELAS;2027;105000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Telekonsultasi Dokter Umum - Poli;UMUM/NON-KELAS;2027;65000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Telekonsultasi Dokter Spesialis - Poli;UMUM/NON-KELAS;2027;190000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Telekonsultasi Dokter Spesialis (Sub Spesialis) - Poli;UMUM/NON-KELAS;2027;295000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Spesialis Oncall Di IGD (Mn) - Poli;UMUM/NON-KELAS;2027;561000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Spesialis Oncall Di IGD (Os) - Poli;UMUM/NON-KELAS;2027;561000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Dokter Gigi Umum - Poli;UMUM/NON-KELAS;2027;205000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Dokter Gigi Spesialis - Poli;UMUM/NON-KELAS;2027;220000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF JASA VISIT/KONSULTASI DOKTER - JASA KONSUL RAWAT JALAN;Konsultasi Dokter Gigi Spesialis Oncall Di IGD - Poli;UMUM/NON-KELAS;2027;290000
 Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DOKTER UMUM IGD DAN BANGSAL;Aff Cdl;UMUM/NON-KELAS;2027;235000
 Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DOKTER UMUM IGD DAN BANGSAL;Aff Cvc;UMUM/NON-KELAS;2027;235000
 Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DOKTER UMUM IGD DAN BANGSAL;Aff Drain;UMUM/NON-KELAS;2027;235000
@@ -1527,51 +1527,51 @@ Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN KEPERAWATAN;Pungsi Aspirasi Si
 Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN KEPERAWATAN;Jasa Paramedis OK;UMUM/NON-KELAS;2027;260000
 Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN KEPERAWATAN;Memandikan Pasien (Extra);UMUM/NON-KELAS;2027;135000
 Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN KEPERAWATAN;Genital Hygiene;UMUM/NON-KELAS;2027;65000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstraksi Dan Pasang IUD;JASA DOKTER OBSGYN;2027;1625000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstraksi Dan Pasang IUD;JASA DOKTER ANESTHESI;2027;537000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstraksi Dan Pasang IUD;RUANG VK;2027;1190000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstraksi IUD;JASA DOKTER OBSGYN;2027;1245000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstraksi IUD;JASA DOKTER ANESTHESI;2027;411000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstraksi IUD;RUANG VK;2027;910000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hidrotubasi/ Chromotubasi;JASA DOKTER OBSGYN;2027;1165000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hidrotubasi/ Chromotubasi;JASA DOKTER ANESTHESI;2027;385000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hidrotubasi/ Chromotubasi;RUANG VK;2027;860000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Himenektomi;JASA DOKTER OBSGYN;2027;1335000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Himenektomi;JASA DOKTER ANESTHESI;2027;441000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Himenektomi;RUANG VK;2027;980000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Manual Plasenta;JASA DOKTER OBSGYN;2027;1380000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Manual Plasenta;JASA DOKTER ANESTHESI;2027;456000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Manual Plasenta;RUANG VK;2027;1170000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Pasang IUD;JASA DOKTER OBSGYN;2027;1245000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Pasang IUD;JASA DOKTER ANESTHESI;2027;411000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Pasang IUD;RUANG VK;2027;910000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Repair Laserasi Persalinan;JASA DOKTER OBSGYN;2027;1595000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Repair Laserasi Persalinan;JASA DOKTER ANESTHESI;2027;527000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Repair Laserasi Persalinan;RUANG VK;2027;1170000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hecting Laserasi Vagina Atau Perineum;JASA DOKTER OBSGYN;2027;2065000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hecting Laserasi Vagina Atau Perineum;JASA DOKTER ANESTHESI;2027;682000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hecting Laserasi Vagina Atau Perineum;RUANG VK;2027;1170000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hecting Ruptur Portio;JASA DOKTER OBSGYN;2027;1595000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hecting Ruptur Portio;JASA DOKTER ANESTHESI;2027;527000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hecting Ruptur Portio;RUANG VK;2027;1170000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Insisi Kista Bartholini;JASA DOKTER OBSGYN;2027;1595000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Insisi Kista Bartholini;JASA DOKTER ANESTHESI;2027;527000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Insisi Kista Bartholini;RUANG VK;2027;1170000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Kauterisasi;JASA DOKTER OBSGYN;2027;1165000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Kauterisasi;JASA DOKTER ANESTHESI;2027;385000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Kauterisasi;RUANG VK;2027;860000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Eksisi Granulasi;JASA DOKTER OBSGYN;2027;1595000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Eksisi Granulasi;JASA DOKTER ANESTHESI;2027;527000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Eksisi Granulasi;RUANG VK;2027;1170000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstirpasi Myom Geburt;JASA DOKTER OBSGYN;2027;1595000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstirpasi Myom Geburt;JASA DOKTER ANESTHESI;2027;527000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstirpasi Myom Geburt;RUANG VK;2027;1170000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Evakuasi Hematoma Vulva;JASA DOKTER OBSGYN;2027;1595000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Evakuasi Hematoma Vulva;JASA DOKTER ANESTHESI;2027;527000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Evakuasi Hematoma Vulva;RUANG VK;2027;1170000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Laminaria;JASA DOKTER OBSGYN;2027;1625000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Laminaria;JASA DOKTER ANESTHESI;2027;537000
-Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Laminaria;RUANG VK;2027;1190000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstraksi Dan Pasang IUD - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;1625000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstraksi Dan Pasang IUD - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;537000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstraksi Dan Pasang IUD - Ruang VK;UMUM/NON-KELAS;2027;1190000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstraksi IUD - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;1245000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstraksi IUD - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;411000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstraksi IUD - Ruang VK;UMUM/NON-KELAS;2027;910000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hidrotubasi/ Chromotubasi - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;1165000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hidrotubasi/ Chromotubasi - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;385000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hidrotubasi/ Chromotubasi - Ruang VK;UMUM/NON-KELAS;2027;860000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Himenektomi - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;1335000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Himenektomi - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;441000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Himenektomi - Ruang VK;UMUM/NON-KELAS;2027;980000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Manual Plasenta - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;1380000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Manual Plasenta - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;456000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Manual Plasenta - Ruang VK;UMUM/NON-KELAS;2027;1170000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Pasang IUD - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;1245000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Pasang IUD - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;411000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Pasang IUD - Ruang VK;UMUM/NON-KELAS;2027;910000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Repair Laserasi Persalinan - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;1595000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Repair Laserasi Persalinan - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;527000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Repair Laserasi Persalinan - Ruang VK;UMUM/NON-KELAS;2027;1170000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hecting Laserasi Vagina Atau Perineum - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;2065000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hecting Laserasi Vagina Atau Perineum - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;682000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hecting Laserasi Vagina Atau Perineum - Ruang VK;UMUM/NON-KELAS;2027;1170000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hecting Ruptur Portio - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;1595000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hecting Ruptur Portio - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;527000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Hecting Ruptur Portio - Ruang VK;UMUM/NON-KELAS;2027;1170000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Insisi Kista Bartholini - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;1595000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Insisi Kista Bartholini - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;527000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Insisi Kista Bartholini - Ruang VK;UMUM/NON-KELAS;2027;1170000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Kauterisasi - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;1165000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Kauterisasi - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;385000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Kauterisasi - Ruang VK;UMUM/NON-KELAS;2027;860000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Eksisi Granulasi - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;1595000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Eksisi Granulasi - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;527000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Eksisi Granulasi - Ruang VK;UMUM/NON-KELAS;2027;1170000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstirpasi Myom Geburt - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;1595000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstirpasi Myom Geburt - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;527000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Ekstirpasi Myom Geburt - Ruang VK;UMUM/NON-KELAS;2027;1170000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Evakuasi Hematoma Vulva - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;1595000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Evakuasi Hematoma Vulva - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;527000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Evakuasi Hematoma Vulva - Ruang VK;UMUM/NON-KELAS;2027;1170000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Laminaria - Jasa Dokter Obsgyn;UMUM/NON-KELAS;2027;1625000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Laminaria - Jasa Dokter Anesthesi;UMUM/NON-KELAS;2027;537000
+Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN DI RUANG VK;Laminaria - Ruang VK;UMUM/NON-KELAS;2027;1190000
 Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN LAIN DI VK;Tindik Bayi;UMUM/NON-KELAS;2027;120000
 Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN LAIN DI VK;Senam Hamil (Setiap Hari Sabtu);UMUM/NON-KELAS;2027;60000
 Mitra Keluarga Cikarang;Group;MIKA;TARIF TINDAKAN LAIN DI VK;Senam Yoga Single (Untuk Ibu Hamil);UMUM/NON-KELAS;2027;55000
