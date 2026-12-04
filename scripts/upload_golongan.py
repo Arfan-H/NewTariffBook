@@ -1,9 +1,10 @@
-"""Upload data golongan operasi (CSV) ke project Supabase golongan.
+r"""Upload data golongan operasi (CSV) ke project Supabase golongan.
 
-    cd scripts
+    cd "C:\Users\HTL\Desktop\db_buku_tarif_phase 5"     # folder script + .env + folder CSV
     python upload_golongan.py buku_golongan_rs_a.csv [buku_golongan_rs_b.csv ...] --dry-run
     python upload_golongan.py buku_golongan_rs_a.csv [buku_golongan_rs_b.csv ...]
-    python upload_golongan.py "../csv/db ready - penggolongan"     # semua CSV di folder
+    python upload_golongan.py --dry-run       # semua CSV di folder "db ready - penggolongan"
+    python upload_golongan.py
 
 CSV boleh dipisah koma atau titik koma (dideteksi dari baris header).
 
@@ -26,7 +27,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-from upload_tarif import Progress, csv_delimiter, expand_paths, load_env
+from upload_tarif import GOLONGAN_DIR, Progress, csv_delimiter, expand_paths, load_env
 
 BATCH_SIZE = 500
 UNIQUE_COLS = ""
@@ -59,7 +60,8 @@ def read_rows(paths: list) -> list:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Upload golongan operasi ke Supabase")
-    parser.add_argument("csv", nargs="+")
+    parser.add_argument("csv", nargs="*", default=[str(GOLONGAN_DIR)],
+                        help="file CSV, folder, atau pola glob (default: folder 'db ready - penggolongan')")
     parser.add_argument("--dry-run", action="store_true", help="tampilkan rencana saja, tanpa menulis")
     args = parser.parse_args()
 

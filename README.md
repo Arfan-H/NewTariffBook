@@ -59,28 +59,31 @@ Kolom: `service_code | kategori_harga | nama_layanan | golongan | kelas_kamar | 
 - `rumah_sakit` mengikuti daftar nama master; `nama_group`: Primaya, Siloam, Mayapada, Eka, Premier; `tahun` 2026.
 
 ## Upload & hapus di Supabase (`scripts/`)
-Kredensial di `scripts/.env` (tidak di-commit): `SHARDS`, `SHARD_<n>_URL`, `SHARD_<n>_SERVICE_KEY`,
-`GOLONGAN_URL`, `GOLONGAN_SERVICE_KEY`.
+Salin isi `scripts/` (`upload_tarif.py`, `upload_golongan.py`, `hapus_tarif.py`, `hapus_upload.py`)
+ke satu folder bersama `.env` dan folder `db ready - tarif` & `db ready - penggolongan`
+(isi `csv/`), mis.:
+
+```
+db_buku_tarif_phase 5\
+  .env  upload_tarif.py  upload_golongan.py  hapus_tarif.py  hapus_upload.py
+  db ready - tarif\*.csv
+  db ready - penggolongan\*.csv
+```
+Kredensial di `.env`: `SHARDS`, `SHARD_<n>_URL`, `SHARD_<n>_SERVICE_KEY`, `GOLONGAN_URL`,
+`GOLONGAN_SERVICE_KEY`. Tanpa argumen path, script memakai kedua folder itu.
 
 ```bash
-cd scripts
-python upload_tarif.py "../csv/db ready - tarif" --dry-run          # lalu tanpa --dry-run
-python upload_golongan.py "../csv/db ready - penggolongan" --dry-run
-# hapus / revert sesuai RS + tahun di CSV (semua shard dicek); tanpa --execute = cek saja
-python hapus_upload.py --tarif "../csv/db ready - tarif" --golongan "../csv/db ready - penggolongan"
-python hapus_upload.py --tarif "../csv/db ready - tarif" --golongan "../csv/db ready - penggolongan" --execute
+python hapus_tarif.py --cek              # tarif_v2 vs CSV: OK / BERMASALAH / TIDAK ADA (semua shard)
+python hapus_tarif.py --cek --execute    # hapus hanya RS + tahun yang BERMASALAH
+python hapus_tarif.py --rs "Mayapada Hospital Bandung" --tahun 2026 [--execute]   # manual per RS
+python upload_tarif.py --dry-run         # lalu: python upload_tarif.py
+python upload_golongan.py --dry-run      # lalu: python upload_golongan.py
+python hapus_upload.py --tarif --golongan [--execute]   # hapus semua RS + tahun di CSV (tarif & golongan)
 ```
-Khusus tarif per RS (`hapus_tarif.py`, semua shard dicek):
-```bash
-python hapus_tarif.py --cek "../csv/db ready - tarif"            # banding database vs CSV: OK / BERMASALAH / TIDAK ADA
-python hapus_tarif.py --cek "../csv/db ready - tarif" --execute  # hapus hanya RS + tahun yang BERMASALAH
-python hapus_tarif.py --rs "Mayapada Hospital Bandung" --tahun 2026 [--execute]   # manual per nama RS
-```
-`upload_*.py` membaca CSV `;` maupun `,` dan menerima file, folder, atau pola glob.
-`hapus_upload.py` menghapus `tarif_v2` (RS + tahun di CSV; tahun lain tidak disentuh), filter
-`layanan_ref` / `kategori_ref` / `kelas_kamar_ref` yang hanya dipakai data itu, RS di
-`rumah_sakit_ref` & `rumahsakit` bila sudah tanpa data, lalu `refresh_filters()`; dan
-`golongan_operasi` untuk RS di CSV golongan.
+`upload_*.py` membaca CSV `;` maupun `,`, dan menerima file, folder, atau pola glob.
+Yang dihapus: baris `tarif_v2` RS + tahun itu (tahun lain tidak disentuh), filter
+`layanan_ref` / `kategori_ref` / `kelas_kamar_ref` yang tidak dipakai lagi, RS di
+`rumah_sakit_ref` & `rumahsakit` bila sudah tanpa data, lalu `refresh_filters()`.
 
 ## Parser yang dipakai
 

@@ -1,10 +1,10 @@
-"""Upload data tarif dari CSV atau Excel (.xlsx, sheet pertama) ke shard Supabase yang tepat.
+r"""Upload data tarif dari CSV atau Excel (.xlsx, sheet pertama) ke shard Supabase yang tepat.
 
-    cd scripts
+    cd "C:\Users\HTL\Desktop\db_buku_tarif_phase 5"     # folder script + .env + folder CSV
     pip install supabase pandas
-    python upload_tarif.py data_tarif_baru.csv --dry-run   # cek dulu: RS mana ke shard mana
-    python upload_tarif.py data_tarif_baru.csv
-    python upload_tarif.py "../csv/db ready - tarif"            # semua CSV di folder
+    python upload_tarif.py --dry-run          # cek dulu: RS mana ke shard mana
+    python upload_tarif.py                    # semua CSV di folder "db ready - tarif"
+    python upload_tarif.py "db ready - tarif\2026_Eka Hospital Pluit_normalized_notDuplicate.csv"
 
 CSV boleh dipisah koma atau titik koma (dideteksi dari baris header). Bisa beberapa
 file / folder sekaligus.
@@ -79,11 +79,19 @@ def shard_config() -> dict:
     return config
 
 
+HERE = Path(__file__).resolve().parent
+TARIF_DIR = HERE / "db ready - tarif"              # folder CSV di sebelah script ini
+GOLONGAN_DIR = HERE / "db ready - penggolongan"
+
+
 def expand_paths(paths: list) -> list:
     """File, folder (semua *.csv/*.xlsx di dalamnya) atau pola glob (Windows tidak
-    meng-expand '*' sendiri) -> daftar file."""
+    meng-expand '*' sendiri) -> daftar file. Path relatif yang tidak ada di folder kerja
+    dicari juga di folder script ini."""
     out = []
-    for p in paths:
+    for p in map(str, paths):
+        if not Path(p).exists() and not Path(p).is_absolute() and (HERE / p).exists():
+            p = str(HERE / p)
         if Path(p).is_dir():
             out += sorted(str(x) for x in Path(p).iterdir() if x.suffix.lower() in (".csv", ".xlsx", ".xls"))
         elif any(ch in p for ch in "*?["):
@@ -331,8 +339,8 @@ def fetch_stats(clients: dict) -> dict:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Upload data tarif ke shard Supabase")
-    parser.add_argument("csv", nargs="*", default=["data_tarif_baru.csv"],
-                        help="file CSV/Excel, folder, atau pola glob (boleh lebih dari satu)")
+    parser.add_argument("csv", nargs="*", default=[str(TARIF_DIR)],
+                        help="file CSV/Excel, folder, atau pola glob (default: folder 'db ready - tarif')")
     parser.add_argument("--dry-run", action="store_true", help="tampilkan rencana saja, tanpa menulis")
     args = parser.parse_args()
 

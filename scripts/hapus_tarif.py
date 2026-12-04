@@ -1,11 +1,12 @@
-"""Hapus data TARIF (tarif_v2) per rumah sakit + tahun, di shard mana pun datanya berada.
+r"""Hapus data TARIF (tarif_v2) per rumah sakit + tahun, di shard mana pun datanya berada.
 
 Dua cara memilih RS:
 
   A. Otomatis — hanya RS + tahun yang BERMASALAH (mis. ter-upload dari CSV yang
      datanya berisi koma sehingga kolomnya bergeser / barisnya hilang):
-        python hapus_tarif.py --cek "../csv/db ready - tarif"             # bandingkan saja
-        python hapus_tarif.py --cek "../csv/db ready - tarif" --execute   # hapus yang bermasalah
+        python hapus_tarif.py --cek                # bandingkan dengan folder "db ready - tarif"
+        python hapus_tarif.py --cek --execute      # hapus yang bermasalah
+        (--cek boleh diberi file/folder lain: --cek "db ready - tarif\2026_Eka ... .csv")
      Isi tarif_v2 tiap RS + tahun dibandingkan dengan CSV acuan (yang sudah benar):
        OK          jumlah baris sama dan semua baris (kategori, layanan, kelas, tarif) ada di CSV
        BERMASALAH  jumlah baris beda, atau ada baris di database yang tidak ada di CSV
@@ -21,7 +22,8 @@ Tanpa --execute tidak ada yang dihapus. Dengan --execute diminta mengetik HAPUS.
 Yang dihapus per shard (sama dengan hapus_upload.py): baris tarif_v2 RS + tahun itu,
 filter layanan/kategori/kelas yang tidak dipakai lagi, RS di rumah_sakit_ref & rumahsakit
 bila sudah tanpa data, lalu refresh_filters(). Setelah itu upload ulang dengan
-    python upload_tarif.py "../csv/db ready - tarif"
+    python upload_tarif.py
+Folder kerja: tempat script ini, .env, dan folder "db ready - tarif" berada.
 """
 import argparse
 import re
@@ -31,8 +33,141 @@ from pathlib import Path
 
 from postgrest.exceptions import APIError
 
-from hapus_upload import ID_CHUNK, count, execute_tarif, fetch_all
-from upload_tarif import expand_paths, fmt_int, load_env, read_table, shard_config
+from postgrest.types import ReturnMethod
+
+from upload_tarif import TARIF_DIR, expand_paths, fmt_int, load_env, read_table, shard_config
+
+PAGE = 1000          # PostgREST mengembalikan paling banyak 1000 baris per request
+ID_CHUNK = 200       # jumlah id per filter in.(...) supaya URL tidak terlalu panjang
+REF_TABLES = {"kategori_ref": "kategori_id", "kelas_kamar_ref": "kelas_kamar_id",
+              "layanan_ref": "layanan_id"}
+
+
+# ── helper query ─────────────────────────────────────────────────────────────
+def count(db, table: str, **eq) -> int:
+    q = db.table(table).select("*", count="exact", head=True)
+    for k, v in eq.items():
+        q = q.eq(k, v)
+    return q.execute().count or 0
+
+
+def fetch_all(db, table: str, columns: str, **eq) -> list:
+    """Semua baris (per 1000) yang cocok dengan filter eq, urut id."""
+    out, start = [], 0
+    while True:
+        q = db.table(table).select(columns)
+        for k, v in eq.items():
+            q = q.eq(k, v)
+        rows = q.order("id").range(start, start + PAGE - 1).execute().data
+        out += rows
+        if len(rows) < PAGE:
+            return out
+        start += PAGE
+
+
+def delete_eq(db, table: str, **eq) -> None:
+    q = db.table(table).delete(returning=ReturnMethod.minimal)
+    for k, v in eq.items():
+        q = q.eq(k, v)
+    q.execute()
+
+
+def delete_ids(db, table: str, ids: list, bar=None) -> list:
+    """Hapus per potongan id. Return id yang gagal (mis. masih dipakai tabel lain lewat FK)."""
+    failed = []
+    for i in range(0, len(ids), ID_CHUNK):
+        chunk = ids[i:i + ID_CHUNK]
+        try:
+            db.table(table).delete(returning=ReturnMethod.minimal).in_("id", chunk).execute()
+        except APIError:
+            for one in chunk:                       # cari id yang bermasalah satu per satu
+                try:
+                    db.table(table).delete(returning=ReturnMethod.minimal).eq("id", one).execute()
+                except APIError as e1:
+                    failed.append((one, e1.message))
+        if bar:
+            bar.add(len(chunk))
+    return failed
+
+
+def delete_tarif_rows(db, rs_id: int, tahun: int) -> dict:
+    """Hapus baris satu RS + tahun; return id filter yang dipakai baris itu."""
+    used = {col: set() for col in REF_TABLES.values()}
+    for r in fetch_all(db, "tarif_v2", "id," + ",".join(used), rumah_sakit_id=rs_id, tahun=tahun):
+        for col in used:
+            if r[col] is not None:
+                used[col].add(r[col])
+    try:
+        delete_eq(db, "tarif_v2", rumah_sakit_id=rs_id, tahun=tahun)           # satu statement
+    except APIError as err:
+        # terlalu besar untuk satu statement (timeout) -> per kategori
+        print(f"    satu kali hapus gagal ({err.message}); dihapus per kategori...")
+        for k in sorted(used["kategori_id"]):
+            delete_eq(db, "tarif_v2", rumah_sakit_id=rs_id, tahun=tahun, kategori_id=k)
+        if count(db, "tarif_v2", rumah_sakit_id=rs_id, tahun=tahun):          # kategori kosong (NULL)
+            ids = [r["id"] for r in fetch_all(db, "tarif_v2", "id", rumah_sakit_id=rs_id, tahun=tahun)]
+            delete_ids(db, "tarif_v2", ids)
+    left = count(db, "tarif_v2", rumah_sakit_id=rs_id, tahun=tahun)
+    if left:
+        sys.exit(f"    masih tersisa {left} baris, berhenti. Jalankan ulang script ini.")
+    return used
+
+
+def orphan_ids(db, table: str, candidates: set) -> list:
+    """Id di `table` yang sudah tidak dipakai tarif_v2 sama sekali."""
+    out, cand = [], sorted(candidates)
+    for i in range(0, len(cand), ID_CHUNK):
+        chunk = cand[i:i + ID_CHUNK]
+        rows = (db.table(table).select("id,tarif_v2(id)").in_("id", chunk)
+                .limit(1, foreign_table="tarif_v2").execute().data)
+        out += [r["id"] for r in rows if not r["tarif_v2"]]
+    return out
+
+
+def execute_tarif(clients: dict, plan: list) -> None:
+    by_shard = defaultdict(list)
+    for p in plan:
+        by_shard[p[0]].append(p)
+    for sid, items in by_shard.items():
+        db = clients[sid]
+        print(f"\nshard {sid}:")
+        used = {col: set() for col in REF_TABLES.values()}
+        for _, rs, rs_id, tahun, n, _ in items:
+            print(f"  hapus {fmt_int(n)} baris  {rs}  tahun {tahun}")
+            for col, ids in delete_tarif_rows(db, rs_id, tahun).items():
+                used[col] |= ids
+
+        print("  filter yang tidak dipakai lagi:")
+        for table, col in REF_TABLES.items():
+            try:
+                orphans = orphan_ids(db, table, used[col])
+            except APIError as err:
+                print(f"    {table}: dilewati, tidak bisa dicek ({err.message})")
+                continue
+            failed = delete_ids(db, table, orphans)
+            print(f"    {table}: {fmt_int(len(orphans) - len(failed))} dihapus "
+                  f"(dari {fmt_int(len(used[col]))} yang dipakai RS ini)")
+            for fid, msg in failed[:5]:
+                print(f"      id {fid} tidak bisa dihapus (masih dipakai tabel lain?): {msg}")
+
+        for rs_id, rs in sorted({(p[2], p[1]) for p in items}):
+            if count(db, "tarif_v2", rumah_sakit_id=rs_id):
+                continue                                   # masih ada data tahun lain
+            for table, col, val in (("rumah_sakit_ref", "id", rs_id), ("rumahsakit", "rumah_sakit", rs)):
+                try:
+                    delete_eq(db, table, **{col: val})
+                    print(f"  {table}: '{rs}' dihapus")
+                except APIError as err:
+                    print(f"  {table}: '{rs}' tidak bisa dihapus ({err.message})")
+
+        try:
+            db.rpc("refresh_filters").execute()
+            print("  refresh_filters: ok")
+        except APIError as err:
+            print(f"  refresh_filters GAGAL ({err.message}); jalankan  select refresh_filters();  "
+                  f"di SQL Editor shard {sid}.")
+
+
 
 
 def norm(v) -> str:
@@ -65,7 +200,7 @@ def read_csv_rows(paths: list) -> dict:
         for r in df[need].itertuples(index=False):
             out[(str(r.rumah_sakit).strip(), int(r.tahun))][
                 row_key(r.kategori_harga, r.nama_layanan, r.kelas_kamar, r.tarif)] += 1
-        print(f"  {path}: {fmt_int(len(df))} baris")
+        print(f"  {Path(path).name}: {fmt_int(len(df))} baris")
     return dict(out)
 
 
@@ -172,7 +307,8 @@ def plan_manual(clients: dict, rs_names: list, tahun) -> list:
 def main() -> None:
     ap = argparse.ArgumentParser(description="Hapus tarif per RS + tahun di semua shard")
     g = ap.add_mutually_exclusive_group(required=True)
-    g.add_argument("--cek", nargs="+", metavar="CSV", help="CSV acuan: hapus RS + tahun yang beda dengan CSV")
+    g.add_argument("--cek", nargs="*", metavar="CSV",
+                   help="CSV acuan (default: folder 'db ready - tarif'): hapus RS + tahun yang beda dengan CSV")
     g.add_argument("--rs", nargs="+", metavar="NAMA", help="nama RS yang dihapus")
     ap.add_argument("--tahun", type=int, help="hanya tahun ini (untuk --rs; default semua tahun)")
     ap.add_argument("--execute", action="store_true", help="benar-benar menghapus (tanpa ini: cek saja)")
@@ -182,9 +318,9 @@ def main() -> None:
     from supabase import create_client
     clients = {sid: create_client(url, key) for sid, (url, key) in shard_config().items()}
 
-    if args.cek:
+    if args.cek is not None:
         print("CSV acuan:")
-        plan = plan_cek(clients, read_csv_rows(args.cek))
+        plan = plan_cek(clients, read_csv_rows(args.cek or [str(TARIF_DIR)]))
     else:
         plan = plan_manual(clients, [re.sub(r"\s+", " ", n).strip() for n in args.rs], args.tahun)
 
@@ -202,7 +338,7 @@ def main() -> None:
         execute_tarif(clients, plan)
     except APIError as err:
         sys.exit(f"Gagal: {err.message}. Jalankan ulang script ini; baris yang sudah terhapus tidak dihapus dua kali.")
-    print("\nSelesai. Upload ulang dengan:  python upload_tarif.py \"../csv/db ready - tarif\"")
+    print("\nSelesai. Upload ulang dengan:  python upload_tarif.py --dry-run  lalu  python upload_tarif.py")
 
 
 if __name__ == "__main__":
