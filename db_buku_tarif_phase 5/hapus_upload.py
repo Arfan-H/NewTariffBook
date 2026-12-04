@@ -27,9 +27,10 @@ Yang dihapus:
 Kredensial sama dengan upload_tarif.py / upload_golongan.py (.env di folder yang sama).
 """
 import argparse
+import difflib
 import os
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 from postgrest.exceptions import APIError
@@ -94,8 +95,33 @@ def golongan_has_tahun(db) -> bool:
         return False
 
 
+def golongan_rs_names(db) -> list:
+    """Nama RS yang ada di golongan_operasi (dari shard_stats; kalau gagal: daftar kosong)."""
+    try:
+        return [h["rumah_sakit"] for h in db.rpc("shard_stats").execute().data["hospitals"]]
+    except (APIError, KeyError, TypeError):
+        return []
+
+
+def explain_missing(db, rs: str, has_tahun: bool, names: list) -> None:
+    """RS + tahun tidak ditemukan: tunjukkan apakah RS-nya ada dengan tahun lain/kosong,
+    atau nama RS mirip yang ada di database."""
+    total = count(db, "golongan_operasi", rumah_sakit=rs)
+    if total and has_tahun:
+        per = Counter(r.get("tahun") for r in fetch_all(db, "golongan_operasi", "id,tahun", rumah_sakit=rs))
+        print(f"      RS ini ada {fmt_int(total)} baris dengan tahun lain: "
+              + ", ".join(f"{'kosong' if t is None else t}: {fmt_int(n)}" for t, n in sorted(per.items(), key=str)))
+        return
+    close = difflib.get_close_matches(rs, names, n=3, cutoff=0.8)
+    if close:
+        print(f"      nama mirip di database: {', '.join(repr(c) for c in close)}")
+    else:
+        print("      belum pernah ter-upload (nama RS ini tidak ada di golongan_operasi)")
+
+
 def plan_golongan(db, targets: dict) -> list:
     has_tahun = golongan_has_tahun(db)
+    names = golongan_rs_names(db)
     plan = []
     print("\nRencana GOLONGAN (golongan_operasi):")
     if not has_tahun:
@@ -107,6 +133,8 @@ def plan_golongan(db, targets: dict) -> list:
             n = count(db, "golongan_operasi", **eq)
             print(f"  {fmt_int(n):>8} baris  {rs}" + (f"  tahun {tahun}" if tahun else "")
                   + ("" if n else "  (tidak ditemukan)"))
+            if not n:
+                explain_missing(db, rs, has_tahun, names)
             if n:
                 plan.append((rs, eq, n))
     return plan

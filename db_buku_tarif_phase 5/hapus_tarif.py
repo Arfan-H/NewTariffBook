@@ -26,6 +26,7 @@ bila sudah tanpa data, lalu refresh_filters(). Setelah itu upload ulang dengan
 Folder kerja: tempat script ini, .env, dan folder "db ready - tarif" berada.
 """
 import argparse
+import difflib
 import re
 import glob
 import sys
@@ -288,11 +289,16 @@ def plan_cek(clients: dict, csv_rows: dict) -> list:
     for sid, rs, rs_id, total in found:
         where[rs].append((sid, rs_id, total))
     plan = []
+    all_names = sorted({r["nama"] for db in clients.values()
+                        for r in fetch_all(db, "rumah_sakit_ref", "id,nama")})
     print("\nHasil perbandingan database vs CSV:")
     for (rs, tahun), want in sorted(csv_rows.items()):
         n_csv = sum(want.values())
         if not where.get(rs):
             print(f"  TIDAK ADA   {rs}  tahun {tahun}  (CSV {fmt_int(n_csv)} baris)")
+            close = difflib.get_close_matches(rs, all_names, n=3, cutoff=0.8)
+            print(f"      nama mirip di database: {', '.join(map(repr, close))}" if close
+                  else "      belum pernah ter-upload (nama RS ini tidak ada di shard mana pun)")
             continue
         for sid, rs_id, total in where[rs]:
             db = clients[sid]
@@ -301,6 +307,9 @@ def plan_cek(clients: dict, csv_rows: dict) -> list:
             n_db = sum(got.values())
             if not n_db:
                 print(f"  TIDAK ADA   {rs}  tahun {tahun}  shard {sid}  (CSV {fmt_int(n_csv)} baris)")
+                other = years_in_db(db, rs_id)
+                if other:
+                    print(f"      RS ini ada di shard {sid} untuk tahun {', '.join(map(str, other))}")
                 continue
             extra = got - want                      # ada di database, tidak ada di CSV
             missing = want - got                    # ada di CSV, tidak ada di database
