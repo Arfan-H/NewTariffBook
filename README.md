@@ -58,6 +58,24 @@ Kolom: `service_code | kategori_harga | nama_layanan | golongan | kelas_kamar | 
 - Tambahan mapping kelas: `TARIF (RP)`, `TARIF (RP) PERHARI`, `TARIF (RP) PER 1 X PERTEMUAN`, `JUMLAH (RP)`, `HARGA (RP)` → `UMUM/NON-KELAS`.
 - `rumah_sakit` mengikuti daftar nama master; `nama_group`: Primaya, Siloam, Mayapada, Eka, Premier; `tahun` 2026.
 
+## Upload & hapus di Supabase (`scripts/`)
+Kredensial di `scripts/.env` (tidak di-commit): `SHARDS`, `SHARD_<n>_URL`, `SHARD_<n>_SERVICE_KEY`,
+`GOLONGAN_URL`, `GOLONGAN_SERVICE_KEY`.
+
+```bash
+cd scripts
+python upload_tarif.py "../csv/db ready - tarif" --dry-run          # lalu tanpa --dry-run
+python upload_golongan.py "../csv/db ready - penggolongan" --dry-run
+# hapus / revert sesuai RS + tahun di CSV (semua shard dicek); tanpa --execute = cek saja
+python hapus_upload.py --tarif "../csv/db ready - tarif" --golongan "../csv/db ready - penggolongan"
+python hapus_upload.py --tarif "../csv/db ready - tarif" --golongan "../csv/db ready - penggolongan" --execute
+```
+`upload_*.py` membaca CSV `;` maupun `,` dan menerima file, folder, atau pola glob.
+`hapus_upload.py` menghapus `tarif_v2` (RS + tahun di CSV; tahun lain tidak disentuh), filter
+`layanan_ref` / `kategori_ref` / `kelas_kamar_ref` yang hanya dipakai data itu, RS di
+`rumah_sakit_ref` & `rumahsakit` bila sudah tanpa data, lalu `refresh_filters()`; dan
+`golongan_operasi` untuk RS di CSV golongan.
+
 ## Parser yang dipakai
 
 | RS | PDF | Parser | Harga terbaca / harga terlihat di PDF |
