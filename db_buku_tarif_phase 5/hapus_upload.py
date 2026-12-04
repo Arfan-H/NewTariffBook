@@ -34,8 +34,9 @@ from pathlib import Path
 
 from postgrest.exceptions import APIError
 
-from hapus_tarif import count, delete_eq, delete_ids, execute_tarif, fetch_all
-from upload_tarif import GOLONGAN_DIR, TARIF_DIR, expand_paths, fmt_int, load_env, read_table, shard_config
+from hapus_tarif import (GOLONGAN_DIR, TARIF_DIR, count, delete_eq, delete_ids, execute_tarif,
+                         expand_paths, fetch_all, read_table)
+from upload_tarif import fmt_int, load_env, shard_config
 
 
 

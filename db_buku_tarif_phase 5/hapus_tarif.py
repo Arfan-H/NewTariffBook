@@ -27,15 +27,50 @@ Folder kerja: tempat script ini, .env, dan folder "db ready - tarif" berada.
 """
 import argparse
 import re
+import glob
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
+import pandas as pd
 from postgrest.exceptions import APIError
-
 from postgrest.types import ReturnMethod
 
-from upload_tarif import TARIF_DIR, expand_paths, fmt_int, load_env, read_table, shard_config
+# hanya fungsi yang juga ada di upload_tarif.py versi lama, supaya script ini tetap jalan
+# walaupun upload_tarif.py di folder ini belum diganti
+from upload_tarif import fmt_int, load_env, shard_config
+
+HERE = Path(__file__).resolve().parent
+TARIF_DIR = HERE / "db ready - tarif"              # folder CSV di sebelah script ini
+GOLONGAN_DIR = HERE / "db ready - penggolongan"
+
+
+def expand_paths(paths: list) -> list:
+    """File, folder (semua *.csv/*.xlsx di dalamnya) atau pola glob -> daftar file.
+    Path relatif yang tidak ada di folder kerja dicari juga di folder script ini."""
+    out = []
+    for p in map(str, paths):
+        if not Path(p).exists() and not Path(p).is_absolute() and (HERE / p).exists():
+            p = str(HERE / p)
+        if Path(p).is_dir():
+            out += sorted(str(x) for x in Path(p).iterdir() if x.suffix.lower() in (".csv", ".xlsx", ".xls"))
+        elif any(ch in p for ch in "*?["):
+            out += sorted(glob.glob(p))
+        else:
+            out.append(p)
+    if not out:
+        sys.exit(f"Tidak ada file untuk: {', '.join(map(str, paths))}")
+    return out
+
+
+def read_table(path) -> pd.DataFrame:
+    """CSV (pemisah ';' atau ',', dilihat dari header) atau Excel (sheet pertama)."""
+    if Path(path).suffix.lower() in (".xlsx", ".xls"):
+        return pd.read_excel(path, dtype={"service_code": str})
+    with open(path, encoding="utf-8-sig") as f:
+        head = f.readline()
+    sep = ";" if head.count(";") > head.count(",") else ","
+    return pd.read_csv(path, sep=sep, encoding="utf-8-sig", dtype={"service_code": str})
 
 PAGE = 1000          # PostgREST mengembalikan paling banyak 1000 baris per request
 ID_CHUNK = 200       # jumlah id per filter in.(...) supaya URL tidak terlalu panjang
