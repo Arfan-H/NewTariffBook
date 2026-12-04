@@ -72,6 +72,9 @@ RS_INFO = {
     "2026_RS Premier Jatinegara": ("Premier", "RS Premier Jatinegara"),
 }
 
+# folder RS → nama_group bila stem tidak ada di RS_INFO (default: kata pertama nama folder)
+GROUP_BY_FOLDER = {"Mitra Keluarga": "MIKA"}
+
 DB_DIRNAME = "db ready"
 
 # ── step 0-1: awalan nomor, kategori, tarif teks, wide → long (lihat tariff_rules.py) ──
@@ -115,16 +118,19 @@ def json_to_records(items: list[dict], stats: dict, warnings: list) -> list[dict
 
 def build(json_path: Path) -> dict:
     stem = json_path.stem
-    nama_group, rumah_sakit = RS_INFO.get(stem, (json_path.parents[1].name.split()[0],
+    folder = json_path.parents[1].name
+    nama_group, rumah_sakit = RS_INFO.get(stem, (GROUP_BY_FOLDER.get(folder, folder.split()[0]),
                                                  re.sub(r"^\d{4}_", "", stem)))
+    m = re.match(r"^(\d{4})_", stem)
+    tahun = int(m.group(1)) if m else TAHUN          # tahun dari awalan nama file (MIKA: 2027_...)
     items = json.loads(json_path.read_text(encoding="utf-8"))
-    stats = {"group": nama_group, "file": json_path.name, "rumah_sakit": rumah_sakit,
+    stats = {"group": nama_group, "file": json_path.name, "rumah_sakit": rumah_sakit, "tahun": tahun,
              "baris_sumber": 0, "baris_no_tariff": 0, "sel_tarif_teks": 0,
              "item_tanpa_kolom_harga": 0, "baris_penggolongan": 0}
     warnings: list[str] = []
     records = json_to_records(items, stats, warnings)
     kelas_log: dict = {}
-    df, konflik = pl.transform(records, nama_group, rumah_sakit, TAHUN, stats, kelas_log)
+    df, konflik = pl.transform(records, nama_group, rumah_sakit, tahun, stats, kelas_log)
 
     db_dir = json_path.parent / DB_DIRNAME
     dst = db_dir / f"{stem}{pl.OUTPUT_SUFFIX}.xlsx"

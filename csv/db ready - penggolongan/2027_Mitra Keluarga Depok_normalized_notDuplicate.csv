@@ -1,0 +1,2009 @@
+﻿rumah_sakit;tahun;specialty;golongan;service_code;nama_layanan
+Mitra Keluarga Depok;2027;BEDAH ANAK;MINOR;BDAD020001;Anuskopi
+Mitra Keluarga Depok;2027;BEDAH ANAK;MINOR;BDAD020002;Eksisi Clavus Kecil/ Tunggal
+Mitra Keluarga Depok;2027;BEDAH ANAK;MINOR;BDAD020003;Eksisi Tumor Jinak Dengan Anestesi Lokal
+Mitra Keluarga Depok;2027;BEDAH ANAK;MINOR;BDAD020004;Eksisi Veruca Dengan Anestesi Lokal
+Mitra Keluarga Depok;2027;BEDAH ANAK;MINOR;BDAD020005;Insisi Abses Dengan Anestesi Lokal
+Mitra Keluarga Depok;2027;BEDAH ANAK;KECIL;BDAD010001;Drainase Abses Kecil
+Mitra Keluarga Depok;2027;BEDAH ANAK;KECIL;BDAD010002;Eksisi Tumor Jinak Kecil
+Mitra Keluarga Depok;2027;BEDAH ANAK;KECIL;BDAD010003;Eksisi Tumor Jinak Rongga Mulut
+Mitra Keluarga Depok;2027;BEDAH ANAK;KECIL;BDAD010004;Eksisi Veruca
+Mitra Keluarga Depok;2027;BEDAH ANAK;KECIL;BDAD010005;Ekstraksi Kuku
+Mitra Keluarga Depok;2027;BEDAH ANAK;KECIL;BDAD010007;Pungsi Pleura - Torakosentesis
+Mitra Keluarga Depok;2027;BEDAH ANAK;KECIL;BDAD010008;Roserplasty
+Mitra Keluarga Depok;2027;BEDAH ANAK;KECIL;BDAD010010;Dilatasi/ Buginasi
+Mitra Keluarga Depok;2027;BEDAH ANAK;KECIL;BDAD010011;Eksisi Burcitis
+Mitra Keluarga Depok;2027;BEDAH ANAK;KECIL;BDAD010013;Ekstirpasi Kista Ateroma Tunggal
+Mitra Keluarga Depok;2027;BEDAH ANAK;KECIL;BDAD010177;Insisi Tongue Tie
+Mitra Keluarga Depok;2027;BEDAH ANAK;KECIL;BDAD010206;Skleroterapi
+Mitra Keluarga Depok;2027;BEDAH ANAK;KECIL;BDAD010211;Eksisi Clavus Kecil/ Tunggal
+Mitra Keluarga Depok;2027;BEDAH ANAK;KECIL;BDAD010227;Evakuasi Fecaloma Dengan General Anastesi
+Mitra Keluarga Depok;2027;BEDAH ANAK;KECIL;;Biopsi Rambut
+Mitra Keluarga Depok;2027;BEDAH ANAK;KECIL;;Injeksi Steroid Jaringan Lunak
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010009;Sirkumsisi/ Dorsumsisi
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010012;Meatotomi Uretha
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010015;Appendektomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010016;Biopsi Eksisi
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010017;Biopsi Kgb
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010018;Debridement
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010019;Drainase Abses Besar
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010020;Drainase Abses Perianal
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010021;Eksisi Fam Single
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010022;Eksisi Ganglion
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010024;Eksisi Hemangioma
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010025;Eksisi Limfangioma
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010026;Eksisi Mamma Aberans 1 Sisi
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010027;Eksisi Tumor Jinak Sedang
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010028;Eksisi Tumor Jinak Multiple Kecil
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010030;Eksplorasi Luka
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010031;Hidrokelektomi Per Skrotal
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010032;Left Lateral Anal Sphincterotomy
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010033;Ligasi Tinggi
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010034;Pasang Tenckhoff Kateter
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010035;Pasang Thoraks Drain/ Wsd 2 Sisi
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010036;Repair Hernia Inguinal 1 Sisi + Ligasi Tinggi
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010037;Skin Graft Kecil
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010038;Trakeostomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010039;Trombektomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010040;Vena Seksi
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010041;Cimino Shunt
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010044;Polydactily
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010162;Eksisi Granuloma Umbilical
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010183;Marsupialisasi
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010195;Release Sinekhia Vulva
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010238;Biopsi Rektum Whole Layer
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010274;Peripherally Inserted Central Catheter (Picc)
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010283;Debridement Luka Kecil
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010284;Debridement Luka Sedang
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;BDAD010294;Insisi Hymen Imperforatus
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;;Biopsi Rambut Dengan Anestesi
+Mitra Keluarga Depok;2027;BEDAH ANAK;SEDANG 1;;Release Kontraktur
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010006;Pasang Thorax Drain/ Wsd 1 Sisi
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010014;Anal Fistulektomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010023;Eksisi Ginekomasti 1 Sisi
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010029;Eksplorasi Dan Ekstraksi Corpus Alienum
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010042;Cytostomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010043;Cytoscopi
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010045;Sectio Alta
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010047;Subxiphoid Pericardiostomy
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010048;Subxiphoid Pericardial Window
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010051;Eksisi Keloid
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010052;Reposisi Dislokasi Akut TMJ
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010053;Repair Vl Kompleks Mukosa Bibir/ Ronggamulut
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010054;Ekstirpasi Kista Ateroma Multiple
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010055;Pemasangan Cdl
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010056;Anal Fistulektomi Multiple
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010057;Debridement + Nekrotomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010058;Eksisi Fam Multiple
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010059;Eksisi Kista Duktus Tiroglossus
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010060;Eksisi Tumor Jinak Multipel Sedang
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010061;Hemoroidektomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010062;Kolesistostomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010063;Labioplasty
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010065;Laparoskopi Diagnostik
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010067;Laparotomi Eksplorasi
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010068;Mastektomi Simple Bilateral
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010069;Mastektomi Simple Unilateral
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010070;Pasang Tenckhoff Kateter Per Laparoskopi
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010071;Quadrantektomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010072;Repair Hernia Inguinal 1 Sisi
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010073;Repair Hernia Umbilikalis
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010074;Skin Graft Luas
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010075;Stapled Hemoroidopexy
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010076;Tiroidektomi Subtotal
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010077;Wide Eksisi Soft Tissue Tumor
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010078;Pyloroplasty
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010079;Capd
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010081;Repair Fraktur Nasal
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010082;Amputasi Digiti Pada Gangrene Dm Pedis
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010083;Eksisi Tumor Phylloides
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010084;Embolektomi Perifer
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010085;Eksisi Fam Besar > 5 Cm
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010086;Hemiglossektomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010087;Rekonstruksi Dengan Flap
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010088;Pemasangan Chemo Port
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010161;Eksisi Baker Cyst
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010167;Eksisi Kgb
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010168;Eksisi Kelenjar Liur Submandibula
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010178;Kolostomi Anak
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010181;Laparotomi Pada Trauma Abdomen
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010190;Polipektomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010194;Tiersch Prosedur
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010235;Nefrostomy
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010272;Eksisi Tumor Jinak Besar
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010282;Biopsi Eksisi Besar
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010285;Debridement Luka Besar
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010286;Eksisi Limfangioma Besar
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010287;Marsupialisasi Besar
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010290;Scrotoplasty
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010295;Hidrokelektomi Per Inguinal/ Ligasi Tinggi
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010297;Eksisi Polidaktili
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;BDAD010298;Biopsi Hepar
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;;Eksisi Sinus/ Pit Preauricular
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;;Ligasi Varicocele
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;;Vesicostomy
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 1;;Laser Perianal Fistula
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010046;Orchidopexy
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010064;Laparoskopi Appendektomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010066;Laparotomi Appendektomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010089;Eksisi Tumor Jinak Multiple Besar
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010091;Laparoskopi Eksplorasi + Adhesiolisis
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010093;Laparoskopi Inguinal Hernia Repair 1 Sisi
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010094;Laparoskopi Ventral Hernia Repair
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010095;Laparotomi Eksplorasi + Adhesiolisis
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010096;Laparotomi Eksplorasi + Ileostomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010097;Laparotomi Eksplorasi + Kolostomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010098;Laparotomi Eksplorasi + Repair Perforasiusus
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010099;Laparotomi Eksplorasi + Repair Ruptur Hepar
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010102;Laparotomi Eksplorasi + Splenoraphy
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010103;Laparotomi Kolesistektomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010104;Lumpektomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010105;Mastektomi Radikal Bilateral
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010106;Mastektomi Radikal Unilateral
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010107;Mastektomi Subkutaneus
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010110;Reduksi Invaginasi
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010111;Repair Hernia + Re - Anastomosis Usus
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010112;Repair Hernia + Reseksi Omentum
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010113;Tiroidektomi Total
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010114;Wide Eksisi Soft Tissue Tumor + Stsg
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010116;Eksisi Fam Multiple/ Bilateral > 3 Buah
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010176;Ileostomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010179;Kolostomi Neonatus
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010186;Orchidektomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010188;Pemasangan Percutaneous Endoscopic Gastrostomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010218;Repair Hernia Ventralis/ Sikatrikalis
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010222;Urethrocystoscopy
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010279;Eksisi Webbed Penis
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010293;Eksisi Divertikel Meckel/ Jejenum/ Ileum
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;BDAD010303;Laparoskopi Appendektomi+Biopsi Kgb
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;;Esofagostomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;;Repair Penis, Urethra, Bladder Pada Trauma
+Mitra Keluarga Depok;2027;BEDAH ANAK;BESAR 2;;Laser Kista Hepar
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010092;Laparoskopi Eksplorasi + Drainase
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010100;Laparotomi Eksplorasi + Reposisi Invaginasi
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010101;Laparotomi Eksplorasi + Splenektomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010108;Pankreatektomi Parsial
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010109;Parotidektomi Superfisial
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010115;Laparotomi + Repair Hernia Diafragmatika
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010117;Breast Conserving Surgery
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010118;Compartement Excision
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010119;Diseksi Kgb Axilla
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010120;Diseksi Kgb Inguinal
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010122;Duodenoduodenostomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010123;Duodenojejunostomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010124;Fundoplication
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010125;Gastrektomi Parsial (Billroth I)
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010126;Gastrektomi Parsial (Billroth II)
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010127;Hartman Procedure
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010128;Hepatik Portoenterostomi (Kasai)
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010129;Kolektomi Total + Anastomosis Ileoanal
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010130;Laparoskopi Inguinal Hernia Repair 2 Sisi
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010131;Laparoskopi Kolesistektomi Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010132;Laparotomi Eksplorasi + Adhesiolisis + Ileostomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010133;Laparotomi Eksplorasi + Adhesiolisis + Kolostomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010134;Laparotomi Eksplorasi + Hemikolektomi Dextra
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010135;Laparotomi Eksplorasi + Hemikolektomi Sinistra
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010136;Laparotomi Eksplorasi + Re-Anastomosis Sigmoid
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010137;Laparotomi Eksplorasi + Reseksi Anastomosis Usus
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010138;Laparotomi Kolesistektomi + Eksplorasi Cbd + T Tube
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010139;Low Anterior Resection
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010140;Miles Procedure
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010141;Modifikasi Rnd/ Functional Neck Dissection
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010143;Pintasan Biliodigestif
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010145;Tiroidektomi Total Dengan Berry Picking
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010146;Transeksi/ Reseksi Esofagus
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010147;Whipple Procedure
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010148;Torakotomi Darurat
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010150;Fiksasi Internal Iga
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010151;Rekonstruksi Vaskuler Perifer
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010152;Amputasi Below Knee Pada Gangrene Dm Pedis
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010158;Chordektomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010163;Eksisi Hemangioma Multiple/ Besar
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010169;Eksisi Kista Brachial
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010191;Posterosagital Anorectoplasty (Psarp)
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010199;Repair Fistel Rectovaginal
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010204;Reseksi Urachus
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010215;Repair Buried Penis
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010219;Repair Fistula Omphalomesenterius
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010239;Koreksi Syndactily Single
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010246;Sphincterotomi Internal
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010300;Laparoskopi Appendektomi + Laparoskopi Eksplorasi + Drainase
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010301;Laparoskopi Appendektomi Dan Kolesistektomi (Dengan Penyulit)
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010304;Laparotomi Eksplorasi + Appendektomi + Adhesiolisis + Reseksi Anastomose
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;BDAD010305;Laparotomi Eksplorasi +Appendektomi + Adhesiolisis Kompleks
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;;Esofagostomi + Gastrostomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;;Myektomi (Lynn Procedure)
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;;Repair Anus, Rektum Pada Trauma
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;;Repair Hipospadia (Closure Fistula Uretrokutan)
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;;Rekonstruksi Penis
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;;Lengthening Sternokleidomastoideus (Tortikolis)
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;;Eksisi Diafragma Gaster
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;;Reduksi Volvulus Gaster
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;;Penutupan Perforasi Gaster
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;;Eksisi Tumor Intraabdominal (Kista Omentum, Kista Mesenterium, Gist, Limfoma)
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;;Eksisi Tumor Ovarium (Kista, Solid)
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;;Repair Hipospadia (Urethroplasty)
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;;Repair Hipospadia (Chordectomy + Scrotoplasty)
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;;Upper Gi Endoscopy (Diagnostic, Therapeutic)
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 1;;Thoracoscopy (Diagnostic, Therapeutic)
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 2;BDAD010090;Isthmo - Lobektomi Tiroid
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 2;BDAD010121;Duhamel Pull - Through
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 2;BDAD010142;Parotidektomi Total
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 2;BDAD010144;Reseksi Hepar
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 2;BDAD010149;Torakoskopi + Dekortikasi
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 2;BDAD010153;Laparoskopi Kolesistektomi + Eksplorasicbd
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 2;BDAD010154;Laparoskopi Kolorektal
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 2;BDAD010155;Eksisi Luas + Rekonstruksi Dengan Flap
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 2;BDAD010156;Mastektomi Radikal Unilateral + Diseksiaxilla
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 2;BDAD010165;Eksisi Higroma Colli/ Limfangioma Simple
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 2;BDAD010171;Eksisi Kista Urachus
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 2;BDAD010173;Eksisi Teratoma
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 2;BDAD010216;Repair Omfalocele
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 2;BDAD010223;Repair Posterior Urethral Valve
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 2;BDAD010224;Repair Pelviureteric Junction Obstrustion
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 2;BDAD010233;Polipectomy Via Colonoscopy
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 2;BDAD010243;Laparoskopi Kolesistektomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 2;BDAD010245;Piloromiotomi Hps
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010159;Cystojejenostomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010172;Eksisi Neuroblastoma
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010180;Ladd Procedure
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010189;Plikasi Diafragma
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010192;Posterosagital Anorectovaginourethroplaasty (Psarrvup)
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010196;Repair Bladder Extrophy
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010197;Repair Cloacal Extrophy
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010231;Transanal Endorectal Pullthrough
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010248;Eksisi Tumor Intraabdominal Retroperitoneal
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010251;Ablasi Duplikasi Gastrointestinal
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010253;Augmentation Cystoplasty
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010254;Abdominoplasty (Prune Belly, Hernia Ventralis)
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010255;Bladder Neck Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010256;Bowel Lengthening Procedure
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010258;Eksisi Rhabdomyosarcoma
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010259;Esofagomyotomi Heller
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010260;Feminizing Genitoplasty
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010261;Esophagectomy (Gastric Pull-Up), Esophageal Replacement
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010262;Hepaticojejunostomy Roux En Y (Kista Duktus Kholedokus)
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010263;Ligasi Fistula Trakeoesofageal Per Torakotomi
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010264;Nephroureterectomi Tumor Wilms
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010265;Nefrektomi Total
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010266;Pyeloplasty Pujo (Pelvi Uretero Junctionobstruction)
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010268;Repair Epispadia
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010269;Reimplantasi Ureter Intravesical, Ekstravesical
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010270;Total Urogenital Mobilization
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010275;Laparoskopi Orchydopexy Unilateral
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010277;Clitoral Reduction
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;BDAD010296;Thoracotomy Anastomosis Atresia Esofagus
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;;Repair Hipospadia (Chordectomy + Urethropalsty)
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;;Vaginoplasty (Skin Inlay-Vaginal Reconstruction)
+Mitra Keluarga Depok;2027;BEDAH ANAK;KHUSUS 3;;Laparoskopi Eksisi Tumor/ Kista (Ovarium, Mesenterium)
+Mitra Keluarga Depok;2027;BEDAH UMUM;KECIL;BUMD010013;Drainase Abses Kecil
+Mitra Keluarga Depok;2027;BEDAH UMUM;KECIL;BUMD010026;Eksisi Tumor Jinak Kecil
+Mitra Keluarga Depok;2027;BEDAH UMUM;KECIL;BUMD010031;Eksisi Tumor Jinak Rongga Mulut
+Mitra Keluarga Depok;2027;BEDAH UMUM;KECIL;BUMD010032;Eksisi Veruca
+Mitra Keluarga Depok;2027;BEDAH UMUM;KECIL;BUMD010035;Ekstraksi Kuku
+Mitra Keluarga Depok;2027;BEDAH UMUM;KECIL;BUMD010093;Pungsi Pleura - Torakosentesis
+Mitra Keluarga Depok;2027;BEDAH UMUM;KECIL;BUMD010102;Roser Plasty
+Mitra Keluarga Depok;2027;BEDAH UMUM;KECIL;BUMD010103;Sirkumsisi/ Dorsumsisi
+Mitra Keluarga Depok;2027;BEDAH UMUM;KECIL;BUMD010117;Dilatasi/ Buginasi
+Mitra Keluarga Depok;2027;BEDAH UMUM;KECIL;BUMD010119;Meatotomi Uretra
+Mitra Keluarga Depok;2027;BEDAH UMUM;KECIL;BUMD010174;Ekstirpasi Kista Ateroma Tunggal
+Mitra Keluarga Depok;2027;BEDAH UMUM;KECIL;BUMD010299;Eksisi Corpal Superfisial/ Simple
+Mitra Keluarga Depok;2027;BEDAH UMUM;KECIL;BUMD010361;Eksisi Tumor Kecil
+Mitra Keluarga Depok;2027;BEDAH UMUM;KECIL;BUMD010362;Eksisi Tumor Rongga Mulut
+Mitra Keluarga Depok;2027;BEDAH UMUM;KECIL;BUMD010363;Evakuasi Corpal Superfisial/ Simple
+Mitra Keluarga Depok;2027;BEDAH UMUM;KECIL;BUMD010263;Anuskopi
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010001;Anal Fistulektomi
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010004;Eksisi Biopsi
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010005;Biopsi Kgb
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010008;Debridement Besar
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010012;Drainase Abses Besar
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010014;Drainase Abses Perianal
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010019;Eksisi Fam Single
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010020;Eksisi Ganglion
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010021;Eksisi Ginekomasti 1 Sisi
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010022;Eksisi Hemangioma
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010024;Eksisi Limfangioma
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010025;Eksisi Mammae Aberans 1 Sisi
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010027;Eksisi Tumor Jinak Sedang
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010028;Eksisi Tumor Jinak Multiple Kecil
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010033;Eksplorasi Dan Ekstraksi Corpus Alienum
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010034;Eksplorasi Luka
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010042;Hidrokelektomi
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010074;Left Lateral Anal Sphincterotomy
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010075;Ligasi Tinggi
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010090;Pasang Thoraks Drain/ Wsd 1 Sisi
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010091;Pasang Thoraks Drain/ Wsd 2 Sisi
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010099;Repair Hernia Inguinal 1 Sisi + Ligasi Tinggi
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010105;Skin Graft Kecil
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010110;Trakeostomi
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010112;Trombektomi
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010113;Vena Seksi
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010118;Eksisi Burcitis
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010120;Cimino Shunt
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010121;Cytostomi
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010122;Cytoscopi
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010123;Polydactily
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010124;Sectio Alta
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010125;Orchidopexy
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010128;Repair Luka
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010129;Subxiphoid Pericardiostomy
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010130;Subxiphoid Pericardial Window
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010131;Eksisi Varises
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010132;Ligasi Komunikan Varises
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010133;Eksisi Keloid
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010134;Reposisi Dislokasi Akut TMJ
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010135;Repair Vl Kompleks Mukosa Bibir/ Ronggamulut
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010136;Pemasangan Cdl
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010190;Ekstirpasi Kista Ateroma Multiple
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010215;Fistulektomi Metode Filac (Laser)
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010364;Eksisi Tumor Sedang
+Mitra Keluarga Depok;2027;BEDAH UMUM;SEDANG 1;BUMD010365;Eksisi Tumor Multiple Kecil
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010002;Anal Fistulektomi Multiple
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010009;Debridement + Nekrotomi
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010018;Eksisi Fam Multiple
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010023;Eksisi Kista Duktus Tiroglossus
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010029;Eksisi Tumor Jinak Multiple Sedang
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010040;Hemoroidektomi
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010045;Kolesistostomi
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010046;Labioplasty
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010047;Laparoskopi Appendektomi
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010048;Laparoskopi Diagnostik
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010057;Laparotomi Appendektomi
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010058;Laparotomi Eksplorasi
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010080;Mastektomi Simple Bilateral
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010081;Mastektomi Simple Unilateral
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010088;Pasang Capd
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010089;Pasang Capd Per Laparoskopi
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010094;Quadrantektomi
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010098;Repair Hernia Inguinal 1 Sisi
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010100;Repair Hernia Umbilikalis
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010104;Skin Graft Luas
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010106;Stapled Hemoroidopexy
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010107;Tiroidektomi Subtotal
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010115;Wide Eksisi Soft Tissue Tumor
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010126;Pyloroplasty
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010137;Stripping Varises
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010138;Repair Fraktur Nasal
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010139;Amputasi Digiti Pada Gangrene Dm Pedis
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010140;Eksisi Tumor Phylloides
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010141;Embolektomi Perifer
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010142;Eksisi Fam Besar > 5 Cm
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010143;Hemiglossektomi
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010144;Rekonstruksi Dengan Flap
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010145;Pemasangan Chemo Port
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010333;Ligation Of Intersphincteric Fistula Tract (Lift Procedure)
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010334;Rafaelo Procedure (Radio Frequency Ablation Of Haemorrhoids Under Local Anaesthe
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 1;BUMD010366;Repair Hernia Ventralis
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010030;Eksisi Tumor Jinak Multiple Besar
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010043;Isthmo - Lobektomi Tiroid
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010049;Laparoskopi Eksplorasi + Adhesiolisis
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010050;Laparoskopi Eksplorasi + Drainase
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010051;Laparoskopi Inguinal Hernia Repair 1 Sisi
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010056;Laparoskopi Ventral Hernia Repair
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010059;Laparotomi Eksplorasi + Adhesiolisis
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010064;Laparotomi Eksplorasi + Ileostomi
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010065;Laparotomi Eksplorasi + Kolostomi
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010067;Laparotomi Eksplorasi + Repair Perforasiusus
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010068;Laparotomi Eksplorasi + Repair Ruptur Hepar
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010069;Laparotomi Eksplorasi + Reduksi Invaginasi Tanpa Reseksi
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010070;Laparotomi Eksplorasi + Splenektomi
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010071;Laparotomi Eksplorasi + Splenoraphy
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010072;Laparotomi Kolesistektomi
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010077;Lumpektomi
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010078;Mastektomi Radikal Bilateral
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010079;Mastektomi Radikal Unilateral
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010082;Mastektomi Subkutaneus
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010085;Pankreatektomi Parsial
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010086;Parotidektomi Superfisial
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010095;Reduksi Invaginasi
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010096;Repair Hernia + Re - Anastomosis Usus
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010097;Repair Hernia + Reseksi Omentum
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010108;Tiroidektomi Total
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010116;Wide Eksisi Soft Tissue Tumor + Stsg
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010146;Laparotomi + Repair Hernia Diafragmatika
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010147;Eksisi Fam Multiple/ Bilateral > 3 Buah
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010229;Laser Haemorhoidoplasty
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010296;Filac (Fistula Laser Closure) Kompleks/Multiple
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010300;Laparotomi Eksplorasi + Adhesiolisis + Appendiktomi
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010354;Laparoskopi Appendektomi + Laparoskopi Eksplorasi + Drainase
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010357;Laparoskopi Appendektomi+Biopsi Kgb
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010360;Sphincterotomy Lateral Laser
+Mitra Keluarga Depok;2027;BEDAH UMUM;BESAR 2;BUMD010367;Laparotomi Adhesiolisis + Appendiktomi
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010006;Breast Conserving Surgery
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010007;Compartement Eksision
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010010;Diseksi Kgb Axilla
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010011;Diseksi Kgb Inguinal
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010015;Duhamel Pull - Through
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010016;Duodenoduodenostomi
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010017;Duodenojejunostomi
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010036;Fundoplication
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010037;Gastrektomi Parsial (Billroth I)
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010038;Gastrektomi Parsial (Billroth II)
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010039;Hartman Procedure
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010041;Hepatik Portoenterostomi (Kasai)
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010044;Kolektomi Total + Anastomosis Ileoanal
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010052;Laparoskopi Inguinal Hernia Repair 2 Sisi
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010053;Laparoskopi Kolesistektomi
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010060;Laparotomi Eksplorasi + Adhesiolisis + Ileostomi
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010061;Laparotomi Eksplorasi + Adhesiolisis + Kolostomi
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010062;Laparotomi Eksplorasi + Hemikolektomi Dextra
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010063;Laparotomi Eksplorasi + Hemikolektomi Sinistra
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010066;Laparotomi Eksplorasi + Reseksi Anastomosis Sigmoid
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010073;Laparotomi Kolesistektomi + Eksplorasi Cbd + T Tube
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010076;Low Anterior Resection
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010083;Miles Procedure
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010084;Modifikasi Rnd/ Functional Neck Dissection
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010087;Parotidektomi Total
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010092;Pintasan Biliodigestif
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010101;Reseksi Hepar
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010109;Tiroidektomi Total Dengan Berry Picking
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010111;Transeksi/ Reseksi Esofagus
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010114;Whipple Procedure (Pankreatiko - Doudenektomi)
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010148;Torakotomi Darurat
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010149;Torakoskopi + Dekortikasi
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010150;Fiksasi Internal Iga
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010151;Rekonstruksi Vaskuler Perifer
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010152;Amputasi Below Knee Pada Gangrene Dm Pedis
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010156;Laparotomi Eksplorasi + Reseksi Anastomosis Usus
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010219;Laparoskopi Appendektomi Dengan Penyulit (Perlengketan/ Infiltrat)
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010220;Laparotomi Kolesistektomi Dengan Penyulit (Perlengketan/ Empyema Gb)
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010231;Open Repair Hernia Inguinalis Bilateral
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010259;Laparoskopi Hernia Repair Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010359;Laparotomi Eksplorasi +Appendektomi + Adhesiolisis Kompleks
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 1;BUMD010368;Laparotomi Adhesiolisis + Kolesistektomi
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 2;BUMD010054;Laparoskopi Kolesistektomi + Eksplorasicbd
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 2;BUMD010055;Laparoskopi Kolorektal
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 2;BUMD010153;Eksisi Luas + Rekonstruksi Dengan Flap
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 2;BUMD010154;Mastektomi Radikal Unilateral + Diseksiaxilla
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 2;BUMD010261;Bariatric Of Surgery
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 2;BUMD010323;Laparoskopi Hernia + Mesh + Penyulit
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 2;BUMD010324;Laparotomi Eksplorasi + Reseksi Tumor Internal + Ileostomi/Kolostomi
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 2;BUMD010355;Laparoskopi Appendektomi Dan Kolesistektomi (Dengan Penyulit)
+Mitra Keluarga Depok;2027;BEDAH UMUM;KHUSUS 2;BUMD010358;Laparotomi Eksplorasi + Appendektomi + Adhesiolisis + Reseksi Anastomose
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 2;BDGD020002;Eksisi Clavus Kecil/ Tunggal
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;MINOR;BDGD020003;Eksisi Tumor Jinak Dengan Anestesi Lokal
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;MINOR;BDGD020004;Insisi Abses Dengan Anestesi Lokal
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KECIL;BDGD010116;Drainase Abses Kecil
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KECIL;BDGD010117;Eksisi Tumor Jinak Kecil
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KECIL;BDGD010118;Eksisi Tumor Jinak Rongga Mulut
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KECIL;BDGD010119;Ekstraksi Kuku
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KECIL;BDGD010120;Pasang Thorax Drain/ Wsd 1 Sisi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KECIL;BDGD010121;Pungsi Pleura - Torakosentesis
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KECIL;BDGD010122;Roserplasty
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KECIL;BDGD010123;Sirkumsisi/ Dorsumsisi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KECIL;BDGD010124;Dilatasi/ Businasi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KECIL;BDGD010126;Meatotomi Uretha
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KECIL;BDGD010216;Eksisi Veruca
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KECIL;BDGD010218;Anuskopi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010001;Anal Fistulektomi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010003;Appendektomi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010004;Biopsi Eksisi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010005;Biopsi Kgb
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010006;Debridement
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010008;Drainase Abses Perianal
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010012;Eksplorasi Dan Ekstraksi Corpus Alineum
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010019;Hidrokelektomi Per Skrotal
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010049;Left Lateral Anal Sphincterotomy
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010050;Ligasi Tinggi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010060;Repair Hernia Inguinal 1 Sisi + Ligasi Tinggi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010087;Sigmoidostomy
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010125;Eksisi Burcitis
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010130;Drainase Abses Besar
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010131;Eksisi Fam Single
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010132;Eksisi Ganglion
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010133;Eksisi Ginekomasti 1 Sisi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010134;Eksisi Hemangioma
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010135;Eksisi Limfangioma
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010136;Eksisi Mamma Aberans 1 Sisi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010137;Eksisi Tumor Jinak Sedang
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010138;Eksisi Tumor Jinak Multipel Kecil
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010139;Eksplorasi Luka
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010140;Pasang Thoraks Drain/ Wsd 2 Sisi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010142;Trakeostomi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010143;Trombektomi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010144;Vena Seksi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010145;Cimino Shunt
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010146;Cytostomi Terbuka
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010147;Cytoscopi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010148;Polydactily
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010149;Sectio Alta
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010150;Orchidopexy
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010151;Subxiphoid Pericardiostomy
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010152;Subxiphoid Pericardial Window
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010154;Ligasi Komunikan Varises
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010155;Eksisi Keloid Tanpa Flap
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010157;Repair Vl Kompleks Mukosa Bibir/ Ronggamulut
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010158;Pemasangan Cdl
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;SEDANG 1;BDGD010171;Capd
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010002;Anal Fistulektomi Multiple
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010007;Debridement + Nekrotomi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010017;Hemoroidektomi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010021;Kolesistostomi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010022;Laparoskopi Appendektomi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010023;Laparoskopi Diagnostik
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010032;Laparotomi Appendektomi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010033;Laparotomi Eksplorasi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010059;Repair Hernia Inguinal 1 Sisi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010061;Repair Hernia Umbilikalis
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010106;Koledokotomi/ Ioc
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010141;Skin Graft Kecil
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010160;Eksisi Fam Multiple
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010161;Eksisi Kista Duktus Tiroglossus
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010162;Eksisi Tumor Jinak Multipel Sedang
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010163;Labioplasty
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010164;Mastektomi Simple Bilateral
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010165;Mastektomi Simple Unilateral
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010166;Quadrantektomi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010167;Skin Graft Luas
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010168;Tiroidektomi Subtotal
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010169;Wide Eksisi Soft Tissue Tumor
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010170;Pyloroplasty
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010172;Stripping Varises
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010173;Repair Fraktur Nasal
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010174;Amputasi Digiti Pada Gangrene Dm Pedis
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010175;Eksisi Tumor Phylloides
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010176;Embolektomi Perifer
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010177;Eksisi Fam Besar > 5 Cm
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010178;Rekonstruksi Dengan Flap
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010179;Pemasangan Chemo Port
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010217;Hemiglossektomi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 1;BDGD010237;Capd Per Laparoskopi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010024;Laparoskopi Eksplorasi + Adhesiolisis
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010025;Laparoskopi Eksplorasi + Drainase
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010026;Laparoskopi Inguinal Hernia Repair 1 Sisi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010031;Laparoskopi Ventral Hernia Repair
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010034;Laparotomi Eksplorasi + Adhesiolisis
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010039;Laparotomi Eksplorasi + Ileostomi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010040;Laparotomi Eksplorasi + Kolostomi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010042;Laparotomi Eksplorasi + Repair Perforasiusus
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010043;Laparotomi Eksplorasi + Repair Ruptur Hepar
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010044;Laparotomi Eksplorasi + Reposisi Invaginasi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010045;Laparotomi Eksplorasi + Splenektomi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010046;Laparotomi Eksplorasi + Splenoraphy
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010047;Laparotomi Kolesistektomi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010053;Pasang Tenckhoff Kateter
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010056;Reduksi Invaginasi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010057;Repair Hernia + Re - Anastomosis Usus
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010058;Repair Hernia + Reseksi Omentum
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010082;Gastrostomy
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010084;Jejonostomy
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010088;Repair Burst Abdomen
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010093;Rectopexy
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010100;Repair Hernia Diafragmatika Open
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010114;Laparotomi Appendektomi Dengan Komplikasi/ Penyulit
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010115;Laparotomi Ventralis Hernia Repair
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010182;Eksisi Tumor Jinak Multipel Besar
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010183;Isthmo-Lobektomi Tiroid
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010185;Lumpektomi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010186;Mastektomi Radikal Bilateral
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010187;Mastektomi Radikal Unilateral
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010188;Mastektomi Subkutaneus
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010189;Pankreatektomi Parsial
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010190;Parotidektomi Superfisial
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010191;Tiroidektomi Total
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010192;Wide Eksisi Soft Tissue Tumor + Stsg
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010193;Laparotomi + Repair Hernia Diafragmatika
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010194;Eksisi Fam Multiple/ Bilateral > 3 Buah
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;BESAR 2;BDGD010297;Laparoskopi Appendektomi+Biopsi Kgb
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010009;Duhamel Pull - Through
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010010;Duodenoduodenostomi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010011;Duodenojejunostomi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010013;Fundoplication
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010014;Gastrektomi Parsial (Billroth I)
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010015;Gastrektomi Parsial (Billroth II)
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010016;Hartman Procedure
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010018;Hepatik Portoenterostomi (Kasai)
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010020;Kolektomi Total + Anastomosis Ileoanal
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010027;Laparoskopi Inguinal Hernia Repair 2 Sisi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010028;Laparoskopi Kolesistektomi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010035;Laparotomi Eksplorasi + Adhesiolisis + Ileostomi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010036;Laparotomi Eksplorasi + Adhesiolisis + Kolostomi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010037;Laparotomi Eksplorasi + Hemikolektomi Dextra
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010038;Laparotomi Eksplorasi + Hemikolektomi Sinistra
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010041;Laparotomi Eksplorasi + Re - Anastomosissigmoid
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010048;Laparotomi Kolesistektomi + Eksplorasi Cbd + T Tube
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010051;Low Anterior Resection
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010052;Miles Procedure
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010054;Pasang Tenckhoff Kateter Per Laparoskopi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010064;Transeksi/ Reseksi Esofagus
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010075;Laparoskopi Ileo/ Colostomi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010081;Laser Hemmoroidoplasty
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010092;Heller Miotomi Open
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010095;By Pass Intestine
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010099;Internal By Pass Kista Pankreas
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010101;Laparoskopik Repair Hernia Diafragmatika
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010107;Anastomosis Esofagus-Gaster
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010184;Laparotomi Eksplorasi + Drainase Abses Hepar
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010196;Breast Conserving Surgery (Wide Eksisi Ca Mammae/ Quadrantectomy)
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010197;Compartement Excision
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010198;Diseksi Kgb Axilla
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010199;Diseksi Kgb Inguinal
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010200;Laparotomi Eksplorasi + Reseksi Anastomosis Usus
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010201;Modifikasi Rnd/ Functional Neck Dissection
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010202;Parotidektomi Total
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010203;Tiroidektomi Total Dengan Berry Picking
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010207;Laser Closure Of Anal Fistula (Filac)
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010208;Torakotomi Darurat
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010209;Torakoskopi + Dekortikasi
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010210;Fiksasi Internal Iga
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010211;Rekonstruksi Vaskuler Perifer
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010212;Amputasi Below Knee Pada Gangrene Dm Pedis
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010294;Laparoskopi Appendektomi + Laparoskopi Eksplorasi + Drainase
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010295;Laparoskopi Appendektomi Dan Kolesistektomi (Dengan Penyulit)
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 1;BDGD010299;Laparotomi Eksplorasi +Appendektomi + Adhesiolisis Kompleks
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 2;BDGD010029;Laparoskopi Kolesistektomi + Eksplorasicbd
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 2;BDGD010030;Laparoskopi Kolorektal
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 2;BDGD010055;Pintasan Biliodigestif
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 2;BDGD010062;Reseksi Hepar
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 2;BDGD010065;Whipple Procedure
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 2;BDGD010072;Laparoskopi Heller
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 2;BDGD010074;Reseksi Gaster
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 2;BDGD010108;Transposisi Kolon
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 2;BDGD010214;Eksisi Luas + Rekonstruksi Dengan Flap
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 2;BDGD010215;Mastektomi Radikal Unilateral + Diseksiaxilla
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 2;BDGD010263;Bariatric Of Surgery
+Mitra Keluarga Depok;2027;BEDAH DIGESTIF;KHUSUS 2;BDGD010298;Laparotomi Eksplorasi + Appendektomi + Adhesiolisis + Reseksi Anastomose
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KECIL;BDVD000005;Cabut Cdl Semi - Permanen
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KECIL;BDVD000070;Skin Laser Varises 1 Tungkai
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KECIL;BDVD000073;Skleroterapi 1 Tungkai Sederhana
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KECIL;BDVD000092;Vena Seksi
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KECIL;BDVD000095;Ligasi Cabang Draining Vein
+Mitra Keluarga Depok;2027;BEDAH VASKULER;SEDANG 1;BDVD000004;A - V Shunt Radial (Brescia Cimino)
+Mitra Keluarga Depok;2027;BEDAH VASKULER;SEDANG 1;BDVD000007;Deberidement Dan Evakuasi Hematoma
+Mitra Keluarga Depok;2027;BEDAH VASKULER;SEDANG 1;BDVD000008;Debridement Dengan Ultrasound
+Mitra Keluarga Depok;2027;BEDAH VASKULER;SEDANG 1;BDVD000015;Debridement Kompleks
+Mitra Keluarga Depok;2027;BEDAH VASKULER;SEDANG 1;BDVD000032;Eksplorasi Vaskuler Ekstremitas Tanpa Rekonstruksi
+Mitra Keluarga Depok;2027;BEDAH VASKULER;SEDANG 1;BDVD000034;Fasciotomi Dekompresi
+Mitra Keluarga Depok;2027;BEDAH VASKULER;SEDANG 1;BDVD000035;Flebektomi 1 Tungkai
+Mitra Keluarga Depok;2027;BEDAH VASKULER;SEDANG 1;BDVD000038;Insisi Drainase Abses
+Mitra Keluarga Depok;2027;BEDAH VASKULER;SEDANG 1;BDVD000039;Join Operasi/ Pendampingan Opersi Khususdivisi Lain Tanpa Rekonstruksi Vaskuler
+Mitra Keluarga Depok;2027;BEDAH VASKULER;SEDANG 1;BDVD000045;Pasang Cdl Semi Permanen
+Mitra Keluarga Depok;2027;BEDAH VASKULER;SEDANG 1;BDVD000048;Redebridement
+Mitra Keluarga Depok;2027;BEDAH VASKULER;SEDANG 1;BDVD000075;Skleroterapi 2 Tungkai Sederhana
+Mitra Keluarga Depok;2027;BEDAH VASKULER;SEDANG 1;BDVD000093;Foam Skleroterapi USG Guided Dengan Anestesi 1 Tungkai
+Mitra Keluarga Depok;2027;BEDAH VASKULER;BESAR 1;BDVD000002;A - V Shunt Cubiti
+Mitra Keluarga Depok;2027;BEDAH VASKULER;BESAR 1;BDVD000010;Debridement Angkat Graft Perifer
+Mitra Keluarga Depok;2027;BEDAH VASKULER;BESAR 1;BDVD000011;Debridement Dan Tutup Defek
+Mitra Keluarga Depok;2027;BEDAH VASKULER;BESAR 1;BDVD000013;Debridement Dengan Amputasi Kaki/ Tungkai
+Mitra Keluarga Depok;2027;BEDAH VASKULER;BESAR 1;BDVD000017;Eksisi Ligasi Pseudoaneurisma Kompleks
+Mitra Keluarga Depok;2027;BEDAH VASKULER;BESAR 1;BDVD000019;Eksisi Limfadema
+Mitra Keluarga Depok;2027;BEDAH VASKULER;BESAR 1;BDVD000020;Eksisi Luas Dan Rekonstruksi Malformasivaskuler
+Mitra Keluarga Depok;2027;BEDAH VASKULER;BESAR 1;BDVD000030;Eksplorasi Vaskular Intra - Abdomen Tanpa Rekonstruksi
+Mitra Keluarga Depok;2027;BEDAH VASKULER;BESAR 1;BDVD000031;Eksplorasi Vaskular Leher Tanpa Rekonstruksi
+Mitra Keluarga Depok;2027;BEDAH VASKULER;BESAR 1;BDVD000036;Flebektomi 2 Tungkai
+Mitra Keluarga Depok;2027;BEDAH VASKULER;BESAR 1;BDVD000037;Foam Skleroterapi USG Guided Dan Dengananestesi 2 Tungkai
+Mitra Keluarga Depok;2027;BEDAH VASKULER;BESAR 1;BDVD000044;Lumbal Simpatektomi Unilateral
+Mitra Keluarga Depok;2027;BEDAH VASKULER;BESAR 1;BDVD000047;Pasang Implant - Able Akses Port (Celsite)
+Mitra Keluarga Depok;2027;BEDAH VASKULER;BESAR 1;BDVD000060;Rekonstruksi Komplikasi Pseudoaneurismarepair Primer
+Mitra Keluarga Depok;2027;BEDAH VASKULER;BESAR 1;BDVD000067;Second Look Laparotomi Pasca Tanpa Rekonstruksi
+Mitra Keluarga Depok;2027;BEDAH VASKULER;BESAR 1;BDVD000081;Stripping Varises 1 Tungkai Sederhana
+Mitra Keluarga Depok;2027;BEDAH VASKULER;BESAR 1;BDVD000083;Stripping Varises 1 Tungkai Kompleks (Flebektomi/ Debridement Ulkus Vena)
+Mitra Keluarga Depok;2027;BEDAH VASKULER;BESAR 1;BDVD000089;Trombektomi 1 Ekstremitas
+Mitra Keluarga Depok;2027;BEDAH VASKULER;BESAR 1;BDVD000106;Aff Kemoport/ Port A Cath
+Mitra Keluarga Depok;2027;BEDAH VASKULER;BESAR 2;BDVD000001;Amputasi Mayor Kaki Diabetik Atau Kasusvaskular
+Mitra Keluarga Depok;2027;BEDAH VASKULER;BESAR 2;BDVD000023;Eksplorasi Dan Ligas Tinggi Vena Ovaricapada Pcs
+Mitra Keluarga Depok;2027;BEDAH VASKULER;BESAR 2;BDVD000043;Lumbal Simpatektomi Bilateral
+Mitra Keluarga Depok;2027;BEDAH VASKULER;BESAR 2;BDVD000059;Rekonstruksi Komplikasi Pseudoaneurismadengan Graft
+Mitra Keluarga Depok;2027;BEDAH VASKULER;BESAR 2;BDVD000082;Stripping Varises 2 Tungkai Sederhana
+Mitra Keluarga Depok;2027;BEDAH VASKULER;BESAR 2;BDVD000090;Trombektomi 1 Ekstremitas Dengan Debridement Dan Fasciotomi
+Mitra Keluarga Depok;2027;BEDAH VASKULER;BESAR 2;BDVD000091;Trombektomi 2 Ekstremitas
+Mitra Keluarga Depok;2027;BEDAH VASKULER;BESAR 2;BDVD000097;Endovenous Laser Treatment (Evlt) 1 Ekstremitas
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KHUSUS 1;BDVD000003;A - V Shunt Dengan Graft Vena/ Sintetis
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KHUSUS 1;BDVD000021;Eksisi Luas Dan Rekonstruksi Malformasivaskuler Kompleks (Tanpa Graft)
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KHUSUS 1;BDVD000078;Splenektomi Ec Hipertensi Portal/ Lain
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KHUSUS 1;BDVD000098;Evlt Dengan Multiple Flebektomi 1 Ekstremitas
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KHUSUS 2;BDVD000024;Eksplorasi Dan Rekonstruksi Aorta Kasustrauma
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KHUSUS 2;BDVD000025;Eksplorasi Dan Rekonstruksi Aorta Kasustrauma Dengan Graft Sintetis
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KHUSUS 2;BDVD000026;Eksplorasi Dan Rekonstruksi Vena Cava Dengan Graft Sintetis
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KHUSUS 2;BDVD000027;Eksplorasi Dan Rekonstruksi Vena Cava Dengan Autograft
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KHUSUS 2;BDVD000028;Eksplorasi Dan Rekonstruksi Vena Iliakadengan Autograft
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KHUSUS 2;BDVD000029;Eksplorasi Dan Rekonstruksi Vena Iliakadengan Graft Sintetis
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KHUSUS 2;BDVD000040;Karotis Endarterektomi (CEA, Eea)
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KHUSUS 2;BDVD000041;Karotis Endarterektomi (CEA, Eea) Dengangraft
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KHUSUS 2;BDVD000049;Rekonstruksi Aneurisma Aorta Abdominalisdan Arteri Iliaka Per Laparotomi
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KHUSUS 2;BDVD000050;Rekonstruksi Aneurisma Aorta Abdominalisper Laparotomi
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KHUSUS 2;BDVD000052;Rekonstruksi Aortoiliak/ Bifemoral Padakasus Leriche's Syndrome
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KHUSUS 2;BDVD000053;Rekonstruksi Karotid Body Tumor
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KHUSUS 2;BDVD000054;Rekonstruksi Kerusakan Katup Vena Dalamtungkai
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KHUSUS 2;BDVD000055;Rekonstruksi Kompleks Arteri Ekstremitaspada Cli Dengan Graft Autolog
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KHUSUS 2;BDVD000056;Rekonstruksi Kompleks Arteri Ekstremitaspada Cli Dengan Graft Sintetis
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KHUSUS 2;BDVD000062;Rekonstruksi Vaskular Arteri Inominata Atau Subklavia Dengan Graft Sintesis
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KHUSUS 2;BDVD000065;Rekonstruksi Vena Pada Kasus - Kasus Dvtkronik
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KHUSUS 2;BDVD000066;Release Thoracic Outlet Syndrome
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KHUSUS 2;BDVD000068;Simpatektomi Per Laparoskopi/ Thoracoskopi
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KHUSUS 2;BDVD000076;Splenektomi Dan Ligasi Vv Coronaria Serta Splenorenal Shunt Dengan Graft
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KHUSUS 2;BDVD000077;Splenektomi Dan Ligasi Vv Coronaria Serta Splenorenal Shunt Pada Hipertensi Port
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KHUSUS 2;BDVD000080;Splenorenal Shunt Warren Pada Hipertensiportal Dengan Graft Sintesis
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KHUSUS 2;BDVD000094;Open Konversi Evar
+Mitra Keluarga Depok;2027;BEDAH VASKULER;KHUSUS 2;BDVD000100;Trombektomi 2 Ekstremitas Dengan Angiojet
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KECIL;BOND000001;Eksisi Tumor < 3 Cm Dengan Anestesi Lokal
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KECIL;BOND000002;Insisi Biopsi Tumor Dengan Anestesi Lokal Atau Umum
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KECIL;BOND000005;Rehecting
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KECIL;BOND000006;Debridement Luka Kanker
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KECIL;BOND000007;Ekstirpasi Tumor Jinak
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KECIL;BOND000011;Insisi Chemoport
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KECIL;BOND000083;Sklerosing Tumor < 3 Cm
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KECIL;BOND000106;Vena Seksi
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000003;Insisi Drainase Abses/ Jaringan Nekrotik
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000009;Insisi, Drainase, Kuretase Abses Atau Mastitis
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000004;Eksisi Biopsi + Vc
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000008;Eksisi Tumor < 3 Cm Dengan Anestesi Umum
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000010;Eksisi Biopsi Kgb Leher, Kgb Inguinal, Kgb Aksila
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000012;Eksisi 1 - 2 Tumor Jinak
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000014;Eksisi Ginekomastia 1 Payudara
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000015;Eksisi Mammae Aberans 1 Payudara
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000017;Wide Eksisi + Vc Tumor < 3 Cm
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000022;Stsg/ Full Thickness Skingraft Diameter< 5 Cm
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000037;Eksisi Kista Ductus Tiroglosus
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000042;Eksplorasi Nipple Discharge
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000048;Amputasi Jari Pada Keganasan
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000069;Ekstirpasi Tumor Jinak < 5 Cm
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000073;Pasang Chemoport
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000081;Eksisi Limphadenopati
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000084;Gastrostomi Pada Ca Tyroid Obstruksi Leher
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000085;Marsupialisasi Tumor Intraoral
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000086;Sklerosing Tumor > 5 Cm
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000096;Wsd Pleura Efusi Pada Ca Mamme
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000103;Pasang Thoraks Drain/ Wsd
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000128;Percutaneous Ethanol Ablation (Pea)
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 1;BOND000013;Eksisi 2 - 5 Tumor Jinak
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 1;BOND000016;Rekonstruksi Dengan Flap Lokal (Tutup Luka) Diameter < Dari 5 Cm
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 1;BOND000023;Trakeostomi Terencana
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 1;BOND000024;Wide Eksisi + Vc Tumor > 3 Cm
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 1;BOND000025;Insisi Chemoport Dengan Penyulit Atau Dengan Guiding USG
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 1;BOND000026;Eksisi Ginekomastia Bilateral
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 1;BOND000027;Eksisi Mammae Aberans Bilateral
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 1;BOND000031;Ismolobektomi Tiroid + Vc
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 1;BOND000035;Trakeostomi Darurat
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 1;BOND000038;Eksisi Kista Bronkial
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 1;BOND000041;Mastektomi Subkutaneus
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 1;BOND000043;Eksplorasi Guide Wire Pada Umpalpable Mass
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 1;BOND000044;Mandibulektomi Parsial
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 1;BOND000070;Ekstirpasi Tumor Jinak > 5 Cm
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 1;BOND000071;Eksisi Tumor Ganas < 3 Cm Dengan Anestesi Umum
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 1;BOND000074;Wide Eksisi + Vc Tumor Ganas < 3 Cm
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 1;BOND000087;Wedge Eksisi
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 1;BOND000097;Eksplorasi Fistula
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 1;BOND000098;Eksisi Fam 3 - 4 Buah
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 1;BOND000122;Radio Ablasi Terapeutic Ablasi 1 Lobus Atau Kurang Dari 2 Cm
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 1;BOND000129;Parathyroidectomy Partial
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 2;BOND000018;Diseksi Aksila
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 2;BOND000019;Partial Glossectomy
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 2;BOND000020;Lobektomi Thiroid + Vc
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 2;BOND000021;Simple Mastectomy
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 2;BOND000029;Tiroidektomi Total
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 2;BOND000030;Rekonstruksi Dengan Skin Flap Luas (Diameter > 5 Cm)
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 2;BOND000032;Tiroidektomi Subtotal + Vc
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 2;BOND000033;Sob Open
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 2;BOND000036;Trakeostomi Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 2;BOND000040;Radical Upper Neck Dissection
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 2;BOND000047;Breast Conserving Surgery/ Bct
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 2;BOND000072;Diseksi Biopsi Kgb Leher, Kgb Inguinal,Kgb Aksila
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 2;BOND000075;Wide Eksisi + Vc Tumor Ganas > 3 Cm
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 2;BOND000088;Eksisi > 5 Tumor Jinak
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 2;BOND000089;Parotiroidektomi Superficial
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 2;BOND000090;Reseksi Trakea/ Esofagus
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 2;BOND000091;Stsg > 5 Cm
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 2;BOND000099;Eksisi ≥ 5 Buah
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 2;BOND000100;Eksisi Biopsi Tumor Jaringan Lunak ≥ 10CM + Stsg
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 2;BOND000101;Insisi/ Eksisi/ Ekstirpasi Atheroma > 10TUMOR Jinak
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 2;BOND000105;Diseksi Leher Fungsional
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;BESAR 2;BOND000123;Radio Ablasi Terapeutic Ablasi 1 Lobus Atau Lebih Dari 2 Cm
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000028;Mastektomi Radikal Modifikasi
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000034;Sob Laparoskopi
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000039;Radical Neck Dissection
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000046;Hemiglosektomi
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000049;Mastektomi Radikal Klasik
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000050;Parotidektomi Total
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000051;Classic Radical Neck Dissection
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000052;Diseksi Kgb Inguinal Profunda
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000053;Mandibulektomi + Rekonstruksi Plate Danscrew
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000054;Hemimaksilektomi
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000055;Tiroidektomi Endoskopi Via Aksila
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000056;Wide Eksisi + Vc Tumor Luas Di Wajah Dengan Rekonstruksi Flap Local
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000057;Wide Eksisi Kompartemen Pada Sarkoma Jaringan Lunak
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000058;Amputasi Lengan/ Tungkai Pada Sarcoma
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000060;Bct/ Prosedur Mastektomi Sentinel
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000061;Rekonstruksi Implant Payudara Pada Kasuskanker
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000062;Nipple Sparing Mastektomi
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000077;Bct + Sentinel
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000078;Tiroidektomi Total Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000079;Aspirasi Kista
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000080;Pungsi Seroma
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000082;Core Biopsi
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000092;Total Glosektomi
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000093;Omental Transposition Flap Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000107;Tiroidektomi Total + Vc
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000118;Tiroidektomi Subtotal
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000124;Radio Ablasi Terapeutic Ablasi Kedua Lobus
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 2;BOND000045;Rekonstruksi Plate Dan Screw Mandibula
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 2;BOND000059;Tram Flap/ Ld Flap
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 2;BOND000063;Amputasi Forequarter
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 2;BOND000064;Butotektomi (Buttockectomy)
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 2;BOND000065;Rekonstruksi Dengan Microsurgery (Team)
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 2;BOND000066;Rekonstruksi Limb Vein Anastomosis (Lva)Pada Limfedema (Team)
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 2;BOND000067;Hemipelvektomi
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 2;BOND000068;Tiroidektomi Endoskopi Via Vestibular (Team)
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 2;BOND000076;Reseksi Mandibula + Rekontruksi Plate +Screw Mandibula
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 2;BOND000102;Operasi Commanda (Hemiglosektomi + Hemimandibulektomi Radikal Neck Diseksi)
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 2;BOND000112;Radikal Parotidektomi
+Mitra Keluarga Depok;2027;BEDAH ONKOLOGI;KHUSUS 2;BOND000119;Wide Eksisi + Tumor Luas Di Wajah Denganrekonstruksi Flap Lokal
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KECIL;BOTD010003;Aff K Wire 1 Jari
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KECIL;BOTD010005;Angkat Jahitan
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KECIL;BOTD010015;Plasma Rich Protein (Prp) Injection
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KECIL;BOTD010040;Ekstraksi Kuku
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KECIL;BOTD010045;Pasang Gips
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KECIL;BOTD010050;Buka Gips
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KECIL;BOTD010055;Hecting Luka Ringan
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KECIL;BOTD010058;Insisi Abses Kecil
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KECIL;BOTD010128;Reposisi Tertutup Dislokasi Jari Kaki
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KECIL;BOTD010129;Reposisi Tertutup Dislokasi Jari Tangan
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KECIL;BOTD010228;Repair Nail Bed Laceration 1 Jari
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KECIL;BOTD010246;Eksisi Clavus/ Nevus
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KECIL;BOTD010484;Lavage + Injeksi Sendi Dengan Lokal Anestesi
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KECIL;BOTD010598;Injeksi Sct (Dengan Guided C-Arm)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KECIL;BOTD010600;Aff Hecting
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KECIL;BOTD010603;Terapi Regenerative - Proloterapi
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KECIL;BOTD010609;Terapi Intervensi Nyeri Muskuloskeletal
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KECIL;BOTD010610;Epidurolysis
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KECIL;BOTD010614;Aspirasi Sendi
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KECIL;BOTD010615;Injeksi Sendi Dengan Lokal Anestesi
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010001;Aff Implant Simple
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010004;Aff K Wire Multiple
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010006;Amputasi 1 Jari
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010010;Disartikulasi 1 Jari
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010021;Debridement + Nekrotomi
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010025;Eksisi Bone For Graft
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010026;Eksisi Bursitis
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010027;Eksisi Clavus Multiple
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010028;Eksisi Ganglion
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010031;Eksisi Polidaktili
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010032;Eksisi Radial Head
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010033;Eksisi Soft Tissue Tumor Kecil
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010035;Eksisi Tophus 1 Buah
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010039;Eksplorasi Dan Ekstraksi Corpus Alienum
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010041;Ekstraksi Loose Bodies
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010042;Fasciotomi
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010046;Pasang Gips Body Jacket
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010047;Pasang K Wire 1 Jari
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010048;Pasang Skeletal Traksi
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010049;Pasang Skull Traction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010051;Cross Finger Flap
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010059;Insisi Abses Besar
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010060;Manipulasi Frozen Shoulder (Narkosis)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010061;Open Achilles Tendon Lengthening
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010063;Open Biopsi Bone Tumor
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010068;Tendon Lengthening
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010071;Tenotomy Simple
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010082;Kuretase Tumor Tulang Kecil
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010083;Kuretase Tumor Tulang Panjang
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010095;Release Constriction Band
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010096;Release De Quervain
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010098;Release Epicondylitis
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010099;Release Kontraktur Sendi Kecil
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010101;Release Plantar Fasciitis
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010102;Release Sindaktili
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010103;Release Torticolis Unipolar
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010105;Release Trigger Finger
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010106;Release Trigger Thumb
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010110;Soft Tissue Release Kontraktur Jari
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010111;V-Y Flap For Finger Tip Injury
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010113;Repair Hammer Toe
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010115;Repair Mallet Finger
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010122;Repair Tendon Simple Atau 1 - 2
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010130;Reposisi Tertutup Fraktur
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010131;Reposisi Tertutup Sendi Besar
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010133;Revisi Stump Sendi Jari
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010136;Skin Graft Kecil
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010213;Aff Pin Dan Wire Dengan Lokal Prosedur
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010216;Finger Tip Injury Single Digiti
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010231;Foraminal Block (1 Level)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010234;Biopsi Vertebra (1 Level)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010235;Excision Arthroplasty Of Small Joint
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010243;Reposisi Tertutup + Gips Pada Anak
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010244;Debridement Digiti
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010245;Drainase Infeksi Superficial
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010247;Crush Injury Jari
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010248;Tendon Sheath (Ekstremitas Atas, Ganglion/ Villo Nodular Synovitis, Excision)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010259;Repair Nail Bed Laceration > 1 Jari
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010261;Tendon (Extremitas Atas), Bowstringing/Entrapment, Pulley Rekonstruksi
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010262;Tendon Sheath (Extremitas Atas, Tenosynovitis (Multiple), Drainage)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010279;Full Thickness Skin Graft (Ftsg) Singledigiti
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010303;Release Tennis Elbow
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010321;Bone Grafting Alone
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010402;Orif Wire Manus (Phalang, Metacarpal)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010444;Debridement Orif Wire Digiti Manus
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010448;Debridement + Vac
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010449;Perawatan Luka
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010454;Injeksi Intralesi
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010469;Wound Debridement Crush Injury
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010508;Implant Removal (Moderate)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010509;Casting Removal With General Anesthesia
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010510;Excision Of Lipoma/Mucous Cyst/Ganglionwith Local Anesthesia
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010511;Closed Reduction And/Or Casting
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010512;Soft Tissue Procedure (Simple)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010513;Piriformis Nerve Injection
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010514;Simple Finger Amputation
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010515;Minor Amputation
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010516;Injection For Spasticity Reduction (1-2MUSCLES)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010517;Simple Muscle Lengthening (1-2 Muscles)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010518;Simple Tendon Lengthening (1-2 Tendons)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010599;Injeksi Sct
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010002;Aff Implant Kompleks
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010009;Amputasi Transmedular
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010011;Ray Amputasi
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010012;Artrodesis Sendi Kecil
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010016;Sacro Illiac Joint Injection
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010017;Spinal Facet Block
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010018;Spinal Epidural Injection
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010019;Spinal Nerve Block
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010022;Debridement Of Infected Joint Replacement
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010023;Debridement Osteomielitis
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010024;Darrach Procedure
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010029;Eksisi Kista Poplitea (Kista Baker)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010030;Eksisi Osteochondroma
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010034;Eksisi Soft Tissue Tumor Besar
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010036;Eksisi Tophus 2 - 3 Buah
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010043;Fiksasi Eksterna
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010044;Pasang C Clamp Pelvis
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010053;Gastrocnemius Flap
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010054;Gluteal Flap
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010056;Inguinal Flap
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010057;Soleus Flap
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010062;Open Biopsi Soft Tissue
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010064;Open Epiphysiodesis
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010066;Muscle Transfer Or Transplantation
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010069;Tendon Transfer 1 - 2 Buah
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010072;Orif Fracture Simple
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010084;Patellectomy
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010086;Tibia Osteotomi
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010087;Rekonstruksi Distal Radio Ulnar Joint
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010088;Rekonstruksi Polidaktili (Bilhaut Cloquet)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010090;Reseksi + Rekonstruksi Tumor Tulang Jari
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010094;Release Carpal Tunnel
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010097;Release Dupuytren Contracture
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010100;Release Kontraktur Sendi Besar
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010104;Release Torticolis Bipolar
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010107;Release/ Decompression Peripheral Nerve
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010108;Sciatic Nerve Release/ Decompression
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010109;Soft Tissue Release Ctev
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010112;Repair Hallux Valgus
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010114;Repair Lcl/ Mcl
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010116;Repair Medial Patello Femoral Ligament (Mpfl)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010117;Repair Nerve Perifer
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010118;Repair Peripheral Nerve Grafting
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010119;Repair Tendon Achilles
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010121;Repair Tendon Patella
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010123;Repair Tendon Kompleks Atau > 2
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010124;Repair Vaskuler Perifer
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010126;Open Reduction Dislokasi Sendi Jari
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010132;Revisi Stump Sendi Besar
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010137;Skin Graft Besar/ Luas
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010138;Synovectomy Major Joint
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010223;Amputasi Distal Dari Metacarpal > 1 Jari
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010224;Debridement Fraktur Terbuka
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010226;Closed Reduction Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010227;Finger Tip Injury Single Digiti Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010237;Finger Tip Injury 2 Jari
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010250;Repair Ligamen
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010252;Syme's Amputation
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010264;Mipo Sederhana
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010269;Debridement Dan Soft Tissue Release Padainfeksi Sendi
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010275;Repair Single Nerve Major
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010320;Bone Graft
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010383;Remove Plate Screw
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010384;Remove Plate Screw + Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010401;Orif With Wires And Screw
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010445;Orif Wire Clavicula
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010471;Joint Stiffness Liberation
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010488;Pasang K-Wire 2-3 Jari
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010495;Fraktur Amputasi â‰¥ 3 Jari + Debridement
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010507;Radiofrekuensi Pain Intervention
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010601;Genicular Block Bilateral
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010604;Terapi Ablasi Radiofrekuensi Sendi
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010605;Terapi Ablasi Radiofrekuensi Spine
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010606;Terapi Intervensi Nyeri Spine
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;;Debridement Shoulder / Elbow Joint
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 1;;Biopsy Shoulder/ Elbow Joint
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010007;Amputasi Forequarter
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010008;Amputasi Hindquarter
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010013;Artrodesis Sendi Besar
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010014;Triple Artrodesis
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010020;Crush Injury Manus/ Pedis (Fracture > 2JARI + Fracture + Ruptur Tendon)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010037;Eksisi Tophus 4 - 5 Buah
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010065;Medial Patello Femoral Ligament (Mpfl) Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010067;Patellofemoral Realignment
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010070;Tendon Transfer > 2 Buah
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010073;Orif Fracture Kompleks/ K Nail/ Interlocking Nail
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010080;Femur Osteotomi
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010081;Korektif Osteotomi
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010089;Rekonstruksi Tulang Ctev
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010092;Reseksi Tumor Tulang Panjang + Fiksasi
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010093;Rekonstruksi Defect Tulang Dengan Bone Graft
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010120;Rekonstruksi Tendon Achilles
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010125;Open Reduction Dislokasi Sendi Besar Kasus Lama
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010134;Bankhart Procedure
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010135;Bristow Latarjet Procedure
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010170;Derotational Arthroplasty
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010171;Girdlestone Arthroplasty
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010185;Orif Fracture Kompleks
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010188;Orif Dengan Interlocking Nail
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010202;Rekonstuksi Manus Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010208;Arthroscopy Wrist Joint
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010211;Biopsi
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010214;Gips Ekstremitas Dan Vertebra
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010219;Aplikasi Plaster Ekstremitas Dan Vertebra
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010220;Major Desloughing, Wound Debridement Ofspine
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010236;Skin Graft (Panjang + Lebar < 20 Cm)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010240;Discography 1 Level
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010241;Facet Block > 1
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010242;Foraminal Block > 1
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010257;Discography > 1 Level
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010258;Crush Injury Lengan
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010265;Haglund Osteotomy
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010268;Intradiscal Electrothermal Therapy 1 Level (Idet)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010306;Jari, Deformity, Intrinsic Muscle Release/ Tranfer/ Extensor Relocation
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010322;Bony Bridge Release Pada Kasus Tarsal Coalition Discograph (1 Level)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010324;Bursektomi Mini Open
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010345;Multiple Digit Fingertip Injury > 2 Jari
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010351;Open Disectomy (1 Level)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010355;Operasi Rekonstruksi Ibu Jari Kaki Padahalux Valgus
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010369;Osteotomy (Bowing, Pseudo Arthrosis)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010372;Percutaneous Tendon Tenotomy
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010376;Rekonstruksi Dislokasi Shoulder Mini Open
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010378;Rekonstruksi Rotator Cuff
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010400;Orif Jari Miniplate
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010406;Orif Fracture Intra Artikuler Sederhana
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010415;Operation On The Clavicle, Acromion, Acjoint
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010419;Radiofrekuensi Lumbal
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010433;Locking Nailing (Humerus, Femur, Tibia)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010435;Acromioplasty Arthroscopy
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010440;Corrective Surgery For Bone, Joint Deformities
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010443;Selective Nerve Root Block (Snrb)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010450;Rekonstruksi Soft Tissue
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010451;Rekonstruksi Sendi
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010456;Elbow Arthroscopy
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010457;Release Contracture Per Arthroscopy
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010489;Abdominal Flap
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010490;Pasang K-Wire â‰¥ 4 Jari
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010493;Fraktur Amputasi 1 - 2 Jari + Debridement
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010497;Fiksasi Eksterna Kompleks
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010500;Debridement Soft Tissue
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010501;Neurolisis Genicular
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010504;Removal Implant Tibia Fibula
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010506;Percutaneus Laser Disc Decompression
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010523;Arthroscopic Ganglion Resection
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010525;Selective Neurectomy
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010527;Local Island Flap
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010531;Simple Bone And/ Or Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010532;Percutaneus Laser Disc Decompression (Multiple)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;BOTD010587;Orif Plate And Screw Clavicula Kompleks
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;;Percutaneous Release Ecrb
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;BESAR 2;;Hydrodilatation Frozen Shoulder
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD100000;Operasi Grade 8 (Khusus 1) Bedah Orthopedi
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010038;Eksisi Tophus > 5 Buah
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010052;Free Flap Transfer
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010074;Orif Fracture Acetabulum
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010075;Orif Fracture Intertrochanter Femur
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010076;Orif Fracture Pelvis
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010077;Orif Fracture Lama/ Malunion/ Nonunion/Neglected
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010085;Pelvis Osteotomi
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010091;Reseksi + Rekonstruksi Tumor Tulang Panjang
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010127;Open Reduction Dislokasi Sendi Besar
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010139;Acromioplasty
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010140;Arthroscopy Diagnostic Shoulder
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010141;Acromioclavicular (Ac) Joint Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010142;Subacrominal Decompression
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010156;Arthroscopy Debridement
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010157;Lateral Plica Release
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010158;Meniscus Repair/ Menisectomy
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010159;Medial Plica Release
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010160;Microfracture Technique
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010161;Arthroscopic Fracture Fixation
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010172;Acetabuloplasty
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010173;Debridement + Hardware Removal Of Infected Joint Replacement
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010175;Mosaic Chondroplasty
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010187;Orif Dengan Interlocking Nail Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010191;Aff K Wire Tanpa Anestesi
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010192;Aff K Wire Close + Reduction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010193;Major Desloughing, Wound Debridement
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010204;Rekonstruksi Dislokasi Shoulder Mini Open Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010206;Hemiarthroplasty Bipolar Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010210;Arthroscopy Wrist Joint Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010212;Reduksi Fraktur Simple Dan Dislokasi
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010215;Amputasi Distal Dari Metatarsal (1 Jari)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010217;Fasciotomi Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010218;Injeksi Botox Pada Kasus Cerebral Palsy
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010221;Synovectomy Small Joint
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010222;Amputasi Distal Dari Metacarpal 1 Jari
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010225;Reduksi Fraktur Simple Dan Dislokasi Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010229;Amputasi Distal Dari Metacarpal 1 Jari Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010232;Facet Block (1 Level)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010233;Reduksi Fraktur Simple Dan Dislokasi Dengan Anestesi Umum
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010249;Eksisi Tumor Jinak Digiti
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010256;Open Biopsy Tumor Vertebra
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010260;Jari, Foreign Body (Superficial), Removal With Mobilizatiion Of Neurovaskular Bu
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010271;Crush Injury Kompleks
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010272;Hecting Vl Superficial > 7 Cm
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010280;Ray Amputasi Jari
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010281;Repair Arteri Besar Dengan Graft
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010298;Reconstructive Procedure Of Shoulder + Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010305;Microsurgery Repair Digital Nerve (Single)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010309;Sendi (Jari), Various Lesions, Replacement Arthroplasty
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010312;Repair Acl
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010313;Repair Pcl
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010325;Closed Reduction Internal Fixation (Crif) K Wire Colles
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010327;Cts/ Cubital Perarthroscopy + Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010328;Debridement Dan Anterior Fusion In Tb Spine (Without Implant)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010330;Debridement, Nekrotomy Dan Saucerizationpada Chronic Osteomyelitis
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010333;Dislokasi Lutut Pada Anak
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010334;Eksisi Tumor Jinak Besar
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010335;Eksisi Tumor Jinak Kecil
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010339;Jari Superficial Infection Drainage
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010348;Multiple Tendon Transfer
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010361;Orif Fracture Malleoulus (Single)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010374;Posterolateral Fusion/ Alartransverse Fusion
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010382;Removal Of Spine Implants
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010385;Remove Wire With General Anesthesia
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010387;Repair Tendon/ Syaraf/ Vaskular (Single)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010397;Total Disc Replacement (1 Level)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010399;Manipulation/ Reduction Of Simple Fracture Dan Dislocation
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010438;Tens Single (Radius/ Ulna/ Maleolus)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010452;Amputasi Small Limb/ Joint
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010465;Red Block + Transforaminal Epidural Steroid
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010468;Percutaneous Pining/ Wiring
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010470;Marginal Excisi Bone Tumor
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010472;Oref
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010474;Oref + Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010486;Remote Plate, Nail, Screw
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010494;Tenoraphy 1 Tendon
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010498;Orif Wire Pedis (Phalang, Metatarsal)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010519;Simple Soft Tissue Procedure
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010520;Soft Tissue Procedure (Moderate)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010521;Debridement (Moderate)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010522;Revision Carpal Tunnel Release
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010524;Diagnostic Arthroscopy Of The Wrist
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010526;Contructure Relase (Simple)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010533;Orif (Moderate)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010534;Soft Tissue Procedure (Complex)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010535;Bony/ Soft Tissue Reconstruction (Moderate)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010536;Arthroscopic Procedre (Simple - Moderate)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010537;Benign Tumor (Osteochondroma, Gct)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010538;Proximal Row Carpectomy
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010539;Arthroscopic Repair (Twist)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010540;Ligament Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010541;Simple Osteotomy Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010542;Joint Fusion (1 Joint)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010543;Simple Joint Arthroplasty
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010544;Open Reduction Of Spinal Fracture
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010545;Endoscopic Decompression/ Discectomy Untuk Hnp/ Spinal Stenosis (1 Level)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010546;Microscopic Discectomy (1 Level)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010547;Open Laminectomy Pada Spinal Stenosis (1LEVEL)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010548;Open Discectomy (Multilevel)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010549;Vertebral Augmentation (Vertebroplasty/Kyphoplasty) (Multilevel)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010550;Sacroiliac (Si) Joint Fusion
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010551;Temporary Fixation/ Growing Rod Pada Skoliosis
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD020008;Incisi Abses
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010602;Orif Fracture Fibula
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010640;Ulnar Nerve Decompression +/- Transposition
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010143;Biceps Tendon Repair
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010144;Labrum Repair
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010145;Rotator Cuff Repair By Arthroscopy
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010146;Slap (Superior Labrum Anterior And Posterior) Lesion Repair
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010147;Scoliosis Surgery
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010148;Spine Anterior Debridement
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010149;Spine Posterior Debridement
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010150;Spine Discectomy
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010151;Spine Fusion
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010152;Spine Disc Replacement
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010153;Spine Decompression
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010154;Spine Instrumentation
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010155;Hip Arthroscopy
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010162;Anterior Cruciate Ligament (Acl) Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010163;Lateral Collateral Ligament (Lcl) Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010164;Medial Collateral Ligament (Mcl) Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010165;Arthroscopy Medial Patello Femoral Ligament (Mpfl) Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010166;Posterior Cruciate Ligament (Pcl) Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010167;Arthroscopy Ekstraksi Loose Bodies
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010168;Reseksi Anterior Impingement
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010169;Reseksi Posterior Impingement
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010174;Hemiarthroplasty
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010176;Elbow Replacement
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010177;Revisi Joint Replacement
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010178;Total Hip Replacement
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010179;Total Knee Replacement
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010180;Total Shoulder Replacement
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010181;Megaprostesis
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010182;Replantasi
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010183;Replantasi Multiple Jari/ Single Tangan/Lengan
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010184;Artrodesis Sendi Jari
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010186;Orif Dengan K Nail
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010196;Staged Local Flap Multiple Digit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010197;Nerve Defect Peripheral Graft
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010203;Re Operasi Hemiartroplasty Amp Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010207;Arthroscopy Ankle
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010230;Jaringan Granulasi - Split Thickness Skin Graft (Stsg)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010238;Finger Tip Injury > 2 Jari
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010251;Repair Vaskuler Besar Dengan Graft
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010253;Vertebroplasty
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010254;Cubital Periarthroscopy
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010263;Carpus, Fracture/ Dislocation, Reduksi Terbuka Dan Fixaxi Interna
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010267;Limb Ablation Above/ Below Knee Dan Extremitas Atas Synovectomt
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010270;Orif Fracture Tulang Panjang Pada Anak
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010273;Repair Ligamen Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010274;Repair Vaskuler Besar Dengan Graft Dan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010278;Pcp Collum Humerus
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010282;Mozaic Plasty Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010283;Repair Tendon Multiple
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010291;Ekstraksi Loose Bodies Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010292;Debridement Arhroscopy Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010304;Microsurgery Repair Digital Nerve (Multiple)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010307;Jari, Deformities, Major Reconstructiveprocedure
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010316;Amputation Of The Arm, Fore Arm, Below Knee, And Above Knee
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010318;Anterior Disectomy For Correction Of Scoliosis
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010319;Body Cast
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010326;Cp Correction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010329;Debridement Dan Anterior Fusion In Tb Spine + Stabilization
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010331;Decompresion Laminectomy For Hnp, Tumor,Spinal Stenosis
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010332;Decompresion Of Nerve Entrapment Sindrome
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010337;Hip Disarculation, Shoulder Disarticulation, Hemiarthroplasty
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010340;Less Invasive Stabillitation System (Liss)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010344;Locking Proximal Humerus Plate (Lphp)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010347;Multiple Tendon Grafting
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010352;Open Door Laminoplasty
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010354;Open Reduction Of Spinal Fracture + Stabilization
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010358;Orif Bimaleolus
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010359;Orif Fracture Base Metatarsal
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010362;Orif Fracture Plate Khusus
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010363;Orif Fracture Tulang Panjang Sederhana
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010364;Orif K Wire Supracondylar Humerus Simple
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010365;Orif K Wire Supracondylar Humerus + Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010367;Orif Fracture Radius Ulna
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010368;Orif Fracture Tibia Fibula
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010370;Pcp Wire Colles + Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010371;Pcp Wire Supracondylar + Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010373;Posterior Lumbar Interbody Fusion (Plif)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010375;Posteromedial Soft Tissue Release Ctev
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010377;Reconstruction Shoulder Arthroscopy
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010386;Repair Rotator Cuff
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010388;Reposisi Terbuka Dan Fiksasi Interna Fraktur Tulang Panjang Pada Anak
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010389;Reposisi Terbuka Dan Fiksasi Interna Pada Kasus Salter-Harris III, Dan IV
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010392;Revision Hand Surgery
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010393;Soft Tissue Release Dan Enhancement Padakasus Fraktur Habitual
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010394;Soft Tissue Release Pada Kelainan Cerebral Palsy, Arhtogryposis, Spina Bifida
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010403;Orif Fracture Tulang Panjang Kompleks
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010404;Orif Fracture Ulna Dan Radius
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010405;Orif Fracture Bimaleolar
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010407;Orif Lcp Plate
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010409;Orif Supracondylar Femur Single
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010410;Orif Tibial Plateau Single Plate
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010411;Orif Fracture Clavicula Comminutive
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010414;Fiksasi (Orif) Double Plate
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010418;Multiple Screwing Simple Collum Femur
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010421;Debridement Anterior Fusion In Tb Spine
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010422;Skin Flap Multiple
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010423;Bankhart Procedure Arthroscopy
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010425;Ligament Repair Ankle Joint Patella Shrinkage
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010428;Multiple Trauma Jari 1 Tangan
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010429;Fracture Tibial Plateau Condylus
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010430;Dynamic Hip Screw (Dhs)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010431;Hemi Hip Replacement
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010432;Mozaic Plasty Surgery
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010434;Spine Debridement, Fusion And Stabilitation
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010436;Multiple Open Fracture Metacarpal
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010439;Tens Double (Radius-Ulna, Tibia, Femur)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010441;Single Flexor Tendon Grafting
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010442;Orif Fracture Sendi
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010446;Orif Plate And Screw Clavicula
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010447;Other Arthrotomy
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010453;Amputasi Large Limb/ Joint
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010458;Ulnar Collateral Ligament (Ucl) Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010459;Radial Collateral Ligament (Rcl) Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010460;Release Trigger Finger Kompleks
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010461;Release Trigger Thumb Kompleks
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010463;Orif Tension Band Wiring Patella
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010464;Eksisi Sinovektomi
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010466;Arthroscopy Knee
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010473;Orif Malleolus (Singe) + Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010475;Multiple Flexor Tendon Repair
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010476;Orif Tibia Proximal/ Distal
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010477;Orif Femur Distal
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010478;Wide Excision Tumor
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010479;Multiple Syndatily
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010483;Ankle Atfl Recontruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010485;Debridement + Nekrotomi Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010487;Thenar Flap
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010492;Reseksi + Rekonstruksi Tumor Muskuloskeletal
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010496;Total Ankle Replacement
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010499;Unicompartmental Knee Arthroplasty
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010502;Anterior Of Lateral Interbody Fusion (Alif Olif)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010528;Simple Hip Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010529;Simple Knee Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010530;Simple Ankle - Foot Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010552;Posterolateral/ Alar Transverse Fusion +Stabilization
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010553;Lumbar Disc Replacement
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010554;Anterior Cervical Discectomy And Fusion(Acdf) (1 Level)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010555;Minimally Invasive (Miss) Reduction Andstabilization
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010556;Bony/ Soft Tissue Reconstrucion (Complex)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010557;Compleks Muscle Lengthening (Multiple Muscles)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010558;Compleks Tendon Lengthening (Multiple Tendons)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010559;Compleks Soft Tissue Procedure
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010560;Compleks Implant Removal
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010561;Compleks Skin Graft Or Flap
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010562;Nerve Repair (Microscope)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010563;Ligament Reconstruction With Tendon Graft
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010564;Shoulder Arthroscopy Procedure (Moderate)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010565;Forearm Flaps
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010566;Arthroscopic Interposition Rendon Arthroplasty
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010567;Interposition Arthroplasty
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010568;Open Synovectomy And Debridement Knee
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010569;Open Synovetomy And Debridement Hip
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010570;Joint Fusion (>1 Joint)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010571;Compleks Joint Arthroplasty
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010572;Cavocarus Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010573;External Fixation
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010574;Major Amputation
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010607;Orif Fracture Kompleks Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010608;Flap Suralis
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010613;Ankle Ptfl Recontruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010620;Orif Neck Humerus
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010646;Arthroscopy Assisted Internal Fixation
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010647;Postero Lateral Corner (Plc) Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010649;Synovectomy Of Shoulder And Elbow
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010681;Arthroscopy Release + Tenodesis
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;;Suprascapular Nerve Block For Adhesive Capsulitis
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;;Arthroscopic Synovectomy/ Remove Loose Body Shoulder/ Elbow
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;;Early Repair Of Serratus Anterior Avulsion
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;;Debridement For Septic Arthritis / Osteomyelitis And Prosthetic Joint Infection Around Shoulder And Elbow Joint
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;;Open Rotator Cuff Repair (<= 1 Tendon)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;;Orif Proximal Humerus Neer 3 Part With Bonegraft And Philos
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;;Orif Distal Humerus Double Column Without Olecranon Osteotomy
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 2;;Neurolysis Of Long Thoracic Nerve
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010189;Orif Fracture Acetabulum Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010190;Orif Fracture Plate Khusus Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010194;Revision Arthroscopic Surgery
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010195;Revision Spine Surgery
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010198;Orif Pelvis Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010199;Operasi Flat Foot Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010200;Operasi Plif Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010201;Operasi Posterolateral Fusion Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010205;Bursektomi Mini Open Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010209;Arthroscopy Ankle Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010239;Total Patellectomy + Corrective Osteotomy + Eksisi Tumor Jinak + Bone Graft
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010255;Repair Tendon Achilles Kompleks
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010266;Tenotomy Dengan Kontraktur
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010276;Syme's Amputation Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010277;Vertebroplasty Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010284;Orif Calcaneus Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010285;Anterior Dan Posterior Surgery In Spinaldeformities With Stabilization + Penyul
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010286;Meniscektomi Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010287;Meniscoplasty Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010288;Chondroplasty Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010289;Shrinkage Acl Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010290;Rekonstruksi Patela Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010293;Hemiarthroplasty Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010294;Less Invasive Stabilization System Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010295;Locking Proximal Humerus Plate Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010296;Major Excision Of Malignant Tumor Denganpenyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010297;Major Soft Tissue Muscle Dan Tendon Release In Deformities Of Cerebral Plasty +
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010299;Reconstructive Surgery Of Pattelar Habitual Dislocation + Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010300;Triple Artrodesis Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010301;Mipo Kompleks
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010302;Rekonstruksi Ankle Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010308;Head Face, Trauma, Craniofacial Approachredution Dan Fixation
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010310;Arthroplasty Small Joint Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010311;Arthroscopy Partial Meniscectomy, Loosebodies Removal Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010314;Multiple Nerve Repair Kompleks
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010315;Nerve Grafting, Interfascicular Repair And Neuromuscular Transfer
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010317;Anterior And Posterior Surgery In Spinaldisease/ Deformity With Stabilization/
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010323;Bony Reconstruction Pada Ekstremitas Bawah Anak
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010338;Instability, Joint Infection Arthrodesis, Amputasi Tungkai
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010341;Ligamen Reconstructive Surgery, Arthroscopic Assisted/ Guided
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010342;Limb Leg Inequality - Bone Lengthening Transport
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010343;Limb Lengthening/ Operasi Rekonstruksi Pada Anak Yang Menggunakan Alat Khusus
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010346;Multiple Nerve Repair (Eg. Brachial, Plexus Injury)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010349;Negletica Achilles Tendon Repair
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010353;Open Reduction Dislokasi Panggul Denganacetabuloplasty
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010356;Operation Flat Foot
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010357;Orif Acetabulum Dan Pelvis
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010360;Orif Fracture Intra Artikular Complex
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010366;Orif Fracture Pelvis Complex
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010379;Rekonstruksi Panggul Pada Bladder Eksthropy
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010380;Removal Implant Radius Ulna + Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010381;Removal Implant Tibia Fibula + Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010390;Revisi Tkr/ Thr
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010395;Spinal Osteotomy For Ankylosing Spondylitis
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010396;Tlif (Transforaminal Lumbar Interbody Fusion)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010398;Total Disc Replacement (Multilevel)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010408;Orif Intertrochanter With Severe Deformity
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010412;Orif Supracondylar Humerus Double Plate
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010413;Orif Tibial Plateau Cominutif
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010416;Fracture Clavicula Cominutif
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010417;Orif Jari Cominutif
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010420;Brachial Plexus Injury Surgery
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010424;Knee Joint Recontruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010426;Dynamic Hip Screw (Dhs) Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010427;Fracture Distal Plateau Komplek
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010437;Fraktur Pada Sendi Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010455;Acromioclavicular (Ac) Joint Arthroscopy
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010462;Orif Trimaleolus
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010467;Arthroscopy + Repair Meniscus
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010480;Rekonstruksi Kontraktur
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010481;Orif Tibia Proximal/ Distal + Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010482;Orif Femur Distal + Penyulit
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010491;Foraminotomy (Posterior Approach Spondylitis)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010503;Multiligament Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010505;Orif (Complex With Reconstruction)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010575;Spinal Osteotomy For Correction Of Deformity
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010576;Interbody Fusion (Plif, Tlif, Plif, Alif) With Decompression And Stabilization
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010577;Cervical Disc Replacement
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010578;Lumbar Disc Replacement (Multilevel)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010579;Anterior Cervical Discectomy And Fusion(Acdf) (Multilevel)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010580;Anterior Cervical Corpectomy And Fusion(Accf)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010582;Free Functional Muscle Transfer
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010583;Knee Arthroscopic Procedure (Complex) Knee Multi - Ligament Reconstruction Proce
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010584;Knee Ligament Revision Procedure
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010585;Arthroscopic Diagnostic And Repair
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010586;Compleks Osteotomy Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010588;Compleks Tendon Transfer
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010589;Charcot Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010590;Multiligament Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010592;Cavocarus Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010593;Compleks Hip Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010594;Compleks Knee Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010595;Compleks Ankle - Foot Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010596;Compleks Bone And/ Or Tissue Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010597;Single Event Multi Level Surgery (Semls)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010611;Debridement + Pemasangan Hip Spacer
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010612;Refrakturisasi + Nail + Graft
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010616;Reverse Shoulder Arthroplasty For Massive Rotator Cuff Tear
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010633;Revisi Arthroplasty
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010658;Superior Capsular Reconstruction Fasscialata For Massive Cuff Tear
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010659;Lattisimus Dorsi Transfer For Posteriorsuperior Cuff Deficiency
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010660;Remplissage For Hillsach Lesion
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010661;Decompression For Snapping Scapula Syndrome
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010662;Muscle Transfer For Scapular Winging
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010663;Shoulder Multi-Directional Instability Treatment
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010664;Stem Cell And Tissue Engineering
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010665;Triceps Tendon Repair/ Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010666;Distal Biceps Tendon Repair
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010667;Radial Head Arthroplasty For Complex Radial Head Fracture
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010668;Complex Intraarticular Distal Humeral Fracture With Olecranon Osteotomy
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010669;Arthroscopy Of Osteochondritis Dissecansof Elbow
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010673;Arthroscopy Treatment For Osteochondrallesion
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010676;Arthroscopy Debridement + Repair Meniscus
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010677;Arthroscopic Rotator Cuff Repair With Reconstructive Shoulder Procedure
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010678;Arthroscopic Rotator Cuff Repair With Acromioplasty
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010679;Arthroscopy Knee + Pcl Reconstruction
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;BOTD010680;Arthroscopic Rotator Cuff Repair With Reconstructive Shoulder Procedure
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Lhb Capsular Reconstruction For Massive Cuff Tear
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Arthroscopic Subcoracoid Decompression
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Arthroscopy Biceps Tenodesis/ Tenotomy
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Graft Reconstruction For Late Pectoralis Major Rupture
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Pectoralis Major Repair/ Reconstruction For Pectoralis Major Rupture
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Reverse Mclaughlin/ Iliac Crest Bone Graft To Humeral Head For Posterior Recurrent Shoulder Dislocation (Open/Arthroscopy)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Complex Fracture Of Proximal Humerus
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Total/Reverse Shoulder Arthroplasty For 4 Part Proximal Humerus Fracture
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Arthroscopy Release Lateral / Medial Epicondylitis, Arthroscopic Assisted For Intraarticular Fracture Of Elbow
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Terrible Triad Of Elbow
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Transendinous Rotator Cuff Repair
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Single Row Arthroscopic Rotator Cuff Repair
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Transosseus Equivalent/ Suture Bridge Repair Of Rotator Cuff
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Margin Convergence Repair In Large Massive Rotator Cuff Repair
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Muscle Sliding Repair In Retracted Rotator Cuff Repair
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Arthroscopic Subacromial Decompression
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Mini Open Subpectoral Tenodesis
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Arthroscopy Rotator Interval Release
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Arthroscopy 360 Degree Capsular Release In Adhesive Capsulitis
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Lower Trapezius Transfer For External Rotation Deficit Of Shoulder
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Pectoralis Major Transfer For Anterior Superior Cuff Deficiency
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Pectoralis Major Transfer For Late Deltoid Rupture
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Scapulothoracic Fusion
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Ac Joint Ligament Reconstruction Open / Arthroscopy
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Eden Hybinette For Anterior Recurrent Shoulder Dislocation
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Glenoid Bone Reconstruction For Anterior Recurrent Shoulder Dislocation (Open/ Arthroscopy)
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Arthroscopy Capsulolabral Repair For Shoulder Instability
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Arthroscopic Posterior Labral Repair
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Arthroscopy Capsular Plication For Multidirectional Instability
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Complex Fracture Of Acromion
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Complex Fracture Of Scapular (Open)/ Revision
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Arthroscopic Ecrb Release For Lateral Epicondylitis
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Medial Collateral Ligament Reconstruction Of Elbow
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Lateral Collateral Ligament Reconstruction Of Elbow
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Ancones Interposition Arthroplasty For Lateral Compartment Oa
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Reconstruction Elbow For Stiff Elbow And Unreduced Dislocation
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Total Elbow Arthroplasty For Complex Fracture
+Mitra Keluarga Depok;2027;BEDAH ORTHOPEDI;KHUSUS 3;;Elbow Interpositional Arthroplasty
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;KECIL;BPLD010004;Angkat Jahitan Di Wajah
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;KECIL;BPLD010005;Debridement + Nekrotomi Kecil
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;KECIL;BPLD010022;Eksisi Tumor Kecil
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;KECIL;BPLD010031;Hecting Kecil
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;KECIL;BPLD010037;Insisi Abses Kecil
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;KECIL;BPLD010040;Nailplasty
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;KECIL;BPLD010063;Secondary Hecting Kecil
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;KECIL;BPLD010070;Eksisi Tumor 1-2 Cm
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;KECIL;BPLD010071;Ganti Verban Sedang, Graft Sedang, Angkat Jahitan Simple
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;KECIL;BPLD010072;Buka Tampon Dan Rawat Luka
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;KECIL;BPLD010073;Secondary Hecting < 2 Cm
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;SEDANG 1;BPLD010027;Ekstirpasi Mucocele
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;SEDANG 1;BPLD010029;Ganti Verban Sedang + Angkat Jahitan Diluar Wajah
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;SEDANG 1;BPLD010032;Hecting Sedang
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;SEDANG 1;BPLD010035;Injeksi Sklerosing Agent Atau Steroid Ringan - Sedang (Narkosis)
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;SEDANG 1;BPLD010038;Insisi Abses Besar
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;SEDANG 1;BPLD010055;Penutupan Piercing/ Tindik
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;SEDANG 1;BPLD010060;Reposisi Tertutup Fraktur Os Nasal
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;SEDANG 1;BPLD010064;Secondary Hecting Sedang
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;SEDANG 1;BPLD010066;Separasi Syndactyli
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;SEDANG 1;BPLD010076;Eksisi Hemangioma < 2 Cm
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;SEDANG 1;BPLD010077;Eksisi Tumor 1 - 2 Cm + Flap
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;SEDANG 1;BPLD010078;Eksisi Tumor > 2 Cm
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;SEDANG 1;BPLD010079;Ganti Verban Luas, Graft Luas, Angkat Jahitan Area Khusus
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;SEDANG 1;BPLD010080;Hecting Luka 2 - 5 Cm Atau Area Khusus
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;SEDANG 1;BPLD010081;Insisi Abses + Kuretase + Drainase
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;SEDANG 1;BPLD010082;Secondary Hecting > 2 Cm
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 1;BPLD010003;Aff Fiksasi Interna 1 Sisi
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 1;BPLD010006;Debridement Luka Bakar Sedang + Skin Graft
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 1;BPLD010010;Dermabrasi Sedang
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 1;BPLD010011;Eksisi Basalioma + Graft/ Flap
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 1;BPLD010013;Eksisi Ginekomasti
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 1;BPLD010015;Eksisi Hemangioma Sedang + Graft/ Flap
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 1;BPLD010025;Eksisi Tumor Besar
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 1;BPLD010028;Fiksasi Fraktur Dentoalveolar
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 1;BPLD010033;Hecting Besar
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 1;BPLD010036;Injeksi Sklerosing Agent Atau Steroid Besar (Narkosis)
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 1;BPLD010045;Operasi Rekonstruksi Hidung
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 1;BPLD010046;Operasi Rekonstruksi Palpebra
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 1;BPLD010047;Operasi Rekonstruksi Telinga
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 1;BPLD010054;Pasang Arch Bar + Imw
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 1;BPLD010057;Release Kontraktur Sendi Kecil + Graft/Flap
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 1;BPLD010061;Revisi Stump Amputasi
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 1;BPLD010083;Aff Screw Arch Bar
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 1;BPLD010084;Debridement Luka/ Nekrotomi Besar
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 1;BPLD010085;Eksisi Hemangioma 2 - 5 Cm + Graft/ Flap
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 1;BPLD010086;Eksisi Keloid/ Hipertrofik Scar Area Khusus
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 1;BPLD010087;Eksisi Tumor Besar
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 1;BPLD010088;Hecting Luka > 5 Cm
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 1;BPLD010089;Hecting Luka Kompleks
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 1;BPLD010090;Secondary Hecting Area Khusus
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 2;BPLD010007;Debridement Luka Bakar Luas + Skin Graft
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 2;BPLD010008;Dermabrasi Luas
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 2;BPLD010012;Eksisi Fistel Preaurikuler
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 2;BPLD010016;Eksisi Hemangioma Besar + Graft/ Flap
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 2;BPLD010026;Eksplorasi Luka
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 2;BPLD010039;Labioplasti
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 2;BPLD010041;Operasi Hipospadia Tahap I
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 2;BPLD010042;Operasi Hipospadia Tahap II
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 2;BPLD010048;Operasi Rekonstruksi Wajah
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 2;BPLD010051;Orif Fraktur Mandibula Simple
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 2;BPLD010052;Orif Fraktur Zigomatikomaksilaris 1 Sisi
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 2;BPLD010058;Release Kontraktur Sendi Besar + Graft/Flap
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 2;BPLD010062;Rinoplasti Pada Sumbing
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 2;BPLD010067;Buang Silikonoma 1 Area Lokal
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 2;BPLD010068;Skin Graft/ Flap Simple
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 2;BPLD010091;Eksisi Hemangioma > 5 Cm + Graft/ Flap
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 2;BPLD010092;Eksisi Keloid/ Hipertrofik Scar + Graft/Flap
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 2;BPLD010093;Hecting Luka Kompleks + Flap/ Graft
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;BESAR 2;BPLD010094;Orif Fraktur Mandibula
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010009;Dermabrasi Kecil
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010014;Eksisi Hemangioma Kecil
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010017;Eksisi Keloid/ Hipertrofik Scar
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010020;Eksisi Polydactyli
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010021;Eksisi Tragus Asesorius
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010043;Operasi Hipospadia Tahap I + II
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010044;Operasi Pada Pembuluh Limfe
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010049;Orif Fraktur Le Fort II - III
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010053;Palatoplasti Komplit
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010059;Release Kontraktur Area Khusus + Graft/Flap
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010069;Skin Graft/ Flap Kompleks
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010074;Aff Arch Bar
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010075;Debridement Luka/ Nekrotomi Sedang
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010095;Skin Graft/ Flap Jauh
+Mitra Keluarga Depok;2027;BEDAH PLASTIK;KHUSUS 1;BPLD010096;Skin Graft Luas Atau Area Sulit/ Khusus
+Mitra Keluarga Depok;2027;ENDOSKOPI;MINOR;ENDD010001;Bronkoskopi Rigid
+Mitra Keluarga Depok;2027;ENDOSKOPI;MINOR;ENDD010002;Fiber Optic Bronkoskopi Dengan Bal/ Biopsi/ Toilette
+Mitra Keluarga Depok;2027;ENDOSKOPI;MINOR;ENDD010003;Bronkoskopi Tblb, Tbna, Biopsi Ebus
+Mitra Keluarga Depok;2027;ENDOSKOPI;MINOR;ENDD010004;Bronkoskopi + Laser Atau Cryo, Kauter
+Mitra Keluarga Depok;2027;ENDOSKOPI;MINOR;ENDD010005;Medical Thoracoscopy/ Pleuroscopy/ Transpleural Torakoskopi
+Mitra Keluarga Depok;2027;ENDOSKOPI;KECIL;ENDD020002;Egd
+Mitra Keluarga Depok;2027;ENDOSKOPI;KECIL;ENDD020003;Egd + Biopsi
+Mitra Keluarga Depok;2027;ENDOSKOPI;KECIL;ENDD020004;Egd + Polipektomi
+Mitra Keluarga Depok;2027;ENDOSKOPI;KECIL;ENDD020005;Egd + Ekstraksi Corpus Alineum
+Mitra Keluarga Depok;2027;ENDOSKOPI;KECIL;ENDD020006;Skleroterapi Varices Esofagus
+Mitra Keluarga Depok;2027;ENDOSKOPI;KECIL;ENDD020007;Ligasi Varices Esofagus
+Mitra Keluarga Depok;2027;ENDOSKOPI;KECIL;ENDD020011;Egd + Angkat Stent
+Mitra Keluarga Depok;2027;ENDOSKOPI;KECIL;ENDD020012;Egd + Hemostasis
+Mitra Keluarga Depok;2027;ENDOSKOPI;KECIL;ENDD020013;Biopsi Hati
+Mitra Keluarga Depok;2027;ENDOSKOPI;KECIL;ENDD020014;Pemasangan Peg Tail Asites (Peritoneum)
+Mitra Keluarga Depok;2027;ENDOSKOPI;KECIL;ENDD020015;Punsi Aspirasi Abses/ Kista Hati
+Mitra Keluarga Depok;2027;ENDOSKOPI;KECIL;ENDD020016;Percutaneus Ethanol Injection Treatment
+Mitra Keluarga Depok;2027;ENDOSKOPI;KECIL;ENDD030001;Kolonoskopi
+Mitra Keluarga Depok;2027;ENDOSKOPI;KECIL;ENDD030002;Kolonoskopi + Biopsi
+Mitra Keluarga Depok;2027;ENDOSKOPI;KECIL;ENDD030003;Kolonoskopi + Ekstraksi Corpus Alineum
+Mitra Keluarga Depok;2027;ENDOSKOPI;KECIL;ENDD030006;Kolonoskopi + Angkat Stent
+Mitra Keluarga Depok;2027;ENDOSKOPI;SEDANG 1;ENDD010006;Bronkoskopi Diagnostik
+Mitra Keluarga Depok;2027;ENDOSKOPI;SEDANG 1;ENDD010007;Bronkoskopi Therapeutik/ Bw
+Mitra Keluarga Depok;2027;ENDOSKOPI;SEDANG 1;ENDD010008;Bronkoskopi Biopsi/ Sikatan/ Pendarahan
+Mitra Keluarga Depok;2027;ENDOSKOPI;SEDANG 1;ENDD020017;Dilatasi Esofagus (Ballon Achalasia)
+Mitra Keluarga Depok;2027;ENDOSKOPI;SEDANG 1;ENDD040001;ERCP Diagnostik
+Mitra Keluarga Depok;2027;ENDOSKOPI;BESAR 2;ENDD030004;Kolonoskopi + Polipektomi
+Mitra Keluarga Depok;2027;ENDOSKOPI;BESAR 1;ENDD030007;Kolonoskopi + Hemostasis (Histoacryl)
+Mitra Keluarga Depok;2027;ENDOSKOPI;BESAR 1;ENDD040011;Papilotomi/ Sphincterotomy
+Mitra Keluarga Depok;2027;ENDOSKOPI;BESAR 1;ENDD040012;Papilotomi/ Sphincterotomy + Pasang Stent
+Mitra Keluarga Depok;2027;ENDOSKOPI;BESAR 1;ENDD040013;Per Cut Dengan Needle Knife
+Mitra Keluarga Depok;2027;ENDOSKOPI;KHUSUS 1;ENDD040014;ERCP Papilotomi + Ekstrasi Batu Tanpa Lithotriptor
+Mitra Keluarga Depok;2027;ENDOSKOPI;KHUSUS 1;ENDD040015;ERCP Papilotomi + Ekstrasi Batu Dengan Lithotriptor
+Mitra Keluarga Depok;2027;ENDOSKOPI;KHUSUS 1;ENDD040016;Ductal Clearance
+Mitra Keluarga Depok;2027;BEDAH MULUT;KECIL;GBMD000001;Alveolektomi 1 Segmen
+Mitra Keluarga Depok;2027;BEDAH MULUT;KECIL;GBMD000014;Ekstirpasi Mucocel
+Mitra Keluarga Depok;2027;BEDAH MULUT;KECIL;GBMD000015;Ekstraksi 1 - 2 Gigi
+Mitra Keluarga Depok;2027;BEDAH MULUT;KECIL;GBMD000021;Frenektomi Lingualis
+Mitra Keluarga Depok;2027;BEDAH MULUT;KECIL;GBMD000027;Insisi Abses Intra Oral
+Mitra Keluarga Depok;2027;BEDAH MULUT;KECIL;GBMD000037;Operkulektomi
+Mitra Keluarga Depok;2027;BEDAH MULUT;SEDANG 1;GBMD000002;Alveolektomi 2 Segmen
+Mitra Keluarga Depok;2027;BEDAH MULUT;SEDANG 1;GBMD000004;Apex Resection 1 Akar
+Mitra Keluarga Depok;2027;BEDAH MULUT;SEDANG 1;GBMD000007;Biopsi Insisi
+Mitra Keluarga Depok;2027;BEDAH MULUT;SEDANG 1;GBMD000010;Debridement
+Mitra Keluarga Depok;2027;BEDAH MULUT;SEDANG 1;GBMD000012;Eksisi Tumor Besar
+Mitra Keluarga Depok;2027;BEDAH MULUT;SEDANG 1;GBMD000016;Ekstraksi 3 - 5 Gigi
+Mitra Keluarga Depok;2027;BEDAH MULUT;SEDANG 1;GBMD000024;Hecting Luka Kecil
+Mitra Keluarga Depok;2027;BEDAH MULUT;SEDANG 1;GBMD000026;Insisi Abses Ekstra Oral
+Mitra Keluarga Depok;2027;BEDAH MULUT;SEDANG 1;GBMD000028;Kuretase 1 Segmen
+Mitra Keluarga Depok;2027;BEDAH MULUT;SEDANG 1;GBMD000032;Odontektomi 1 Gigi
+Mitra Keluarga Depok;2027;BEDAH MULUT;BESAR 1;GBMD000003;Alveolektomi > 2 Segmen
+Mitra Keluarga Depok;2027;BEDAH MULUT;BESAR 1;GBMD000005;Apex Resection 2 Akar
+Mitra Keluarga Depok;2027;BEDAH MULUT;BESAR 1;GBMD000008;Blok Reseksi
+Mitra Keluarga Depok;2027;BEDAH MULUT;BESAR 1;GBMD000013;Eksisi Tumor Kecil
+Mitra Keluarga Depok;2027;BEDAH MULUT;BESAR 1;GBMD000017;Ekstraksi 6 - 10 Gigi
+Mitra Keluarga Depok;2027;BEDAH MULUT;BESAR 1;GBMD000019;Enukleasi Kista Sederhana
+Mitra Keluarga Depok;2027;BEDAH MULUT;BESAR 1;GBMD000022;Gingivektomi
+Mitra Keluarga Depok;2027;BEDAH MULUT;BESAR 1;GBMD000023;Hecting Luka Besar
+Mitra Keluarga Depok;2027;BEDAH MULUT;BESAR 1;GBMD000025;Insisi Abses Dan Drainase Dengan Penyulit
+Mitra Keluarga Depok;2027;BEDAH MULUT;BESAR 1;GBMD000033;Odontektomi 2 Gigi
+Mitra Keluarga Depok;2027;BEDAH MULUT;BESAR 2;GBMD000006;Apex Resection > 2 Akar
+Mitra Keluarga Depok;2027;BEDAH MULUT;BESAR 2;GBMD000009;Bone Graft
+Mitra Keluarga Depok;2027;BEDAH MULUT;BESAR 2;GBMD000018;Ekstraksi > 10 Gigi
+Mitra Keluarga Depok;2027;BEDAH MULUT;BESAR 2;GBMD000020;Enukleasi Tumor Tulang
+Mitra Keluarga Depok;2027;BEDAH MULUT;BESAR 2;GBMD000030;Marsupialisasi
+Mitra Keluarga Depok;2027;BEDAH MULUT;BESAR 2;GBMD000031;Oaf (Oro - Antral Fistula) Closure
+Mitra Keluarga Depok;2027;BEDAH MULUT;BESAR 2;GBMD000034;Odontektomi 3 Gigi
+Mitra Keluarga Depok;2027;BEDAH MULUT;BESAR 2;GBMD000035;Odontektomi 4 Gigi
+Mitra Keluarga Depok;2027;BEDAH MULUT;BESAR 2;GBMD000036;Operasi Caldwell Luc
+Mitra Keluarga Depok;2027;BEDAH MULUT;BESAR 2;GBMD000038;Replantasi Gigi
+Mitra Keluarga Depok;2027;BEDAH MULUT;BESAR 2;GBMD000039;Reposisi Fiksasi Dengan Arch Bar
+Mitra Keluarga Depok;2027;BEDAH MULUT;BESAR 2;GBMD000042;Sialolitotomi
+Mitra Keluarga Depok;2027;BEDAH MULUT;KHUSUS 1;GBMD000011;Dental Implant
+Mitra Keluarga Depok;2027;BEDAH MULUT;KHUSUS 1;GBMD000029;Malunion Dan Non Union Fraktur
+Mitra Keluarga Depok;2027;BEDAH MULUT;KHUSUS 1;GBMD000040;Reposisi Fiksasi Dengan Mini Plate
+Mitra Keluarga Depok;2027;BEDAH MULUT;KHUSUS 1;GBMD000041;Reseksi Mandibula
+Mitra Keluarga Depok;2027;BEDAH MULUT;KHUSUS 1;GBMD000043;Sinus Lift Surgery
+Mitra Keluarga Depok;2027;MATA;MINOR;MATD020001;Insisi Hordeolum (Minor)
+Mitra Keluarga Depok;2027;MATA;MINOR;MATD020002;Insisi Chalazion (Minor)
+Mitra Keluarga Depok;2027;MATA;MINOR;MATD020003;Ektirpasi Granuloma (Minor)
+Mitra Keluarga Depok;2027;MATA;KECIL;MATD010001;Angkat Jahitan Anak Dengan Narkose
+Mitra Keluarga Depok;2027;MATA;KECIL;MATD010002;Aspirasi/ Irigasi/ Reformasi Coa
+Mitra Keluarga Depok;2027;MATA;KECIL;MATD010005;Eksisi Pterigium
+Mitra Keluarga Depok;2027;MATA;KECIL;MATD010007;Ekstirpasi Xantelasma
+Mitra Keluarga Depok;2027;MATA;KECIL;MATD010008;Ekstraksi Corpus Alineum Cornea
+Mitra Keluarga Depok;2027;MATA;KECIL;MATD010011;Insisi Chalazion
+Mitra Keluarga Depok;2027;MATA;KECIL;MATD010012;Insisi Hordeolum
+Mitra Keluarga Depok;2027;MATA;KECIL;MATD010020;Reposisi Iol
+Mitra Keluarga Depok;2027;MATA;KECIL;MATD010021;Sekunder Iol
+Mitra Keluarga Depok;2027;MATA;KECIL;MATD010053;Eksisi Tumor Palpebra + Pa
+Mitra Keluarga Depok;2027;MATA;SEDANG 1;MATD010006;Eksisi Pterigium + Clg
+Mitra Keluarga Depok;2027;MATA;SEDANG 1;MATD010017;Repair Ruptur Konjungtiva < 1 Cm
+Mitra Keluarga Depok;2027;MATA;SEDANG 1;MATD010018;Repair Ruptur Palpebra
+Mitra Keluarga Depok;2027;MATA;BESAR 1;MATD010004;Ecce/ Icce/ Sics
+Mitra Keluarga Depok;2027;MATA;BESAR 1;MATD010019;Repair Ruptur Palpebra (Dengan Rupture Canalis Lacrimalis)
+Mitra Keluarga Depok;2027;MATA;BESAR 1;MATD010137;Eksisi Kista Epidermal
+Mitra Keluarga Depok;2027;MATA;BESAR 2;MATD010009;Eviserasi + Dfg
+Mitra Keluarga Depok;2027;MATA;BESAR 2;MATD010015;Repair Of Laceration, Cornea And/ Or Sclera, Perforating
+Mitra Keluarga Depok;2027;MATA;BESAR 2;MATD010016;Repair Of Laceration, Cornea, Non Perforating
+Mitra Keluarga Depok;2027;MATA;KHUSUS 1;MATD010003;Dakriosistorinostomi
+Mitra Keluarga Depok;2027;MATA;KHUSUS 1;MATD010010;Extended Eksenterasi
+Mitra Keluarga Depok;2027;MATA;KHUSUS 1;MATD010013;Keratoplasti
+Mitra Keluarga Depok;2027;MATA;KHUSUS 1;MATD010014;Orbital Dekompresi
+Mitra Keluarga Depok;2027;MATA;KHUSUS 1;MATD010022;Vitrektomi
+Mitra Keluarga Depok;2027;OBSGYN;MINOR;OBGD020001;Himenektomi
+Mitra Keluarga Depok;2027;OBSGYN;MINOR;OBGD020002;Insisi Drainase Abses Bartolini
+Mitra Keluarga Depok;2027;OBSGYN;MINOR;OBGD020003;Ekstraksi Dan Pasang IUD Bersama Operasilain
+Mitra Keluarga Depok;2027;OBSGYN;MINOR;OBGD020004;Kuretase
+Mitra Keluarga Depok;2027;OBSGYN;MINOR;OBGD020005;Kauterisasi Kondiloma
+Mitra Keluarga Depok;2027;OBSGYN;MINOR;OBGD020018;Histeroskopi Diagnostik
+Mitra Keluarga Depok;2027;OBSGYN;MINOR;OBGD020016;Pemasangan IUD Dengan Anestesi
+Mitra Keluarga Depok;2027;OBSGYN;MINOR;OBGD020017;Aff IUD Dengan Anestesi
+Mitra Keluarga Depok;2027;OBSGYN;MINOR;OBGD020019;Eksisi Couter Cervix
+Mitra Keluarga Depok;2027;OBSGYN;KECIL;OBGD010002;Eksisi Biopsi Tumor Jinak Vulva
+Mitra Keluarga Depok;2027;OBSGYN;KECIL;OBGD010004;Ekstirpasi Mioma Geburt Kecil
+Mitra Keluarga Depok;2027;OBSGYN;KECIL;OBGD010006;Hidrotubasi/ Kromotubasi
+Mitra Keluarga Depok;2027;OBSGYN;KECIL;OBGD010048;Operasi Kista Bartolini
+Mitra Keluarga Depok;2027;OBSGYN;KECIL;OBGD010055;Pasang Cervical Cerclage/ Shirodkard/ Mcdonalds
+Mitra Keluarga Depok;2027;OBSGYN;SEDANG 1;OBGD010001;Adhesiolisis Perlekatan Ringan
+Mitra Keluarga Depok;2027;OBSGYN;SEDANG 1;OBGD010003;Eksplorasi Robekan + Hecting
+Mitra Keluarga Depok;2027;OBSGYN;SEDANG 1;OBGD010005;Ekstirpasi Mioma Geburt Besar
+Mitra Keluarga Depok;2027;OBSGYN;SEDANG 1;OBGD010008;Histeroskopi Operatif
+Mitra Keluarga Depok;2027;OBSGYN;SEDANG 1;OBGD010010;Kolporafi Anterior/ Posterior
+Mitra Keluarga Depok;2027;OBSGYN;SEDANG 1;OBGD010013;Laparoskopi Diagnostik
+Mitra Keluarga Depok;2027;OBSGYN;SEDANG 1;OBGD010020;Laparoskopi Ovarian Drilling
+Mitra Keluarga Depok;2027;OBSGYN;SEDANG 1;OBGD010022;Laparoskopi Pungsi Kista
+Mitra Keluarga Depok;2027;OBSGYN;SEDANG 1;OBGD010027;Laparoskopi Tubektomi
+Mitra Keluarga Depok;2027;OBSGYN;SEDANG 1;OBGD010029;Laparotomi Diagnostik
+Mitra Keluarga Depok;2027;OBSGYN;SEDANG 1;OBGD010034;Laparotomi Kistektomi Unilateral
+Mitra Keluarga Depok;2027;OBSGYN;SEDANG 1;OBGD010041;Laparotomi Salpingektomi
+Mitra Keluarga Depok;2027;OBSGYN;SEDANG 1;OBGD010045;Laparotomi Translokasi IUD
+Mitra Keluarga Depok;2027;OBSGYN;SEDANG 1;OBGD010053;Tubektomi
+Mitra Keluarga Depok;2027;OBSGYN;SEDANG 1;OBGD010102;Biopsi Jaringan Pada Laparotomi Diagnostik
+Mitra Keluarga Depok;2027;OBSGYN;SEDANG 1;OBGD010196;Amnio Infusion
+Mitra Keluarga Depok;2027;OBSGYN;SEDANG 1;OBGD010217;Core Biopsi
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 1;OBGD010011;Kolporafi Anterior + Posterior
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 1;OBGD010012;Konisasi Serviks
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 1;OBGD010017;Laparoskopi Kistektomi
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 1;OBGD010018;Laparoskopi Miomektomi
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 1;OBGD010021;Laparoskopi Ooforektomi
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 1;OBGD010024;Laparoskopi Salpingektomi
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 1;OBGD010025;Laparoskopi Salpingotomi
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 1;OBGD010026;Laparoskopi Translokasi IUD
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 1;OBGD010028;Laparotomi B - Lynch
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 1;OBGD010032;Laparotomi Ket
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 1;OBGD010033;Laparotomi Kistektomi Bilateral
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 1;OBGD010036;Laparotomi Miomektomi Tunggal
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 1;OBGD010038;Laparotomi Ooforektomi Unilateral
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 1;OBGD010039;Laparotomi Purandare
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 1;OBGD010042;Laparotomi Salpingo Ooforektomi Unilateral
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 1;OBGD010043;Laparotomi Salpingo Ooforektomi Bilateral
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 1;OBGD010046;Ligasi Arteri Hipogastrica
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 1;OBGD010047;Ligasi Arteri Uterina
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 1;OBGD010054;Sectio Caesaria
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 1;OBGD010058;Repair Perineum + Eksisi Adhesi
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 1;OBGD010222;Eksisi Biopsi
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 2;OBGD010016;Laparoskopi Kehamilan Ektopik
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 2;OBGD010019;Laparoskopi Miomektomi Multiple Besar
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 2;OBGD010030;Laparotomi Histerektomi Subtotal/ Histerektomi Supravaginal (Hsv)
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 2;OBGD010035;Laparotomi Miomektomi Multiple
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 2;OBGD010037;Laparotomi Ooforektomi Bilateral
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 2;OBGD010040;Laparotomi Reseksi Adenomiosis
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 2;OBGD010051;Repair Fistula Simple
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 2;OBGD010059;Sectio Caesaria (Gemeli)
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 2;OBGD010067;Sectio Caesaria Pada Bekas SC
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 2;OBGD010104;Sectio Caesaria Dengan Pelengketan Hebatsbu
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 2;OBGD010105;Sectio Caesaria Dengan Pendarahan Varises/ Placenta Site
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 2;OBGD010172;Adhesiolisis Perlengkatan Berat
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 2;OBGD010136;Laparotomi Histeroraphy
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 2;OBGD010179;Laparoskopi Kistektomi Bilateral
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 2;OBGD010228;Sectio Caesaria Pada Bekas SC + Tubektomi
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 2;OBGD010229;Sectio Caesaria Dengan Penyulit + Tubektomi
+Mitra Keluarga Depok;2027;OBSGYN;BESAR 2;OBGD010230;Sectio Caesaria Dengan Eracs + Tubektomi
+Mitra Keluarga Depok;2027;OBSGYN;KHUSUS 1;OBGD010009;Hymenoplasty
+Mitra Keluarga Depok;2027;OBSGYN;KHUSUS 1;OBGD010023;Laparoskopi Reseksi Adenomiosis
+Mitra Keluarga Depok;2027;OBSGYN;KHUSUS 1;OBGD010031;Laparotomi Histerektomi Total
+Mitra Keluarga Depok;2027;OBSGYN;KHUSUS 1;OBGD010049;Radikal Vaginal Histerektomi
+Mitra Keluarga Depok;2027;OBSGYN;KHUSUS 1;OBGD010050;Rekanalisasi Tuba
+Mitra Keluarga Depok;2027;OBSGYN;KHUSUS 1;OBGD010052;Repair Fistula Vesiko Vagina
+Mitra Keluarga Depok;2027;OBSGYN;KHUSUS 1;OBGD010057;Vaginal Histerektomi
+Mitra Keluarga Depok;2027;OBSGYN;KHUSUS 1;OBGD010075;Vaginoplasty
+Mitra Keluarga Depok;2027;OBSGYN;KHUSUS 1;OBGD010099;Kolpakleisis
+Mitra Keluarga Depok;2027;OBSGYN;KHUSUS 1;OBGD010100;Sacro Spinosum Fixation (Ssf)
+Mitra Keluarga Depok;2027;OBSGYN;KHUSUS 1;OBGD010103;Repair Vistula Kompleks
+Mitra Keluarga Depok;2027;OBSGYN;KHUSUS 1;OBGD010106;Laparotomi Histerektomi Subtotal Denganpenyulit
+Mitra Keluarga Depok;2027;OBSGYN;KHUSUS 1;OBGD010119;Laparotomi Histerektomi Total + Sou/ Sob
+Mitra Keluarga Depok;2027;OBSGYN;KHUSUS 1;OBGD010205;Laparotomi Histerektomi Total Dengan Penyulit
+Mitra Keluarga Depok;2027;OBSGYN;KHUSUS 1;OBGD010231;Laparoskopi Single Port
+Mitra Keluarga Depok;2027;OBSGYN;KHUSUS 2;OBGD010014;Laparoskopi Histerektomi Total
+Mitra Keluarga Depok;2027;OBSGYN;KHUSUS 2;OBGD010015;Laparoskopi Histerektomi Radikal
+Mitra Keluarga Depok;2027;OBSGYN;KHUSUS 2;OBGD010044;Operasi Surgical Staging (Operasi Tumorganas)
+Mitra Keluarga Depok;2027;OBSGYN;KHUSUS 2;OBGD010083;Histerektomi Radikal
+Mitra Keluarga Depok;2027;OBSGYN;KHUSUS 2;OBGD010191;Limfadenektomi Pelvis + Vena Paraaorta
+Mitra Keluarga Depok;2027;OBSGYN;KHUSUS 2;OBGD010193;Limfadenektomi Kgb Pelvis Paraaorta
+Mitra Keluarga Depok;2027;OBSGYN;KHUSUS 2;OBGD010212;Laparotomi Histerektomi + Salfingo - Ooforektomi Bilateral (Htsob)
+Mitra Keluarga Depok;2027;THT;MINOR;THTD020001;Aff Tampon Bellocq (Minor)
+Mitra Keluarga Depok;2027;THT;MINOR;THTD020002;Ekstraksi Corpus Alienum (Minor)
+Mitra Keluarga Depok;2027;THT;MINOR;THTD020003;Granuloma (Minor)
+Mitra Keluarga Depok;2027;THT;MINOR;THTD020004;Pasang Tampon Bellocq (Minor)
+Mitra Keluarga Depok;2027;THT;KECIL;THTD010001;Aff Tampon Nasal (Narkosis)
+Mitra Keluarga Depok;2027;THT;KECIL;THTD010005;Biopsi Tumor
+Mitra Keluarga Depok;2027;THT;KECIL;THTD010015;Eksplorasi Nasofaring
+Mitra Keluarga Depok;2027;THT;KECIL;THTD010017;Ekstirpasi Ateroma Lobulus Telinga
+Mitra Keluarga Depok;2027;THT;KECIL;THTD010024;Ekstraksi Benda Asing
+Mitra Keluarga Depok;2027;THT;KECIL;THTD010026;Ekstraksi Jaringan Granulasi
+Mitra Keluarga Depok;2027;THT;KECIL;THTD010027;Ekstraksi Polip
+Mitra Keluarga Depok;2027;THT;KECIL;THTD010028;Ekstraksi Serumen
+Mitra Keluarga Depok;2027;THT;KECIL;THTD010039;Insisi Abses Lobulus Telinga
+Mitra Keluarga Depok;2027;THT;KECIL;THTD010041;Insisi Abses Septum
+Mitra Keluarga Depok;2027;THT;KECIL;THTD010052;Miringotomi
+Mitra Keluarga Depok;2027;THT;KECIL;THTD010056;Pasang Tampon Bellocq
+Mitra Keluarga Depok;2027;THT;KECIL;THTD010172;Injeksi Kortikosteroid Intratimpanik
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010002;Adenoidektomi
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010004;Antrostomi (Sinus Maksilaris)
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010006;Biopsi Tumor Laring
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010007;Biopsi Tumor Nasofaring
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010009;Debridement + Hecting Daun Telinga
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010018;Ekstirpasi Kista Bronkialis
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010019;Ekstirpasi Kista Sinus Paranasal
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010020;Ekstirpasi Preaurikuler Fistel
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010021;Ekstirpasi Tumor Daun Telinga
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010022;Ekstirpasi Tumor Laring
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010023;Ekstirpasi Tumor Nasofaring
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010025;Ekstraksi Benda Asing Laringofaring
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010030;Esofagoskopi Fleksibel
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010031;Ethmoidektomi (Intranasal)
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010032;Ethmoidektomi (Pe)
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010040;Insisi Abses Peritonsil
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010042;Insisi Abses Septum + Tampon
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010043;Irigasi Sinus/ Dawo
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010057;Pemasangan Grommet
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010058;Pemasangan T - Tube
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010059;Pembukaan Lubang Hidung
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010060;Regional Flap
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010061;Reposisi Tertutup Fraktur Os Nasal
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010065;Septoplasti
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010074;Trakeoskopi
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010075;Trakeostomi
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010076;Turbinektomi/ Konkotomi
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010116;Konkoplasty
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010225;Debridement + Hecting Nasal
+Mitra Keluarga Depok;2027;THT;SEDANG 1;THTD010227;Extripasi Tumor Vestibulum Nasi
+Mitra Keluarga Depok;2027;THT;BESAR 1;THTD010003;Adenoidektomi Dengan Endoskopi
+Mitra Keluarga Depok;2027;THT;BESAR 1;THTD010011;Eksisi Kista Duktus Tiroglossus
+Mitra Keluarga Depok;2027;THT;BESAR 1;THTD010012;Eksplorasi Abses Parafaring
+Mitra Keluarga Depok;2027;THT;BESAR 1;THTD010013;Eksplorasi Kista Tiroid
+Mitra Keluarga Depok;2027;THT;BESAR 1;THTD010014;Eksplorasi Laring
+Mitra Keluarga Depok;2027;THT;BESAR 1;THTD010033;Faringotomi
+Mitra Keluarga Depok;2027;THT;BESAR 1;THTD010036;Fronto Ethmoidektomi
+Mitra Keluarga Depok;2027;THT;BESAR 1;THTD010038;Hemiglosektomi
+Mitra Keluarga Depok;2027;THT;BESAR 1;THTD010044;Labioplasti
+Mitra Keluarga Depok;2027;THT;BESAR 1;THTD010049;Mastoidektomi Radikal
+Mitra Keluarga Depok;2027;THT;BESAR 1;THTD010050;Mastoidektomi Sederhana
+Mitra Keluarga Depok;2027;THT;BESAR 1;THTD010051;Miringoplasti
+Mitra Keluarga Depok;2027;THT;BESAR 1;THTD010053;Operasi Caldwell - Luc
+Mitra Keluarga Depok;2027;THT;BESAR 1;THTD010055;Panendoskopi
+Mitra Keluarga Depok;2027;THT;BESAR 1;THTD010066;Septum Reseksi/ Smr
+Mitra Keluarga Depok;2027;THT;BESAR 1;THTD010070;Tonsilektomi
+Mitra Keluarga Depok;2027;THT;BESAR 1;THTD010073;Tonsilektomi Dengan Endoskopi
+Mitra Keluarga Depok;2027;THT;BESAR 1;THTD010077;Uppp (Uvulo Palatopharyngo Plasty)
+Mitra Keluarga Depok;2027;THT;BESAR 1;THTD010121;Konkotomi Bilateral
+Mitra Keluarga Depok;2027;THT;BESAR 1;THTD010127;Septoplasty Dengan Endoscopy
+Mitra Keluarga Depok;2027;THT;BESAR 1;THTD010203;Ekstirpasi Dan Biopsi Tumor
+Mitra Keluarga Depok;2027;THT;BESAR 1;THTD010213;Insisi Debridement Abcess Sub Mandibula
+Mitra Keluarga Depok;2027;THT;BESAR 1;THTD010228;Konkotomi Endoskopi
+Mitra Keluarga Depok;2027;THT;BESAR 2;THTD010037;Glosektomi Total
+Mitra Keluarga Depok;2027;THT;BESAR 2;THTD010046;Laringoskopi
+Mitra Keluarga Depok;2027;THT;BESAR 2;THTD010047;Maksilektomi Parsial
+Mitra Keluarga Depok;2027;THT;BESAR 2;THTD010048;Maksilektomi Total/ Radikal
+Mitra Keluarga Depok;2027;THT;BESAR 2;THTD010054;Palatoplasti
+Mitra Keluarga Depok;2027;THT;BESAR 2;THTD010062;Rinoplasti
+Mitra Keluarga Depok;2027;THT;BESAR 2;THTD010063;Rinotomi Lateralis
+Mitra Keluarga Depok;2027;THT;BESAR 2;THTD010064;Rnd - Radical Neck Dissection
+Mitra Keluarga Depok;2027;THT;BESAR 2;THTD010067;Stapedektomi
+Mitra Keluarga Depok;2027;THT;BESAR 2;THTD010068;Temporal Bone Resection
+Mitra Keluarga Depok;2027;THT;BESAR 2;THTD010069;Timpanoplasti
+Mitra Keluarga Depok;2027;THT;BESAR 1;THTD010071;Tonsilektomi + Adenoidektomi
+Mitra Keluarga Depok;2027;THT;BESAR 2;THTD010205;Konkotomi Endoskopi + Posterior Neurektomi
+Mitra Keluarga Depok;2027;THT;BESAR 2;THTD010214;Eksplorasi Dengan Endoskopi
+Mitra Keluarga Depok;2027;THT;BESAR 2;THTD010239;Submucos Resection (Smr)
+Mitra Keluarga Depok;2027;THT;KHUSUS 1;THTD010008;Bsef/ Fess Lanjut Ekstirpasi Tumor, Penutupan Defek Intrakranial
+Mitra Keluarga Depok;2027;THT;KHUSUS 1;THTD010010;Dekompresi Nervus Fasialis
+Mitra Keluarga Depok;2027;THT;KHUSUS 1;THTD010016;Ekstirpasi Angiofibroma
+Mitra Keluarga Depok;2027;THT;KHUSUS 1;THTD010034;Fess Unilateral
+Mitra Keluarga Depok;2027;THT;KHUSUS 1;THTD010045;Laringektomi + Rnd
+Mitra Keluarga Depok;2027;THT;KHUSUS 1;THTD010072;Tonsilektomi + Adenoidektomi Dengan Endoskopi
+Mitra Keluarga Depok;2027;THT;KHUSUS 1;THTD010204;Ligasi Arteri Sfenopalatina
+Mitra Keluarga Depok;2027;THT;KHUSUS 1;THTD010240;Fess Unilateral + Turbinektomi/ Konkotomi
+Mitra Keluarga Depok;2027;THT;KHUSUS 1;THTD010250;Turbinectomy + Posterior Nasal Neurectomy
+Mitra Keluarga Depok;2027;THT;KHUSUS 1;;Drug Induced Sleep Endoskopi
+Mitra Keluarga Depok;2027;THT;KHUSUS 1;;Endoscopic Posterior Neurectomy
+Mitra Keluarga Depok;2027;THT;KHUSUS 2;THTD010029;Dacriosistorinostomi Endoskopi
+Mitra Keluarga Depok;2027;THT;KHUSUS 2;THTD010035;Fess Bilateral
+Mitra Keluarga Depok;2027;THT;KHUSUS 2;THTD010206;Maksilektomi Medial Endoskopi
+Mitra Keluarga Depok;2027;THT;KHUSUS 2;THTD010209;Transphenoid Hipofisektomi
+Mitra Keluarga Depok;2027;THT;KHUSUS 2;THTD010241;Fess Bilateral + Turbinektomi/ Konkotomi
+Mitra Keluarga Depok;2027;THT;KHUSUS 2;THTD010247;Fess Unilateral + Konkotomi Bilateral
+Mitra Keluarga Depok;2027;THT;KHUSUS 2;THTD010248;Fess Bilateral + Turbinoplasty
+Mitra Keluarga Depok;2027;THT;KHUSUS 2;THTD010249;Fess Bilateral + Septoplasti
+Mitra Keluarga Depok;2027;THT;KHUSUS 2;THTD010251;Endoscopic Modified Lothrop
+Mitra Keluarga Depok;2027;THT;KHUSUS 2;THTD010252;Full House Fess Bilateral
+Mitra Keluarga Depok;2027;THT;KHUSUS 2;THTD010253;Frontal Sinusectomy Caroline Window
+Mitra Keluarga Depok;2027;THT;KHUSUS 2;THTD010254;Endoscopic Dekompresi Orbita
+Mitra Keluarga Depok;2027;THT;KHUSUS 2;THTD010255;Endoscopic Vidian Neurectomy
+Mitra Keluarga Depok;2027;THT;KHUSUS 3;THTD010208;Penutupan Defek Lcs (Lcs Leakage)
+Mitra Keluarga Depok;2027;THT;KHUSUS 3;THTD010242;Fess Bilateral + Turbinektomi/ Konkotomi + Septum Reseksi/ Smr
+Mitra Keluarga Depok;2027;THT;KHUSUS 3;THTD010243;Fess Bilateral + Turbinektomi / Konkotomi Dengan Endoscopy + Septum Reseksi/ Smr
+Mitra Keluarga Depok;2027;THT;KHUSUS 3;THTD010244;Fess Bilateral + Turbinektomi Dengan Endoscopy + Septoplasty Dengan Endoscopy
+Mitra Keluarga Depok;2027;THT;KHUSUS 3;THTD010245;Fess Bilateral + Turbinektomi/ Konkotomi + Septum Reseksi/ Smr /Septoplasti + Ekstirpasi Kista Sinus Paranasal
+Mitra Keluarga Depok;2027;THT;KHUSUS 3;THTD010246;Fess Bilateral + Turbinektomi/ Konkotomi + Septoplasti
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KECIL;UROD000001;Cabut Dj Stent (Anestesi Lokal)
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KECIL;UROD000002;Insisi Abses Skrotum
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KECIL;UROD000003;Meatotomi
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KECIL;UROD000004;Sirkumsisi
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KECIL;UROD000005;Sistostomi Perkutan
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KECIL;UROD000006;Vasektomi (Anestesi Lokal)
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KECIL;UROD000217;Hecting Sekunder
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;SEDANG 1;UROD000007;Biopsi Buli Per Sistoskopi
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;SEDANG 1;UROD000010;Biopsi Skrotum
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;SEDANG 1;UROD000012;Cabut Dj Stent
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;SEDANG 1;UROD000017;Eksplorasi Trauma Skrotal
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;SEDANG 1;UROD000019;Funikokelektomi
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;SEDANG 1;UROD000020;Hidrokelektomi Per Inguinal/ Ligasi Tinggi
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;SEDANG 1;UROD000021;Hidrokelektomi Per Skrotal
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;SEDANG 1;UROD000024;Insisi Abses Skrotum + Debridement
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;SEDANG 1;UROD000033;Nefrostomi Perkutan
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;SEDANG 1;UROD000035;Orkhidektomi
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;SEDANG 1;UROD000039;Orkhidopeksi (Torsio Testis)
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;SEDANG 1;UROD000056;Rpg
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;SEDANG 1;UROD000060;Sistoskopi
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;SEDANG 1;UROD000071;Uretrolithotomi
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;SEDANG 1;UROD000075;Varikokelektomi
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;SEDANG 1;UROD000078;Ganti Nefrostomi
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;SEDANG 1;UROD000171;Vasektomi (Narkose)
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;SEDANG 1;UROD000271;Sistoskopi + Removal Dj Stent (Anestesi Lokal)
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 1;UROD000008;Biopsi Ginjal Terbuka
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 1;UROD000009;Biopsi Prostat
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 1;UROD000013;Debridement Skroto Perineal Luas
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 1;UROD000015;Divertikulektomi Buli
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 1;UROD000023;Insersi Dj Stent
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 1;UROD000026;Koreksi Priapismus
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 1;UROD000027;Laparotomi Eksplorasi
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 1;UROD000028;Limfadenektomi Retroperitoneal/ Rplnd
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 1;UROD000034;Nefrostomi Terbuka
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 1;UROD000036;Orkhidektomi Extended
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 1;UROD000037;Orkhidektomi Ligasi Tinggi
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 1;UROD000038;Orkhidektomi Subkapsuler
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 1;UROD000048;Prostatektomi Terbuka
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 1;UROD000057;Sectio Alta/ Vesikolithotomi
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 1;UROD000066;Uretero Renoskopi (Urs) Diagnostik
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 1;UROD000068;Ureterolitotomi
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 1;UROD000276;Sistoskopi Laser + Removal Dj Stent
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 2;UROD000016;Eksisi Webbed Penis
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 2;UROD000018;Eksplorasi Trauma Uretro - Penile
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 2;UROD000029;Nefrektomi Komplit
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 2;UROD000032;Nefrolitotomi
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 2;UROD000040;Orkidopeksi
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 2;UROD000042;Peno - Skrotoplasti
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 2;UROD000045;Pielolitotomi
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 2;UROD000050;Pungsi Dan Sklerosing Kista Ginjal
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 2;UROD000059;Sisto Lithotripsi
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 2;UROD000061;Trans Uretral Bladder Neck Insision
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 2;UROD000062;Trans Uretral Insisi (Tui) Prostat
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 2;UROD000065;Uretero Renoskopi (Urs) Biopsi
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 2;UROD000067;Uretero Renoskopi (Urs) Dilatasi
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 2;UROD000077;Varikokelektomi Mikro
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 2;UROD000251;Rezum Prostat
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 2;UROD000272;Uretero Renoskopi (Urs) Diagnostik + Insersi Dj Stent
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 2;UROD000279;Uretero Renoskopi (Urs) Diagnostik + Rpg + Insersi Dj Stent
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;BESAR 2;UROD000280;Uretero Renoskopi (Urs) Diagnostik + Removal Dj Stent
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 1;UROD000011;Anatropic Nephrolithotomy (Bivalve)
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 1;UROD000014;Deroofing Kista Ginjal Per Laparoskopi
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 1;UROD000022;Ileal Conduit Urinary Diversion (Bricker)
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 1;UROD000025;Koreksi Horseshoe Kidney
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 1;UROD000044;Perineostomi Diversi/ Perineal Uretrotomi
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 1;UROD000046;Pieloplasti
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 1;UROD000049;Psoas Hitch/ Boari Flap
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 1;UROD000051;Repair Fistel Vesikovagina
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 1;UROD000055;Reseksi - Anastomosis Uretra
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 1;UROD000063;Trans Uretral Resection (Tur) Tumor Buli
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 1;UROD000064;Trans Uretral Resection (Tur) Prostat
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 1;UROD000069;Ureterolitotomi Proksimal Per Laparoskopi
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 1;UROD000070;Uretero - Ureterostomi
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 1;UROD000072;Uretroplasti Hipospadia
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 1;UROD000073;Uretroskopi Sachse
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 1;UROD000127;Operasi Repair Buli Trauma
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 1;UROD000209;Robotic Biopsi Prostat
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 1;UROD000224;Urs Lithotripsi/ Lithoclast
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 1;UROD000273;Uretero Renoskopi (Urs) Dilatasi + Insersi Dj Stent
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 1;UROD000274;Uretero Renoskopi (Urs) Laser + Removal Dj Stent
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 1;UROD000275;Uretero Renoskopi (Urs) Dilatasi + Removal Dj Stent
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 2;UROD000030;Nefrektomi Per Laparoskopi
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 2;UROD000031;Nefrektomi Radikal
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 2;UROD000041;Penektomi Total
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 2;UROD000043;Percutaneous Nephrolitotomi/ Nephrolitotripsi (Pcnl)
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 2;UROD000047;Prostatektomi Radikal
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 2;UROD000052;Repair Fistel Vesikovagina Per Laparoskopi
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 2;UROD000053;Repair Peyronie's Disease
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 2;UROD000054;Repair Silikonoma Penis
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 2;UROD000058;Sistektomi Radikal
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 2;UROD000214;Retrograde Intra Renal Surgery (Rirs)
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 2;UROD000238;Holmium Laser Prostat
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 2;UROD000244;Blue Light Laser Prosat
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 2;UROD000269;Uretero Renoskopi (Urs) Laser + Insersi Dj Stent
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 2;UROD000270;Retrograde Intra Renal Surgery (Rirs) + Removal Dj Stent
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 2;UROD000277;Urs Lithotripsi/ Lithoclast + Insersi Dj Stent
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 2;UROD000278;Urs Lithotripsi/ Lithoclast + Removal Dj Stent
+Mitra Keluarga Depok;2027;BEDAH UROLOGI;KHUSUS 3;UROD000268;Retrograde Intra Renal Surgery (Rirs) + Insersi Dj Stent

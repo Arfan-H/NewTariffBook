@@ -117,6 +117,18 @@ KEPUTUSAN = [
     "Golongan Premier (Bedah Tumor Mata, GOLONGAN III): baris catatan '• Tindakan Bedah Mata Selain "
     "Yang Disebutkan Di Atas, Maka Tarif Mengacu Pada Tarif Operasi' bukan tindakan → dihapus dari "
     "db ready - Golongan (.xlsx) & CSV.",
+    "MIKA (folder 'Mitra Keluarga', 22 buku tarif Excel banyak sheet) dikerjakan: tahun = 2027; "
+    "rumah_sakit = nama di database (mis. Bekasi → 'Mitra Keluarga Bekasi Barat', Jati Asih → "
+    "'Rs Mitra Keluarga Jatiasih', Deltamas → 'Rs Mitra Keluarga Deltamas'), nama_group 'MIKA'; "
+    "sheet tersembunyi & sheet bukan tarif (cover, daftar isi, ketentuan/aturan, uang muka, "
+    "perkiraan biaya, surat, catatan, kenaikan/persen, fasilitas kamar, PBO, coba/SheetN) dilewati "
+    "dan didaftar per RS di alert.txt; label golongan ditulis APA ADANYA (tidak diseragamkan).",
+    "MIKA: aturan fase 5 dipakai juga — penggolongan tanpa harga → baris UMUM/NON-KELAS tarif 0 + "
+    "kolom golongan, masuk 'db ready - Golongan' (specialty = judul pita/sheet spesialis); tabel "
+    "tarif per golongan (berharga) → nama '<tindakan> - <golongan>', masuk 'db ready - Tarif'; "
+    "konflik → pembeda nama; dedup hanya bila semua kolom sama; service_code paling kiri; CSV ';' "
+    "tanpa kutip, koma di specialty/golongan → ' / '; baris kembar persis di Tarif (kode beda) "
+    "dibuang, db ready - ALL tetap menyimpan keduanya.",
 ]
 
 PERUBAHAN = {
@@ -255,7 +267,15 @@ MANUAL = {
 
 
 def _rs_name(stem: str) -> str:
-    return db_ready.RS_INFO.get(stem, ("", stem))[1]
+    return db_ready.RS_INFO.get(stem, ("", re.sub(r"^\d{4}_", "", stem)))[1]
+
+
+def _excel_log(js: Path) -> list[str]:
+    """Catatan parser Excel (MIKA): sheet yang dilewati / tidak terbaca (output/log/<stem>.json)."""
+    p = js.parent / "log" / f"{js.stem}.json"
+    if not p.exists():
+        return []
+    return json.loads(p.read_text(encoding="utf-8")).get("log", [])
 
 
 def _outliers(items):
@@ -367,6 +387,9 @@ def build() -> Path:
         L += _block("3. Kode item sama untuk nama berbeda (halaman sama)", _dup_codes(items))
         L += _block("4. Item tanpa tarif sama sekali ([NO TARIFF])", _no_tariff(items), limit=40)
         L += _block("5. Catatan pengecekan manual", MANUAL.get(stem, []))
+        xl = _excel_log(js)
+        if xl:
+            L += ["C. SHEET EXCEL DILEWATI / CATATAN PARSER"] + [f"  - {x}" for x in xl]
         L.append("")
     OUT.write_text("\n".join(L) + "\n", encoding="utf-8")
     SOLVED_OUT.write_text("\n".join(S) + "\n", encoding="utf-8")

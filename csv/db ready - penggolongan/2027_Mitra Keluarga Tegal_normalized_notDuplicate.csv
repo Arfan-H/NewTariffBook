@@ -1,0 +1,810 @@
+﻿rumah_sakit;tahun;specialty;golongan;service_code;nama_layanan
+Mitra Keluarga Tegal;2027;MATA;KECIL;MATD010082;Ektirpasi Granuloma
+Mitra Keluarga Tegal;2027;MATA;KECIL;MATD010037;Konjungtiva Flap
+Mitra Keluarga Tegal;2027;MATA;KECIL;MATD010028;Iridektomi
+Mitra Keluarga Tegal;2027;MATA;KECIL;MATD010027;Probing Duktus Nasolakrimalis
+Mitra Keluarga Tegal;2027;MATA;KECIL;MATD010025;Anel Sondase
+Mitra Keluarga Tegal;2027;MATA;KECIL;MATD010018;Repair Ruptur Palpebra
+Mitra Keluarga Tegal;2027;MATA;KECIL;MATD010012;Insisi Hordeolum
+Mitra Keluarga Tegal;2027;MATA;KECIL;MATD010011;Insisi Chalazion
+Mitra Keluarga Tegal;2027;MATA;KECIL;MATD010008;Ekstraksi Corpus Alienum Cornea
+Mitra Keluarga Tegal;2027;MATA;SEDANG 1;MATD010080;Rekonstruksi Ptosis
+Mitra Keluarga Tegal;2027;MATA;SEDANG 1;MATD010076;Repair Ruptur Palpebra Luas
+Mitra Keluarga Tegal;2027;MATA;SEDANG 1;MATD010070;Ekstirpasi Granuloma Multiple
+Mitra Keluarga Tegal;2027;MATA;SEDANG 1;MATD010067;Eksisi Pterigium + Konjungtivaplasti
+Mitra Keluarga Tegal;2027;MATA;SEDANG 1;MATD010049;Enukleasi Bulbi
+Mitra Keluarga Tegal;2027;MATA;SEDANG 1;MATD010048;Eviserasi Bulbi
+Mitra Keluarga Tegal;2027;MATA;SEDANG 1;MATD010046;Trabekulektomi
+Mitra Keluarga Tegal;2027;MATA;SEDANG 1;MATD010045;Repair Strabismus
+Mitra Keluarga Tegal;2027;MATA;SEDANG 1;MATD010039;Blepharoplasti 1 Mata
+Mitra Keluarga Tegal;2027;MATA;SEDANG 1;MATD010032;Ekstirpasi Kista Konjungtiva
+Mitra Keluarga Tegal;2027;MATA;SEDANG 1;MATD010015;Repair Of Laceration, Cornea And/ Or Sclera, Perforating
+Mitra Keluarga Tegal;2027;MATA;SEDANG 1;MATD010006;Eksisi Pterigium + Clg
+Mitra Keluarga Tegal;2027;MATA;SEDANG 1;MATD010005;Eksisi Pterigium
+Mitra Keluarga Tegal;2027;MATA;SEDANG 1;MATD010002;Aspirasi/ Irigasi/ Reformasi Coa
+Mitra Keluarga Tegal;2027;MATA;SEDANG 1;MATD010132;Secondary Implan (Iris Claw Iol)
+Mitra Keluarga Tegal;2027;MATA;SEDANG 1;MATD010096;Hecting Kornea > 0.5 Cm
+Mitra Keluarga Tegal;2027;MATA;SEDANG 1;MATD010065;Aspirasi Sisa Korteks
+Mitra Keluarga Tegal;2027;MATA;BESAR 1;MATD010079;Icce + Trabekulektomi (Double Procedure)
+Mitra Keluarga Tegal;2027;MATA;BESAR 1;MATD010069;Enukleasi + Dfg
+Mitra Keluarga Tegal;2027;MATA;BESAR 1;MATD010068;Ekstraksi Korpus Alienum Dengan Komplikasi
+Mitra Keluarga Tegal;2027;MATA;BESAR 1;MATD010064;Ablatio Retina
+Mitra Keluarga Tegal;2027;MATA;BESAR 1;MATD010010;Extended Eksenterasi
+Mitra Keluarga Tegal;2027;MATA;BESAR 1;MATD010009;Eviserasi + Dfg
+Mitra Keluarga Tegal;2027;MATA;BESAR 1;MATD010004;Ecce/ Icce/ Sics
+Mitra Keluarga Tegal;2027;MATA;KHUSUS 1;MATD010073;Vitrektomi + Ekstraksi Corpus Alienum Intra Ocular
+Mitra Keluarga Tegal;2027;MATA;KHUSUS 1;MATD010051;Ecce/ Sics + Trabekulektomi + Iol
+Mitra Keluarga Tegal;2027;MATA;KHUSUS 1;MATD010047;Orbitotomi
+Mitra Keluarga Tegal;2027;MATA;KHUSUS 1;MATD010023;Phacoemulsifikasi I
+Mitra Keluarga Tegal;2027;MATA;KHUSUS 1;MATD010022;Vitrektomi
+Mitra Keluarga Tegal;2027;MATA;KHUSUS 1;MATD010014;Orbital Dekompresi
+Mitra Keluarga Tegal;2027;MATA;KHUSUS 1;MATD010013;Keratoplasti
+Mitra Keluarga Tegal;2027;MATA;KHUSUS 1;MATD010003;Dakriosistorinostomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KECIL;BUMD010267;Diagnostic Peritoneal Lavage
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KECIL;BUMD010264;Eksisi Clavus Kecil/ Tunggal
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KECIL;BUMD010263;Anuskopi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KECIL;BUMD010174;Ekstirpasi Kista Ateroma Tunggal
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KECIL;BUMD010168;Ekstirpasi Tumor Jinak Kecil
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KECIL;BUMD010164;Hecting Luka Ringan
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KECIL;BUMD010134;Reposisi Dislokasi Akut TMJ
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KECIL;BUMD010103;Sirkumsisi/ Dorsumsisi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KECIL;BUMD010102;Roser Plasty
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KECIL;BUMD010035;Ekstraksi Kuku
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KECIL;BUMD010032;Eksisi Veruca
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KECIL;BUMD010026;Eksisi Tumor Jinak Kecil
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KECIL;BUMD010013;Drainase Abses Kecil
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KECIL;BUMD010297;Pemasangan Drain Vacum
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010268;Eksisi Lipoma
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010253;Eksplorasi Corpus Alienum Dengan Penyulit
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010242;Herniotomi Anak Unilateral
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010240;Hecting + Explorasi Luka Besar
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010226;Sklerotherapy Varises
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010192;Hecting Luka Kompleks
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010190;Ekstirpasi Kista Ateroma Multiple
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010187;Debridement Kecil
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010139;Amputasi Digiti Pada Gangrene Dm Pedis
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010136;Pemasangan Cdl
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010133;Eksisi Keloid
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010128;Repair Luka
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010121;Cytostomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010120;Cimino Shunt
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010118;Eksisi Burcitis
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010113;Vena Seksi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010110;Trakeostomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010090;Pasang Thoraks Drain/ Wsd 1 Sisi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010088;Pasang Capd
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010048;Laparoskopi Diagnostik
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010033;Eksplorasi Dan Ekstraksi Corpus Alienum
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010028;Eksisi Tumor Jinak Multiple Kecil
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010025;Eksisi Mamma Aberans 1 Sisi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010024;Eksisi Limfangioma
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010023;Eksisi Kista Duktus Tiroglossus
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010022;Eksisi Hemangioma
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010021;Eksisi Ginekomasti 1 Sisi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010020;Eksisi Ganglion
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010019;Eksisi Fam Single
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010014;Drainase Abses Perianal
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010012;Drainase Abses Besar
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010005;Biopsi Kgb
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010216;Orkhidektomi 1 Sisi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010239;Hecting+ Explorasi Luka Sedang
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010027;Eksisi Tumor Jinak Sedang
+Mitra Keluarga Tegal;2027;BEDAH UMUM;SEDANG 1;BUMD010004;Eksisi Biopsi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010270;Hernioraphy
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010008;Debridement Besar
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010246;Repair Omfalokel
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010245;Eksisi Tumor Jinak Multiple (> 25 Buah)
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010234;Adhesiolisis Kompleks
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010207;Debridement Abses Submandibula/ Flegmon
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010200;Skleroterapi Hemoroid
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010195;Vasektomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010193;Haemoroid Stappler
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010191;Cholesistektomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010183;Splenektomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010179;Herniotomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010170;Sphinterectomi Ani
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010157;Appendektomi Dengan Komplikasi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010152;Amputasi Below Knee Pada Gangrene Dm Pedis
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010140;Eksisi Tumor Phylloides
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010107;Tiroidektomi Subtotal
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010105;Skin Graft Kecil
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010100;Repair Hernia Umbilikalis
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010097;Repair Hernia + Reseksi Omentum
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010094;Quadrantektomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010093;Punksi Pleura - Torakosentesis
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010086;Parotidektomi Superfisial
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010082;Mastektomi Subkutaneus
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010081;Mastektomi Simple Unilateral
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010080;Mastektomi Simple Bilateral
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010074;Left Lateral Anal Sphincterotomy
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010072;Laparotomi Kolesistektomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010069;Laparotomi Eksplorasi + Reduksi Invaginasi Tanpa Reseksi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010067;Laparotomi Eksplorasi + Repair Perforasi Usus
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010065;Laparotomi Eksplorasi + Kolostomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010064;Laparotomi Eksplorasi + Ileostomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010058;Laparotomi Eksplorasi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010057;Laparotomi Appendektomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010045;Kolesistostomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010042;Hidrokelektomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010040;Hemoroidektomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010030;Eksisi Tumor Jinak Multiple Besar
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010018;Eksisi Fam Multiple
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010016;Duodenoduodenostomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010009;Debridement + Nekrotomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010001;Anal Fistulektomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010278;Fasciotomy
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010293;Eksisi Tumor Kulit
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010075;Ligasi Tinggi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010292;Fisurektomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010197;Amputasi Jari / Repair Stump Finger Tip Injury
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010269;Varikokelektomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010003;Appendektomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010262;Evakuasi Fecaloma
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010248;Tutup Kolostomi/ Ileostomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010186;Herniotomi + Mesh
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010147;Eksisi Fam Multiple/ Bilateral > 3 Buah
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010098;Repair Hernia Inguinal 1 Sisi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010091;Pasang Thoraks Drain/ Wsd 2 Sisi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010029;Eksisi Tumor Jinak Multiple Sedang
+Mitra Keluarga Tegal;2027;BEDAH UMUM;BESAR 1;BUMD010059;Laparotomi Eksplorasi + Adhesiolisis
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010258;Gastrojejunostomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010252;Kolostomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010251;Ileostomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010241;Hemoroidektomi Dengan Penyulit (Interna Dan Eksterna, Trombus Sirkuler)
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010238;Laparotomi Eksplorasi Cbd
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010236;Laparotomi Eksplorasi + Debulking/ Bypass
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010230;Reduksi Invaginasi + Reseksi Segmen Usus
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010220;Laparotomi Kolesistektomi Dengan Penyulit (Perlengketan/ Empyema Gb)
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010219;Laparoskopi Appendektomi Dengan Penyulit (Perlengketan/ Infiltrat)
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010217;Laparotomi Eksplorasi + Repair Perforasi Gaster/ Duodenum
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010178;Gastrostomi Witzel
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010159;Reseksi Usus Dan Anastomosis
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010158;Reseksi Gaster (Billroth 1-2)
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010156;Laparotomi Eksplorasi + Reseksi Anastomosis Usus
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010154;Mastektomi Radikal Unilateral + Diseksi Axilla
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010148;Torakotomi Darurat
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010137;Stripping Varises
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010114;Whipple Procedure (Pankreatiko - Doudenektomi)
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010111;Transeksi/ Reseksi Esofagus
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010109;Tiroidektomi Total Dengan Berry Picking
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010108;Tiroidektomi Total
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010104;Skin Graft Luas
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010101;Reseksi Hepar
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010095;Reduksi Invaginasi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010092;Pintasan Biliodigestif
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010087;Parotidektomi Total
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010085;Pankreatektomi Parsial
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010083;Miles Procedure
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010076;Low Anterior Resection
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010073;Laparotomi Kolesistektomi + Eksplorasi Cbd + T Tube
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010070;Laparotomi Eksplorasi + Splenektomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010068;Laparotomi Eksplorasi + Repair Ruptur Hepar
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010066;Laparotomi Eksplorasi + Reseksi Anastomosis Sigmoid
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010063;Laparotomi Eksplorasi + Hemikolektomi Sinistra
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010062;Laparotomi Eksplorasi + Hemikolektomi Dextra
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010061;Laparotomi Eksplorasi + Adhesiolisis + Kolostomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010060;Laparotomi Eksplorasi + Adhesiolisis + Ileostomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010054;Laparoskopi Kolesistektomi + Eksplorasi Cbd
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010053;Laparoskopi Kolesistektomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010052;Laparoskopi Inguinal Hernia Repair 2 Sisi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010051;Laparoskopi Inguinal Hernia Repair 1 Sisi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010050;Laparoskopi Eksplorasi + Drainage
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010049;Laparoskopi Eksplorasi + Adhesiolisis
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010047;Laparoskopi Appendektomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010044;Kolektomi Total + Anastomosis Ileoanal
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010043;Isthmo - Lobektomi Tiroid
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010038;Gastrektomi Parsial (Billroth II)
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010037;Gastrektomi Parsial (Billroth I)
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010017;Duodenojejunostomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010015;Duhamel Pull - Through
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010002;Anal Fistulektomi Multiple
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010144;Rekonstruksi Dengan Flap
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010229;Laser Haemorhoidoplasty
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010291;Mastektomi Radikal Modifikasi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010284;Plating Maxilofacial
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010243;Herniotomi Dewasa Bilateral
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010237;Eksisi Gynecomastia Bilateral/ 2 Sisi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010233;Reseksi Kolektomi
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010180;Hernia Diafragmatika
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010096;Repair Hernia + Re - Anastomosis Usus
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010079;Mastektomi Radikal Unilateral
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010356;Laparotomi Eksplorasi + Laparoskopi Appendektomi Dengan Penyulit
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010358;Laparotomi Eksplorasi + Appendektomi + Adhesiolisis + Reseksi Anastomose
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 1;BUMD010359;Laparotomi Eksplorasi +Appendektomi + Adhesiolisis Kompleks
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 2;BUMD010260;Laparotomi Hemikolektomi/ Sigmoidektomi Dengan Penyulit
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 2;BUMD010078;Mastektomi Radikal Bilateral
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 2;BUMD010354;Laparoskopi Appendektomi + Laparoskopi Eksplorasi + Drainase
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 2;BUMD010355;Laparoskopi Appendektomi Dan Kolesistektomi (Dengan Penyulit)
+Mitra Keluarga Tegal;2027;BEDAH UMUM;KHUSUS 2;BUMD010357;Laparoskopi Appendektomi+Biopsi Kgb
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KECIL;UROD000132;Pasang Kateter
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KECIL;UROD000116;Masase Prostat
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KECIL;UROD000106;Insisi Abses Perineum
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KECIL;UROD000088;Businasi/ Dilatasi/ Kalibrasi Uretra
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KECIL;UROD000009;Biopsi Prostat
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KECIL;UROD000005;Sistostomi Perkutan
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KECIL;UROD000004;Sirkumsisi
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KECIL;UROD000003;Meatotomi
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KECIL;UROD000002;Insisi Abses Skrotum
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;SEDANG 1;UROD000206;Urethrotomi Eksternal
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;SEDANG 1;UROD000205;Reseksi Partial Vesika
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;SEDANG 1;UROD000135;Penektomi Parsial
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;SEDANG 1;UROD000130;Operasi Urakhus/ Reseksi Urakhus
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;SEDANG 1;UROD000121;Nefropeksi/ Renopeksi
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;SEDANG 1;UROD000104;Hipospadia Subkoronal
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;SEDANG 1;UROD000100;Ekstraksi Batu
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;SEDANG 1;UROD000086;Biopsi Penis
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;SEDANG 1;UROD000085;Biopsi Ginjal Perkutan
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;SEDANG 1;UROD000071;Uretrolithotomi
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;SEDANG 1;UROD000060;Sistoskopi
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;SEDANG 1;UROD000055;Reseksi - Anastomosis Uretra
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;SEDANG 1;UROD000050;Punksi Dan Sklerosing Kista Ginjal
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;SEDANG 1;UROD000041;Penektomi Total
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;SEDANG 1;UROD000035;Orkhidektomi
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;SEDANG 1;UROD000012;Cabut Dj Stent
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;SEDANG 1;UROD000010;Biopsi Skrotum
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;SEDANG 1;UROD000008;Biopsi Ginjal Terbuka
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;SEDANG 1;UROD000177;Uretroskopi
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;SEDANG 1;UROD000265;Rehecting
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;SEDANG 1;UROD000215;Debridement
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;BESAR 1;UROD000156;Sistostomi Terbuka
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;BESAR 1;UROD000093;Divertikulektomi Uretra
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;BESAR 1;UROD000089;Deroofing/ Unroofing Kista
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;BESAR 1;UROD000068;Ureterolitotomi
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;BESAR 1;UROD000057;Sectio Alta/ Vesikolithotomi
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;BESAR 1;UROD000056;Rpg
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;BESAR 1;UROD000048;Prostatektomi Terbuka
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;BESAR 1;UROD000034;Nefrostomi Terbuka
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;BESAR 1;UROD000033;Nefrostomi Perkutan
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;BESAR 1;UROD000032;Nefrolitotomi
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;BESAR 1;UROD000023;Insersi Dj Stent
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;BESAR 1;UROD000040;Orkidopeksi
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;BESAR 1;UROD000102;Ekstended Pielolitotomi
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;BESAR 1;UROD000015;Divertikulektomi Buli
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;BESAR 1;UROD000127;Operasi Repair Buli Trauma
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;BESAR 1;UROD000271;Sistoskopi + Removal Dj Stent (Anestesi Lokal)
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;BESAR 1;UROD000276;Sistoskopi Laser + Removal Dj Stent
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000207;Eksisi Bladder Neck
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000189;Orkiektomi Radika
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000171;Vasektomi (Narkose)
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000169;Uretrotomi Interna (Sachse)
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000167;Ureterosigmoidostomi (Coffey)
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000165;Ureterolisis
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000164;Ureterokutaneostomi
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000157;Skrotoplasti
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000150;Reparasi Penis
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000146;Repair Fistel Enterovesika
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000145;Rekonstruksi Renovaskuler
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000120;Nefrektomi Parsial
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000115;Litotripsi
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000113;Limfadenektomi Ilioinguinal
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000103;Fistulektomi/ Repair Fistel Uretra
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000097;Eksisi Fibroma/ Rekonstruksi Penis
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000096;Eksisi Chordae/ Chordektomi
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000077;Varikokelektomi Mikro
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000074;Urs Litotripsi/ Litoclast Dengan Atau Tanpa Pasang Dj Stent
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000072;Uretroplasti Hipospadia
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000070;Uretero - Ureterostomi
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000064;Trans Uretral Resection (Tur) Prostat
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000063;Trans Uretral Resection (Tur) Tumor Buli
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000052;Repair Fistel Vesikovagina Per Laparoskopi
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000051;Repair Fistel Vesikovagina
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000049;Psoas Hitch/ Boari Flap
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000047;Prostatektomi Radikal
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000046;Pieloplasti
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000043;Percutaneus Nephrolitotripsi (Pcnl)
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000031;Nefrektomi Radikal
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000029;Nefrektomi Komplit
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000025;Koreksi Horseshoe Kidney
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000022;Ileal Conduit Urinary Diversion (Bricker)
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000021;Hidrokelektomi Per Skrotal
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000020;Hidrokelektomi Per Inguinal/ Ligasi Tinggi
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000214;Retrograde Intra Renal Surgery (Rirs)
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000045;Pielolitotomi
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000131;Orkhidopeksi Per Laparoskopi
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000134;Pasang Kateter Tenckhoff
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000236;Orchidectomy Per Laparoskopi
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000075;Varikokelektomi
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000014;Deroofing Kista Ginjal Per Laparoskopi
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000069;Ureterolitotomi Proksimal Per Laparoskopi
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000251;Rezum Prostat
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000266;Laparoskopi Varikokelectomy/ Palomo
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000268;Retrograde Intra Renal Surgery (Rirs) + Insersi Dj Stent
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000269;Uretero Renoskopi (Urs) Laser + Insersi Dj Stent
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000272;Uretero Renoskopi (Urs) Diagnostik + Insersi Dj Stent
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000273;Uretero Renoskopi (Urs) Dilatasi + Insersi Dj Stent
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000274;Uretero Renoskopi (Urs) Laser + Removal Dj Stent
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000275;Uretero Renoskopi (Urs) Dilatasi + Removal Dj Stent
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000279;Uretero Renoskopi (Urs) Diagnostik + Rpg + Insersi Dj Stent
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 1;UROD000280;Uretero Renoskopi (Urs) Diagnostik + Removal Dj Stent
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 2;UROD000270;Retrograde Intra Renal Surgery (Rirs) + Removal Dj Stent
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 2;UROD000277;Urs Lithotripsi/ Lithoclast + Insersi Dj Stent
+Mitra Keluarga Tegal;2027;BEDAH UROLOGI;KHUSUS 2;UROD000278;Urs Lithotripsi/ Lithoclast + Removal Dj Stent
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KECIL;OBGD010164;Kolposkopi
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KECIL;OBGD010163;Ekstirpasi Kista Gardner
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KECIL;OBGD010162;Douglas Punksi
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KECIL;OBGD010158;Repair Perineum Sedang
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KECIL;OBGD010157;Marsupialisasi Kista Bartolin
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KECIL;OBGD010155;Management Hpp
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KECIL;OBGD010149;Kuldoplasti
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KECIL;OBGD010135;Loop Electrosurgical Excision Procedure (Leep)
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KECIL;OBGD010117;Kauterisasi Perineum
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KECIL;OBGD010116;Kauterisasi Condyloma Acuminata Luas
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KECIL;OBGD010078;Ekstirpasi Polip Serviks
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KECIL;OBGD010048;Operasi Kista Bartolini
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KECIL;OBGD010006;Hidrotubasi/ Kromotubasi
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KECIL;OBGD010108;Aff IUD Dengan Anestesi
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KECIL;OBGD010216;Pemasangan IUD Dengan Anestesi
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KECIL;OBGD010004;Ekstirpasi Mioma Geburt Kecil
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KECIL;OBGD010002;Eksisi Biopsi Tumor Jinak Vulva
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;SEDANG 1;OBGD010156;Hecting Ruptur Vagina
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;SEDANG 1;OBGD010151;Repair Perineum Besar
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;SEDANG 1;OBGD010143;Kuretase Dengan Penyulit
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;SEDANG 1;OBGD010072;Re - Hecting Besar
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;SEDANG 1;OBGD010064;Kuretase Aub/ Hiperplasia Endometrium
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;SEDANG 1;OBGD010055;Pasang Cervical Cerclage/ Shirodkard/ Mcdonalds
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;SEDANG 1;OBGD010053;Tubektomi
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;SEDANG 1;OBGD010012;Konisasi Serviks
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;SEDANG 1;OBGD010011;Kolporafi Anterior + Posterior
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;SEDANG 1;OBGD010010;Kolporafi Anterior/ Posterior
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;SEDANG 1;OBGD010005;Ekstirpasi Mioma Geburt Besar
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;SEDANG 1;OBGD010009;Hymenoplasty
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;SEDANG 1;OBGD010061;Kuretase
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;SEDANG 1;OBGD010063;Kuretase Mola
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;BESAR 1;OBGD010160;Endometriektomi
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;BESAR 1;OBGD010159;Sectio Caesarea Transperitonealis Profunda (Sctp)
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;BESAR 1;OBGD010153;Vulvectomi
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;BESAR 1;OBGD010152;Vaginectomi
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;BESAR 1;OBGD010109;Amputasi Cervix/ Trakelektomi
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;BESAR 1;OBGD010103;Repair Vistula Kompleks
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;BESAR 1;OBGD010094;Sctpp Dengan Steril
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;BESAR 1;OBGD010058;Repair Perineum + Eksisi Adhesi
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;BESAR 1;OBGD010054;Sectio Caesaria
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;BESAR 1;OBGD010043;Laparotomi Salpingo Ooforektomi Bilateral
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;BESAR 1;OBGD010042;Laparotomi Salpingo Ooforektomi Unilateral
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;BESAR 1;OBGD010041;Laparotomi Salpingektomi
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;BESAR 1;OBGD010038;Laparotomi Ooforektomi Unilateral
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;BESAR 1;OBGD010037;Laparotomi Ooforektomi Bilateral
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;BESAR 1;OBGD010036;Laparotomi Miomektomi Tunggal
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;BESAR 1;OBGD010035;Laparotomi Miomektomi Multiple
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;BESAR 1;OBGD010034;Laparotomi Kistektomi Unilateral
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;BESAR 1;OBGD010032;Laparotomi Ket
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;BESAR 1;OBGD010001;Adhesiolisis Perlekatan Ringan
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010161;Sectio Caesaria Dengan Eracs
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010154;Laparaskopi Patensi Tuba
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010142;Himenektomi
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010124;Laparotomi Miomektomi Tunggal Dengan Penyulit
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010097;Histerektomi Dengan Salpingo Ooforektomi
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010096;Sctpp Dengan Salpingo Ooforektomi
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010088;Sctpp Dengan Histerektomi
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010087;Sctpp Dengan Miomektomi
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010086;Sctpp Dengan Ooforektomi
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010085;Repair Tuba/ Tuboplasty
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010084;Laparoskopi Steril
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010083;Histerektomi Radikal
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010081;Repair Prolaps Uteri
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010079;Repair Robekan Forniks
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010075;Vaginoplasty
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010069;Sectio Caesaria Dengan Obesitas Morbid
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010068;Laparoskopi Operatif
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010067;Sectio Caesaria Pada Bekas SC
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010060;Sectio Caesaria Dengan Penyulit
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010057;Vaginal Histerektomi
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010052;Repair Fistula Vesiko Vagina
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010030;Laparotomi Histerektomi Subtotal/ Histerektomi Supravaginal (Hsv)
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010027;Laparoskopi Tubektomi
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010026;Laparoskopi Translokasi IUD
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010025;Laparoskopi Salpingotomi
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010024;Laparoskopi Salpingektomi
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010023;Laparoskopi Reseksi Adenomiosis
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010022;Laparoskopi Punksi Kista
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010021;Laparoskopi Ooforektomi
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010020;Laparoskopi Ovarian Drilling
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010019;Laparoskopi Miomektomi Multiple Besar
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010018;Laparoskopi Miomektomi
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010017;Laparoskopi Kistektomi
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010016;Laparoskopi Kehamilan Ektopik
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010015;Laparoskopi Histerektomi Radikal
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010014;Laparoskopi Histerektomi Total
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 1;OBGD010013;Laparoskopi Diagnostik
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 2;OBGD010228;Sectio Caesaria Pada Bekas SC + Tubektomi
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 2;OBGD010229;Sectio Caesaria Dengan Penyulit + Tubektomi
+Mitra Keluarga Tegal;2027;BEDAH KEBIDANAN;KHUSUS 2;OBGD010230;Sectio Caesaria Dengan Eracs + Tubektomi
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KECIL;BOTD010055;Hecting Luka Ringan
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KECIL;BOTD010050;Buka Gips
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KECIL;BOTD010033;Eksisi Soft Tissue Tumor Kecil
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KECIL;BOTD010010;Disartikulasi 1 Jari
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KECIL;BOTD010005;Angkat Jahitan
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KECIL;BOTD010003;Aff K Wire 1 Jari
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010387;Repair Tendon / Syaraf / Vaskular ( Single )
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010383;Remove Plate Screw
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010216;Finger Tip Injury - Single Digiti
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010211;Biopsi
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010102;Release Sindaktili
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010069;Tendon Transfer 1 - 2 Buah
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010063;Open Biopsy Bone Tumor
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010062;Open Biopsy Soft Tissue
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010051;Cross Finger Flap
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010048;Pasang Skeletal Traksi
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010047;Pasang K Wire 1 Jari
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010045;Pasang Gips
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010039;Eksplorasi Dan Ekstraksi Corpus Alienum
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010034;Eksisi Soft Tissue Tumor Besar
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010029;Eksisi Kista Poplitea (Kista Baker)
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010002;Aff Implant Komplex
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010001;Aff Implant Simple
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010106;Release Trigger Thumb
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010096;Release De Quervain
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010058;Insisi Abses Kecil
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010028;Eksisi Ganglion
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;SEDANG 1;BOTD010006;Amputasi 1 Jari
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010446;Orif Plate And Screw Clavicula
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010445;Orif Wire Clavicula
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010436;Multiple Open Fracture Metacarpal
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010428;Multiple Trauma Jari 1 Tangan
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010418;Multiple Screwing Simple Collum Femur
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010417;Orif Jari Cominutif
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010410;Orif Tibial Plateau Single Plate
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010409;Orif Supracondylar Femur Single
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010407;Orif Lcp Plate
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010406;Orif Fracture Intra Artikuler Sederhana
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010404;Orif Fracture Ulna Dan Radius
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010402;Orif Wire Manus (Phalang, Metacarpal)
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010401;Orif With Wires And Screw
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010400;Orif Jari Miniplate
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010384;Remove Plate Screw + Penyulit
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010381;Removal Implant Tibia Fibula + Penyulit
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010380;Removal Implant Radius Ulna + Penyulit
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010365;Orif K Wire Supracondylar Humerus + Penyulit
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010364;Orif K Wire Supracondylar Humerus - Simple
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010363;Orif Fracture Tulang Panjang Sederhana
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010361;Orif Fracture Malleoulus ( Single )
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010359;Orif Fracture Base Metatarsal
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010358;Orif Bimaleolus
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010346;Multiple Nerve Repair ( Eg. Brachial, Plexus Injury )
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010325;Closed Reduction Internal Fixation ( Crif ) K Wire Colles
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010314;Multiple Nerve Repair Kompleks
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010284;Orif Calcaneus Dengan Penyulit
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010270;Orif Fracture Tulang Panjang Pada Anak
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010256;Open Biopsy Tumor Vertebra
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010229;Amputasi Distal Dari Metacarpal 1 Jari Dengan Penyulit
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010217;Fasciotomi Dengan Penyulit
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010215;Amputasi Distal Dari Metatarsal (1 Jari)
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010192;Aff K Wire Close + Reduction
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010188;Orif Dengan Interlocking Nail
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010186;Orif Dengan K Nail
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010184;Artrodesis Sendi Jari
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010155;Hip Arthroscopy
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010136;Skin Graft Kecil
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010131;Reposisi Tertutup Sendi Besar
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010130;Reposisi Tertutup Fraktur
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010129;Reposisi Tertutup Dislokasi Jari Tangan
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010128;Reposisi Tertutup Dislokasi Jari Kaki
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010127;Open Reduction Dislokasi Sendi Besar
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010126;Open Reduction Dislokasi Sendi Jari
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010122;Repair Tendon Simple Atau 1 - 2
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010121;Repair Tendon Patella
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010119;Repair Tendon Achilles
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010105;Release Trigger Finger
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010103;Release Torticolis Unipolar
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010101;Release Plantar Fasciitis
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010094;Release Carpal Tunnel
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010086;Tibia Osteotomi
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010072;Orif Fracture Simple
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010070;Tendon Transfer > 2 Buah
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010068;Tendon Lengthening
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010061;Open Achilles Tendon Lengthening
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010060;Manipulasi Frozen Shoulder (Narkosis)
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010043;Fiksasi Eksterna
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010042;Fasciotomi
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010027;Eksisi Clavus Multiple
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010025;Eksisi Bone For Graft
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010023;Debridement Osteomielitis
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010022;Debridement Of Infected Joint Replacement
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010021;Debridement + Nekrotomi
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010020;Crush Injury Manus / Pedis (Fracture >2 Jari + Fracture + Ruptur Tendon )
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010013;Artrodesis Sendi Besar
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010012;Artrodesis Sendi Kecil
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010009;Amputasi Transmedular
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010004;Aff K Wire Multiple
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010625;Manipulation Under Anestesi (Mua)
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010614;Aspirasi Sendi
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010059;Insisi Abses Besar
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010031;Eksisi Polidaktili
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010030;Eksisi Osteochondroma
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010026;Eksisi Bursitis
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010320;Bone Graft
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;;Incisi Drainase
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;BESAR 1;BOTD010602;Orif Fracture Fibula
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010429;Fracture Tibial Plateau Condylus
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010427;Fracture Distal Plateau Komplek
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010416;Fracture Clavicula Cominutif
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010395;Spinal Osteotomy For Ankylosing Spondylitis
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010390;Revisi Tkr / Thr
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010378;Rekonstruksi Rotator Cuff
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010376;Rekonstruksi Dislokasi Shoulder Mini Open
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010356;Operation Flat Foot
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010345;Multiple Digit Fingertip Injury ( > 2 Jari )
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010316;Amputation Of The Arm, Fore Arm, Below Knee, And Above Knee
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010311;Arthroscopy Partial Meniscectomy, Loose Bodies Removal Dengan Penyulit
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010310;Arthroplasty Small Joint Dengan Penyulit
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010302;Rekonstruksi Ankle Dengan Penyulit
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010290;Rekonstruksi Patela Dengan Penyulit
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010283;Repair Tendon Multiple
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010271;Crush Injury Kompleks
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010258;Crush Injury Lengan
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010247;Crush Injury Jari
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010238;Finger Tip Injury > 2 Jari
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010210;Arthroscopy Wrist Joint Dengan Penyulit
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010209;Arthroscopy Ankle Dengan Penyulit
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010208;Arthroscopy Wrist Joint
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010207;Arthroscopy Ankle
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010204;Rekonstruksi Dislokasi Shoulder Mini Open Dengan Penyulit
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010202;Rekonstuksi Manus Dengan Penyulit
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010183;Replantasi Multiple Jari / Single Tangan / Lengan
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010176;Elbow Replacement
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010174;Hemiarthroplasty
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010161;Arthroscopic Fracture Fixation
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010158;Meniscus Repair / Menisectomy
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010156;Arthroscopy Debridement
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010147;Scoliosis Surgery
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010140;Arthroscopy Diagnostic Shoulder
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010138;Synovectomy Major Joint
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010137;Skin Graft Besar / Luas
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010125;Open Reduction Dislokasi Sendi Besar Kasus Lama
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010123;Repair Tendon Kompleks Atau > 2
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010120;Rekonstruksi Tendon Achilles
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010109;Soft Tissue Release Ctev
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010104;Release Torticolis Bipolar
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010093;Rekonstruksi Defek Tulang Dengan Bone Graft
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010092;Reseksi Tumor Tulang Panjang + Fiksasi
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010091;Reseksi + Rekonstruksi Tumor Tulang Panjang
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010090;Reseksi + Rekonstruksi Tumor Tulang Jari
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010089;Rekonstruksi Tulang Ctev
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010088;Rekonstruksi Polidaktili (Bilhaut Cloquet)
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010087;Rekonstruksi Distal Radio Ulnar Joint
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010077;Orif Fracture Lama / Malunion / Nonunion / Neglected
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010076;Orif Fracture Pelvis
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010075;Orif Fracture Intertrochanter Femur
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010073;Orif Fracture Kompleks / K Nail / Interlocking Nail
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010008;Amputasi Hindquarter
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010437;Fraktur Pada Sendi Dengan Penyulit
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010007;Amputasi Forequarter
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010442;Orif Fracture Sendi
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010412;Orif Supracondylar Humerus Double Plate
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010411;Orif Fracture Clavicula Comminutive
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010408;Orif Intertrochanter With Severe Deformity
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010405;Orif Fracture Bimaleolar
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010403;Orif Fracture Tulang Panjang Kompleks
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010366;Orif Fracture Pelvis Complex
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010362;Orif Fracture Plate Khusus
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010360;Orif Fracture Intra Artikular Complex
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010348;Multiple Tendon Transfer
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010237;Finger Tip Injury 2 Jari
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010190;Orif Fracture Plate Khusus Dengan Penyulit
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010187;Orif Dengan Interlocking Nail Dengan Penyulit
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010185;Orif Fracture Kompleks
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;BOTD010074;Orif Fracture Acetabulum
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 1;;Single Flexor Tendon Grafting
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010206;Hemiarthroplasty Bipolar Dengan Penyulit
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010179;Total Knee Replacement
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010178;Total Hip Replacement
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010413;Orif Tibial Plateau Cominutif
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010357;Orif Acetabulum Dan Pelvis
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010347;Multiple Tendon Grafting
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010189;Orif Fracture Acetabulum Dengan Penyulit
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010379;Rekonstruksi Panggul Pada Bladder Eksthropy
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010164;Medial Collateral Ligament (Mcl) Reconstruction
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010163;Lateral Collateral Ligament (Lcl) Reconstruction
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010162;Anterior Cruciate Ligament (Acl) Reconstruction
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010451;Rekonstruksi Sendi
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010676;Arthroscopy Debridement + Repair Meniscus
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010677;Arthroscopic Rotator Cuff Repair With Reconstructive Shoulder Procedure
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010678;Arthroscopic Rotator Cuff Repair With Acromioplasty
+Mitra Keluarga Tegal;2027;BEDAH ORTHOPEDI;KHUSUS 2;BOTD010679;Arthroscopy Knee + Pcl Reconstruction
+Mitra Keluarga Tegal;2027;BEDAH THT;KECIL;THTD010113;Flexible Endoscopic Evaluation Of Swallowing
+Mitra Keluarga Tegal;2027;BEDAH THT;KECIL;THTD010101;Esofagoskopi
+Mitra Keluarga Tegal;2027;BEDAH THT;KECIL;THTD010095;Meningotomy / Paracentesa
+Mitra Keluarga Tegal;2027;BEDAH THT;KECIL;THTD010079;Ganti Kanul Trakea
+Mitra Keluarga Tegal;2027;BEDAH THT;KECIL;THTD010074;Trakeoskopi
+Mitra Keluarga Tegal;2027;BEDAH THT;KECIL;THTD010060;Regional Flap
+Mitra Keluarga Tegal;2027;BEDAH THT;KECIL;THTD010058;Pemasangan T-Tube
+Mitra Keluarga Tegal;2027;BEDAH THT;KECIL;THTD010039;Insisi Abses Lobulus Telinga
+Mitra Keluarga Tegal;2027;BEDAH THT;KECIL;THTD010028;Ekstraksi Serumen
+Mitra Keluarga Tegal;2027;BEDAH THT;KECIL;THTD010009;Debridement + Hecting Daun Telinga
+Mitra Keluarga Tegal;2027;BEDAH THT;KECIL;THTD010001;Aff Tampon Nasal (Narkosis)
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010118;Pemasangan Ngt Via Endoskopi
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010115;Nasofaringoskopi Diagnostik
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010086;Neurektomi Syaraf Vidian
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010085;Myocutaneus Flap (Pectoralis Mayor)
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010084;Fore Head Flap
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010083;Faringeal Flap
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010078;Insisi Dan Drainase Abses Preaurikula
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010056;Pasang Tampon Bellocq
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010055;Panendoskopi
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010046;Laringoskopi Diagnostik
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010044;Labioplasti
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010041;Insisi Abses Septum
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010033;Faringotomi
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010026;Ekstraksi Jaringan Granulasi
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010025;Ekstraksi Benda Asing Laringofaring
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010024;Ekstraksi Benda Asing
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010023;Ekstirpasi Tumor Nasofaring
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010021;Ekstirpasi Tumor Daun Telinga
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010017;Ekstirpasi Ateroma Lobulus Telinga
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010014;Eksplorasi Laring
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010013;Eksplorasi Kista Tiroid
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010114;Kaustic Faring
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010059;Pembukaan Lubang Hidung
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010043;Irigasi Sinus / Dawo
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010040;Insisi Abses Peritonsil
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010027;Ekstraksi Polip
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010018;Ekstirpasi Kista Bronchialis
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010015;Eksplorasi Nasofaring
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010007;Biopsi Tumor Nasofaring
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010005;Biopsi Tumor
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010004;Antrostomi (Sinus Maksilaris)
+Mitra Keluarga Tegal;2027;BEDAH THT;SEDANG 1;THTD010011;Eksisi Kista Duktus Tiroglossus
+Mitra Keluarga Tegal;2027;BEDAH THT;BESAR 1;THTD010117;Ekstraksi Polip Multiple
+Mitra Keluarga Tegal;2027;BEDAH THT;BESAR 1;THTD010116;Konkoplasty
+Mitra Keluarga Tegal;2027;BEDAH THT;BESAR 1;THTD010104;Laringektomi
+Mitra Keluarga Tegal;2027;BEDAH THT;BESAR 1;THTD010076;Turbinektomi / Konkotomi
+Mitra Keluarga Tegal;2027;BEDAH THT;BESAR 1;THTD010075;Trakeostomi
+Mitra Keluarga Tegal;2027;BEDAH THT;BESAR 1;THTD010071;Tonsilektomi + Adenoidektomi
+Mitra Keluarga Tegal;2027;BEDAH THT;BESAR 1;THTD010070;Tonsilektomi
+Mitra Keluarga Tegal;2027;BEDAH THT;BESAR 1;THTD010069;Timpanoplasti
+Mitra Keluarga Tegal;2027;BEDAH THT;BESAR 1;THTD010068;Temporal Bone Resection
+Mitra Keluarga Tegal;2027;BEDAH THT;BESAR 1;THTD010067;Stapedektomi
+Mitra Keluarga Tegal;2027;BEDAH THT;BESAR 1;THTD010066;Septum Reseksi / Smr
+Mitra Keluarga Tegal;2027;BEDAH THT;BESAR 1;THTD010065;Septoplasti
+Mitra Keluarga Tegal;2027;BEDAH THT;BESAR 1;THTD010064;Rnd - Radical Neck Dissection
+Mitra Keluarga Tegal;2027;BEDAH THT;BESAR 1;THTD010062;Rinoplasti
+Mitra Keluarga Tegal;2027;BEDAH THT;BESAR 1;THTD010054;Palatoplasti
+Mitra Keluarga Tegal;2027;BEDAH THT;BESAR 1;THTD010053;Operasi Caldwell-Luc
+Mitra Keluarga Tegal;2027;BEDAH THT;BESAR 1;THTD010047;Maksilektomi Parsial
+Mitra Keluarga Tegal;2027;BEDAH THT;BESAR 1;THTD010042;Insisi Abses Septum + Tampon
+Mitra Keluarga Tegal;2027;BEDAH THT;BESAR 1;THTD010038;Hemiglosektomi
+Mitra Keluarga Tegal;2027;BEDAH THT;BESAR 1;THTD010037;Glosektomi Total
+Mitra Keluarga Tegal;2027;BEDAH THT;BESAR 1;THTD010036;Fronto Ethmoidektomi
+Mitra Keluarga Tegal;2027;BEDAH THT;BESAR 1;THTD010032;Ethmoidektomi (Pe)
+Mitra Keluarga Tegal;2027;BEDAH THT;BESAR 1;THTD010031;Ethmoidektomi (Intranasal)
+Mitra Keluarga Tegal;2027;BEDAH THT;BESAR 1;THTD010020;Ekstirpasi Preaurikuler Fistel
+Mitra Keluarga Tegal;2027;BEDAH THT;BESAR 1;THTD010050;Mastoidektomi Sederhana
+Mitra Keluarga Tegal;2027;BEDAH THT;BESAR 1;THTD010019;Ekstirpasi Kista Sinus Paranasal
+Mitra Keluarga Tegal;2027;BEDAH THT;BESAR 1;THTD010012;Eksplorasi Asbes Parafaring
+Mitra Keluarga Tegal;2027;BEDAH THT;BESAR 1;THTD010002;Adenoidektomi
+Mitra Keluarga Tegal;2027;BEDAH THT;KHUSUS 1;THTD010090;Diseksi Leher
+Mitra Keluarga Tegal;2027;BEDAH THT;KHUSUS 1;THTD010089;Rekontruksi Hidung Telinga
+Mitra Keluarga Tegal;2027;BEDAH THT;KHUSUS 1;THTD010063;Rinotomi Lateralis
+Mitra Keluarga Tegal;2027;BEDAH THT;KHUSUS 1;THTD010049;Mastoidektomi Radikal
+Mitra Keluarga Tegal;2027;BEDAH THT;KHUSUS 1;THTD010048;Maksilektomi Total / Radikal
+Mitra Keluarga Tegal;2027;BEDAH THT;KHUSUS 1;THTD010045;Laringektomi + Rnd
+Mitra Keluarga Tegal;2027;BEDAH THT;KHUSUS 1;THTD010035;Fess Bilateral
+Mitra Keluarga Tegal;2027;BEDAH THT;KHUSUS 1;THTD010034;Fess Unilateral
+Mitra Keluarga Tegal;2027;BEDAH THT;KHUSUS 1;THTD010022;Ekstirpasi Tumor Laring
+Mitra Keluarga Tegal;2027;BEDAH THT;KHUSUS 1;THTD010016;Ekstirpasi Angiofibroma
+Mitra Keluarga Tegal;2027;BEDAH THT;KHUSUS 1;THTD010010;Dekompresi Nervus Fasialis
+Mitra Keluarga Tegal;2027;BEDAH THT;KHUSUS 2;THTD010240;Fess Unilateral + Turbinektomi/ Konkotomi
+Mitra Keluarga Tegal;2027;BEDAH THT;KHUSUS 2;THTD010241;Fess Bilateral + Turbinektomi/ Konkotomi
+Mitra Keluarga Tegal;2027;BEDAH THT;KHUSUS 2;THTD010242;Fess Bilateral + Turbinektomi/ Konkotomi + Septum Reseksi/ Smr
+Mitra Keluarga Tegal;2027;BEDAH THT;KHUSUS 2;THTD010243;Fess Bilateral + Turbinektomi / Konkotomi Dengan Endoscopy + Septum Reseksi/ Smr
+Mitra Keluarga Tegal;2027;BEDAH THT;KHUSUS 2;THTD010244;Fess Bilateral + Turbinektomi Dengan Endoscopy + Septoplasty Dengan Endoscopy
+Mitra Keluarga Tegal;2027;BEDAH THT;KHUSUS 2;THTD010245;Fess Bilateral + Turbinektomi/ Konkotomi + Septum Reseksi/ Smr /Septoplasti + Ekstirpasi Kista Sinus Paranasal
+Mitra Keluarga Tegal;2027;BEDAH THT;KHUSUS 2;THTD010246;Fess Bilateral + Turbinektomi/ Konkotomi + Septoplasti
+Mitra Keluarga Tegal;2027;BEDAH THT;KHUSUS 2;THTD010247;Fess Unilateral + Konkotomi Bilateral
+Mitra Keluarga Tegal;2027;BEDAH THT;KHUSUS 2;THTD010248;Fess Bilateral + Turbinoplasty
+Mitra Keluarga Tegal;2027;BEDAH THT;KHUSUS 2;THTD010249;Fess Bilateral + Septoplasti
+Mitra Keluarga Tegal;2027;BEDAH KULIT DAN KELAMIN;KECIL;KKLD000001;Eksisi
+Mitra Keluarga Tegal;2027;BEDAH KULIT DAN KELAMIN;KECIL;KKLD000002;Condiloma Kauterisasi
+Mitra Keluarga Tegal;2027;BEDAH KULIT DAN KELAMIN;KECIL;KKLD000037;Eksisi Veruca
+Mitra Keluarga Tegal;2027;BEDAH KULIT DAN KELAMIN;KECIL;KKLD000041;Elektrosurgery
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KECIL;BOND000001;Eksisi Tumor < 3 Cm Dengan Anestesi Lokal
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KECIL;BOND000002;Insisi Biopsi Tumor Dengan Anestesi Lokal Atau Umum
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KECIL;BOND000003;Insisi Drainase Abses/ Jaringan Nekrotik
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KECIL;BOND000005;Rehecting
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KECIL;BOND000006;Debridement Luka Kanker
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KECIL;BOND000007;Ekstirpasi Tumor Jinak
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KECIL;BOND000009;Insisi, Drainase, Kuretase Abses Atau Mastitis
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KECIL;BOND000011;Insisi Chemoport
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KECIL;BOND000079;Aspirasi Kista
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KECIL;BOND000080;Pungsi Seroma
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KECIL;BOND000082;Core Biopsi
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KECIL;BOND000083;Sklerosing Tumor < 3 Cm
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000106;Vena Seksi
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000004;Eksisi Biopsi + Vc
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000008;Eksisi Tumor < 3 Cm Dengan Anestesi Umum
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000010;Eksisi Biopsi Kgb Leher, Kgb Inguinal, Kgb Aksila
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000012;Eksisi 1 - 2 Tumor Jinak
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000014;Eksisi Ginekomastia 1 Payudara
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000015;Eksisi Mammae Aberans 1 Payudara
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000017;Wide Eksisi + Vc Tumor < 3 Cm
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000022;Stsg/ Full Thickness Skingraft Diameter < 5 Cm
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000037;Eksisi Kista Ductus Tiroglosus
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000042;Eksplorasi Nipple Discharge
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000048;Amputasi Jari Pada Keganasan
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000069;Ekstirpasi Tumor Jinak < 5 Cm
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000073;Pasang Chemoport
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000081;Eksisi Limphadenopati
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000084;Gastrostomi Pada Ca Tyroid Obstruksi Leher
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000085;Marsupialisasi Tumor Intraoral
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000086;Sklerosing Tumor > 5 Cm
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000096;Wsd Pleura Efusi Pada Ca Mamme
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000103;Pasang Thoraks Drain/ Wsd
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;SEDANG 1;BOND000114;Debridement Sedang
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000013;Eksisi 2 - 5 Tumor Jinak
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000016;Rekonstruksi Dengan Flap Lokal (Tutup Luka) Diameter < Dari 5 Cm
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000024;Wide Eksisi + Vc Tumor > 3 Cm
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000025;Insisi Chemoport Dengan Penyulit Atau Dengan Guiding USG
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000026;Eksisi Ginekomastia Bilateral
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000027;Eksisi Mammae Aberans Bilateral
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000031;Ismolobektomi Tiroid + Vc
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000038;Eksisi Kista Bronkial
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000041;Mastektomi Subkutaneus
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000043;Eksplorasi Guide Wire Pada Umpalpable Mass
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000044;Mandibulektomi Parsial
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000070;Ekstirpasi Tumor Jinak > 5 Cm
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000071;Eksisi Tumor Ganas < 3 Cm Dengan Anestesi Umum
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000074;Wide Eksisi + Vc Tumor Ganas < 3 Cm
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000087;Wedge Eksisi
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000097;Eksplorasi Fistula
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000098;Eksisi Fam 3 - 4 Buah
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000115;Debridement Besar
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000122;Radio Ablasi Terapeutic Ablasi 1 Lobus Atau Kurang Dari 2 Cm
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;;Vacuum Assisted Breast Biopsy ( Vabb )
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000018;Diseksi Aksila
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000019;Partial Glossectomy
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000020;Lobektomi Thiroid + Vc
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000021;Simple Mastectomy
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000029;Tiroidektomi Total
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000032;Tiroidektomi Subtotal + Vc
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000033;Sob Open
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000036;Trakeostomi Dengan Penyulit
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000040;Radical Upper Neck Dissection
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000047;Breast Conserving Surgery/ Bct
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000072;Diseksi Biopsi Kgb Leher, Kgb Inguinal, Kgb Aksila
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000075;Wide Eksisi + Vc Tumor Ganas > 3 Cm
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000088;Eksisi > 5 Tumor Jinak
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000089;Parotiroidektomi Superficial
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000090;Reseksi Trakea/ Esofagus
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;BESAR 1;BOND000091;Stsg > 5 Cm
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000030;Rekonstruksi Dengan Skin Flap Luas (Diameter > 5 Cm)
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000101;Insisi/ Eksisi/ Ekstirpasi Atheroma > 10 Tumor Jinak
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000028;Mastektomi Radikal Modifikasi
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000034;Sob Laparoskopi
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000039;Radical Neck Dissection
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000046;Hemiglosektomi
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000049;Mastektomi Radikal Klasik
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000050;Parotidektomi Total
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000051;Classic Radical Neck Dissection
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000052;Diseksi Kgb Inguinal Profunda
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000053;Mandibulektomi + Rekonstruksi Plate Dan Screw
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000054;Hemimaksilektomi
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000055;Tiroidektomi Endoskopi Via Aksila
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000056;Wide Eksisi + Vc Tumor Luas Di Wajah Dengan Rekonstruksi Flap Local
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000057;Wide Eksisi Kompartemen Pada Sarkoma Jaringan Lunak
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000058;Amputasi Lengan/ Tungkai Pada Sarcoma
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000061;Rekonstruksi Implant Payudara Pada Kasus Kanker
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000062;Nipple Sparing Mastektomi
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000077;Bct + Sentinel
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000078;Tiroidektomi Total Dengan Penyulit
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000092;Total Glosektomi
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000093;Omental Transposition Flap Reconstruction
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000105;Diseksi Leher Fungsional
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000107;Tiroidektomi Total + Vc
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000119;Wide Eksisi + Tumor Luas Di Wajah Dengan Rekonstruksi Flap Lokal
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000124;Radio Ablasi Terapeutic Ablasi Kedua Lobus
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;;Hemi Mandibulektomi
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;;Minimal Invasive Breast Surgery
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;;Wide Eksisi Tumor > 20 Cm
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;;Stsg > 20 Cm
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;;Laparoskopi Bcs + Diseksi Axilla
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 1;BOND000125;Endoskopi Mastektomi
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 2;BOND000045;Rekonstruksi Plate Dan Screw Mandibula
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 2;BOND000059;Tram Flap/ Ld Flap
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 2;BOND000063;Amputasi Forequarter
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 2;BOND000064;Butotektomi (Buttockectomy)
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 2;BOND000065;Rekonstruksi Dengan Microsurgery (Team)
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 2;BOND000067;Hemipelvektomi
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 2;BOND000076;Reseksi Mandibula + Rekontruksi Plate + Screw Mandibula
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 2;BOND000102;Operasi Commanda (Hemiglosektomi + Hemimandibulektomi Radikal Neck Diseksi)
+Mitra Keluarga Tegal;2027;BEDAH ONKOLOGI;KHUSUS 2;;Wide Eksisi Tumor Dengan Amputasi Ektremitas
+Mitra Keluarga Tegal;2027;ESWL;KHUSUS 1;ESWD010001;ESWL
