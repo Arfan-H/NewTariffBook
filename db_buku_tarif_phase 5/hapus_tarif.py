@@ -39,7 +39,7 @@ from postgrest.types import ReturnMethod
 
 # hanya fungsi yang juga ada di upload_tarif.py versi lama, supaya script ini tetap jalan
 # walaupun upload_tarif.py di folder ini belum diganti
-from upload_tarif import fmt_int, load_env, shard_config
+from upload_tarif import Progress, fmt_int, load_env, shard_config
 
 HERE = Path(__file__).resolve().parent
 TARIF_DIR = HERE / "db ready - tarif"              # folder CSV di sebelah script ini
@@ -126,30 +126,53 @@ def delete_ids(db, table: str, ids: list, bar=None) -> list:
     return failed
 
 
+def is_timeout(err: APIError) -> bool:
+    return str(getattr(err, "code", "")) == "57014" or "timeout" in str(getattr(err, "message", "")).lower()
+
+
+def delete_in_chunks(db, rs_id: int, tahun: int, ids: list, label: str) -> None:
+    """Hapus baris RS + tahun per potongan rentang id. Setiap DELETE memicu trigger
+    tarif_v2_refresh_filters_delete (hitung ulang filter), jadi satu DELETE besar kena
+    statement timeout API. Ukuran potongan menyesuaikan sendiri: diperkecil saat timeout,
+    diperbesar lagi saat lancar. Filter RS + tahun tetap dipakai, jadi rentang id tidak
+    pernah mengenai RS / tahun lain."""
+    ids = sorted(ids)
+    size, i, timeouts = 2000, 0, 0
+    bar = Progress(label, len(ids))
+    while i < len(ids):
+        chunk = ids[i:i + size]
+        try:
+            (db.table("tarif_v2").delete(returning=ReturnMethod.minimal)
+             .eq("rumah_sakit_id", rs_id).eq("tahun", tahun)
+             .gte("id", chunk[0]).lte("id", chunk[-1]).execute())
+        except APIError as err:
+            if not is_timeout(err):
+                raise
+            timeouts += 1
+            if size == 1:
+                print()
+                sys.exit("\n    Hapus 1 baris pun kena timeout: trigger refresh filter terlalu lama untuk\n"
+                         "    batas waktu API. Jalankan ulang nanti (baris yang sudah terhapus tidak diulang),\n"
+                         "    atau pakai hapus_tarif_2026.sql di SQL Editor.")
+            size = max(1, size // 4)
+            continue
+        i += len(chunk)
+        bar.add(len(chunk))
+        size = min(20000, int(size * 1.5) + 1)
+    bar.finish()
+    if timeouts:
+        print(f"    ({timeouts} kali timeout, potongan otomatis diperkecil)")
+
+
 def delete_tarif_rows(db, rs_id: int, tahun: int) -> dict:
     """Hapus baris satu RS + tahun; return id filter yang dipakai baris itu."""
     used = {col: set() for col in REF_TABLES.values()}
-    for r in fetch_all(db, "tarif_v2", "id," + ",".join(used), rumah_sakit_id=rs_id, tahun=tahun):
+    rows = fetch_all(db, "tarif_v2", "id," + ",".join(used), rumah_sakit_id=rs_id, tahun=tahun)
+    for r in rows:
         for col in used:
             if r[col] is not None:
                 used[col].add(r[col])
-    try:
-        delete_eq(db, "tarif_v2", rumah_sakit_id=rs_id, tahun=tahun)           # satu statement
-    except APIError as err:
-        # terlalu besar untuk satu statement (timeout) -> per kategori
-        print(f"    satu kali hapus gagal ({err.message}); dihapus per kategori...")
-        try:
-            for k in sorted(used["kategori_id"]):
-                delete_eq(db, "tarif_v2", rumah_sakit_id=rs_id, tahun=tahun, kategori_id=k)
-        except APIError as err2:
-            sys.exit(f"\n    Hapus per kategori juga gagal ({err2.message}).\n"
-                     "    Kemungkinan trigger tarif_v2_refresh_filters_delete (hitung ulang filter tiap DELETE)\n"
-                     "    terlalu lama untuk batas waktu API. Hapus lewat SQL Editor tiap shard dengan file\n"
-                     "    hapus_tarif_2026.sql (trigger dimatikan sementara, refresh_filters sekali di akhir).\n"
-                     "    Baris yang gagal dihapus otomatis dibatalkan; tidak ada data yang setengah terhapus.")
-        if count(db, "tarif_v2", rumah_sakit_id=rs_id, tahun=tahun):          # kategori kosong (NULL)
-            ids = [r["id"] for r in fetch_all(db, "tarif_v2", "id", rumah_sakit_id=rs_id, tahun=tahun)]
-            delete_ids(db, "tarif_v2", ids)
+    delete_in_chunks(db, rs_id, tahun, [r["id"] for r in rows], "Menghapus baris")
     left = count(db, "tarif_v2", rumah_sakit_id=rs_id, tahun=tahun)
     if left:
         sys.exit(f"    masih tersisa {left} baris, berhenti. Jalankan ulang script ini.")
@@ -207,8 +230,13 @@ def execute_tarif(clients: dict, plan: list) -> None:
             db.rpc("refresh_filters").execute()
             print("  refresh_filters: ok")
         except APIError as err:
-            print(f"  refresh_filters GAGAL ({err.message}); jalankan  select refresh_filters();  "
-                  f"di SQL Editor shard {sid}.")
+            # refresh lewat trigger: DELETE 0 baris tetap memicu trigger FOR EACH STATEMENT
+            try:
+                db.table("tarif_v2").delete(returning=ReturnMethod.minimal).eq("id", -1).execute()
+                print("  refresh filter: ok (lewat trigger)")
+            except APIError:
+                print(f"  refresh filter belum jalan ({err.message}). Data sudah terhapus; daftar filter "
+                      "website ikut diperbarui otomatis saat upload_tarif.py berikutnya.")
 
 
 
