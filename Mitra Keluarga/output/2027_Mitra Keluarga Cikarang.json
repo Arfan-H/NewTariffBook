@@ -1007,12 +1007,12 @@
     "section": "TARIF JASA VISIT/KONSULTASI DOKTER",
     "sales_item_type": "Jasa Konsul Rawat Jalan",
     "item_code": "KONA000001",
-    "item_name": "Konsultasi Spesialis",
+    "item_name": "Konsultasi Spesialis - POLI",
     "prices": {
-      "POLI": 220000
+      "TARIF": 220000
     },
     "raw_price_text": {
-      "POLI": "220000"
+      "TARIF": "220000"
     },
     "remarks": ""
   },
@@ -1024,12 +1024,12 @@
     "section": "TARIF JASA VISIT/KONSULTASI DOKTER",
     "sales_item_type": "Jasa Konsul Rawat Jalan",
     "item_code": "KONA000001",
-    "item_name": "Konsultasi Spesialis (Sub Spesialis & Konsultan)",
+    "item_name": "Konsultasi Spesialis (Sub Spesialis & Konsultan) - POLI",
     "prices": {
-      "POLI": 345000
+      "TARIF": 345000
     },
     "raw_price_text": {
-      "POLI": "345000"
+      "TARIF": "345000"
     },
     "remarks": ""
   },
@@ -1041,12 +1041,12 @@
     "section": "TARIF JASA VISIT/KONSULTASI DOKTER",
     "sales_item_type": "Jasa Konsul Rawat Jalan",
     "item_code": "KONA000002",
-    "item_name": "Konsultasi Umum",
+    "item_name": "Konsultasi Umum - POLI",
     "prices": {
-      "POLI": 150000
+      "TARIF": 150000
     },
     "raw_price_text": {
-      "POLI": "150000"
+      "TARIF": "150000"
     },
     "remarks": ""
   },
@@ -1058,12 +1058,12 @@
     "section": "TARIF JASA VISIT/KONSULTASI DOKTER",
     "sales_item_type": "Jasa Konsul Rawat Jalan",
     "item_code": "KONA000002",
-    "item_name": "Konsultasi Umum (IGD)",
+    "item_name": "Konsultasi Umum (IGD) - POLI",
     "prices": {
-      "POLI": 205000
+      "TARIF": 205000
     },
     "raw_price_text": {
-      "POLI": "205000"
+      "TARIF": "205000"
     },
     "remarks": ""
   },
@@ -1075,12 +1075,12 @@
     "section": "TARIF JASA VISIT/KONSULTASI DOKTER",
     "sales_item_type": "Jasa Konsul Rawat Jalan",
     "item_code": "KONA000003",
-    "item_name": "Konsultasi Ahli Gizi",
+    "item_name": "Konsultasi Ahli Gizi - POLI",
     "prices": {
-      "POLI": 45000
+      "TARIF": 45000
     },
     "raw_price_text": {
-      "POLI": "45000"
+      "TARIF": "45000"
     },
     "remarks": ""
   },
@@ -1092,12 +1092,12 @@
     "section": "TARIF JASA VISIT/KONSULTASI DOKTER",
     "sales_item_type": "Jasa Konsul Rawat Jalan",
     "item_code": "KONA000005",
-    "item_name": "Konsultasi Bidan",
+    "item_name": "Konsultasi Bidan - POLI",
     "prices": {
-      "POLI": 20000
+      "TARIF": 20000
     },
     "raw_price_text": {
-      "POLI": "20000"
+      "TARIF": "20000"
     },
     "remarks": ""
   },
@@ -1109,12 +1109,12 @@
     "section": "TARIF JASA VISIT/KONSULTASI DOKTER",
     "sales_item_type": "Jasa Konsul Rawat Jalan",
     "item_code": "KONA000006",
-    "item_name": "Konsultasi Psikologi Per Jam",
+    "item_name": "Konsultasi Psikologi Per Jam - POLI",
     "prices": {
-      "POLI": 220000
+      "TARIF": 220000
     },
     "raw_price_text": {
-      "POLI": "220000"
+      "TARIF": "220000"
     },
     "remarks": ""
   },
@@ -1126,12 +1126,12 @@
     "section": "TARIF JASA VISIT/KONSULTASI DOKTER",
     "sales_item_type": "Jasa Konsul Rawat Jalan",
     "item_code": "KONA000007",
-    "item_name": "Konsultasi Dokter Umum MCU",
+    "item_name": "Konsultasi Dokter Umum MCU - POLI",
     "prices": {
-      "POLI": 150000
+      "TARIF": 150000
     },
     "raw_price_text": {
-      "POLI": "150000"
+      "TARIF": "150000"
     },
     "remarks": ""
   },
@@ -1143,12 +1143,12 @@
     "section": "TARIF JASA VISIT/KONSULTASI DOKTER",
     "sales_item_type": "Jasa Konsul Rawat Jalan",
     "item_code": "KONA000008",
-    "item_name": "Konsultasi Spesialis OnCall di IGD",
+    "item_name": "Konsultasi Spesialis OnCall di IGD - POLI",
     "prices": {
-      "POLI": 290000
+      "TARIF": 290000
     },
     "raw_price_text": {
-      "POLI": "290000"
+      "TARIF": "290000"
     },
     "remarks": ""
   },
@@ -1160,12 +1160,12 @@
     "section": "TARIF JASA VISIT/KONSULTASI DOKTER",
     "sales_item_type": "Jasa Konsul Rawat Jalan",
     "item_code": "KONA000010",
-    "item_name": "Telekonsultasi Spesialis",
+    "item_name": "Telekonsultasi Spesialis - POLI",
     "prices": {
-      "POLI": 120000
+      "TARIF": 120000
     },
     "raw_price_text": {
-      "POLI": "120000"
+      "TARIF": "120000"
     },
     "remarks": ""
   },
@@ -1177,12 +1177,12 @@
     "section": "TARIF JASA VISIT/KONSULTASI DOKTER",
     "sales_item_type": "Jasa Konsul Rawat Jalan",
     "item_code": "KONA000011",
-    "item_name": "Konsultasi Dokter Spesialis MCU",
+    "item_name": "Konsultasi Dokter Spesialis MCU - POLI",
     "prices": {
-      "POLI": 220000
+      "TARIF": 220000
     },
     "raw_price_text": {
-      "POLI": "220000"
+      "TARIF": "220000"
     },
     "remarks": ""
   },
@@ -1194,12 +1194,12 @@
     "section": "TARIF JASA VISIT/KONSULTASI DOKTER",
     "sales_item_type": "Jasa Konsul Rawat Jalan",
     "item_code": "KONA000013",
-    "item_name": "Konsultasi Dokter Umum - Vaksin Covid",
+    "item_name": "Konsultasi Dokter Umum - Vaksin Covid - POLI",
     "prices": {
-      "POLI": 105000
+      "TARIF": 105000
     },
     "raw_price_text": {
-      "POLI": "105000"
+      "TARIF": "105000"
     },
     "remarks": ""
   },
@@ -1211,12 +1211,12 @@
     "section": "TARIF JASA VISIT/KONSULTASI DOKTER",
     "sales_item_type": "Jasa Konsul Rawat Jalan",
     "item_code": "KONA000014",
-    "item_name": "Telekonsultasi Dokter Umum",
+    "item_name": "Telekonsultasi Dokter Umum - POLI",
     "prices": {
-      "POLI": 65000
+      "TARIF": 65000
     },
     "raw_price_text": {
-      "POLI": "65000"
+      "TARIF": "65000"
     },
     "remarks": ""
   },
@@ -1228,12 +1228,12 @@
     "section": "TARIF JASA VISIT/KONSULTASI DOKTER",
     "sales_item_type": "Jasa Konsul Rawat Jalan",
     "item_code": "KONA000015",
-    "item_name": "Telekonsultasi Dokter Spesialis",
+    "item_name": "Telekonsultasi Dokter Spesialis - POLI",
     "prices": {
-      "POLI": 190000
+      "TARIF": 190000
     },
     "raw_price_text": {
-      "POLI": "190000"
+      "TARIF": "190000"
     },
     "remarks": ""
   },
@@ -1245,12 +1245,12 @@
     "section": "TARIF JASA VISIT/KONSULTASI DOKTER",
     "sales_item_type": "Jasa Konsul Rawat Jalan",
     "item_code": "KONA000015",
-    "item_name": "Telekonsultasi Dokter Spesialis (Sub Spesialis)",
+    "item_name": "Telekonsultasi Dokter Spesialis (Sub Spesialis) - POLI",
     "prices": {
-      "POLI": 295000
+      "TARIF": 295000
     },
     "raw_price_text": {
-      "POLI": "295000"
+      "TARIF": "295000"
     },
     "remarks": ""
   },
@@ -1262,12 +1262,12 @@
     "section": "TARIF JASA VISIT/KONSULTASI DOKTER",
     "sales_item_type": "Jasa Konsul Rawat Jalan",
     "item_code": "KONA000016",
-    "item_name": "Konsultasi Spesialis OnCall di IGD (MN)",
+    "item_name": "Konsultasi Spesialis OnCall di IGD (MN) - POLI",
     "prices": {
-      "POLI": 561000
+      "TARIF": 561000
     },
     "raw_price_text": {
-      "POLI": "561000"
+      "TARIF": "561000"
     },
     "remarks": ""
   },
@@ -1279,12 +1279,12 @@
     "section": "TARIF JASA VISIT/KONSULTASI DOKTER",
     "sales_item_type": "Jasa Konsul Rawat Jalan",
     "item_code": "KONA000017",
-    "item_name": "Konsultasi Spesialis OnCall di IGD (OS)",
+    "item_name": "Konsultasi Spesialis OnCall di IGD (OS) - POLI",
     "prices": {
-      "POLI": 561000
+      "TARIF": 561000
     },
     "raw_price_text": {
-      "POLI": "561000"
+      "TARIF": "561000"
     },
     "remarks": ""
   },
@@ -1296,12 +1296,12 @@
     "section": "TARIF JASA VISIT/KONSULTASI DOKTER",
     "sales_item_type": "Jasa Konsul Rawat Jalan",
     "item_code": "KONC000004",
-    "item_name": "Konsultasi Dokter Gigi Umum",
+    "item_name": "Konsultasi Dokter Gigi Umum - POLI",
     "prices": {
-      "POLI": 205000
+      "TARIF": 205000
     },
     "raw_price_text": {
-      "POLI": "205000"
+      "TARIF": "205000"
     },
     "remarks": ""
   },
@@ -1313,12 +1313,12 @@
     "section": "TARIF JASA VISIT/KONSULTASI DOKTER",
     "sales_item_type": "Jasa Konsul Rawat Jalan",
     "item_code": "KONC000005",
-    "item_name": "Konsultasi Dokter Gigi Spesialis",
+    "item_name": "Konsultasi Dokter Gigi Spesialis - POLI",
     "prices": {
-      "POLI": 220000
+      "TARIF": 220000
     },
     "raw_price_text": {
-      "POLI": "220000"
+      "TARIF": "220000"
     },
     "remarks": ""
   },
@@ -1330,12 +1330,12 @@
     "section": "TARIF JASA VISIT/KONSULTASI DOKTER",
     "sales_item_type": "Jasa Konsul Rawat Jalan",
     "item_code": "KONC000008",
-    "item_name": "Konsultasi Dokter Gigi Spesialis Oncall di IGD",
+    "item_name": "Konsultasi Dokter Gigi Spesialis Oncall di IGD - POLI",
     "prices": {
-      "POLI": 290000
+      "TARIF": 290000
     },
     "raw_price_text": {
-      "POLI": "290000"
+      "TARIF": "290000"
     },
     "remarks": ""
   },
@@ -21273,16 +21273,46 @@
     "section": "TARIF TINDAKAN DI RUANG VK",
     "sales_item_type": "",
     "item_code": "KMBF010004",
-    "item_name": "Ekstraksi dan Pasang IUD",
+    "item_name": "Ekstraksi dan Pasang IUD - JASA DOKTER OBSGYN",
     "prices": {
-      "JASA DOKTER OBSGYN": 1625000,
-      "JASA DOKTER ANESTHESI": 537000,
-      "RUANG VK": 1190000
+      "TARIF": 1625000
     },
     "raw_price_text": {
-      "JASA DOKTER OBSGYN": "1625000",
-      "JASA DOKTER ANESTHESI": "537000",
-      "RUANG VK": "1190000"
+      "TARIF": "1625000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010004",
+    "item_name": "Ekstraksi dan Pasang IUD - JASA DOKTER ANESTHESI",
+    "prices": {
+      "TARIF": 537000
+    },
+    "raw_price_text": {
+      "TARIF": "537000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010004",
+    "item_name": "Ekstraksi dan Pasang IUD - RUANG VK",
+    "prices": {
+      "TARIF": 1190000
+    },
+    "raw_price_text": {
+      "TARIF": "1190000"
     },
     "remarks": ""
   },
@@ -21294,16 +21324,46 @@
     "section": "TARIF TINDAKAN DI RUANG VK",
     "sales_item_type": "",
     "item_code": "KMBF010005",
-    "item_name": "Ekstraksi IUD",
+    "item_name": "Ekstraksi IUD - JASA DOKTER OBSGYN",
     "prices": {
-      "JASA DOKTER OBSGYN": 1245000,
-      "JASA DOKTER ANESTHESI": 411000,
-      "RUANG VK": 910000
+      "TARIF": 1245000
     },
     "raw_price_text": {
-      "JASA DOKTER OBSGYN": "1245000",
-      "JASA DOKTER ANESTHESI": "411000",
-      "RUANG VK": "910000"
+      "TARIF": "1245000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010005",
+    "item_name": "Ekstraksi IUD - JASA DOKTER ANESTHESI",
+    "prices": {
+      "TARIF": 411000
+    },
+    "raw_price_text": {
+      "TARIF": "411000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010005",
+    "item_name": "Ekstraksi IUD - RUANG VK",
+    "prices": {
+      "TARIF": 910000
+    },
+    "raw_price_text": {
+      "TARIF": "910000"
     },
     "remarks": ""
   },
@@ -21315,16 +21375,46 @@
     "section": "TARIF TINDAKAN DI RUANG VK",
     "sales_item_type": "",
     "item_code": "KMBF010008",
-    "item_name": "Hidrotubasi/ Chromotubasi",
+    "item_name": "Hidrotubasi/ Chromotubasi - JASA DOKTER OBSGYN",
     "prices": {
-      "JASA DOKTER OBSGYN": 1165000,
-      "JASA DOKTER ANESTHESI": 385000,
-      "RUANG VK": 860000
+      "TARIF": 1165000
     },
     "raw_price_text": {
-      "JASA DOKTER OBSGYN": "1165000",
-      "JASA DOKTER ANESTHESI": "385000",
-      "RUANG VK": "860000"
+      "TARIF": "1165000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010008",
+    "item_name": "Hidrotubasi/ Chromotubasi - JASA DOKTER ANESTHESI",
+    "prices": {
+      "TARIF": 385000
+    },
+    "raw_price_text": {
+      "TARIF": "385000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010008",
+    "item_name": "Hidrotubasi/ Chromotubasi - RUANG VK",
+    "prices": {
+      "TARIF": 860000
+    },
+    "raw_price_text": {
+      "TARIF": "860000"
     },
     "remarks": ""
   },
@@ -21336,16 +21426,46 @@
     "section": "TARIF TINDAKAN DI RUANG VK",
     "sales_item_type": "",
     "item_code": "KMBF010009",
-    "item_name": "Himenektomi",
+    "item_name": "Himenektomi - JASA DOKTER OBSGYN",
     "prices": {
-      "JASA DOKTER OBSGYN": 1335000,
-      "JASA DOKTER ANESTHESI": 441000,
-      "RUANG VK": 980000
+      "TARIF": 1335000
     },
     "raw_price_text": {
-      "JASA DOKTER OBSGYN": "1335000",
-      "JASA DOKTER ANESTHESI": "441000",
-      "RUANG VK": "980000"
+      "TARIF": "1335000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010009",
+    "item_name": "Himenektomi - JASA DOKTER ANESTHESI",
+    "prices": {
+      "TARIF": 441000
+    },
+    "raw_price_text": {
+      "TARIF": "441000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010009",
+    "item_name": "Himenektomi - RUANG VK",
+    "prices": {
+      "TARIF": 980000
+    },
+    "raw_price_text": {
+      "TARIF": "980000"
     },
     "remarks": ""
   },
@@ -21357,16 +21477,46 @@
     "section": "TARIF TINDAKAN DI RUANG VK",
     "sales_item_type": "",
     "item_code": "KMBF010012",
-    "item_name": "Manual plasenta",
+    "item_name": "Manual plasenta - JASA DOKTER OBSGYN",
     "prices": {
-      "JASA DOKTER OBSGYN": 1380000,
-      "JASA DOKTER ANESTHESI": 456000,
-      "RUANG VK": 1170000
+      "TARIF": 1380000
     },
     "raw_price_text": {
-      "JASA DOKTER OBSGYN": "1380000",
-      "JASA DOKTER ANESTHESI": "456000",
-      "RUANG VK": "1170000"
+      "TARIF": "1380000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010012",
+    "item_name": "Manual plasenta - JASA DOKTER ANESTHESI",
+    "prices": {
+      "TARIF": 456000
+    },
+    "raw_price_text": {
+      "TARIF": "456000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010012",
+    "item_name": "Manual plasenta - RUANG VK",
+    "prices": {
+      "TARIF": 1170000
+    },
+    "raw_price_text": {
+      "TARIF": "1170000"
     },
     "remarks": ""
   },
@@ -21378,16 +21528,46 @@
     "section": "TARIF TINDAKAN DI RUANG VK",
     "sales_item_type": "",
     "item_code": "KMBF010016",
-    "item_name": "Pasang IUD",
+    "item_name": "Pasang IUD - JASA DOKTER OBSGYN",
     "prices": {
-      "JASA DOKTER OBSGYN": 1245000,
-      "JASA DOKTER ANESTHESI": 411000,
-      "RUANG VK": 910000
+      "TARIF": 1245000
     },
     "raw_price_text": {
-      "JASA DOKTER OBSGYN": "1245000",
-      "JASA DOKTER ANESTHESI": "411000",
-      "RUANG VK": "910000"
+      "TARIF": "1245000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010016",
+    "item_name": "Pasang IUD - JASA DOKTER ANESTHESI",
+    "prices": {
+      "TARIF": 411000
+    },
+    "raw_price_text": {
+      "TARIF": "411000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010016",
+    "item_name": "Pasang IUD - RUANG VK",
+    "prices": {
+      "TARIF": 910000
+    },
+    "raw_price_text": {
+      "TARIF": "910000"
     },
     "remarks": ""
   },
@@ -21399,16 +21579,46 @@
     "section": "TARIF TINDAKAN DI RUANG VK",
     "sales_item_type": "",
     "item_code": "KMBF010018",
-    "item_name": "Repair Laserasi Persalinan",
+    "item_name": "Repair Laserasi Persalinan - JASA DOKTER OBSGYN",
     "prices": {
-      "JASA DOKTER OBSGYN": 1595000,
-      "JASA DOKTER ANESTHESI": 527000,
-      "RUANG VK": 1170000
+      "TARIF": 1595000
     },
     "raw_price_text": {
-      "JASA DOKTER OBSGYN": "1595000",
-      "JASA DOKTER ANESTHESI": "527000",
-      "RUANG VK": "1170000"
+      "TARIF": "1595000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010018",
+    "item_name": "Repair Laserasi Persalinan - JASA DOKTER ANESTHESI",
+    "prices": {
+      "TARIF": 527000
+    },
+    "raw_price_text": {
+      "TARIF": "527000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010018",
+    "item_name": "Repair Laserasi Persalinan - RUANG VK",
+    "prices": {
+      "TARIF": 1170000
+    },
+    "raw_price_text": {
+      "TARIF": "1170000"
     },
     "remarks": ""
   },
@@ -21420,16 +21630,46 @@
     "section": "TARIF TINDAKAN DI RUANG VK",
     "sales_item_type": "",
     "item_code": "KMBF010020",
-    "item_name": "Hecting Laserasi Vagina atau Perineum",
+    "item_name": "Hecting Laserasi Vagina atau Perineum - JASA DOKTER OBSGYN",
     "prices": {
-      "JASA DOKTER OBSGYN": 2065000,
-      "JASA DOKTER ANESTHESI": 682000,
-      "RUANG VK": 1170000
+      "TARIF": 2065000
     },
     "raw_price_text": {
-      "JASA DOKTER OBSGYN": "2065000",
-      "JASA DOKTER ANESTHESI": "682000",
-      "RUANG VK": "1170000"
+      "TARIF": "2065000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010020",
+    "item_name": "Hecting Laserasi Vagina atau Perineum - JASA DOKTER ANESTHESI",
+    "prices": {
+      "TARIF": 682000
+    },
+    "raw_price_text": {
+      "TARIF": "682000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010020",
+    "item_name": "Hecting Laserasi Vagina atau Perineum - RUANG VK",
+    "prices": {
+      "TARIF": 1170000
+    },
+    "raw_price_text": {
+      "TARIF": "1170000"
     },
     "remarks": ""
   },
@@ -21441,16 +21681,46 @@
     "section": "TARIF TINDAKAN DI RUANG VK",
     "sales_item_type": "",
     "item_code": "KMBF010021",
-    "item_name": "Hecting Ruptur Portio",
+    "item_name": "Hecting Ruptur Portio - JASA DOKTER OBSGYN",
     "prices": {
-      "JASA DOKTER OBSGYN": 1595000,
-      "JASA DOKTER ANESTHESI": 527000,
-      "RUANG VK": 1170000
+      "TARIF": 1595000
     },
     "raw_price_text": {
-      "JASA DOKTER OBSGYN": "1595000",
-      "JASA DOKTER ANESTHESI": "527000",
-      "RUANG VK": "1170000"
+      "TARIF": "1595000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010021",
+    "item_name": "Hecting Ruptur Portio - JASA DOKTER ANESTHESI",
+    "prices": {
+      "TARIF": 527000
+    },
+    "raw_price_text": {
+      "TARIF": "527000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010021",
+    "item_name": "Hecting Ruptur Portio - RUANG VK",
+    "prices": {
+      "TARIF": 1170000
+    },
+    "raw_price_text": {
+      "TARIF": "1170000"
     },
     "remarks": ""
   },
@@ -21462,16 +21732,46 @@
     "section": "TARIF TINDAKAN DI RUANG VK",
     "sales_item_type": "",
     "item_code": "KMBF010024",
-    "item_name": "Insisi Kista Bartholini",
+    "item_name": "Insisi Kista Bartholini - JASA DOKTER OBSGYN",
     "prices": {
-      "JASA DOKTER OBSGYN": 1595000,
-      "JASA DOKTER ANESTHESI": 527000,
-      "RUANG VK": 1170000
+      "TARIF": 1595000
     },
     "raw_price_text": {
-      "JASA DOKTER OBSGYN": "1595000",
-      "JASA DOKTER ANESTHESI": "527000",
-      "RUANG VK": "1170000"
+      "TARIF": "1595000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010024",
+    "item_name": "Insisi Kista Bartholini - JASA DOKTER ANESTHESI",
+    "prices": {
+      "TARIF": 527000
+    },
+    "raw_price_text": {
+      "TARIF": "527000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010024",
+    "item_name": "Insisi Kista Bartholini - RUANG VK",
+    "prices": {
+      "TARIF": 1170000
+    },
+    "raw_price_text": {
+      "TARIF": "1170000"
     },
     "remarks": ""
   },
@@ -21483,16 +21783,46 @@
     "section": "TARIF TINDAKAN DI RUANG VK",
     "sales_item_type": "",
     "item_code": "KMBF010025",
-    "item_name": "Kauterisasi",
+    "item_name": "Kauterisasi - JASA DOKTER OBSGYN",
     "prices": {
-      "JASA DOKTER OBSGYN": 1165000,
-      "JASA DOKTER ANESTHESI": 385000,
-      "RUANG VK": 860000
+      "TARIF": 1165000
     },
     "raw_price_text": {
-      "JASA DOKTER OBSGYN": "1165000",
-      "JASA DOKTER ANESTHESI": "385000",
-      "RUANG VK": "860000"
+      "TARIF": "1165000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010025",
+    "item_name": "Kauterisasi - JASA DOKTER ANESTHESI",
+    "prices": {
+      "TARIF": 385000
+    },
+    "raw_price_text": {
+      "TARIF": "385000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010025",
+    "item_name": "Kauterisasi - RUANG VK",
+    "prices": {
+      "TARIF": 860000
+    },
+    "raw_price_text": {
+      "TARIF": "860000"
     },
     "remarks": ""
   },
@@ -21504,16 +21834,46 @@
     "section": "TARIF TINDAKAN DI RUANG VK",
     "sales_item_type": "",
     "item_code": "KMBF010026",
-    "item_name": "Eksisi Granulasi",
+    "item_name": "Eksisi Granulasi - JASA DOKTER OBSGYN",
     "prices": {
-      "JASA DOKTER OBSGYN": 1595000,
-      "JASA DOKTER ANESTHESI": 527000,
-      "RUANG VK": 1170000
+      "TARIF": 1595000
     },
     "raw_price_text": {
-      "JASA DOKTER OBSGYN": "1595000",
-      "JASA DOKTER ANESTHESI": "527000",
-      "RUANG VK": "1170000"
+      "TARIF": "1595000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010026",
+    "item_name": "Eksisi Granulasi - JASA DOKTER ANESTHESI",
+    "prices": {
+      "TARIF": 527000
+    },
+    "raw_price_text": {
+      "TARIF": "527000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010026",
+    "item_name": "Eksisi Granulasi - RUANG VK",
+    "prices": {
+      "TARIF": 1170000
+    },
+    "raw_price_text": {
+      "TARIF": "1170000"
     },
     "remarks": ""
   },
@@ -21525,16 +21885,46 @@
     "section": "TARIF TINDAKAN DI RUANG VK",
     "sales_item_type": "",
     "item_code": "KMBF010027",
-    "item_name": "Ekstirpasi Myom Geburt",
+    "item_name": "Ekstirpasi Myom Geburt - JASA DOKTER OBSGYN",
     "prices": {
-      "JASA DOKTER OBSGYN": 1595000,
-      "JASA DOKTER ANESTHESI": 527000,
-      "RUANG VK": 1170000
+      "TARIF": 1595000
     },
     "raw_price_text": {
-      "JASA DOKTER OBSGYN": "1595000",
-      "JASA DOKTER ANESTHESI": "527000",
-      "RUANG VK": "1170000"
+      "TARIF": "1595000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010027",
+    "item_name": "Ekstirpasi Myom Geburt - JASA DOKTER ANESTHESI",
+    "prices": {
+      "TARIF": 527000
+    },
+    "raw_price_text": {
+      "TARIF": "527000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010027",
+    "item_name": "Ekstirpasi Myom Geburt - RUANG VK",
+    "prices": {
+      "TARIF": 1170000
+    },
+    "raw_price_text": {
+      "TARIF": "1170000"
     },
     "remarks": ""
   },
@@ -21546,16 +21936,46 @@
     "section": "TARIF TINDAKAN DI RUANG VK",
     "sales_item_type": "",
     "item_code": "KMBF010028",
-    "item_name": "Evakuasi Hematoma Vulva",
+    "item_name": "Evakuasi Hematoma Vulva - JASA DOKTER OBSGYN",
     "prices": {
-      "JASA DOKTER OBSGYN": 1595000,
-      "JASA DOKTER ANESTHESI": 527000,
-      "RUANG VK": 1170000
+      "TARIF": 1595000
     },
     "raw_price_text": {
-      "JASA DOKTER OBSGYN": "1595000",
-      "JASA DOKTER ANESTHESI": "527000",
-      "RUANG VK": "1170000"
+      "TARIF": "1595000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010028",
+    "item_name": "Evakuasi Hematoma Vulva - JASA DOKTER ANESTHESI",
+    "prices": {
+      "TARIF": 527000
+    },
+    "raw_price_text": {
+      "TARIF": "527000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010028",
+    "item_name": "Evakuasi Hematoma Vulva - RUANG VK",
+    "prices": {
+      "TARIF": 1170000
+    },
+    "raw_price_text": {
+      "TARIF": "1170000"
     },
     "remarks": ""
   },
@@ -21567,16 +21987,46 @@
     "section": "TARIF TINDAKAN DI RUANG VK",
     "sales_item_type": "",
     "item_code": "KMBF010036",
-    "item_name": "Laminaria",
+    "item_name": "Laminaria - JASA DOKTER OBSGYN",
     "prices": {
-      "JASA DOKTER OBSGYN": 1625000,
-      "JASA DOKTER ANESTHESI": 537000,
-      "RUANG VK": 1190000
+      "TARIF": 1625000
     },
     "raw_price_text": {
-      "JASA DOKTER OBSGYN": "1625000",
-      "JASA DOKTER ANESTHESI": "537000",
-      "RUANG VK": "1190000"
+      "TARIF": "1625000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010036",
+    "item_name": "Laminaria - JASA DOKTER ANESTHESI",
+    "prices": {
+      "TARIF": 537000
+    },
+    "raw_price_text": {
+      "TARIF": "537000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Cikarang",
+    "file": "Buku Tarif Mitra Keluarga Cikarang 2027.xlsx",
+    "page": 37,
+    "sheet": "35 TINDAKAN VK",
+    "section": "TARIF TINDAKAN DI RUANG VK",
+    "sales_item_type": "",
+    "item_code": "KMBF010036",
+    "item_name": "Laminaria - RUANG VK",
+    "prices": {
+      "TARIF": 1190000
+    },
+    "raw_price_text": {
+      "TARIF": "1190000"
     },
     "remarks": ""
   },

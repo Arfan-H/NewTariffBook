@@ -3077,16 +3077,46 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "",
     "item_code": "KMBF010001",
-    "item_name": "Aff Implant",
+    "item_name": "Aff Implant - DOKTER OBGYN",
     "prices": {
-      "DOKTER OBGYN": 625000,
-      "DOKTER ANASTESI": 215000,
-      "SEWA VK": 500000
+      "TARIF": 625000
     },
     "raw_price_text": {
-      "DOKTER OBGYN": "625000",
-      "DOKTER ANASTESI": "215000",
-      "SEWA VK": "500000"
+      "TARIF": "625000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010001",
+    "item_name": "Aff Implant - DOKTER ANASTESI",
+    "prices": {
+      "TARIF": 215000
+    },
+    "raw_price_text": {
+      "TARIF": "215000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010001",
+    "item_name": "Aff Implant - SEWA VK",
+    "prices": {
+      "TARIF": 500000
+    },
+    "raw_price_text": {
+      "TARIF": "500000"
     },
     "remarks": ""
   },
@@ -3098,16 +3128,46 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "",
     "item_code": "KMBF010002",
-    "item_name": "Eksisi Papiloma",
+    "item_name": "Eksisi Papiloma - DOKTER OBGYN",
     "prices": {
-      "DOKTER OBGYN": 1150000,
-      "DOKTER ANASTESI": 385000,
-      "SEWA VK": 924000
+      "TARIF": 1150000
     },
     "raw_price_text": {
-      "DOKTER OBGYN": "1150000",
-      "DOKTER ANASTESI": "385000",
-      "SEWA VK": "924000"
+      "TARIF": "1150000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010002",
+    "item_name": "Eksisi Papiloma - DOKTER ANASTESI",
+    "prices": {
+      "TARIF": 385000
+    },
+    "raw_price_text": {
+      "TARIF": "385000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010002",
+    "item_name": "Eksisi Papiloma - SEWA VK",
+    "prices": {
+      "TARIF": 924000
+    },
+    "raw_price_text": {
+      "TARIF": "924000"
     },
     "remarks": ""
   },
@@ -3119,16 +3179,46 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "",
     "item_code": "KMBF010003",
-    "item_name": "Ekstirpasi Polip Serviks",
+    "item_name": "Ekstirpasi Polip Serviks - DOKTER OBGYN",
     "prices": {
-      "DOKTER OBGYN": 765000,
-      "DOKTER ANASTESI": 250000,
-      "SEWA VK": 610000
+      "TARIF": 765000
     },
     "raw_price_text": {
-      "DOKTER OBGYN": "765000",
-      "DOKTER ANASTESI": "250000",
-      "SEWA VK": "610000"
+      "TARIF": "765000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010003",
+    "item_name": "Ekstirpasi Polip Serviks - DOKTER ANASTESI",
+    "prices": {
+      "TARIF": 250000
+    },
+    "raw_price_text": {
+      "TARIF": "250000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010003",
+    "item_name": "Ekstirpasi Polip Serviks - SEWA VK",
+    "prices": {
+      "TARIF": 610000
+    },
+    "raw_price_text": {
+      "TARIF": "610000"
     },
     "remarks": ""
   },
@@ -3140,16 +3230,46 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "",
     "item_code": "KMBF010004",
-    "item_name": "Ekstraksi dan Pasang IUD",
+    "item_name": "Ekstraksi dan Pasang IUD - DOKTER OBGYN",
     "prices": {
-      "DOKTER OBGYN": 860000,
-      "DOKTER ANASTESI": 280000,
-      "SEWA VK": 690000
+      "TARIF": 860000
     },
     "raw_price_text": {
-      "DOKTER OBGYN": "860000",
-      "DOKTER ANASTESI": "280000",
-      "SEWA VK": "690000"
+      "TARIF": "860000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010004",
+    "item_name": "Ekstraksi dan Pasang IUD - DOKTER ANASTESI",
+    "prices": {
+      "TARIF": 280000
+    },
+    "raw_price_text": {
+      "TARIF": "280000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010004",
+    "item_name": "Ekstraksi dan Pasang IUD - SEWA VK",
+    "prices": {
+      "TARIF": 690000
+    },
+    "raw_price_text": {
+      "TARIF": "690000"
     },
     "remarks": ""
   },
@@ -3161,16 +3281,46 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "",
     "item_code": "KMBF010005",
-    "item_name": "Ekstraksi IUD",
+    "item_name": "Ekstraksi IUD - DOKTER OBGYN",
     "prices": {
-      "DOKTER OBGYN": 540000,
-      "DOKTER ANASTESI": 175000,
-      "SEWA VK": 425000
+      "TARIF": 540000
     },
     "raw_price_text": {
-      "DOKTER OBGYN": "540000",
-      "DOKTER ANASTESI": "175000",
-      "SEWA VK": "425000"
+      "TARIF": "540000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010005",
+    "item_name": "Ekstraksi IUD - DOKTER ANASTESI",
+    "prices": {
+      "TARIF": 175000
+    },
+    "raw_price_text": {
+      "TARIF": "175000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010005",
+    "item_name": "Ekstraksi IUD - SEWA VK",
+    "prices": {
+      "TARIF": 425000
+    },
+    "raw_price_text": {
+      "TARIF": "425000"
     },
     "remarks": ""
   },
@@ -3182,16 +3332,46 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "",
     "item_code": "KMBF010007",
-    "item_name": "Hecting Robekan Serviks/ Forniks",
+    "item_name": "Hecting Robekan Serviks/ Forniks - DOKTER OBGYN",
     "prices": {
-      "DOKTER OBGYN": 1210000,
-      "DOKTER ANASTESI": 410000,
-      "SEWA VK": 965000
+      "TARIF": 1210000
     },
     "raw_price_text": {
-      "DOKTER OBGYN": "1210000",
-      "DOKTER ANASTESI": "410000",
-      "SEWA VK": "965000"
+      "TARIF": "1210000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010007",
+    "item_name": "Hecting Robekan Serviks/ Forniks - DOKTER ANASTESI",
+    "prices": {
+      "TARIF": 410000
+    },
+    "raw_price_text": {
+      "TARIF": "410000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010007",
+    "item_name": "Hecting Robekan Serviks/ Forniks - SEWA VK",
+    "prices": {
+      "TARIF": 965000
+    },
+    "raw_price_text": {
+      "TARIF": "965000"
     },
     "remarks": ""
   },
@@ -3203,16 +3383,46 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "",
     "item_code": "KMBF010008",
-    "item_name": "Hidrotubasi/ Chromotubasi",
+    "item_name": "Hidrotubasi/ Chromotubasi - DOKTER OBGYN",
     "prices": {
-      "DOKTER OBGYN": 1210000,
-      "DOKTER ANASTESI": 410000,
-      "SEWA VK": 965000
+      "TARIF": 1210000
     },
     "raw_price_text": {
-      "DOKTER OBGYN": "1210000",
-      "DOKTER ANASTESI": "410000",
-      "SEWA VK": "965000"
+      "TARIF": "1210000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010008",
+    "item_name": "Hidrotubasi/ Chromotubasi - DOKTER ANASTESI",
+    "prices": {
+      "TARIF": 410000
+    },
+    "raw_price_text": {
+      "TARIF": "410000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010008",
+    "item_name": "Hidrotubasi/ Chromotubasi - SEWA VK",
+    "prices": {
+      "TARIF": 965000
+    },
+    "raw_price_text": {
+      "TARIF": "965000"
     },
     "remarks": ""
   },
@@ -3224,16 +3434,46 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "",
     "item_code": "KMBF010009",
-    "item_name": "Himenektomi",
+    "item_name": "Himenektomi - DOKTER OBGYN",
     "prices": {
-      "DOKTER OBGYN": 1530000,
-      "DOKTER ANASTESI": 515000,
-      "SEWA VK": 1215000
+      "TARIF": 1530000
     },
     "raw_price_text": {
-      "DOKTER OBGYN": "1530000",
-      "DOKTER ANASTESI": "515000",
-      "SEWA VK": "1215000"
+      "TARIF": "1530000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010009",
+    "item_name": "Himenektomi - DOKTER ANASTESI",
+    "prices": {
+      "TARIF": 515000
+    },
+    "raw_price_text": {
+      "TARIF": "515000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010009",
+    "item_name": "Himenektomi - SEWA VK",
+    "prices": {
+      "TARIF": 1215000
+    },
+    "raw_price_text": {
+      "TARIF": "1215000"
     },
     "remarks": ""
   },
@@ -3245,16 +3485,46 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "",
     "item_code": "KMBF010010",
-    "item_name": "Kauterisasi Kondiloma Akuminata",
+    "item_name": "Kauterisasi Kondiloma Akuminata - DOKTER OBGYN",
     "prices": {
-      "DOKTER OBGYN": 1210000,
-      "DOKTER ANASTESI": 410000,
-      "SEWA VK": 965000
+      "TARIF": 1210000
     },
     "raw_price_text": {
-      "DOKTER OBGYN": "1210000",
-      "DOKTER ANASTESI": "410000",
-      "SEWA VK": "965000"
+      "TARIF": "1210000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010010",
+    "item_name": "Kauterisasi Kondiloma Akuminata - DOKTER ANASTESI",
+    "prices": {
+      "TARIF": 410000
+    },
+    "raw_price_text": {
+      "TARIF": "410000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010010",
+    "item_name": "Kauterisasi Kondiloma Akuminata - SEWA VK",
+    "prices": {
+      "TARIF": 965000
+    },
+    "raw_price_text": {
+      "TARIF": "965000"
     },
     "remarks": ""
   },
@@ -3266,16 +3536,46 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "",
     "item_code": "KMBF010011",
-    "item_name": "Kuretase",
+    "item_name": "Kuretase - DOKTER OBGYN",
     "prices": {
-      "DOKTER OBGYN": 1680000,
-      "DOKTER ANASTESI": 570000,
-      "SEWA VK": 1350000
+      "TARIF": 1680000
     },
     "raw_price_text": {
-      "DOKTER OBGYN": "1680000",
-      "DOKTER ANASTESI": "570000",
-      "SEWA VK": "1350000"
+      "TARIF": "1680000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010011",
+    "item_name": "Kuretase - DOKTER ANASTESI",
+    "prices": {
+      "TARIF": 570000
+    },
+    "raw_price_text": {
+      "TARIF": "570000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010011",
+    "item_name": "Kuretase - SEWA VK",
+    "prices": {
+      "TARIF": 1350000
+    },
+    "raw_price_text": {
+      "TARIF": "1350000"
     },
     "remarks": ""
   },
@@ -3287,16 +3587,46 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "",
     "item_code": "KMBF010012",
-    "item_name": "Manual Plasenta",
+    "item_name": "Manual Plasenta - DOKTER OBGYN",
     "prices": {
-      "DOKTER OBGYN": 1210000,
-      "DOKTER ANASTESI": 410000,
-      "SEWA VK": 965000
+      "TARIF": 1210000
     },
     "raw_price_text": {
-      "DOKTER OBGYN": "1210000",
-      "DOKTER ANASTESI": "410000",
-      "SEWA VK": "965000"
+      "TARIF": "1210000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010012",
+    "item_name": "Manual Plasenta - DOKTER ANASTESI",
+    "prices": {
+      "TARIF": 410000
+    },
+    "raw_price_text": {
+      "TARIF": "410000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010012",
+    "item_name": "Manual Plasenta - SEWA VK",
+    "prices": {
+      "TARIF": 965000
+    },
+    "raw_price_text": {
+      "TARIF": "965000"
     },
     "remarks": ""
   },
@@ -3308,16 +3638,46 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "",
     "item_code": "KMBF010013",
-    "item_name": "Pasang dan Aff Implant",
+    "item_name": "Pasang dan Aff Implant - DOKTER OBGYN",
     "prices": {
-      "DOKTER OBGYN": 985000,
-      "DOKTER ANASTESI": 330000,
-      "SEWA VK": 792000
+      "TARIF": 985000
     },
     "raw_price_text": {
-      "DOKTER OBGYN": "985000",
-      "DOKTER ANASTESI": "330000",
-      "SEWA VK": "792000"
+      "TARIF": "985000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010013",
+    "item_name": "Pasang dan Aff Implant - DOKTER ANASTESI",
+    "prices": {
+      "TARIF": 330000
+    },
+    "raw_price_text": {
+      "TARIF": "330000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010013",
+    "item_name": "Pasang dan Aff Implant - SEWA VK",
+    "prices": {
+      "TARIF": 792000
+    },
+    "raw_price_text": {
+      "TARIF": "792000"
     },
     "remarks": ""
   },
@@ -3329,16 +3689,46 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "",
     "item_code": "KMBF010014",
-    "item_name": "Pasang dan Aff IUD Bersama Tindakan Lain",
+    "item_name": "Pasang dan Aff IUD Bersama Tindakan Lain - DOKTER OBGYN",
     "prices": {
-      "DOKTER OBGYN": 1525000,
-      "DOKTER ANASTESI": 515000,
-      "SEWA VK": 1215000
+      "TARIF": 1525000
     },
     "raw_price_text": {
-      "DOKTER OBGYN": "1525000",
-      "DOKTER ANASTESI": "515000",
-      "SEWA VK": "1215000"
+      "TARIF": "1525000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010014",
+    "item_name": "Pasang dan Aff IUD Bersama Tindakan Lain - DOKTER ANASTESI",
+    "prices": {
+      "TARIF": 515000
+    },
+    "raw_price_text": {
+      "TARIF": "515000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010014",
+    "item_name": "Pasang dan Aff IUD Bersama Tindakan Lain - SEWA VK",
+    "prices": {
+      "TARIF": 1215000
+    },
+    "raw_price_text": {
+      "TARIF": "1215000"
     },
     "remarks": ""
   },
@@ -3350,16 +3740,46 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "",
     "item_code": "KMBF010015",
-    "item_name": "Pasang Implant",
+    "item_name": "Pasang Implant - DOKTER OBGYN",
     "prices": {
-      "DOKTER OBGYN": 625000,
-      "DOKTER ANASTESI": 215000,
-      "SEWA VK": 505000
+      "TARIF": 625000
     },
     "raw_price_text": {
-      "DOKTER OBGYN": "625000",
-      "DOKTER ANASTESI": "215000",
-      "SEWA VK": "505000"
+      "TARIF": "625000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010015",
+    "item_name": "Pasang Implant - DOKTER ANASTESI",
+    "prices": {
+      "TARIF": 215000
+    },
+    "raw_price_text": {
+      "TARIF": "215000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010015",
+    "item_name": "Pasang Implant - SEWA VK",
+    "prices": {
+      "TARIF": 505000
+    },
+    "raw_price_text": {
+      "TARIF": "505000"
     },
     "remarks": ""
   },
@@ -3371,16 +3791,46 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "",
     "item_code": "KMBF010016",
-    "item_name": "Pasang IUD",
+    "item_name": "Pasang IUD - DOKTER OBGYN",
     "prices": {
-      "DOKTER OBGYN": 540000,
-      "DOKTER ANASTESI": 175000,
-      "SEWA VK": 425000
+      "TARIF": 540000
     },
     "raw_price_text": {
-      "DOKTER OBGYN": "540000",
-      "DOKTER ANASTESI": "175000",
-      "SEWA VK": "425000"
+      "TARIF": "540000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010016",
+    "item_name": "Pasang IUD - DOKTER ANASTESI",
+    "prices": {
+      "TARIF": 175000
+    },
+    "raw_price_text": {
+      "TARIF": "175000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010016",
+    "item_name": "Pasang IUD - SEWA VK",
+    "prices": {
+      "TARIF": 425000
+    },
+    "raw_price_text": {
+      "TARIF": "425000"
     },
     "remarks": ""
   },
@@ -3392,16 +3842,46 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "",
     "item_code": "KMBF010017",
-    "item_name": "Pungsi Kavum Douglasi",
+    "item_name": "Pungsi Kavum Douglasi - DOKTER OBGYN",
     "prices": {
-      "DOKTER OBGYN": 1210000,
-      "DOKTER ANASTESI": 410000,
-      "SEWA VK": 965000
+      "TARIF": 1210000
     },
     "raw_price_text": {
-      "DOKTER OBGYN": "1210000",
-      "DOKTER ANASTESI": "410000",
-      "SEWA VK": "965000"
+      "TARIF": "1210000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010017",
+    "item_name": "Pungsi Kavum Douglasi - DOKTER ANASTESI",
+    "prices": {
+      "TARIF": 410000
+    },
+    "raw_price_text": {
+      "TARIF": "410000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010017",
+    "item_name": "Pungsi Kavum Douglasi - SEWA VK",
+    "prices": {
+      "TARIF": 965000
+    },
+    "raw_price_text": {
+      "TARIF": "965000"
     },
     "remarks": ""
   },
@@ -3413,16 +3893,46 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "",
     "item_code": "KMBF010018",
-    "item_name": "Repair Laserasi Persalinan",
+    "item_name": "Repair Laserasi Persalinan - DOKTER OBGYN",
     "prices": {
-      "DOKTER OBGYN": 2180000,
-      "DOKTER ANASTESI": 726000,
-      "SEWA VK": 1730000
+      "TARIF": 2180000
     },
     "raw_price_text": {
-      "DOKTER OBGYN": "2180000",
-      "DOKTER ANASTESI": "726000",
-      "SEWA VK": "1730000"
+      "TARIF": "2180000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010018",
+    "item_name": "Repair Laserasi Persalinan - DOKTER ANASTESI",
+    "prices": {
+      "TARIF": 726000
+    },
+    "raw_price_text": {
+      "TARIF": "726000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010018",
+    "item_name": "Repair Laserasi Persalinan - SEWA VK",
+    "prices": {
+      "TARIF": 1730000
+    },
+    "raw_price_text": {
+      "TARIF": "1730000"
     },
     "remarks": ""
   },
@@ -3434,16 +3944,46 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "",
     "item_code": "KMBF010020",
-    "item_name": "Hecting Laserasi Vagina atau Perineum",
+    "item_name": "Hecting Laserasi Vagina atau Perineum - DOKTER OBGYN",
     "prices": {
-      "DOKTER OBGYN": 1210000,
-      "DOKTER ANASTESI": 410000,
-      "SEWA VK": 965000
+      "TARIF": 1210000
     },
     "raw_price_text": {
-      "DOKTER OBGYN": "1210000",
-      "DOKTER ANASTESI": "410000",
-      "SEWA VK": "965000"
+      "TARIF": "1210000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010020",
+    "item_name": "Hecting Laserasi Vagina atau Perineum - DOKTER ANASTESI",
+    "prices": {
+      "TARIF": 410000
+    },
+    "raw_price_text": {
+      "TARIF": "410000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010020",
+    "item_name": "Hecting Laserasi Vagina atau Perineum - SEWA VK",
+    "prices": {
+      "TARIF": 965000
+    },
+    "raw_price_text": {
+      "TARIF": "965000"
     },
     "remarks": ""
   },
@@ -3455,16 +3995,46 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "",
     "item_code": "KMBF010029",
-    "item_name": "Eksisi Tumor Jinak Vulva",
+    "item_name": "Eksisi Tumor Jinak Vulva - DOKTER OBGYN",
     "prices": {
-      "DOKTER OBGYN": 1150000,
-      "DOKTER ANASTESI": 385000,
-      "SEWA VK": 924000
+      "TARIF": 1150000
     },
     "raw_price_text": {
-      "DOKTER OBGYN": "1150000",
-      "DOKTER ANASTESI": "385000",
-      "SEWA VK": "924000"
+      "TARIF": "1150000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010029",
+    "item_name": "Eksisi Tumor Jinak Vulva - DOKTER ANASTESI",
+    "prices": {
+      "TARIF": 385000
+    },
+    "raw_price_text": {
+      "TARIF": "385000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010029",
+    "item_name": "Eksisi Tumor Jinak Vulva - SEWA VK",
+    "prices": {
+      "TARIF": 924000
+    },
+    "raw_price_text": {
+      "TARIF": "924000"
     },
     "remarks": ""
   },
@@ -3476,16 +4046,46 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "",
     "item_code": "KMBF010030",
-    "item_name": "Kuretase dengan Penyulit",
+    "item_name": "Kuretase dengan Penyulit - DOKTER OBGYN",
     "prices": {
-      "DOKTER OBGYN": 2525000,
-      "DOKTER ANASTESI": 845000,
-      "SEWA VK": 2020000
+      "TARIF": 2525000
     },
     "raw_price_text": {
-      "DOKTER OBGYN": "2525000",
-      "DOKTER ANASTESI": "845000",
-      "SEWA VK": "2020000"
+      "TARIF": "2525000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010030",
+    "item_name": "Kuretase dengan Penyulit - DOKTER ANASTESI",
+    "prices": {
+      "TARIF": 845000
+    },
+    "raw_price_text": {
+      "TARIF": "845000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010030",
+    "item_name": "Kuretase dengan Penyulit - SEWA VK",
+    "prices": {
+      "TARIF": 2020000
+    },
+    "raw_price_text": {
+      "TARIF": "2020000"
     },
     "remarks": ""
   },
@@ -3497,16 +4097,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "",
     "item_code": "KMBF010036",
-    "item_name": "Laminaria",
+    "item_name": "Laminaria - DOKTER OBGYN",
     "prices": {
-      "DOKTER OBGYN": 970000,
-      "DOKTER ANASTESI": null,
-      "SEWA VK": 462000
+      "TARIF": 970000
     },
     "raw_price_text": {
-      "DOKTER OBGYN": "970000",
-      "DOKTER ANASTESI": "-",
-      "SEWA VK": "462000"
+      "TARIF": "970000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Pamulang",
+    "file": "Buku Tarif Mitra Keluarga Pamulang 2027.xlsx",
+    "page": 11,
+    "sheet": "Tindakan Kebidanan",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "",
+    "item_code": "KMBF010036",
+    "item_name": "Laminaria - SEWA VK",
+    "prices": {
+      "TARIF": 462000
+    },
+    "raw_price_text": {
+      "TARIF": "462000"
     },
     "remarks": ""
   },

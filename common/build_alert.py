@@ -129,6 +129,17 @@ KEPUTUSAN = [
     "konflik → pembeda nama; dedup hanya bila semua kolom sama; service_code paling kiri; CSV ';' "
     "tanpa kutip, koma di specialty/golongan → ' / '; baris kembar persis di Tarif (kode beda) "
     "dibuang, db ready - ALL tetap menyimpan keduanya.",
+    "MIKA (cek ulang bersama user): (a) sheet Fasilitas Kamar dibaca HANYA untuk Bekasi Timur & "
+    "Jatiasih (tarif kamarnya tidak ada di sheet lain): kode + jenis kamar + tarif, daftar fasilitas "
+    "dibuang; RS lain tetap dari sheet Ruang Perawatan. (b) Bekasi Timur 'TARIF PBO ...' (judul "
+    "dalam 'PERKIRAAN BIAYA OPERASI') DIBACA sebagai tarif: nama '<sub header> - <item>' (mis. "
+    "'Dokter Operator - Kecil'), kategori = nama sheet. (c) Kolom komponen biaya (DOKTER OPERATOR/"
+    "ANESTESI/OBSGYN, KAMAR OPERASI, SEWA VK, KAMAR BERSALIN, RUANG VK, SEWA RUANG ANGIO/OK, TOTAL, "
+    "TARIF TINDAKAN/SEWA ALAT/GIGI/GIGM, PERINCIAN ...) → akhiran nama '<nama> - <komponen>', kelas "
+    "UMUM/NON-KELAS; kolom kelas asli tetap. (d) kelas_kamar lain dibiarkan APA ADANYA (beda spasi/"
+    "tanda baca tidak diseragamkan); 'TARIF (RP.)', 'TARIF(RP)', 'TARIF 2027' → UMUM/NON-KELAS. "
+    "(e) Baris/kolom TOTAL paket dipertahankan sebagai '<paket> - Total'. (f) Kode service tidak "
+    "lengkap di buku (Bekasi Timur 'BUMD', 'UROD', 'BOND', 'ENDD01', ...) dibiarkan apa adanya.",
 ]
 
 PERUBAHAN = {

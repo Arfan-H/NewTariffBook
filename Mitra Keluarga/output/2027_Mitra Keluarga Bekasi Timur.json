@@ -2,6 +2,873 @@
   {
     "hospital": "Mitra Keluarga Bekasi Timur",
     "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA010010",
+    "item_name": "Ruang Rawat - President Suite",
+    "prices": {
+      "TARIF": 2890000
+    },
+    "raw_price_text": {
+      "TARIF": "2890000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA010001",
+    "item_name": "Ruang Rawat - Suite",
+    "prices": {
+      "TARIF": 2630000
+    },
+    "raw_price_text": {
+      "TARIF": "2630000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA010002",
+    "item_name": "Ruang Rawat - Eksekutif",
+    "prices": {
+      "TARIF": 2210000
+    },
+    "raw_price_text": {
+      "TARIF": "2210000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA010003",
+    "item_name": "Ruang Rawat - VIP",
+    "prices": {
+      "TARIF": 2210000
+    },
+    "raw_price_text": {
+      "TARIF": "2210000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA010012",
+    "item_name": "Ruang Rawat - Junior Eksekutif",
+    "prices": {
+      "TARIF": 1890000
+    },
+    "raw_price_text": {
+      "TARIF": "1890000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA010006",
+    "item_name": "Ruang Rawat - Kelas I",
+    "prices": {
+      "TARIF": 1150000
+    },
+    "raw_price_text": {
+      "TARIF": "1150000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA010007",
+    "item_name": "Ruang Rawat - Kelas II",
+    "prices": {
+      "TARIF": 670000
+    },
+    "raw_price_text": {
+      "TARIF": "670000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA010008",
+    "item_name": "Ruang Rawat - Kelas III",
+    "prices": {
+      "TARIF": 300000
+    },
+    "raw_price_text": {
+      "TARIF": "300000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA020001",
+    "item_name": "Ruang Rawat - Isolasi",
+    "prices": {
+      "TARIF": 1200000
+    },
+    "raw_price_text": {
+      "TARIF": "1200000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA020009",
+    "item_name": "Ruang Rawat - Isolasi VIP",
+    "prices": {
+      "TARIF": 1550000
+    },
+    "raw_price_text": {
+      "TARIF": "1550000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA020011",
+    "item_name": "Ruang Rawat - Isolasi Radiasi",
+    "prices": {
+      "TARIF": 2250000
+    },
+    "raw_price_text": {
+      "TARIF": "2250000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA020002",
+    "item_name": "Ruang Rawat - ICU",
+    "prices": {
+      "TARIF": 2000000
+    },
+    "raw_price_text": {
+      "TARIF": "2000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA020006",
+    "item_name": "Ruang Rawat - ICCU",
+    "prices": {
+      "TARIF": 2000000
+    },
+    "raw_price_text": {
+      "TARIF": "2000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA020003",
+    "item_name": "Ruang Rawat - Intermediate",
+    "prices": {
+      "TARIF": 1680000
+    },
+    "raw_price_text": {
+      "TARIF": "1680000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA020004",
+    "item_name": "Ruang Rawat - Perina",
+    "prices": {
+      "TARIF": 840000
+    },
+    "raw_price_text": {
+      "TARIF": "840000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA020005",
+    "item_name": "Ruang Rawat - NICU",
+    "prices": {
+      "TARIF": 1250000
+    },
+    "raw_price_text": {
+      "TARIF": "1250000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAB010001",
+    "item_name": "Kamar Bersalin - President Suite",
+    "prices": {
+      "TARIF": 2300000
+    },
+    "raw_price_text": {
+      "TARIF": "2300000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAB010001",
+    "item_name": "Kamar Bersalin - Suite",
+    "prices": {
+      "TARIF": 2145000
+    },
+    "raw_price_text": {
+      "TARIF": "2145000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAB010001",
+    "item_name": "Kamar Bersalin - Eksekutif",
+    "prices": {
+      "TARIF": 2085000
+    },
+    "raw_price_text": {
+      "TARIF": "2085000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAB010001",
+    "item_name": "Kamar Bersalin - VIP",
+    "prices": {
+      "TARIF": 2085000
+    },
+    "raw_price_text": {
+      "TARIF": "2085000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAB010001",
+    "item_name": "Kamar Bersalin - Junior Eksekutif",
+    "prices": {
+      "TARIF": 1880000
+    },
+    "raw_price_text": {
+      "TARIF": "1880000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAB010001",
+    "item_name": "Kamar Bersalin - Kelas I",
+    "prices": {
+      "TARIF": 1750000
+    },
+    "raw_price_text": {
+      "TARIF": "1750000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAB010001",
+    "item_name": "Kamar Bersalin - Kelas II",
+    "prices": {
+      "TARIF": 1450000
+    },
+    "raw_price_text": {
+      "TARIF": "1450000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAB010001",
+    "item_name": "Kamar Bersalin - Kelas III",
+    "prices": {
+      "TARIF": 1000000
+    },
+    "raw_price_text": {
+      "TARIF": "1000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA040010",
+    "item_name": "Ruang Rawat Bayi - President Suite",
+    "prices": {
+      "TARIF": 1250000
+    },
+    "raw_price_text": {
+      "TARIF": "1250000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA040001",
+    "item_name": "Ruang Rawat Bayi - Suite",
+    "prices": {
+      "TARIF": 1200000
+    },
+    "raw_price_text": {
+      "TARIF": "1200000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA040002",
+    "item_name": "Ruang Rawat Bayi - Eksekutif",
+    "prices": {
+      "TARIF": 1050000
+    },
+    "raw_price_text": {
+      "TARIF": "1050000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA040003",
+    "item_name": "Ruang Rawat Bayi - VIP",
+    "prices": {
+      "TARIF": 1050000
+    },
+    "raw_price_text": {
+      "TARIF": "1050000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA040012",
+    "item_name": "Ruang Rawat Bayi - Junior Eksekutif",
+    "prices": {
+      "TARIF": 800000
+    },
+    "raw_price_text": {
+      "TARIF": "800000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA040006",
+    "item_name": "Ruang Rawat Bayi - Kelas I",
+    "prices": {
+      "TARIF": 710000
+    },
+    "raw_price_text": {
+      "TARIF": "710000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA040007",
+    "item_name": "Ruang Rawat Bayi - Kelas II",
+    "prices": {
+      "TARIF": 410000
+    },
+    "raw_price_text": {
+      "TARIF": "410000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA040008",
+    "item_name": "Ruang Rawat Bayi - Kelas III",
+    "prices": {
+      "TARIF": 197000
+    },
+    "raw_price_text": {
+      "TARIF": "197000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAB020001",
+    "item_name": "Ruang Kemoterapi <= 6 Jam",
+    "prices": {
+      "TARIF": 580000
+    },
+    "raw_price_text": {
+      "TARIF": "580000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAB020002",
+    "item_name": "Ruang Kemoterapi > 6 Jam",
+    "prices": {
+      "TARIF": 1340000
+    },
+    "raw_price_text": {
+      "TARIF": "1340000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA050001",
+    "item_name": "Ruang Tambahan - Suite ( Non Pasien )",
+    "prices": {
+      "TARIF": 1700000
+    },
+    "raw_price_text": {
+      "TARIF": "1700000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA050002",
+    "item_name": "Ruang Tambahan - Eksekutif ( Non Pasien )",
+    "prices": {
+      "TARIF": 1100000
+    },
+    "raw_price_text": {
+      "TARIF": "1100000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAB010006",
+    "item_name": "Recovery Room",
+    "prices": {
+      "TARIF": 540000
+    },
+    "raw_price_text": {
+      "TARIF": "540000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAB010007",
+    "item_name": "Ruang Tambahan Tindakan Prosedur - President Suite",
+    "prices": {
+      "TARIF": 1050000
+    },
+    "raw_price_text": {
+      "TARIF": "1050000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAB010007",
+    "item_name": "Ruang Tambahan Tindakan Prosedur - Suite",
+    "prices": {
+      "TARIF": 1050000
+    },
+    "raw_price_text": {
+      "TARIF": "1050000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAB010007",
+    "item_name": "Ruang Tambahan Tindakan Prosedur - Eksekutif & VIP",
+    "prices": {
+      "TARIF": 1050000
+    },
+    "raw_price_text": {
+      "TARIF": "1050000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAB010007",
+    "item_name": "Ruang Tambahan Tindakan Prosedur - Junior Eksekutif",
+    "prices": {
+      "TARIF": 1050000
+    },
+    "raw_price_text": {
+      "TARIF": "1050000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAB010007",
+    "item_name": "Ruang Tambahan Tindakan Prosedur - Kelas I & R. Khusus",
+    "prices": {
+      "TARIF": 1050000
+    },
+    "raw_price_text": {
+      "TARIF": "1050000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAB010007",
+    "item_name": "Ruang Tambahan Tindakan Prosedur - Kelas II",
+    "prices": {
+      "TARIF": 1050000
+    },
+    "raw_price_text": {
+      "TARIF": "1050000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAB010007",
+    "item_name": "Ruang Tambahan Tindakan Prosedur - Kelas III",
+    "prices": {
+      "TARIF": 1050000
+    },
+    "raw_price_text": {
+      "TARIF": "1050000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA050004",
+    "item_name": "Jasa Perawatan - President Suite",
+    "prices": {
+      "TARIF": 170000
+    },
+    "raw_price_text": {
+      "TARIF": "170000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA050004",
+    "item_name": "Jasa Perawatan - Suite",
+    "prices": {
+      "TARIF": 170000
+    },
+    "raw_price_text": {
+      "TARIF": "170000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA050004",
+    "item_name": "Jasa Perawatan - Eksekutif & VIP",
+    "prices": {
+      "TARIF": 170000
+    },
+    "raw_price_text": {
+      "TARIF": "170000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA050004",
+    "item_name": "Jasa Perawatan - Junior Eksekutif",
+    "prices": {
+      "TARIF": 170000
+    },
+    "raw_price_text": {
+      "TARIF": "170000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA050004",
+    "item_name": "Jasa Perawatan - Kelas I & R. Khusus",
+    "prices": {
+      "TARIF": 150000
+    },
+    "raw_price_text": {
+      "TARIF": "150000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA050004",
+    "item_name": "Jasa Perawatan - Kelas II",
+    "prices": {
+      "TARIF": 120000
+    },
+    "raw_price_text": {
+      "TARIF": "120000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 1,
+    "sheet": "TARIF & FASILITAS KAMAR RAWAT",
+    "section": "TARIF & FASILITAS KAMAR PERAWATAN",
+    "sales_item_type": "",
+    "item_code": "RUAA050004",
+    "item_name": "Jasa Perawatan - Kelas III",
+    "prices": {
+      "TARIF": 80000
+    },
+    "raw_price_text": {
+      "TARIF": "80000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
     "page": 2,
     "sheet": "BIAYA ADMINISTRASI REKANAN",
     "section": "TARIF ADMINISTRASI RAWAT JALAN & RAWAT INAP",
@@ -112644,6 +113511,497 @@
   {
     "hospital": "Mitra Keluarga Bekasi Timur",
     "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 70,
+    "sheet": "TARIF PBO SPESIALIS",
+    "section": "TARIF PBO SPESIALIS",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Kecil",
+    "prices": {
+      "PRESIDENT SUITE": 8900000,
+      "SUITE": 8900000,
+      "EKSEKUTIF VIP": 7800000,
+      "JUNIOR EKSEKUTIF": 7800000,
+      "R. KHUSUS": 6400000,
+      "KELAS II": 4700000,
+      "ODC": 2900000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "8900000",
+      "SUITE": "8900000",
+      "EKSEKUTIF VIP": "7800000",
+      "JUNIOR EKSEKUTIF": "7800000",
+      "R. KHUSUS": "6400000",
+      "KELAS II": "4700000",
+      "ODC": "2900000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 70,
+    "sheet": "TARIF PBO SPESIALIS",
+    "section": "TARIF PBO SPESIALIS",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Sedang 1",
+    "prices": {
+      "PRESIDENT SUITE": 13500000,
+      "SUITE": 13500000,
+      "EKSEKUTIF VIP": 11200000,
+      "JUNIOR EKSEKUTIF": 11200000,
+      "R. KHUSUS": 8700000,
+      "KELAS II": 7200000,
+      "ODC": 5300000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "13500000",
+      "SUITE": "13500000",
+      "EKSEKUTIF VIP": "11200000",
+      "JUNIOR EKSEKUTIF": "11200000",
+      "R. KHUSUS": "8700000",
+      "KELAS II": "7200000",
+      "ODC": "5300000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 70,
+    "sheet": "TARIF PBO SPESIALIS",
+    "section": "TARIF PBO SPESIALIS",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Besar 1",
+    "prices": {
+      "PRESIDENT SUITE": 16000000,
+      "SUITE": 16000000,
+      "EKSEKUTIF VIP": 13500000,
+      "JUNIOR EKSEKUTIF": 13500000,
+      "R. KHUSUS": 10300000,
+      "KELAS II": 8400000,
+      "ODC": 6300000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "16000000",
+      "SUITE": "16000000",
+      "EKSEKUTIF VIP": "13500000",
+      "JUNIOR EKSEKUTIF": "13500000",
+      "R. KHUSUS": "10300000",
+      "KELAS II": "8400000",
+      "ODC": "6300000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 70,
+    "sheet": "TARIF PBO SPESIALIS",
+    "section": "TARIF PBO SPESIALIS",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Besar 2",
+    "prices": {
+      "PRESIDENT SUITE": 24400000,
+      "SUITE": 24400000,
+      "EKSEKUTIF VIP": 20700000,
+      "JUNIOR EKSEKUTIF": 20700000,
+      "R. KHUSUS": 16300000,
+      "KELAS II": 12200000,
+      "ODC": 9800000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "24400000",
+      "SUITE": "24400000",
+      "EKSEKUTIF VIP": "20700000",
+      "JUNIOR EKSEKUTIF": "20700000",
+      "R. KHUSUS": "16300000",
+      "KELAS II": "12200000",
+      "ODC": "9800000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 70,
+    "sheet": "TARIF PBO SPESIALIS",
+    "section": "TARIF PBO SPESIALIS",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Khusus 1",
+    "prices": {
+      "PRESIDENT SUITE": 29300000,
+      "SUITE": 29400000,
+      "EKSEKUTIF VIP": 25700000,
+      "JUNIOR EKSEKUTIF": 25700000,
+      "R. KHUSUS": 21300000,
+      "KELAS II": 17900000,
+      "ODC": 14800000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "29300000",
+      "SUITE": "29400000",
+      "EKSEKUTIF VIP": "25700000",
+      "JUNIOR EKSEKUTIF": "25700000",
+      "R. KHUSUS": "21300000",
+      "KELAS II": "17900000",
+      "ODC": "14800000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 70,
+    "sheet": "TARIF PBO SPESIALIS",
+    "section": "TARIF PBO SPESIALIS",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Khusus 2",
+    "prices": {
+      "PRESIDENT SUITE": 36500000,
+      "SUITE": 36600000,
+      "EKSEKUTIF VIP": 33300000,
+      "JUNIOR EKSEKUTIF": 33300000,
+      "R. KHUSUS": 28600000,
+      "KELAS II": 25000000,
+      "ODC": 21300000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "36500000",
+      "SUITE": "36600000",
+      "EKSEKUTIF VIP": "33300000",
+      "JUNIOR EKSEKUTIF": "33300000",
+      "R. KHUSUS": "28600000",
+      "KELAS II": "25000000",
+      "ODC": "21300000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 70,
+    "sheet": "TARIF PBO SPESIALIS",
+    "section": "TARIF PBO SPESIALIS",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Khusus 3",
+    "prices": {
+      "PRESIDENT SUITE": 50200000,
+      "SUITE": 50200000,
+      "EKSEKUTIF VIP": 44400000,
+      "JUNIOR EKSEKUTIF": 44400000,
+      "R. KHUSUS": 38800000,
+      "KELAS II": 32900000,
+      "ODC": 29100000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "50200000",
+      "SUITE": "50200000",
+      "EKSEKUTIF VIP": "44400000",
+      "JUNIOR EKSEKUTIF": "44400000",
+      "R. KHUSUS": "38800000",
+      "KELAS II": "32900000",
+      "ODC": "29100000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 70,
+    "sheet": "TARIF PBO SPESIALIS",
+    "section": "TARIF PBO SPESIALIS",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi - Kecil",
+    "prices": {
+      "PRESIDENT SUITE": 8100000,
+      "SUITE": 8100000,
+      "EKSEKUTIF VIP": 7700000,
+      "JUNIOR EKSEKUTIF": 7700000,
+      "R. KHUSUS": 5600000,
+      "KELAS II": 3800000,
+      "ODC": 2700000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "8100000",
+      "SUITE": "8100000",
+      "EKSEKUTIF VIP": "7700000",
+      "JUNIOR EKSEKUTIF": "7700000",
+      "R. KHUSUS": "5600000",
+      "KELAS II": "3800000",
+      "ODC": "2700000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 70,
+    "sheet": "TARIF PBO SPESIALIS",
+    "section": "TARIF PBO SPESIALIS",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi - Sedang 1",
+    "prices": {
+      "PRESIDENT SUITE": 12100000,
+      "SUITE": 12100000,
+      "EKSEKUTIF VIP": 10700000,
+      "JUNIOR EKSEKUTIF": 10700000,
+      "R. KHUSUS": 7700000,
+      "KELAS II": 5400000,
+      "ODC": 4100000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "12100000",
+      "SUITE": "12100000",
+      "EKSEKUTIF VIP": "10700000",
+      "JUNIOR EKSEKUTIF": "10700000",
+      "R. KHUSUS": "7700000",
+      "KELAS II": "5400000",
+      "ODC": "4100000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 70,
+    "sheet": "TARIF PBO SPESIALIS",
+    "section": "TARIF PBO SPESIALIS",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi - Besar 1",
+    "prices": {
+      "PRESIDENT SUITE": 14800000,
+      "SUITE": 14800000,
+      "EKSEKUTIF VIP": 11600000,
+      "JUNIOR EKSEKUTIF": 11600000,
+      "R. KHUSUS": 9200000,
+      "KELAS II": 6900000,
+      "ODC": 5000000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "14800000",
+      "SUITE": "14800000",
+      "EKSEKUTIF VIP": "11600000",
+      "JUNIOR EKSEKUTIF": "11600000",
+      "R. KHUSUS": "9200000",
+      "KELAS II": "6900000",
+      "ODC": "5000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 70,
+    "sheet": "TARIF PBO SPESIALIS",
+    "section": "TARIF PBO SPESIALIS",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi - Besar 2",
+    "prices": {
+      "PRESIDENT SUITE": 16100000,
+      "SUITE": 16100000,
+      "EKSEKUTIF VIP": 14500000,
+      "JUNIOR EKSEKUTIF": 14500000,
+      "R. KHUSUS": 11100000,
+      "KELAS II": 9200000,
+      "ODC": 6700000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "16100000",
+      "SUITE": "16100000",
+      "EKSEKUTIF VIP": "14500000",
+      "JUNIOR EKSEKUTIF": "14500000",
+      "R. KHUSUS": "11100000",
+      "KELAS II": "9200000",
+      "ODC": "6700000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 70,
+    "sheet": "TARIF PBO SPESIALIS",
+    "section": "TARIF PBO SPESIALIS",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi - Khusus 1",
+    "prices": {
+      "PRESIDENT SUITE": 23100000,
+      "SUITE": 23100000,
+      "EKSEKUTIF VIP": 19300000,
+      "JUNIOR EKSEKUTIF": 19300000,
+      "R. KHUSUS": 14900000,
+      "KELAS II": 11400000,
+      "ODC": 9800000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "23100000",
+      "SUITE": "23100000",
+      "EKSEKUTIF VIP": "19300000",
+      "JUNIOR EKSEKUTIF": "19300000",
+      "R. KHUSUS": "14900000",
+      "KELAS II": "11400000",
+      "ODC": "9800000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 70,
+    "sheet": "TARIF PBO SPESIALIS",
+    "section": "TARIF PBO SPESIALIS",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi - Khusus 2",
+    "prices": {
+      "PRESIDENT SUITE": 31400000,
+      "SUITE": 31400000,
+      "EKSEKUTIF VIP": 26600000,
+      "JUNIOR EKSEKUTIF": 26600000,
+      "R. KHUSUS": 20000000,
+      "KELAS II": 15000000,
+      "ODC": 12600000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "31400000",
+      "SUITE": "31400000",
+      "EKSEKUTIF VIP": "26600000",
+      "JUNIOR EKSEKUTIF": "26600000",
+      "R. KHUSUS": "20000000",
+      "KELAS II": "15000000",
+      "ODC": "12600000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 70,
+    "sheet": "TARIF PBO SPESIALIS",
+    "section": "TARIF PBO SPESIALIS",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi - Khusus 3",
+    "prices": {
+      "PRESIDENT SUITE": 39300000,
+      "SUITE": 39300000,
+      "EKSEKUTIF VIP": 33300000,
+      "JUNIOR EKSEKUTIF": 33300000,
+      "R. KHUSUS": 27100000,
+      "KELAS II": 21200000,
+      "ODC": 19000000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "39300000",
+      "SUITE": "39300000",
+      "EKSEKUTIF VIP": "33300000",
+      "JUNIOR EKSEKUTIF": "33300000",
+      "R. KHUSUS": "27100000",
+      "KELAS II": "21200000",
+      "ODC": "19000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 70,
+    "sheet": "TARIF PBO SPESIALIS",
+    "section": "TARIF PBO SPESIALIS",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Anak Melahirkan",
+    "prices": {
+      "PRESIDENT SUITE": 2100000,
+      "SUITE": 2100000,
+      "EKSEKUTIF VIP": 1950000,
+      "JUNIOR EKSEKUTIF": 1950000,
+      "R. KHUSUS": 1600000,
+      "KELAS II": 1500000,
+      "ODC": 1300000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "2100000",
+      "SUITE": "2100000",
+      "EKSEKUTIF VIP": "1950000",
+      "JUNIOR EKSEKUTIF": "1950000",
+      "R. KHUSUS": "1600000",
+      "KELAS II": "1500000",
+      "ODC": "1300000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 70,
+    "sheet": "TARIF PBO SPESIALIS",
+    "section": "TARIF PBO SPESIALIS",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Anestesi",
+    "prices": {
+      "PRESIDENT SUITE": null,
+      "SUITE": null,
+      "EKSEKUTIF VIP": null,
+      "JUNIOR EKSEKUTIF": null,
+      "R. KHUSUS": null,
+      "KELAS II": null,
+      "ODC": null
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "40 % Dari Dokter Operator",
+      "SUITE": "40 % Dari Dokter Operator",
+      "EKSEKUTIF VIP": "40 % Dari Dokter Operator",
+      "JUNIOR EKSEKUTIF": "40 % Dari Dokter Operator",
+      "R. KHUSUS": "35 % Dari Dokter Operator",
+      "KELAS II": "35 % Dari Dokter Operator",
+      "ODC": "30 % Dari Dokter Operator"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 70,
+    "sheet": "TARIF PBO SPESIALIS",
+    "section": "TARIF PBO SPESIALIS",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Anestesi - Dokter Anastesi < 1 thn dan > 70 thn",
+    "prices": {
+      "SUITE": null,
+      "EKSEKUTIF VIP": null,
+      "JUNIOR EKSEKUTIF": null,
+      "R. KHUSUS": null,
+      "KELAS II": null,
+      "ODC": null
+    },
+    "raw_price_text": {
+      "SUITE": "50 % Dari Dokter Operator",
+      "EKSEKUTIF VIP": "50 % Dari Dokter Operator",
+      "JUNIOR EKSEKUTIF": "50 % Dari Dokter Operator",
+      "R. KHUSUS": "50 % Dari Dokter Operator",
+      "KELAS II": "50 % Dari Dokter Operator",
+      "ODC": "50 % Dari Dokter Operator"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
     "page": 71,
     "sheet": "GOL KEBIDANAN & KANDUNGAN",
     "section": "PENGGOLONGAN OPERASI",
@@ -136869,6 +138227,988 @@
   {
     "hospital": "Mitra Keluarga Bekasi Timur",
     "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 84,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI",
+    "section": "TARIF PBO BEDAH ORTHOPEDI",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Kecil",
+    "prices": {
+      "PRESIDENT SUITE": 8900000,
+      "SUITE": 8900000,
+      "EKSEKUTIF VIP": 7800000,
+      "JUNIOR EKSEKUTIF": 7800000,
+      "R. KHUSUS": 6400000,
+      "KELAS II": 4700000,
+      "ODC": 2900000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "8900000",
+      "SUITE": "8900000",
+      "EKSEKUTIF VIP": "7800000",
+      "JUNIOR EKSEKUTIF": "7800000",
+      "R. KHUSUS": "6400000",
+      "KELAS II": "4700000",
+      "ODC": "2900000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 84,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI",
+    "section": "TARIF PBO BEDAH ORTHOPEDI",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Sedang 1",
+    "prices": {
+      "PRESIDENT SUITE": 13500000,
+      "SUITE": 13500000,
+      "EKSEKUTIF VIP": 11200000,
+      "JUNIOR EKSEKUTIF": 11200000,
+      "R. KHUSUS": 8700000,
+      "KELAS II": 7200000,
+      "ODC": 5300000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "13500000",
+      "SUITE": "13500000",
+      "EKSEKUTIF VIP": "11200000",
+      "JUNIOR EKSEKUTIF": "11200000",
+      "R. KHUSUS": "8700000",
+      "KELAS II": "7200000",
+      "ODC": "5300000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 84,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI",
+    "section": "TARIF PBO BEDAH ORTHOPEDI",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Besar 1",
+    "prices": {
+      "PRESIDENT SUITE": 16000000,
+      "SUITE": 16000000,
+      "EKSEKUTIF VIP": 13500000,
+      "JUNIOR EKSEKUTIF": 13500000,
+      "R. KHUSUS": 10300000,
+      "KELAS II": 8400000,
+      "ODC": 6300000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "16000000",
+      "SUITE": "16000000",
+      "EKSEKUTIF VIP": "13500000",
+      "JUNIOR EKSEKUTIF": "13500000",
+      "R. KHUSUS": "10300000",
+      "KELAS II": "8400000",
+      "ODC": "6300000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 84,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI",
+    "section": "TARIF PBO BEDAH ORTHOPEDI",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Besar 2",
+    "prices": {
+      "PRESIDENT SUITE": 24400000,
+      "SUITE": 24400000,
+      "EKSEKUTIF VIP": 20700000,
+      "JUNIOR EKSEKUTIF": 20700000,
+      "R. KHUSUS": 16300000,
+      "KELAS II": 12200000,
+      "ODC": 9800000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "24400000",
+      "SUITE": "24400000",
+      "EKSEKUTIF VIP": "20700000",
+      "JUNIOR EKSEKUTIF": "20700000",
+      "R. KHUSUS": "16300000",
+      "KELAS II": "12200000",
+      "ODC": "9800000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 84,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI",
+    "section": "TARIF PBO BEDAH ORTHOPEDI",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Khusus 1",
+    "prices": {
+      "PRESIDENT SUITE": 29300000,
+      "SUITE": 29400000,
+      "EKSEKUTIF VIP": 25700000,
+      "JUNIOR EKSEKUTIF": 25700000,
+      "R. KHUSUS": 21300000,
+      "KELAS II": 17900000,
+      "ODC": 14800000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "29300000",
+      "SUITE": "29400000",
+      "EKSEKUTIF VIP": "25700000",
+      "JUNIOR EKSEKUTIF": "25700000",
+      "R. KHUSUS": "21300000",
+      "KELAS II": "17900000",
+      "ODC": "14800000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 84,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI",
+    "section": "TARIF PBO BEDAH ORTHOPEDI",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Khusus 2",
+    "prices": {
+      "PRESIDENT SUITE": 36500000,
+      "SUITE": 36600000,
+      "EKSEKUTIF VIP": 33300000,
+      "JUNIOR EKSEKUTIF": 33300000,
+      "R. KHUSUS": 28600000,
+      "KELAS II": 25000000,
+      "ODC": 21300000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "36500000",
+      "SUITE": "36600000",
+      "EKSEKUTIF VIP": "33300000",
+      "JUNIOR EKSEKUTIF": "33300000",
+      "R. KHUSUS": "28600000",
+      "KELAS II": "25000000",
+      "ODC": "21300000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 84,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI",
+    "section": "TARIF PBO BEDAH ORTHOPEDI",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Khusus 3",
+    "prices": {
+      "PRESIDENT SUITE": 50200000,
+      "SUITE": 50200000,
+      "EKSEKUTIF VIP": 44400000,
+      "JUNIOR EKSEKUTIF": 44400000,
+      "R. KHUSUS": 38800000,
+      "KELAS II": 32900000,
+      "ODC": 29100000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "50200000",
+      "SUITE": "50200000",
+      "EKSEKUTIF VIP": "44400000",
+      "JUNIOR EKSEKUTIF": "44400000",
+      "R. KHUSUS": "38800000",
+      "KELAS II": "32900000",
+      "ODC": "29100000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 84,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI",
+    "section": "TARIF PBO BEDAH ORTHOPEDI",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi - Kecil",
+    "prices": {
+      "PRESIDENT SUITE": 8100000,
+      "SUITE": 8100000,
+      "EKSEKUTIF VIP": 7700000,
+      "JUNIOR EKSEKUTIF": 7700000,
+      "R. KHUSUS": 5600000,
+      "KELAS II": 3800000,
+      "ODC": 2700000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "8100000",
+      "SUITE": "8100000",
+      "EKSEKUTIF VIP": "7700000",
+      "JUNIOR EKSEKUTIF": "7700000",
+      "R. KHUSUS": "5600000",
+      "KELAS II": "3800000",
+      "ODC": "2700000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 84,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI",
+    "section": "TARIF PBO BEDAH ORTHOPEDI",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi - Sedang 1",
+    "prices": {
+      "PRESIDENT SUITE": 12100000,
+      "SUITE": 12100000,
+      "EKSEKUTIF VIP": 10700000,
+      "JUNIOR EKSEKUTIF": 10700000,
+      "R. KHUSUS": 7700000,
+      "KELAS II": 5400000,
+      "ODC": 4100000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "12100000",
+      "SUITE": "12100000",
+      "EKSEKUTIF VIP": "10700000",
+      "JUNIOR EKSEKUTIF": "10700000",
+      "R. KHUSUS": "7700000",
+      "KELAS II": "5400000",
+      "ODC": "4100000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 84,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI",
+    "section": "TARIF PBO BEDAH ORTHOPEDI",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi - Besar 1",
+    "prices": {
+      "PRESIDENT SUITE": 14800000,
+      "SUITE": 14800000,
+      "EKSEKUTIF VIP": 11600000,
+      "JUNIOR EKSEKUTIF": 11600000,
+      "R. KHUSUS": 9200000,
+      "KELAS II": 6900000,
+      "ODC": 5000000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "14800000",
+      "SUITE": "14800000",
+      "EKSEKUTIF VIP": "11600000",
+      "JUNIOR EKSEKUTIF": "11600000",
+      "R. KHUSUS": "9200000",
+      "KELAS II": "6900000",
+      "ODC": "5000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 84,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI",
+    "section": "TARIF PBO BEDAH ORTHOPEDI",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi - Besar 2",
+    "prices": {
+      "PRESIDENT SUITE": 16100000,
+      "SUITE": 16100000,
+      "EKSEKUTIF VIP": 14500000,
+      "JUNIOR EKSEKUTIF": 14500000,
+      "R. KHUSUS": 11100000,
+      "KELAS II": 9200000,
+      "ODC": 6700000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "16100000",
+      "SUITE": "16100000",
+      "EKSEKUTIF VIP": "14500000",
+      "JUNIOR EKSEKUTIF": "14500000",
+      "R. KHUSUS": "11100000",
+      "KELAS II": "9200000",
+      "ODC": "6700000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 84,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI",
+    "section": "TARIF PBO BEDAH ORTHOPEDI",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi - Khusus 1",
+    "prices": {
+      "PRESIDENT SUITE": 23100000,
+      "SUITE": 23100000,
+      "EKSEKUTIF VIP": 19300000,
+      "JUNIOR EKSEKUTIF": 19300000,
+      "R. KHUSUS": 14900000,
+      "KELAS II": 11400000,
+      "ODC": 9800000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "23100000",
+      "SUITE": "23100000",
+      "EKSEKUTIF VIP": "19300000",
+      "JUNIOR EKSEKUTIF": "19300000",
+      "R. KHUSUS": "14900000",
+      "KELAS II": "11400000",
+      "ODC": "9800000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 84,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI",
+    "section": "TARIF PBO BEDAH ORTHOPEDI",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi - Khusus 2",
+    "prices": {
+      "PRESIDENT SUITE": 31400000,
+      "SUITE": 31400000,
+      "EKSEKUTIF VIP": 26600000,
+      "JUNIOR EKSEKUTIF": 26600000,
+      "R. KHUSUS": 20000000,
+      "KELAS II": 15000000,
+      "ODC": 12600000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "31400000",
+      "SUITE": "31400000",
+      "EKSEKUTIF VIP": "26600000",
+      "JUNIOR EKSEKUTIF": "26600000",
+      "R. KHUSUS": "20000000",
+      "KELAS II": "15000000",
+      "ODC": "12600000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 84,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI",
+    "section": "TARIF PBO BEDAH ORTHOPEDI",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi - Khusus 3",
+    "prices": {
+      "PRESIDENT SUITE": 39300000,
+      "SUITE": 39300000,
+      "EKSEKUTIF VIP": 33300000,
+      "JUNIOR EKSEKUTIF": 33300000,
+      "R. KHUSUS": 27100000,
+      "KELAS II": 21200000,
+      "ODC": 19000000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "39300000",
+      "SUITE": "39300000",
+      "EKSEKUTIF VIP": "33300000",
+      "JUNIOR EKSEKUTIF": "33300000",
+      "R. KHUSUS": "27100000",
+      "KELAS II": "21200000",
+      "ODC": "19000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 84,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI",
+    "section": "TARIF PBO BEDAH ORTHOPEDI",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Asisten Operator",
+    "prices": {
+      "PRESIDENT SUITE": null,
+      "SUITE": null,
+      "EKSEKUTIF VIP": null,
+      "JUNIOR EKSEKUTIF": null,
+      "R. KHUSUS": null,
+      "KELAS II": null,
+      "ODC": null
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "20 % Dari Dokter Operator",
+      "SUITE": "20 % Dari Dokter Operator",
+      "EKSEKUTIF VIP": "20 % Dari Dokter Operator",
+      "JUNIOR EKSEKUTIF": "20 % Dari Dokter Operator",
+      "R. KHUSUS": "20 % Dari Dokter Operator",
+      "KELAS II": "20 % Dari Dokter Operator",
+      "ODC": "20 % Dari Dokter Operator"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 84,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI",
+    "section": "TARIF PBO BEDAH ORTHOPEDI",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Anestesi",
+    "prices": {
+      "PRESIDENT SUITE": null,
+      "SUITE": null,
+      "EKSEKUTIF VIP": null,
+      "JUNIOR EKSEKUTIF": null,
+      "R. KHUSUS": null,
+      "KELAS II": null,
+      "ODC": null
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "40 % Dari Dokter Operator",
+      "SUITE": "40 % Dari Dokter Operator",
+      "EKSEKUTIF VIP": "40 % Dari Dokter Operator",
+      "JUNIOR EKSEKUTIF": "40 % Dari Dokter Operator",
+      "R. KHUSUS": "35 % Dari Dokter Operator",
+      "KELAS II": "35 % Dari Dokter Operator",
+      "ODC": "30 % Dari Dokter Operator"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 84,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI",
+    "section": "TARIF PBO BEDAH ORTHOPEDI",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Anestesi - Dokter Anastesi < 1 thn dan > 70 thn",
+    "prices": {
+      "SUITE": null,
+      "EKSEKUTIF VIP": null,
+      "JUNIOR EKSEKUTIF": null,
+      "R. KHUSUS": null,
+      "KELAS II": null,
+      "ODC": null
+    },
+    "raw_price_text": {
+      "SUITE": "50 % Dari Dokter Operator",
+      "EKSEKUTIF VIP": "50 % Dari Dokter Operator",
+      "JUNIOR EKSEKUTIF": "50 % Dari Dokter Operator",
+      "R. KHUSUS": "50 % Dari Dokter Operator",
+      "KELAS II": "50 % Dari Dokter Operator",
+      "ODC": "50 % Dari Dokter Operator"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 85,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "section": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Kecil",
+    "prices": {
+      "PRESIDENT SUITE": 8900000,
+      "SUITE": 8900000,
+      "EKSEKUTIF VIP": 7800000,
+      "JUNIOR EKSEKUTIF": 7800000,
+      "R. KHUSUS": 6400000,
+      "KELAS II": 4700000,
+      "ODC": 2900000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "8900000",
+      "SUITE": "8900000",
+      "EKSEKUTIF VIP": "7800000",
+      "JUNIOR EKSEKUTIF": "7800000",
+      "R. KHUSUS": "6400000",
+      "KELAS II": "4700000",
+      "ODC": "2900000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 85,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "section": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Sedang 1",
+    "prices": {
+      "PRESIDENT SUITE": 14900000,
+      "SUITE": 14900000,
+      "EKSEKUTIF VIP": 12400000,
+      "JUNIOR EKSEKUTIF": 12400000,
+      "R. KHUSUS": 9600000,
+      "KELAS II": 8000000,
+      "ODC": 5900000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "14900000",
+      "SUITE": "14900000",
+      "EKSEKUTIF VIP": "12400000",
+      "JUNIOR EKSEKUTIF": "12400000",
+      "R. KHUSUS": "9600000",
+      "KELAS II": "8000000",
+      "ODC": "5900000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 85,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "section": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Besar 1",
+    "prices": {
+      "PRESIDENT SUITE": 17700000,
+      "SUITE": 17700000,
+      "EKSEKUTIF VIP": 14900000,
+      "JUNIOR EKSEKUTIF": 14900000,
+      "R. KHUSUS": 11400000,
+      "KELAS II": 9300000,
+      "ODC": 7000000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "17700000",
+      "SUITE": "17700000",
+      "EKSEKUTIF VIP": "14900000",
+      "JUNIOR EKSEKUTIF": "14900000",
+      "R. KHUSUS": "11400000",
+      "KELAS II": "9300000",
+      "ODC": "7000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 85,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "section": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Besar 2",
+    "prices": {
+      "PRESIDENT SUITE": 26900000,
+      "SUITE": 26900000,
+      "EKSEKUTIF VIP": 22800000,
+      "JUNIOR EKSEKUTIF": 22800000,
+      "R. KHUSUS": 18000000,
+      "KELAS II": 13500000,
+      "ODC": 10800000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "26900000",
+      "SUITE": "26900000",
+      "EKSEKUTIF VIP": "22800000",
+      "JUNIOR EKSEKUTIF": "22800000",
+      "R. KHUSUS": "18000000",
+      "KELAS II": "13500000",
+      "ODC": "10800000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 85,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "section": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Khusus 1",
+    "prices": {
+      "PRESIDENT SUITE": 32300000,
+      "SUITE": 32400000,
+      "EKSEKUTIF VIP": 28300000,
+      "JUNIOR EKSEKUTIF": 28300000,
+      "R. KHUSUS": 23500000,
+      "KELAS II": 19700000,
+      "ODC": 16300000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "32300000",
+      "SUITE": "32400000",
+      "EKSEKUTIF VIP": "28300000",
+      "JUNIOR EKSEKUTIF": "28300000",
+      "R. KHUSUS": "23500000",
+      "KELAS II": "19700000",
+      "ODC": "16300000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 85,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "section": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Khusus 2",
+    "prices": {
+      "PRESIDENT SUITE": 40200000,
+      "SUITE": 40300000,
+      "EKSEKUTIF VIP": 36700000,
+      "JUNIOR EKSEKUTIF": 36700000,
+      "R. KHUSUS": 31500000,
+      "KELAS II": 27500000,
+      "ODC": 23500000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "40200000",
+      "SUITE": "40300000",
+      "EKSEKUTIF VIP": "36700000",
+      "JUNIOR EKSEKUTIF": "36700000",
+      "R. KHUSUS": "31500000",
+      "KELAS II": "27500000",
+      "ODC": "23500000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 85,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "section": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Khusus 3",
+    "prices": {
+      "PRESIDENT SUITE": 55300000,
+      "SUITE": 55300000,
+      "EKSEKUTIF VIP": 48900000,
+      "JUNIOR EKSEKUTIF": 48900000,
+      "R. KHUSUS": 42700000,
+      "KELAS II": 36200000,
+      "ODC": 32100000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "55300000",
+      "SUITE": "55300000",
+      "EKSEKUTIF VIP": "48900000",
+      "JUNIOR EKSEKUTIF": "48900000",
+      "R. KHUSUS": "42700000",
+      "KELAS II": "36200000",
+      "ODC": "32100000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 85,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "section": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi - Kecil",
+    "prices": {
+      "PRESIDENT SUITE": 8100000,
+      "SUITE": 8100000,
+      "EKSEKUTIF VIP": 7700000,
+      "JUNIOR EKSEKUTIF": 7700000,
+      "R. KHUSUS": 5600000,
+      "KELAS II": 3800000,
+      "ODC": 2700000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "8100000",
+      "SUITE": "8100000",
+      "EKSEKUTIF VIP": "7700000",
+      "JUNIOR EKSEKUTIF": "7700000",
+      "R. KHUSUS": "5600000",
+      "KELAS II": "3800000",
+      "ODC": "2700000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 85,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "section": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi - Sedang 1",
+    "prices": {
+      "PRESIDENT SUITE": 13400000,
+      "SUITE": 13400000,
+      "EKSEKUTIF VIP": 11800000,
+      "JUNIOR EKSEKUTIF": 11800000,
+      "R. KHUSUS": 8500000,
+      "KELAS II": 6000000,
+      "ODC": 4600000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "13400000",
+      "SUITE": "13400000",
+      "EKSEKUTIF VIP": "11800000",
+      "JUNIOR EKSEKUTIF": "11800000",
+      "R. KHUSUS": "8500000",
+      "KELAS II": "6000000",
+      "ODC": "4600000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 85,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "section": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi - Besar 1",
+    "prices": {
+      "PRESIDENT SUITE": 16300000,
+      "SUITE": 16300000,
+      "EKSEKUTIF VIP": 12800000,
+      "JUNIOR EKSEKUTIF": 12800000,
+      "R. KHUSUS": 10200000,
+      "KELAS II": 7600000,
+      "ODC": 5600000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "16300000",
+      "SUITE": "16300000",
+      "EKSEKUTIF VIP": "12800000",
+      "JUNIOR EKSEKUTIF": "12800000",
+      "R. KHUSUS": "10200000",
+      "KELAS II": "7600000",
+      "ODC": "5600000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 85,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "section": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi - Besar 2",
+    "prices": {
+      "PRESIDENT SUITE": 17800000,
+      "SUITE": 17800000,
+      "EKSEKUTIF VIP": 16000000,
+      "JUNIOR EKSEKUTIF": 16000000,
+      "R. KHUSUS": 12300000,
+      "KELAS II": 10200000,
+      "ODC": 7400000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "17800000",
+      "SUITE": "17800000",
+      "EKSEKUTIF VIP": "16000000",
+      "JUNIOR EKSEKUTIF": "16000000",
+      "R. KHUSUS": "12300000",
+      "KELAS II": "10200000",
+      "ODC": "7400000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 85,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "section": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi - Khusus 1",
+    "prices": {
+      "PRESIDENT SUITE": 25500000,
+      "SUITE": 25500000,
+      "EKSEKUTIF VIP": 21300000,
+      "JUNIOR EKSEKUTIF": 21300000,
+      "R. KHUSUS": 16400000,
+      "KELAS II": 12600000,
+      "ODC": 10800000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "25500000",
+      "SUITE": "25500000",
+      "EKSEKUTIF VIP": "21300000",
+      "JUNIOR EKSEKUTIF": "21300000",
+      "R. KHUSUS": "16400000",
+      "KELAS II": "12600000",
+      "ODC": "10800000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 85,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "section": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi - Khusus 2",
+    "prices": {
+      "PRESIDENT SUITE": 34600000,
+      "SUITE": 34600000,
+      "EKSEKUTIF VIP": 29300000,
+      "JUNIOR EKSEKUTIF": 29300000,
+      "R. KHUSUS": 22100000,
+      "KELAS II": 16500000,
+      "ODC": 13900000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "34600000",
+      "SUITE": "34600000",
+      "EKSEKUTIF VIP": "29300000",
+      "JUNIOR EKSEKUTIF": "29300000",
+      "R. KHUSUS": "22100000",
+      "KELAS II": "16500000",
+      "ODC": "13900000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 85,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "section": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi - Khusus 3",
+    "prices": {
+      "PRESIDENT SUITE": 43300000,
+      "SUITE": 43300000,
+      "EKSEKUTIF VIP": 36700000,
+      "JUNIOR EKSEKUTIF": 36700000,
+      "R. KHUSUS": 29900000,
+      "KELAS II": 23400000,
+      "ODC": 21000000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "43300000",
+      "SUITE": "43300000",
+      "EKSEKUTIF VIP": "36700000",
+      "JUNIOR EKSEKUTIF": "36700000",
+      "R. KHUSUS": "29900000",
+      "KELAS II": "23400000",
+      "ODC": "21000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 85,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "section": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Asisten Operator",
+    "prices": {
+      "PRESIDENT SUITE": null,
+      "SUITE": null,
+      "EKSEKUTIF VIP": null,
+      "JUNIOR EKSEKUTIF": null,
+      "R. KHUSUS": null,
+      "KELAS II": null,
+      "ODC": null
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "20 % Dari Dokter Operator",
+      "SUITE": "20 % Dari Dokter Operator",
+      "EKSEKUTIF VIP": "20 % Dari Dokter Operator",
+      "JUNIOR EKSEKUTIF": "20 % Dari Dokter Operator",
+      "R. KHUSUS": "20 % Dari Dokter Operator",
+      "KELAS II": "20 % Dari Dokter Operator",
+      "ODC": "20 % Dari Dokter Operator"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 85,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "section": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Anestesi",
+    "prices": {
+      "PRESIDENT SUITE": null,
+      "SUITE": null,
+      "EKSEKUTIF VIP": null,
+      "JUNIOR EKSEKUTIF": null,
+      "R. KHUSUS": null,
+      "KELAS II": null,
+      "ODC": null
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "40 % Dari Dokter Operator",
+      "SUITE": "40 % Dari Dokter Operator",
+      "EKSEKUTIF VIP": "40 % Dari Dokter Operator",
+      "JUNIOR EKSEKUTIF": "40 % Dari Dokter Operator",
+      "R. KHUSUS": "35 % Dari Dokter Operator",
+      "KELAS II": "35 % Dari Dokter Operator",
+      "ODC": "30 % Dari Dokter Operator"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 85,
+    "sheet": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "section": "TARIF PBO BEDAH ORTHOPEDI SUBSP",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Anestesi - Dokter Anastesi < 1 thn dan > 70 thn",
+    "prices": {
+      "SUITE": null,
+      "EKSEKUTIF VIP": null,
+      "JUNIOR EKSEKUTIF": null,
+      "R. KHUSUS": null,
+      "KELAS II": null,
+      "ODC": null
+    },
+    "raw_price_text": {
+      "SUITE": "50 % Dari Dokter Operator",
+      "EKSEKUTIF VIP": "50 % Dari Dokter Operator",
+      "JUNIOR EKSEKUTIF": "50 % Dari Dokter Operator",
+      "R. KHUSUS": "50 % Dari Dokter Operator",
+      "KELAS II": "50 % Dari Dokter Operator",
+      "ODC": "50 % Dari Dokter Operator"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
     "page": 86,
     "sheet": "GOL BEDAH ORTHOPEDI",
     "section": "PENGGOLONGAN OPERASI",
@@ -143379,6 +145719,383 @@
   {
     "hospital": "Mitra Keluarga Bekasi Timur",
     "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 87,
+    "sheet": "TARIF PBO BEDAH SARAF",
+    "section": "TARIF PBO BEDAH SARAF",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Sedang 2",
+    "prices": {
+      "PRESIDENT SUITE": 17700000,
+      "SUITE": 17700000,
+      "EKSEKUTIF VIP": 17700000,
+      "JUNIOR EKSEKUTIF": 17700000,
+      "R. KHUSUS": 16400000,
+      "KELAS II": 15100000,
+      "ODC": 13800000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "17700000",
+      "SUITE": "17700000",
+      "EKSEKUTIF VIP": "17700000",
+      "JUNIOR EKSEKUTIF": "17700000",
+      "R. KHUSUS": "16400000",
+      "KELAS II": "15100000",
+      "ODC": "13800000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 87,
+    "sheet": "TARIF PBO BEDAH SARAF",
+    "section": "TARIF PBO BEDAH SARAF",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Sedang 3",
+    "prices": {
+      "PRESIDENT SUITE": 53200000,
+      "SUITE": 53200000,
+      "EKSEKUTIF VIP": 53200000,
+      "JUNIOR EKSEKUTIF": 53200000,
+      "R. KHUSUS": 46600000,
+      "KELAS II": 40100000,
+      "ODC": 33500000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "53200000",
+      "SUITE": "53200000",
+      "EKSEKUTIF VIP": "53200000",
+      "JUNIOR EKSEKUTIF": "53200000",
+      "R. KHUSUS": "46600000",
+      "KELAS II": "40100000",
+      "ODC": "33500000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 87,
+    "sheet": "TARIF PBO BEDAH SARAF",
+    "section": "TARIF PBO BEDAH SARAF",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Besar 3",
+    "prices": {
+      "PRESIDENT SUITE": 59800000,
+      "SUITE": 59800000,
+      "EKSEKUTIF VIP": 59800000,
+      "JUNIOR EKSEKUTIF": 59800000,
+      "R. KHUSUS": 53200000,
+      "KELAS II": 46600000,
+      "ODC": 40100000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "59800000",
+      "SUITE": "59800000",
+      "EKSEKUTIF VIP": "59800000",
+      "JUNIOR EKSEKUTIF": "59800000",
+      "R. KHUSUS": "53200000",
+      "KELAS II": "46600000",
+      "ODC": "40100000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 87,
+    "sheet": "TARIF PBO BEDAH SARAF",
+    "section": "TARIF PBO BEDAH SARAF",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Khusus 2",
+    "prices": {
+      "PRESIDENT SUITE": 66400000,
+      "SUITE": 66400000,
+      "EKSEKUTIF VIP": 66400000,
+      "JUNIOR EKSEKUTIF": 66400000,
+      "R. KHUSUS": 59800000,
+      "KELAS II": 53200000,
+      "ODC": 46600000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "66400000",
+      "SUITE": "66400000",
+      "EKSEKUTIF VIP": "66400000",
+      "JUNIOR EKSEKUTIF": "66400000",
+      "R. KHUSUS": "59800000",
+      "KELAS II": "53200000",
+      "ODC": "46600000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 87,
+    "sheet": "TARIF PBO BEDAH SARAF",
+    "section": "TARIF PBO BEDAH SARAF",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Khusus 3",
+    "prices": {
+      "PRESIDENT SUITE": 72900000,
+      "SUITE": 72900000,
+      "EKSEKUTIF VIP": 72900000,
+      "JUNIOR EKSEKUTIF": 72900000,
+      "R. KHUSUS": 66400000,
+      "KELAS II": 59800000,
+      "ODC": 53200000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "72900000",
+      "SUITE": "72900000",
+      "EKSEKUTIF VIP": "72900000",
+      "JUNIOR EKSEKUTIF": "72900000",
+      "R. KHUSUS": "66400000",
+      "KELAS II": "59800000",
+      "ODC": "53200000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 87,
+    "sheet": "TARIF PBO BEDAH SARAF",
+    "section": "TARIF PBO BEDAH SARAF",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi ( 30% dari Dokter Operator ) - Sedang 2",
+    "prices": {
+      "PRESIDENT SUITE": 5310000,
+      "SUITE": 5310000,
+      "EKSEKUTIF VIP": 5310000,
+      "JUNIOR EKSEKUTIF": 5310000,
+      "R. KHUSUS": 4920000,
+      "KELAS II": 4530000,
+      "ODC": 4140000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "5310000",
+      "SUITE": "5310000",
+      "EKSEKUTIF VIP": "5310000",
+      "JUNIOR EKSEKUTIF": "5310000",
+      "R. KHUSUS": "4920000",
+      "KELAS II": "4530000",
+      "ODC": "4140000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 87,
+    "sheet": "TARIF PBO BEDAH SARAF",
+    "section": "TARIF PBO BEDAH SARAF",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi ( 30% dari Dokter Operator ) - Sedang 3",
+    "prices": {
+      "PRESIDENT SUITE": 15960000,
+      "SUITE": 15960000,
+      "EKSEKUTIF VIP": 15960000,
+      "JUNIOR EKSEKUTIF": 15960000,
+      "R. KHUSUS": 13980000,
+      "KELAS II": 12030000,
+      "ODC": 10050000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "15960000",
+      "SUITE": "15960000",
+      "EKSEKUTIF VIP": "15960000",
+      "JUNIOR EKSEKUTIF": "15960000",
+      "R. KHUSUS": "13980000",
+      "KELAS II": "12030000",
+      "ODC": "10050000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 87,
+    "sheet": "TARIF PBO BEDAH SARAF",
+    "section": "TARIF PBO BEDAH SARAF",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi ( 30% dari Dokter Operator ) - Besar 3",
+    "prices": {
+      "PRESIDENT SUITE": 17940000,
+      "SUITE": 17940000,
+      "EKSEKUTIF VIP": 17940000,
+      "JUNIOR EKSEKUTIF": 17940000,
+      "R. KHUSUS": 15960000,
+      "KELAS II": 13980000,
+      "ODC": 12030000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "17940000",
+      "SUITE": "17940000",
+      "EKSEKUTIF VIP": "17940000",
+      "JUNIOR EKSEKUTIF": "17940000",
+      "R. KHUSUS": "15960000",
+      "KELAS II": "13980000",
+      "ODC": "12030000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 87,
+    "sheet": "TARIF PBO BEDAH SARAF",
+    "section": "TARIF PBO BEDAH SARAF",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi ( 30% dari Dokter Operator ) - Khusus 2",
+    "prices": {
+      "PRESIDENT SUITE": 19920000,
+      "SUITE": 19920000,
+      "EKSEKUTIF VIP": 19920000,
+      "JUNIOR EKSEKUTIF": 19920000,
+      "R. KHUSUS": 17940000,
+      "KELAS II": 15960000,
+      "ODC": 13980000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "19920000",
+      "SUITE": "19920000",
+      "EKSEKUTIF VIP": "19920000",
+      "JUNIOR EKSEKUTIF": "19920000",
+      "R. KHUSUS": "17940000",
+      "KELAS II": "15960000",
+      "ODC": "13980000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 87,
+    "sheet": "TARIF PBO BEDAH SARAF",
+    "section": "TARIF PBO BEDAH SARAF",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi ( 30% dari Dokter Operator ) - Khusus 3",
+    "prices": {
+      "PRESIDENT SUITE": 21870000,
+      "SUITE": 21870000,
+      "EKSEKUTIF VIP": 21870000,
+      "JUNIOR EKSEKUTIF": 21870000,
+      "R. KHUSUS": 19920000,
+      "KELAS II": 17940000,
+      "ODC": 15960000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "21870000",
+      "SUITE": "21870000",
+      "EKSEKUTIF VIP": "21870000",
+      "JUNIOR EKSEKUTIF": "21870000",
+      "R. KHUSUS": "19920000",
+      "KELAS II": "17940000",
+      "ODC": "15960000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 87,
+    "sheet": "TARIF PBO BEDAH SARAF",
+    "section": "TARIF PBO BEDAH SARAF",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Asisten Operator",
+    "prices": {
+      "PRESIDENT SUITE": null,
+      "SUITE": null,
+      "EKSEKUTIF VIP": null,
+      "JUNIOR EKSEKUTIF": null,
+      "R. KHUSUS": null,
+      "KELAS II": null,
+      "ODC": null
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "30% Dari Dokter Operator",
+      "SUITE": "30% Dari Dokter Operator",
+      "EKSEKUTIF VIP": "30% Dari Dokter Operator",
+      "JUNIOR EKSEKUTIF": "30% Dari Dokter Operator",
+      "R. KHUSUS": "30% Dari Dokter Operator",
+      "KELAS II": "30% Dari Dokter Operator",
+      "ODC": "30% Dari Dokter Operator"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 87,
+    "sheet": "TARIF PBO BEDAH SARAF",
+    "section": "TARIF PBO BEDAH SARAF",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Anestesi",
+    "prices": {
+      "PRESIDENT SUITE": null,
+      "SUITE": null,
+      "EKSEKUTIF VIP": null,
+      "JUNIOR EKSEKUTIF": null,
+      "R. KHUSUS": null,
+      "KELAS II": null,
+      "ODC": null
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "40 % Dari Dokter Operator",
+      "SUITE": "40 % Dari Dokter Operator",
+      "EKSEKUTIF VIP": "40 % Dari Dokter Operator",
+      "JUNIOR EKSEKUTIF": "40 % Dari Dokter Operator",
+      "R. KHUSUS": "35 % Dari Dokter Operator",
+      "KELAS II": "35 % Dari Dokter Operator",
+      "ODC": "30 % Dari Dokter Operator"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 87,
+    "sheet": "TARIF PBO BEDAH SARAF",
+    "section": "TARIF PBO BEDAH SARAF",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Anestesi - Dokter Anastesi < 1 thn dan > 70 thn",
+    "prices": {
+      "PRESIDENT SUITE": null,
+      "SUITE": null,
+      "EKSEKUTIF VIP": null,
+      "JUNIOR EKSEKUTIF": null,
+      "R. KHUSUS": null,
+      "KELAS II": null,
+      "ODC": null
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "50 % Dari Dokter Operator",
+      "SUITE": "50 % Dari Dokter Operator",
+      "EKSEKUTIF VIP": "50 % Dari Dokter Operator",
+      "JUNIOR EKSEKUTIF": "50 % Dari Dokter Operator",
+      "R. KHUSUS": "50 % Dari Dokter Operator",
+      "KELAS II": "50 % Dari Dokter Operator",
+      "ODC": "50 % Dari Dokter Operator"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
     "page": 88,
     "sheet": "GOL BEDAH SARAF",
     "section": "PENGGOLONGAN OPERASI",
@@ -145415,6 +148132,586 @@
     "raw_price_text": {},
     "remarks": "",
     "golongan": "KHUSUS 3"
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 89,
+    "sheet": "TARIF PBO BEDAH THORAX",
+    "section": "TARIF PBO BEDAH THORAX",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Kecil",
+    "prices": {
+      "PRESIDENT SUITE": 12700000,
+      "SUITE": 12700000,
+      "EKSEKUTIF VIP": 11300000,
+      "JUNIOR EKSEKUTIF": 11300000,
+      "R. KHUSUS": 9000000,
+      "KELAS II": 7200000,
+      "ODC": 5400000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "12700000",
+      "SUITE": "12700000",
+      "EKSEKUTIF VIP": "11300000",
+      "JUNIOR EKSEKUTIF": "11300000",
+      "R. KHUSUS": "9000000",
+      "KELAS II": "7200000",
+      "ODC": "5400000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 89,
+    "sheet": "TARIF PBO BEDAH THORAX",
+    "section": "TARIF PBO BEDAH THORAX",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Sedang 1",
+    "prices": {
+      "PRESIDENT SUITE": 22700000,
+      "SUITE": 22700000,
+      "EKSEKUTIF VIP": 18800000,
+      "JUNIOR EKSEKUTIF": 18800000,
+      "R. KHUSUS": 14900000,
+      "KELAS II": 12300000,
+      "ODC": 9100000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "22700000",
+      "SUITE": "22700000",
+      "EKSEKUTIF VIP": "18800000",
+      "JUNIOR EKSEKUTIF": "18800000",
+      "R. KHUSUS": "14900000",
+      "KELAS II": "12300000",
+      "ODC": "9100000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 89,
+    "sheet": "TARIF PBO BEDAH THORAX",
+    "section": "TARIF PBO BEDAH THORAX",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Besar 1",
+    "prices": {
+      "PRESIDENT SUITE": 39300000,
+      "SUITE": 39300000,
+      "EKSEKUTIF VIP": 33500000,
+      "JUNIOR EKSEKUTIF": 33500000,
+      "R. KHUSUS": 27600000,
+      "KELAS II": 22600000,
+      "ODC": 17000000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "39300000",
+      "SUITE": "39300000",
+      "EKSEKUTIF VIP": "33500000",
+      "JUNIOR EKSEKUTIF": "33500000",
+      "R. KHUSUS": "27600000",
+      "KELAS II": "22600000",
+      "ODC": "17000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 89,
+    "sheet": "TARIF PBO BEDAH THORAX",
+    "section": "TARIF PBO BEDAH THORAX",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Besar 2",
+    "prices": {
+      "PRESIDENT SUITE": 47500000,
+      "SUITE": 47500000,
+      "EKSEKUTIF VIP": 40500000,
+      "JUNIOR EKSEKUTIF": 40500000,
+      "R. KHUSUS": 32800000,
+      "KELAS II": 24700000,
+      "ODC": 19700000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "47500000",
+      "SUITE": "47500000",
+      "EKSEKUTIF VIP": "40500000",
+      "JUNIOR EKSEKUTIF": "40500000",
+      "R. KHUSUS": "32800000",
+      "KELAS II": "24700000",
+      "ODC": "19700000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 89,
+    "sheet": "TARIF PBO BEDAH THORAX",
+    "section": "TARIF PBO BEDAH THORAX",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Khusus 1",
+    "prices": {
+      "PRESIDENT SUITE": 47200000,
+      "SUITE": 47200000,
+      "EKSEKUTIF VIP": 41400000,
+      "JUNIOR EKSEKUTIF": 41400000,
+      "R. KHUSUS": 34200000,
+      "KELAS II": 28700000,
+      "ODC": 23700000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "47200000",
+      "SUITE": "47200000",
+      "EKSEKUTIF VIP": "41400000",
+      "JUNIOR EKSEKUTIF": "41400000",
+      "R. KHUSUS": "34200000",
+      "KELAS II": "28700000",
+      "ODC": "23700000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 89,
+    "sheet": "TARIF PBO BEDAH THORAX",
+    "section": "TARIF PBO BEDAH THORAX",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Khusus 2",
+    "prices": {
+      "PRESIDENT SUITE": 58200000,
+      "SUITE": 58200000,
+      "EKSEKUTIF VIP": 52900000,
+      "JUNIOR EKSEKUTIF": 52900000,
+      "R. KHUSUS": 45600000,
+      "KELAS II": 39600000,
+      "ODC": 33900000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "58200000",
+      "SUITE": "58200000",
+      "EKSEKUTIF VIP": "52900000",
+      "JUNIOR EKSEKUTIF": "52900000",
+      "R. KHUSUS": "45600000",
+      "KELAS II": "39600000",
+      "ODC": "33900000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 89,
+    "sheet": "TARIF PBO BEDAH THORAX",
+    "section": "TARIF PBO BEDAH THORAX",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Operator - Khusus 3",
+    "prices": {
+      "PRESIDENT SUITE": 92400000,
+      "SUITE": 92400000,
+      "EKSEKUTIF VIP": 81700000,
+      "JUNIOR EKSEKUTIF": 81700000,
+      "R. KHUSUS": 72100000,
+      "KELAS II": 61100000,
+      "ODC": 54000000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "92400000",
+      "SUITE": "92400000",
+      "EKSEKUTIF VIP": "81700000",
+      "JUNIOR EKSEKUTIF": "81700000",
+      "R. KHUSUS": "72100000",
+      "KELAS II": "61100000",
+      "ODC": "54000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 89,
+    "sheet": "TARIF PBO BEDAH THORAX",
+    "section": "TARIF PBO BEDAH THORAX",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi - Kecil",
+    "prices": {
+      "PRESIDENT SUITE": 6400000,
+      "SUITE": 6400000,
+      "EKSEKUTIF VIP": 5700000,
+      "JUNIOR EKSEKUTIF": 5700000,
+      "R. KHUSUS": 4900000,
+      "KELAS II": 3500000,
+      "ODC": 2600000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "6400000",
+      "SUITE": "6400000",
+      "EKSEKUTIF VIP": "5700000",
+      "JUNIOR EKSEKUTIF": "5700000",
+      "R. KHUSUS": "4900000",
+      "KELAS II": "3500000",
+      "ODC": "2600000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 89,
+    "sheet": "TARIF PBO BEDAH THORAX",
+    "section": "TARIF PBO BEDAH THORAX",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi - Sedang 1",
+    "prices": {
+      "PRESIDENT SUITE": 9000000,
+      "SUITE": 9000000,
+      "EKSEKUTIF VIP": 7300000,
+      "JUNIOR EKSEKUTIF": 7300000,
+      "R. KHUSUS": 6200000,
+      "KELAS II": 5100000,
+      "ODC": 4000000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "9000000",
+      "SUITE": "9000000",
+      "EKSEKUTIF VIP": "7300000",
+      "JUNIOR EKSEKUTIF": "7300000",
+      "R. KHUSUS": "6200000",
+      "KELAS II": "5100000",
+      "ODC": "4000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 89,
+    "sheet": "TARIF PBO BEDAH THORAX",
+    "section": "TARIF PBO BEDAH THORAX",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi - Besar 1",
+    "prices": {
+      "PRESIDENT SUITE": 15400000,
+      "SUITE": 15400000,
+      "EKSEKUTIF VIP": 13100000,
+      "JUNIOR EKSEKUTIF": 13100000,
+      "R. KHUSUS": 11500000,
+      "KELAS II": 9900000,
+      "ODC": 8300000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "15400000",
+      "SUITE": "15400000",
+      "EKSEKUTIF VIP": "13100000",
+      "JUNIOR EKSEKUTIF": "13100000",
+      "R. KHUSUS": "11500000",
+      "KELAS II": "9900000",
+      "ODC": "8300000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 89,
+    "sheet": "TARIF PBO BEDAH THORAX",
+    "section": "TARIF PBO BEDAH THORAX",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi - Besar 2",
+    "prices": {
+      "PRESIDENT SUITE": 18600000,
+      "SUITE": 18600000,
+      "EKSEKUTIF VIP": 15900000,
+      "JUNIOR EKSEKUTIF": 15900000,
+      "R. KHUSUS": 13400000,
+      "KELAS II": 11500000,
+      "ODC": 9600000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "18600000",
+      "SUITE": "18600000",
+      "EKSEKUTIF VIP": "15900000",
+      "JUNIOR EKSEKUTIF": "15900000",
+      "R. KHUSUS": "13400000",
+      "KELAS II": "11500000",
+      "ODC": "9600000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 89,
+    "sheet": "TARIF PBO BEDAH THORAX",
+    "section": "TARIF PBO BEDAH THORAX",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi - Khusus 1",
+    "prices": {
+      "PRESIDENT SUITE": 21900000,
+      "SUITE": 21900000,
+      "EKSEKUTIF VIP": 18600000,
+      "JUNIOR EKSEKUTIF": 18600000,
+      "R. KHUSUS": 15400000,
+      "KELAS II": 13100000,
+      "ODC": 11000000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "21900000",
+      "SUITE": "21900000",
+      "EKSEKUTIF VIP": "18600000",
+      "JUNIOR EKSEKUTIF": "18600000",
+      "R. KHUSUS": "15400000",
+      "KELAS II": "13100000",
+      "ODC": "11000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 89,
+    "sheet": "TARIF PBO BEDAH THORAX",
+    "section": "TARIF PBO BEDAH THORAX",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi - Khusus 2",
+    "prices": {
+      "PRESIDENT SUITE": 33100000,
+      "SUITE": 33100000,
+      "EKSEKUTIF VIP": 27600000,
+      "JUNIOR EKSEKUTIF": 27600000,
+      "R. KHUSUS": 24800000,
+      "KELAS II": 19400000,
+      "ODC": 16600000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "33100000",
+      "SUITE": "33100000",
+      "EKSEKUTIF VIP": "27600000",
+      "JUNIOR EKSEKUTIF": "27600000",
+      "R. KHUSUS": "24800000",
+      "KELAS II": "19400000",
+      "ODC": "16600000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 89,
+    "sheet": "TARIF PBO BEDAH THORAX",
+    "section": "TARIF PBO BEDAH THORAX",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Kamar Operasi - Khusus 3",
+    "prices": {
+      "PRESIDENT SUITE": 37000000,
+      "SUITE": 37000000,
+      "EKSEKUTIF VIP": 30900000,
+      "JUNIOR EKSEKUTIF": 30900000,
+      "R. KHUSUS": 27400000,
+      "KELAS II": 24000000,
+      "ODC": 20600000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "37000000",
+      "SUITE": "37000000",
+      "EKSEKUTIF VIP": "30900000",
+      "JUNIOR EKSEKUTIF": "30900000",
+      "R. KHUSUS": "27400000",
+      "KELAS II": "24000000",
+      "ODC": "20600000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 89,
+    "sheet": "TARIF PBO BEDAH THORAX",
+    "section": "TARIF PBO BEDAH THORAX",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Asisten Operator",
+    "prices": {
+      "PRESIDENT SUITE": null,
+      "SUITE": null,
+      "EKSEKUTIF VIP": null,
+      "JUNIOR EKSEKUTIF": null,
+      "R. KHUSUS": null,
+      "KELAS II": null,
+      "ODC": null
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "20% Dari Dokter Operator",
+      "SUITE": "20% Dari Dokter Operator",
+      "EKSEKUTIF VIP": "20% Dari Dokter Operator",
+      "JUNIOR EKSEKUTIF": "20% Dari Dokter Operator",
+      "R. KHUSUS": "20% Dari Dokter Operator",
+      "KELAS II": "20% Dari Dokter Operator",
+      "ODC": "20% Dari Dokter Operator"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 89,
+    "sheet": "TARIF PBO BEDAH THORAX",
+    "section": "TARIF PBO BEDAH THORAX",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Asisten Operator - Perawat Bedah",
+    "prices": {
+      "PRESIDENT SUITE": 6500000,
+      "SUITE": 6500000,
+      "EKSEKUTIF VIP": 6500000,
+      "JUNIOR EKSEKUTIF": 6500000,
+      "R. KHUSUS": 6500000,
+      "KELAS II": 6500000,
+      "ODC": 6500000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "6500000",
+      "SUITE": "6500000",
+      "EKSEKUTIF VIP": "6500000",
+      "JUNIOR EKSEKUTIF": "6500000",
+      "R. KHUSUS": "6500000",
+      "KELAS II": "6500000",
+      "ODC": "6500000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 89,
+    "sheet": "TARIF PBO BEDAH THORAX",
+    "section": "TARIF PBO BEDAH THORAX",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Asisten Operator - Perfusionis",
+    "prices": {
+      "PRESIDENT SUITE": 6500000,
+      "SUITE": 6500000,
+      "EKSEKUTIF VIP": 6500000,
+      "JUNIOR EKSEKUTIF": 6500000,
+      "R. KHUSUS": 6500000,
+      "KELAS II": 6500000,
+      "ODC": 6500000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "6500000",
+      "SUITE": "6500000",
+      "EKSEKUTIF VIP": "6500000",
+      "JUNIOR EKSEKUTIF": "6500000",
+      "R. KHUSUS": "6500000",
+      "KELAS II": "6500000",
+      "ODC": "6500000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 89,
+    "sheet": "TARIF PBO BEDAH THORAX",
+    "section": "TARIF PBO BEDAH THORAX",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Asisten Operator - Penata Anestesi",
+    "prices": {
+      "PRESIDENT SUITE": 3300000,
+      "SUITE": 3300000,
+      "EKSEKUTIF VIP": 3300000,
+      "JUNIOR EKSEKUTIF": 3300000,
+      "R. KHUSUS": 3300000,
+      "KELAS II": 3300000,
+      "ODC": 3300000
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "3300000",
+      "SUITE": "3300000",
+      "EKSEKUTIF VIP": "3300000",
+      "JUNIOR EKSEKUTIF": "3300000",
+      "R. KHUSUS": "3300000",
+      "KELAS II": "3300000",
+      "ODC": "3300000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 89,
+    "sheet": "TARIF PBO BEDAH THORAX",
+    "section": "TARIF PBO BEDAH THORAX",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Anestesi",
+    "prices": {
+      "PRESIDENT SUITE": null,
+      "SUITE": null,
+      "EKSEKUTIF VIP": null,
+      "JUNIOR EKSEKUTIF": null,
+      "R. KHUSUS": null,
+      "KELAS II": null,
+      "ODC": null
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "40 % Dari Dokter Operator",
+      "SUITE": "40 % Dari Dokter Operator",
+      "EKSEKUTIF VIP": "40 % Dari Dokter Operator",
+      "JUNIOR EKSEKUTIF": "40 % Dari Dokter Operator",
+      "R. KHUSUS": "35 % Dari Dokter Operator",
+      "KELAS II": "35 % Dari Dokter Operator",
+      "ODC": "30 % Dari Dokter Operator"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Bekasi Timur",
+    "file": "Buku Tarif Mitra Keluarga Bekasi Timur 2027.xlsx",
+    "page": 89,
+    "sheet": "TARIF PBO BEDAH THORAX",
+    "section": "TARIF PBO BEDAH THORAX",
+    "sales_item_type": "",
+    "item_code": "",
+    "item_name": "Dokter Anestesi - Dokter Anastesi < 1 thn dan > 70 thn",
+    "prices": {
+      "PRESIDENT SUITE": null,
+      "SUITE": null,
+      "EKSEKUTIF VIP": null,
+      "JUNIOR EKSEKUTIF": null,
+      "R. KHUSUS": null,
+      "KELAS II": null,
+      "ODC": null
+    },
+    "raw_price_text": {
+      "PRESIDENT SUITE": "50 % Dari Dokter Operator",
+      "SUITE": "50 % Dari Dokter Operator",
+      "EKSEKUTIF VIP": "50 % Dari Dokter Operator",
+      "JUNIOR EKSEKUTIF": "50 % Dari Dokter Operator",
+      "R. KHUSUS": "50 % Dari Dokter Operator",
+      "KELAS II": "50 % Dari Dokter Operator",
+      "ODC": "50 % Dari Dokter Operator"
+    },
+    "remarks": ""
   },
   {
     "hospital": "Mitra Keluarga Bekasi Timur",

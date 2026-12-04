@@ -67160,14 +67160,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010001",
-    "item_name": "Aff Implant",
+    "item_name": "Aff Implant - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 762000,
-      "SEWA VK": 547000
+      "TARIF": 762000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "762000",
-      "SEWA VK": "547000"
+      "TARIF": "762000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 54,
+    "sheet": "52. TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010001",
+    "item_name": "Aff Implant - SEWA VK",
+    "prices": {
+      "TARIF": 547000
+    },
+    "raw_price_text": {
+      "TARIF": "547000"
     },
     "remarks": ""
   },
@@ -67179,14 +67194,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010002",
-    "item_name": "Eksisi Papiloma",
+    "item_name": "Eksisi Papiloma - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 1409000,
-      "SEWA VK": 1043000
+      "TARIF": 1409000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "1409000",
-      "SEWA VK": "1043000"
+      "TARIF": "1409000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 54,
+    "sheet": "52. TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010002",
+    "item_name": "Eksisi Papiloma - SEWA VK",
+    "prices": {
+      "TARIF": 1043000
+    },
+    "raw_price_text": {
+      "TARIF": "1043000"
     },
     "remarks": ""
   },
@@ -67198,14 +67228,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010003",
-    "item_name": "Ekstirpasi Polip Serviks",
+    "item_name": "Ekstirpasi Polip Serviks - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 916000,
-      "SEWA VK": 691000
+      "TARIF": 916000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "916000",
-      "SEWA VK": "691000"
+      "TARIF": "916000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 54,
+    "sheet": "52. TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010003",
+    "item_name": "Ekstirpasi Polip Serviks - SEWA VK",
+    "prices": {
+      "TARIF": 691000
+    },
+    "raw_price_text": {
+      "TARIF": "691000"
     },
     "remarks": ""
   },
@@ -67217,14 +67262,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010004",
-    "item_name": "Ekstraksi dan Pasang IUD",
+    "item_name": "Ekstraksi dan Pasang IUD - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 1044000,
-      "SEWA VK": 770000
+      "TARIF": 1044000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "1044000",
-      "SEWA VK": "770000"
+      "TARIF": "1044000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 54,
+    "sheet": "52. TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010004",
+    "item_name": "Ekstraksi dan Pasang IUD - SEWA VK",
+    "prices": {
+      "TARIF": 770000
+    },
+    "raw_price_text": {
+      "TARIF": "770000"
     },
     "remarks": ""
   },
@@ -67236,14 +67296,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010005",
-    "item_name": "Ekstraksi IUD",
+    "item_name": "Ekstraksi IUD - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 649000,
-      "SEWA VK": 496000
+      "TARIF": 649000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "649000",
-      "SEWA VK": "496000"
+      "TARIF": "649000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 54,
+    "sheet": "52. TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010005",
+    "item_name": "Ekstraksi IUD - SEWA VK",
+    "prices": {
+      "TARIF": 496000
+    },
+    "raw_price_text": {
+      "TARIF": "496000"
     },
     "remarks": ""
   },
@@ -67255,14 +67330,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010006",
-    "item_name": "Hecting Laserasi Ringan",
+    "item_name": "Hecting Laserasi Ringan - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 1479000,
-      "SEWA VK": 1095000
+      "TARIF": 1479000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "1479000",
-      "SEWA VK": "1095000"
+      "TARIF": "1479000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 54,
+    "sheet": "52. TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010006",
+    "item_name": "Hecting Laserasi Ringan - SEWA VK",
+    "prices": {
+      "TARIF": 1095000
+    },
+    "raw_price_text": {
+      "TARIF": "1095000"
     },
     "remarks": ""
   },
@@ -67274,14 +67364,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010007",
-    "item_name": "Hecting Robekan Serviks/ Forniks",
+    "item_name": "Hecting Robekan Serviks/ Forniks - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 1479000,
-      "SEWA VK": 1095000
+      "TARIF": 1479000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "1479000",
-      "SEWA VK": "1095000"
+      "TARIF": "1479000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 54,
+    "sheet": "52. TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010007",
+    "item_name": "Hecting Robekan Serviks/ Forniks - SEWA VK",
+    "prices": {
+      "TARIF": 1095000
+    },
+    "raw_price_text": {
+      "TARIF": "1095000"
     },
     "remarks": ""
   },
@@ -67293,14 +67398,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010008",
-    "item_name": "Hidrotubasi/ Chromotubasi",
+    "item_name": "Hidrotubasi/ Chromotubasi - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 1479000,
-      "SEWA VK": 1095000
+      "TARIF": 1479000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "1479000",
-      "SEWA VK": "1095000"
+      "TARIF": "1479000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 54,
+    "sheet": "52. TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010008",
+    "item_name": "Hidrotubasi/ Chromotubasi - SEWA VK",
+    "prices": {
+      "TARIF": 1095000
+    },
+    "raw_price_text": {
+      "TARIF": "1095000"
     },
     "remarks": ""
   },
@@ -67312,14 +67432,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010009",
-    "item_name": "Himenektomi",
+    "item_name": "Himenektomi - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 1844000,
-      "SEWA VK": 1382000
+      "TARIF": 1844000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "1844000",
-      "SEWA VK": "1382000"
+      "TARIF": "1844000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 54,
+    "sheet": "52. TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010009",
+    "item_name": "Himenektomi - SEWA VK",
+    "prices": {
+      "TARIF": 1382000
+    },
+    "raw_price_text": {
+      "TARIF": "1382000"
     },
     "remarks": ""
   },
@@ -67331,14 +67466,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010010",
-    "item_name": "Kauterisasi Kondiloma Akuminata",
+    "item_name": "Kauterisasi Kondiloma Akuminata - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 1479000,
-      "SEWA VK": 1095000
+      "TARIF": 1479000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "1479000",
-      "SEWA VK": "1095000"
+      "TARIF": "1479000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 54,
+    "sheet": "52. TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010010",
+    "item_name": "Kauterisasi Kondiloma Akuminata - SEWA VK",
+    "prices": {
+      "TARIF": 1095000
+    },
+    "raw_price_text": {
+      "TARIF": "1095000"
     },
     "remarks": ""
   },
@@ -67350,14 +67500,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010011",
-    "item_name": "Kuretase",
+    "item_name": "Kuretase - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 2055000,
-      "SEWA VK": 1526000
+      "TARIF": 2055000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "2055000",
-      "SEWA VK": "1526000"
+      "TARIF": "2055000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 54,
+    "sheet": "52. TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010011",
+    "item_name": "Kuretase - SEWA VK",
+    "prices": {
+      "TARIF": 1526000
+    },
+    "raw_price_text": {
+      "TARIF": "1526000"
     },
     "remarks": ""
   },
@@ -67369,14 +67534,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010012",
-    "item_name": "Manual Plasenta",
+    "item_name": "Manual Plasenta - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 1479000,
-      "SEWA VK": 1095000
+      "TARIF": 1479000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "1479000",
-      "SEWA VK": "1095000"
+      "TARIF": "1479000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 54,
+    "sheet": "52. TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010012",
+    "item_name": "Manual Plasenta - SEWA VK",
+    "prices": {
+      "TARIF": 1095000
+    },
+    "raw_price_text": {
+      "TARIF": "1095000"
     },
     "remarks": ""
   },
@@ -67388,14 +67568,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010013",
-    "item_name": "Pasang dan Aff Implant",
+    "item_name": "Pasang dan Aff Implant - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 762000,
-      "SEWA VK": 547000
+      "TARIF": 762000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "762000",
-      "SEWA VK": "547000"
+      "TARIF": "762000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 54,
+    "sheet": "52. TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010013",
+    "item_name": "Pasang dan Aff Implant - SEWA VK",
+    "prices": {
+      "TARIF": 547000
+    },
+    "raw_price_text": {
+      "TARIF": "547000"
     },
     "remarks": ""
   },
@@ -67407,14 +67602,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010014",
-    "item_name": "Pasang dan Aff IUD Bersama Tindakan Lain",
+    "item_name": "Pasang dan Aff IUD Bersama Tindakan Lain - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 1844000,
-      "SEWA VK": 1382000
+      "TARIF": 1844000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "1844000",
-      "SEWA VK": "1382000"
+      "TARIF": "1844000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 54,
+    "sheet": "52. TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010014",
+    "item_name": "Pasang dan Aff IUD Bersama Tindakan Lain - SEWA VK",
+    "prices": {
+      "TARIF": 1382000
+    },
+    "raw_price_text": {
+      "TARIF": "1382000"
     },
     "remarks": ""
   },
@@ -67426,14 +67636,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010015",
-    "item_name": "Pasang Implant",
+    "item_name": "Pasang Implant - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 762000,
-      "SEWA VK": 547000
+      "TARIF": 762000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "762000",
-      "SEWA VK": "547000"
+      "TARIF": "762000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 54,
+    "sheet": "52. TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010015",
+    "item_name": "Pasang Implant - SEWA VK",
+    "prices": {
+      "TARIF": 547000
+    },
+    "raw_price_text": {
+      "TARIF": "547000"
     },
     "remarks": ""
   },
@@ -67445,14 +67670,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010016",
-    "item_name": "Pasang IUD",
+    "item_name": "Pasang IUD - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 649000,
-      "SEWA VK": 496000
+      "TARIF": 649000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "649000",
-      "SEWA VK": "496000"
+      "TARIF": "649000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 54,
+    "sheet": "52. TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010016",
+    "item_name": "Pasang IUD - SEWA VK",
+    "prices": {
+      "TARIF": 496000
+    },
+    "raw_price_text": {
+      "TARIF": "496000"
     },
     "remarks": ""
   },
@@ -67464,14 +67704,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010017",
-    "item_name": "Pungsi Kavum Douglasi",
+    "item_name": "Pungsi Kavum Douglasi - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 1479000,
-      "SEWA VK": 1095000
+      "TARIF": 1479000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "1479000",
-      "SEWA VK": "1095000"
+      "TARIF": "1479000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 54,
+    "sheet": "52. TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010017",
+    "item_name": "Pungsi Kavum Douglasi - SEWA VK",
+    "prices": {
+      "TARIF": 1095000
+    },
+    "raw_price_text": {
+      "TARIF": "1095000"
     },
     "remarks": ""
   },
@@ -67483,14 +67738,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010018",
-    "item_name": "Repair Laserasi Persalinan",
+    "item_name": "Repair Laserasi Persalinan - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 2646000,
-      "SEWA VK": 1955000
+      "TARIF": 2646000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "2646000",
-      "SEWA VK": "1955000"
+      "TARIF": "2646000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 54,
+    "sheet": "52. TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010018",
+    "item_name": "Repair Laserasi Persalinan - SEWA VK",
+    "prices": {
+      "TARIF": 1955000
+    },
+    "raw_price_text": {
+      "TARIF": "1955000"
     },
     "remarks": ""
   },
@@ -67502,14 +67772,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010019",
-    "item_name": "Induksi Persalinan",
+    "item_name": "Induksi Persalinan - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 972000,
-      "SEWA VK": 730000
+      "TARIF": 972000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "972000",
-      "SEWA VK": "730000"
+      "TARIF": "972000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 54,
+    "sheet": "52. TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010019",
+    "item_name": "Induksi Persalinan - SEWA VK",
+    "prices": {
+      "TARIF": 730000
+    },
+    "raw_price_text": {
+      "TARIF": "730000"
     },
     "remarks": ""
   },
@@ -67521,14 +67806,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010024",
-    "item_name": "Insisi Kista Bartholini",
+    "item_name": "Insisi Kista Bartholini - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 1844000,
-      "SEWA VK": 1382000
+      "TARIF": 1844000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "1844000",
-      "SEWA VK": "1382000"
+      "TARIF": "1844000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 54,
+    "sheet": "52. TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010024",
+    "item_name": "Insisi Kista Bartholini - SEWA VK",
+    "prices": {
+      "TARIF": 1382000
+    },
+    "raw_price_text": {
+      "TARIF": "1382000"
     },
     "remarks": ""
   },
@@ -67540,14 +67840,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010036",
-    "item_name": "Laminaria",
+    "item_name": "Laminaria - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 1009000,
-      "SEWA VK": 503000
+      "TARIF": 1009000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "1009000",
-      "SEWA VK": "503000"
+      "TARIF": "1009000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 54,
+    "sheet": "52. TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010036",
+    "item_name": "Laminaria - SEWA VK",
+    "prices": {
+      "TARIF": 503000
+    },
+    "raw_price_text": {
+      "TARIF": "503000"
     },
     "remarks": ""
   },
@@ -67559,14 +67874,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010046",
-    "item_name": "Mikrokuret/ Biopsi Endometrium",
+    "item_name": "Mikrokuret/ Biopsi Endometrium - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 1479000,
-      "SEWA VK": 1095000
+      "TARIF": 1479000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "1479000",
-      "SEWA VK": "1095000"
+      "TARIF": "1479000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 54,
+    "sheet": "52. TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010046",
+    "item_name": "Mikrokuret/ Biopsi Endometrium - SEWA VK",
+    "prices": {
+      "TARIF": 1095000
+    },
+    "raw_price_text": {
+      "TARIF": "1095000"
     },
     "remarks": ""
   },
@@ -67578,14 +67908,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010048",
-    "item_name": "Pasang Kondom Kateter Intrauterin",
+    "item_name": "Pasang Kondom Kateter Intrauterin - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 523000,
-      "SEWA VK": 399000
+      "TARIF": 523000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "523000",
-      "SEWA VK": "399000"
+      "TARIF": "523000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 54,
+    "sheet": "52. TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010048",
+    "item_name": "Pasang Kondom Kateter Intrauterin - SEWA VK",
+    "prices": {
+      "TARIF": 399000
+    },
+    "raw_price_text": {
+      "TARIF": "399000"
     },
     "remarks": ""
   },
@@ -67597,14 +67942,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010049",
-    "item_name": "Pasang Folley Kateter Instrauterin",
+    "item_name": "Pasang Folley Kateter Instrauterin - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 523000,
-      "SEWA VK": 399000
+      "TARIF": 523000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "523000",
-      "SEWA VK": "399000"
+      "TARIF": "523000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 54,
+    "sheet": "52. TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010049",
+    "item_name": "Pasang Folley Kateter Instrauterin - SEWA VK",
+    "prices": {
+      "TARIF": 399000
+    },
+    "raw_price_text": {
+      "TARIF": "399000"
     },
     "remarks": ""
   },
@@ -67616,14 +67976,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010045",
-    "item_name": "Amnio Infusion",
+    "item_name": "Amnio Infusion - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 2946000,
-      "SEWA VK": 2209000
+      "TARIF": 2946000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "2946000",
-      "SEWA VK": "2209000"
+      "TARIF": "2946000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 54,
+    "sheet": "52. TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010045",
+    "item_name": "Amnio Infusion - SEWA VK",
+    "prices": {
+      "TARIF": 2209000
+    },
+    "raw_price_text": {
+      "TARIF": "2209000"
     },
     "remarks": ""
   },
@@ -67635,14 +68010,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010052",
-    "item_name": "Evaluasi Vagina",
+    "item_name": "Evaluasi Vagina - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 2646000,
-      "SEWA VK": 1955000
+      "TARIF": 2646000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "2646000",
-      "SEWA VK": "1955000"
+      "TARIF": "2646000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 54,
+    "sheet": "52. TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010052",
+    "item_name": "Evaluasi Vagina - SEWA VK",
+    "prices": {
+      "TARIF": 1955000
+    },
+    "raw_price_text": {
+      "TARIF": "1955000"
     },
     "remarks": ""
   },
@@ -67654,14 +68044,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF010053",
-    "item_name": "Pasang DC dalam Narkose",
+    "item_name": "Pasang DC dalam Narkose - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": 762000,
-      "SEWA VK": 547000
+      "TARIF": 762000
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "762000",
-      "SEWA VK": "547000"
+      "TARIF": "762000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 54,
+    "sheet": "52. TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF010053",
+    "item_name": "Pasang DC dalam Narkose - SEWA VK",
+    "prices": {
+      "TARIF": 547000
+    },
+    "raw_price_text": {
+      "TARIF": "547000"
     },
     "remarks": ""
   },
@@ -67673,14 +68078,29 @@
     "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
     "sales_item_type": "Tindakan Obsgyn di VK",
     "item_code": "KMBF990003",
-    "item_name": "Dokter Anestesi",
+    "item_name": "Dokter Anestesi - DOKTER OBSGYN",
     "prices": {
-      "DOKTER OBSGYN": null,
-      "SEWA VK": null
+      "TARIF": null
     },
     "raw_price_text": {
-      "DOKTER OBSGYN": "35% DARI JASA DR.OBSGYN",
-      "SEWA VK": "35% DARI JASA DR.OBSGYN"
+      "TARIF": "35% DARI JASA DR.OBSGYN"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 54,
+    "sheet": "52. TIND KEBIDANAN",
+    "section": "TARIF TINDAKAN KEBIDANAN DI KAMAR BERSALIN",
+    "sales_item_type": "Tindakan Obsgyn di VK",
+    "item_code": "KMBF990003",
+    "item_name": "Dokter Anestesi - SEWA VK",
+    "prices": {
+      "TARIF": null
+    },
+    "raw_price_text": {
+      "TARIF": "35% DARI JASA DR.OBSGYN"
     },
     "remarks": ""
   },
@@ -82267,16 +82687,46 @@
     "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
     "sales_item_type": "",
     "item_code": "BPLD020001",
-    "item_name": "Abdominoplasti",
+    "item_name": "Abdominoplasti - KAMAR OPERASI",
     "prices": {
-      "KAMAR OPERASI": 10976000,
-      "DOKTER OPERATOR": 33885000,
-      "DOKTER ANESTESI": 11861000
+      "TARIF": 10976000
     },
     "raw_price_text": {
-      "KAMAR OPERASI": "10976000",
-      "DOKTER OPERATOR": "33885000",
-      "DOKTER ANESTESI": "11861000"
+      "TARIF": "10976000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020001",
+    "item_name": "Abdominoplasti - DOKTER OPERATOR",
+    "prices": {
+      "TARIF": 33885000
+    },
+    "raw_price_text": {
+      "TARIF": "33885000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020001",
+    "item_name": "Abdominoplasti - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 11861000
+    },
+    "raw_price_text": {
+      "TARIF": "11861000"
     },
     "remarks": ""
   },
@@ -82288,16 +82738,46 @@
     "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
     "sales_item_type": "",
     "item_code": "BPLD020002",
-    "item_name": "Augmentasi Dagu dengan Implant",
+    "item_name": "Augmentasi Dagu dengan Implant - KAMAR OPERASI",
     "prices": {
-      "KAMAR OPERASI": 7869000,
-      "DOKTER OPERATOR": 24302000,
-      "DOKTER ANESTESI": 8506000
+      "TARIF": 7869000
     },
     "raw_price_text": {
-      "KAMAR OPERASI": "7869000",
-      "DOKTER OPERATOR": "24302000",
-      "DOKTER ANESTESI": "8506000"
+      "TARIF": "7869000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020002",
+    "item_name": "Augmentasi Dagu dengan Implant - DOKTER OPERATOR",
+    "prices": {
+      "TARIF": 24302000
+    },
+    "raw_price_text": {
+      "TARIF": "24302000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020002",
+    "item_name": "Augmentasi Dagu dengan Implant - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 8506000
+    },
+    "raw_price_text": {
+      "TARIF": "8506000"
     },
     "remarks": ""
   },
@@ -82309,16 +82789,46 @@
     "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
     "sales_item_type": "",
     "item_code": "BPLD020003",
-    "item_name": "Augmentasi Hidung dengan implant",
+    "item_name": "Augmentasi Hidung dengan implant - KAMAR OPERASI",
     "prices": {
-      "KAMAR OPERASI": 8054000,
-      "DOKTER OPERATOR": 24946000,
-      "DOKTER ANESTESI": 8732000
+      "TARIF": 8054000
     },
     "raw_price_text": {
-      "KAMAR OPERASI": "8054000",
-      "DOKTER OPERATOR": "24946000",
-      "DOKTER ANESTESI": "8732000"
+      "TARIF": "8054000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020003",
+    "item_name": "Augmentasi Hidung dengan implant - DOKTER OPERATOR",
+    "prices": {
+      "TARIF": 24946000
+    },
+    "raw_price_text": {
+      "TARIF": "24946000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020003",
+    "item_name": "Augmentasi Hidung dengan implant - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 8732000
+    },
+    "raw_price_text": {
+      "TARIF": "8732000"
     },
     "remarks": ""
   },
@@ -82330,16 +82840,46 @@
     "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
     "sales_item_type": "",
     "item_code": "BPLD020004",
-    "item_name": "Augmentasi Hidung dengan Tulang Iga",
+    "item_name": "Augmentasi Hidung dengan Tulang Iga - KAMAR OPERASI",
     "prices": {
-      "KAMAR OPERASI": 9955000,
-      "DOKTER OPERATOR": 30793000,
-      "DOKTER ANESTESI": 10779000
+      "TARIF": 9955000
     },
     "raw_price_text": {
-      "KAMAR OPERASI": "9955000",
-      "DOKTER OPERATOR": "30793000",
-      "DOKTER ANESTESI": "10779000"
+      "TARIF": "9955000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020004",
+    "item_name": "Augmentasi Hidung dengan Tulang Iga - DOKTER OPERATOR",
+    "prices": {
+      "TARIF": 30793000
+    },
+    "raw_price_text": {
+      "TARIF": "30793000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020004",
+    "item_name": "Augmentasi Hidung dengan Tulang Iga - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 10779000
+    },
+    "raw_price_text": {
+      "TARIF": "10779000"
     },
     "remarks": ""
   },
@@ -82351,16 +82891,46 @@
     "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
     "sales_item_type": "",
     "item_code": "BPLD020005",
-    "item_name": "Augmentasi Payudara",
+    "item_name": "Augmentasi Payudara - KAMAR OPERASI",
     "prices": {
-      "KAMAR OPERASI": 3630000,
-      "DOKTER OPERATOR": 11229000,
-      "DOKTER ANESTESI": 3930000
+      "TARIF": 3630000
     },
     "raw_price_text": {
-      "KAMAR OPERASI": "3630000",
-      "DOKTER OPERATOR": "11229000",
-      "DOKTER ANESTESI": "3930000"
+      "TARIF": "3630000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020005",
+    "item_name": "Augmentasi Payudara - DOKTER OPERATOR",
+    "prices": {
+      "TARIF": 11229000
+    },
+    "raw_price_text": {
+      "TARIF": "11229000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020005",
+    "item_name": "Augmentasi Payudara - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 3930000
+    },
+    "raw_price_text": {
+      "TARIF": "3930000"
     },
     "remarks": ""
   },
@@ -82372,16 +82942,46 @@
     "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
     "sales_item_type": "",
     "item_code": "BPLD020006",
-    "item_name": "Blepharoplasty Atas/ Bawah",
+    "item_name": "Blepharoplasty Atas/ Bawah - KAMAR OPERASI",
     "prices": {
-      "KAMAR OPERASI": 7071000,
-      "DOKTER OPERATOR": 21825000,
-      "DOKTER ANESTESI": 7640000
+      "TARIF": 7071000
     },
     "raw_price_text": {
-      "KAMAR OPERASI": "7071000",
-      "DOKTER OPERATOR": "21825000",
-      "DOKTER ANESTESI": "7640000"
+      "TARIF": "7071000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020006",
+    "item_name": "Blepharoplasty Atas/ Bawah - DOKTER OPERATOR",
+    "prices": {
+      "TARIF": 21825000
+    },
+    "raw_price_text": {
+      "TARIF": "21825000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020006",
+    "item_name": "Blepharoplasty Atas/ Bawah - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 7640000
+    },
+    "raw_price_text": {
+      "TARIF": "7640000"
     },
     "remarks": ""
   },
@@ -82393,16 +82993,46 @@
     "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
     "sales_item_type": "",
     "item_code": "BPLD020007",
-    "item_name": "Brachioplasty",
+    "item_name": "Brachioplasty - KAMAR OPERASI",
     "prices": {
-      "KAMAR OPERASI": 11160000,
-      "DOKTER OPERATOR": 34488000,
-      "DOKTER ANESTESI": 12072000
+      "TARIF": 11160000
     },
     "raw_price_text": {
-      "KAMAR OPERASI": "11160000",
-      "DOKTER OPERATOR": "34488000",
-      "DOKTER ANESTESI": "12072000"
+      "TARIF": "11160000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020007",
+    "item_name": "Brachioplasty - DOKTER OPERATOR",
+    "prices": {
+      "TARIF": 34488000
+    },
+    "raw_price_text": {
+      "TARIF": "34488000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020007",
+    "item_name": "Brachioplasty - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 12072000
+    },
+    "raw_price_text": {
+      "TARIF": "12072000"
     },
     "remarks": ""
   },
@@ -82414,16 +83044,46 @@
     "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
     "sales_item_type": "",
     "item_code": "BPLD020008",
-    "item_name": "Buang Mucossa Buccal Fat",
+    "item_name": "Buang Mucossa Buccal Fat - KAMAR OPERASI",
     "prices": {
-      "KAMAR OPERASI": 2946000,
-      "DOKTER OPERATOR": 9074000,
-      "DOKTER ANESTESI": 3176000
+      "TARIF": 2946000
     },
     "raw_price_text": {
-      "KAMAR OPERASI": "2946000",
-      "DOKTER OPERATOR": "9074000",
-      "DOKTER ANESTESI": "3176000"
+      "TARIF": "2946000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020008",
+    "item_name": "Buang Mucossa Buccal Fat - DOKTER OPERATOR",
+    "prices": {
+      "TARIF": 9074000
+    },
+    "raw_price_text": {
+      "TARIF": "9074000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020008",
+    "item_name": "Buang Mucossa Buccal Fat - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 3176000
+    },
+    "raw_price_text": {
+      "TARIF": "3176000"
     },
     "remarks": ""
   },
@@ -82435,16 +83095,46 @@
     "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
     "sales_item_type": "",
     "item_code": "BPLD020010",
-    "item_name": "Eksisi Tatto Ringan",
+    "item_name": "Eksisi Tatto Ringan - KAMAR OPERASI",
     "prices": {
-      "KAMAR OPERASI": 2545000,
-      "DOKTER OPERATOR": 7798000,
-      "DOKTER ANESTESI": 2730000
+      "TARIF": 2545000
     },
     "raw_price_text": {
-      "KAMAR OPERASI": "2545000",
-      "DOKTER OPERATOR": "7798000",
-      "DOKTER ANESTESI": "2730000"
+      "TARIF": "2545000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020010",
+    "item_name": "Eksisi Tatto Ringan - DOKTER OPERATOR",
+    "prices": {
+      "TARIF": 7798000
+    },
+    "raw_price_text": {
+      "TARIF": "7798000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020010",
+    "item_name": "Eksisi Tatto Ringan - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 2730000
+    },
+    "raw_price_text": {
+      "TARIF": "2730000"
     },
     "remarks": ""
   },
@@ -82456,16 +83146,46 @@
     "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
     "sales_item_type": "",
     "item_code": "BPLD020011",
-    "item_name": "Eksisi Tatto Ringan dengan Skin Graft",
+    "item_name": "Eksisi Tatto Ringan dengan Skin Graft - KAMAR OPERASI",
     "prices": {
-      "KAMAR OPERASI": 5750000,
-      "DOKTER OPERATOR": 17780000,
-      "DOKTER ANESTESI": 6224000
+      "TARIF": 5750000
     },
     "raw_price_text": {
-      "KAMAR OPERASI": "5750000",
-      "DOKTER OPERATOR": "17780000",
-      "DOKTER ANESTESI": "6224000"
+      "TARIF": "5750000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020011",
+    "item_name": "Eksisi Tatto Ringan dengan Skin Graft - DOKTER OPERATOR",
+    "prices": {
+      "TARIF": 17780000
+    },
+    "raw_price_text": {
+      "TARIF": "17780000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020011",
+    "item_name": "Eksisi Tatto Ringan dengan Skin Graft - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 6224000
+    },
+    "raw_price_text": {
+      "TARIF": "6224000"
     },
     "remarks": ""
   },
@@ -82477,16 +83197,46 @@
     "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
     "sales_item_type": "",
     "item_code": "BPLD020012",
-    "item_name": "Eksisi Tatto Sedang",
+    "item_name": "Eksisi Tatto Sedang - KAMAR OPERASI",
     "prices": {
-      "KAMAR OPERASI": 4054000,
-      "DOKTER OPERATOR": 12561000,
-      "DOKTER ANESTESI": 4398000
+      "TARIF": 4054000
     },
     "raw_price_text": {
-      "KAMAR OPERASI": "4054000",
-      "DOKTER OPERATOR": "12561000",
-      "DOKTER ANESTESI": "4398000"
+      "TARIF": "4054000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020012",
+    "item_name": "Eksisi Tatto Sedang - DOKTER OPERATOR",
+    "prices": {
+      "TARIF": 12561000
+    },
+    "raw_price_text": {
+      "TARIF": "12561000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020012",
+    "item_name": "Eksisi Tatto Sedang - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 4398000
+    },
+    "raw_price_text": {
+      "TARIF": "4398000"
     },
     "remarks": ""
   },
@@ -82498,16 +83248,46 @@
     "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
     "sales_item_type": "",
     "item_code": "BPLD020013",
-    "item_name": "Eksisi Tatto Sedang dengan Skin Graft",
+    "item_name": "Eksisi Tatto Sedang dengan Skin Graft - KAMAR OPERASI",
     "prices": {
-      "KAMAR OPERASI": 8606000,
-      "DOKTER OPERATOR": 26589000,
-      "DOKTER ANESTESI": 9307000
+      "TARIF": 8606000
     },
     "raw_price_text": {
-      "KAMAR OPERASI": "8606000",
-      "DOKTER OPERATOR": "26589000",
-      "DOKTER ANESTESI": "9307000"
+      "TARIF": "8606000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020013",
+    "item_name": "Eksisi Tatto Sedang dengan Skin Graft - DOKTER OPERATOR",
+    "prices": {
+      "TARIF": 26589000
+    },
+    "raw_price_text": {
+      "TARIF": "26589000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020013",
+    "item_name": "Eksisi Tatto Sedang dengan Skin Graft - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 9307000
+    },
+    "raw_price_text": {
+      "TARIF": "9307000"
     },
     "remarks": ""
   },
@@ -82519,16 +83299,46 @@
     "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
     "sales_item_type": "",
     "item_code": "BPLD020014",
-    "item_name": "Eksisi Tatto Besar",
+    "item_name": "Eksisi Tatto Besar - KAMAR OPERASI",
     "prices": {
-      "KAMAR OPERASI": 5338000,
-      "DOKTER OPERATOR": 16461000,
-      "DOKTER ANESTESI": 5761000
+      "TARIF": 5338000
     },
     "raw_price_text": {
-      "KAMAR OPERASI": "5338000",
-      "DOKTER OPERATOR": "16461000",
-      "DOKTER ANESTESI": "5761000"
+      "TARIF": "5338000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020014",
+    "item_name": "Eksisi Tatto Besar - DOKTER OPERATOR",
+    "prices": {
+      "TARIF": 16461000
+    },
+    "raw_price_text": {
+      "TARIF": "16461000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020014",
+    "item_name": "Eksisi Tatto Besar - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 5761000
+    },
+    "raw_price_text": {
+      "TARIF": "5761000"
     },
     "remarks": ""
   },
@@ -82540,16 +83350,46 @@
     "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
     "sales_item_type": "",
     "item_code": "BPLD020015",
-    "item_name": "Eksisi Tatto Besar dengan Skin Graft",
+    "item_name": "Eksisi Tatto Besar dengan Skin Graft - KAMAR OPERASI",
     "prices": {
-      "KAMAR OPERASI": 11155000,
-      "DOKTER OPERATOR": 34457000,
-      "DOKTER ANESTESI": 12062000
+      "TARIF": 11155000
     },
     "raw_price_text": {
-      "KAMAR OPERASI": "11155000",
-      "DOKTER OPERATOR": "34457000",
-      "DOKTER ANESTESI": "12062000"
+      "TARIF": "11155000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020015",
+    "item_name": "Eksisi Tatto Besar dengan Skin Graft - DOKTER OPERATOR",
+    "prices": {
+      "TARIF": 34457000
+    },
+    "raw_price_text": {
+      "TARIF": "34457000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020015",
+    "item_name": "Eksisi Tatto Besar dengan Skin Graft - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 12062000
+    },
+    "raw_price_text": {
+      "TARIF": "12062000"
     },
     "remarks": ""
   },
@@ -82561,16 +83401,46 @@
     "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
     "sales_item_type": "",
     "item_code": "BPLD020016",
-    "item_name": "Brow Lift",
+    "item_name": "Brow Lift - KAMAR OPERASI",
     "prices": {
-      "KAMAR OPERASI": 6950000,
-      "DOKTER OPERATOR": 21532000,
-      "DOKTER ANESTESI": 7536000
+      "TARIF": 6950000
     },
     "raw_price_text": {
-      "KAMAR OPERASI": "6950000",
-      "DOKTER OPERATOR": "21532000",
-      "DOKTER ANESTESI": "7536000"
+      "TARIF": "6950000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020016",
+    "item_name": "Brow Lift - DOKTER OPERATOR",
+    "prices": {
+      "TARIF": 21532000
+    },
+    "raw_price_text": {
+      "TARIF": "21532000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020016",
+    "item_name": "Brow Lift - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 7536000
+    },
+    "raw_price_text": {
+      "TARIF": "7536000"
     },
     "remarks": ""
   },
@@ -82582,16 +83452,46 @@
     "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
     "sales_item_type": "",
     "item_code": "BPLD020017",
-    "item_name": "Face Lift",
+    "item_name": "Face Lift - KAMAR OPERASI",
     "prices": {
-      "KAMAR OPERASI": 11160000,
-      "DOKTER OPERATOR": 34488000,
-      "DOKTER ANESTESI": 12072000
+      "TARIF": 11160000
     },
     "raw_price_text": {
-      "KAMAR OPERASI": "11160000",
-      "DOKTER OPERATOR": "34488000",
-      "DOKTER ANESTESI": "12072000"
+      "TARIF": "11160000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020017",
+    "item_name": "Face Lift - DOKTER OPERATOR",
+    "prices": {
+      "TARIF": 34488000
+    },
+    "raw_price_text": {
+      "TARIF": "34488000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020017",
+    "item_name": "Face Lift - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 12072000
+    },
+    "raw_price_text": {
+      "TARIF": "12072000"
     },
     "remarks": ""
   },
@@ -82603,16 +83503,46 @@
     "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
     "sales_item_type": "",
     "item_code": "BPLD020018",
-    "item_name": "Hymenoplasty",
+    "item_name": "Hymenoplasty - KAMAR OPERASI",
     "prices": {
-      "KAMAR OPERASI": 5850000,
-      "DOKTER OPERATOR": 18146000,
-      "DOKTER ANESTESI": 6351000
+      "TARIF": 5850000
     },
     "raw_price_text": {
-      "KAMAR OPERASI": "5850000",
-      "DOKTER OPERATOR": "18146000",
-      "DOKTER ANESTESI": "6351000"
+      "TARIF": "5850000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020018",
+    "item_name": "Hymenoplasty - DOKTER OPERATOR",
+    "prices": {
+      "TARIF": 18146000
+    },
+    "raw_price_text": {
+      "TARIF": "18146000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020018",
+    "item_name": "Hymenoplasty - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 6351000
+    },
+    "raw_price_text": {
+      "TARIF": "6351000"
     },
     "remarks": ""
   },
@@ -82624,16 +83554,46 @@
     "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
     "sales_item_type": "",
     "item_code": "BPLD020019",
-    "item_name": "Liposuction 1 Area",
+    "item_name": "Liposuction 1 Area - KAMAR OPERASI",
     "prices": {
-      "KAMAR OPERASI": 2901000,
-      "DOKTER OPERATOR": 9002000,
-      "DOKTER ANESTESI": 3151000
+      "TARIF": 2901000
     },
     "raw_price_text": {
-      "KAMAR OPERASI": "2901000",
-      "DOKTER OPERATOR": "9002000",
-      "DOKTER ANESTESI": "3151000"
+      "TARIF": "2901000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020019",
+    "item_name": "Liposuction 1 Area - DOKTER OPERATOR",
+    "prices": {
+      "TARIF": 9002000
+    },
+    "raw_price_text": {
+      "TARIF": "9002000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020019",
+    "item_name": "Liposuction 1 Area - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 3151000
+    },
+    "raw_price_text": {
+      "TARIF": "3151000"
     },
     "remarks": ""
   },
@@ -82645,16 +83605,46 @@
     "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
     "sales_item_type": "",
     "item_code": "BPLD020020",
-    "item_name": "Liposuction Abdominal",
+    "item_name": "Liposuction Abdominal - KAMAR OPERASI",
     "prices": {
-      "KAMAR OPERASI": 10029000,
-      "DOKTER OPERATOR": 30986000,
-      "DOKTER ANESTESI": 10846000
+      "TARIF": 10029000
     },
     "raw_price_text": {
-      "KAMAR OPERASI": "10029000",
-      "DOKTER OPERATOR": "30986000",
-      "DOKTER ANESTESI": "10846000"
+      "TARIF": "10029000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020020",
+    "item_name": "Liposuction Abdominal - DOKTER OPERATOR",
+    "prices": {
+      "TARIF": 30986000
+    },
+    "raw_price_text": {
+      "TARIF": "30986000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020020",
+    "item_name": "Liposuction Abdominal - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 10846000
+    },
+    "raw_price_text": {
+      "TARIF": "10846000"
     },
     "remarks": ""
   },
@@ -82666,16 +83656,46 @@
     "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
     "sales_item_type": "",
     "item_code": "BPLD020021",
-    "item_name": "Perbaikan Areola Mammae 1 buah",
+    "item_name": "Perbaikan Areola Mammae 1 buah - KAMAR OPERASI",
     "prices": {
-      "KAMAR OPERASI": 4148000,
-      "DOKTER OPERATOR": 12854000,
-      "DOKTER ANESTESI": 4500000
+      "TARIF": 4148000
     },
     "raw_price_text": {
-      "KAMAR OPERASI": "4148000",
-      "DOKTER OPERATOR": "12854000",
-      "DOKTER ANESTESI": "4500000"
+      "TARIF": "4148000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020021",
+    "item_name": "Perbaikan Areola Mammae 1 buah - DOKTER OPERATOR",
+    "prices": {
+      "TARIF": 12854000
+    },
+    "raw_price_text": {
+      "TARIF": "12854000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020021",
+    "item_name": "Perbaikan Areola Mammae 1 buah - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 4500000
+    },
+    "raw_price_text": {
+      "TARIF": "4500000"
     },
     "remarks": ""
   },
@@ -82687,16 +83707,46 @@
     "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
     "sales_item_type": "",
     "item_code": "BPLD020022",
-    "item_name": "Revisi Scar Ringan Lokal",
+    "item_name": "Revisi Scar Ringan Lokal - KAMAR OPERASI",
     "prices": {
-      "KAMAR OPERASI": 3166000,
-      "DOKTER OPERATOR": 9819000,
-      "DOKTER ANESTESI": 3438000
+      "TARIF": 3166000
     },
     "raw_price_text": {
-      "KAMAR OPERASI": "3166000",
-      "DOKTER OPERATOR": "9819000",
-      "DOKTER ANESTESI": "3438000"
+      "TARIF": "3166000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020022",
+    "item_name": "Revisi Scar Ringan Lokal - DOKTER OPERATOR",
+    "prices": {
+      "TARIF": 9819000
+    },
+    "raw_price_text": {
+      "TARIF": "9819000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020022",
+    "item_name": "Revisi Scar Ringan Lokal - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 3438000
+    },
+    "raw_price_text": {
+      "TARIF": "3438000"
     },
     "remarks": ""
   },
@@ -82708,16 +83758,46 @@
     "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
     "sales_item_type": "",
     "item_code": "BPLD020023",
-    "item_name": "Revisi Scar Sedang Lokal",
+    "item_name": "Revisi Scar Sedang Lokal - KAMAR OPERASI",
     "prices": {
-      "KAMAR OPERASI": 5480000,
-      "DOKTER OPERATOR": 16944000,
-      "DOKTER ANESTESI": 5932000
+      "TARIF": 5480000
     },
     "raw_price_text": {
-      "KAMAR OPERASI": "5480000",
-      "DOKTER OPERATOR": "16944000",
-      "DOKTER ANESTESI": "5932000"
+      "TARIF": "5480000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020023",
+    "item_name": "Revisi Scar Sedang Lokal - DOKTER OPERATOR",
+    "prices": {
+      "TARIF": 16944000
+    },
+    "raw_price_text": {
+      "TARIF": "16944000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020023",
+    "item_name": "Revisi Scar Sedang Lokal - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 5932000
+    },
+    "raw_price_text": {
+      "TARIF": "5932000"
     },
     "remarks": ""
   },
@@ -82729,16 +83809,46 @@
     "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
     "sales_item_type": "",
     "item_code": "BPLD020024",
-    "item_name": "Revisi Scar Besar Lokal",
+    "item_name": "Revisi Scar Besar Lokal - KAMAR OPERASI",
     "prices": {
-      "KAMAR OPERASI": 6645000,
-      "DOKTER OPERATOR": 20506000,
-      "DOKTER ANESTESI": 7177000
+      "TARIF": 6645000
     },
     "raw_price_text": {
-      "KAMAR OPERASI": "6645000",
-      "DOKTER OPERATOR": "20506000",
-      "DOKTER ANESTESI": "7177000"
+      "TARIF": "6645000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020024",
+    "item_name": "Revisi Scar Besar Lokal - DOKTER OPERATOR",
+    "prices": {
+      "TARIF": 20506000
+    },
+    "raw_price_text": {
+      "TARIF": "20506000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020024",
+    "item_name": "Revisi Scar Besar Lokal - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 7177000
+    },
+    "raw_price_text": {
+      "TARIF": "7177000"
     },
     "remarks": ""
   },
@@ -82750,16 +83860,46 @@
     "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
     "sales_item_type": "",
     "item_code": "BPLD020025",
-    "item_name": "Silikonoma Penis",
+    "item_name": "Silikonoma Penis - KAMAR OPERASI",
     "prices": {
-      "KAMAR OPERASI": 7224000,
-      "DOKTER OPERATOR": 22278000,
-      "DOKTER ANESTESI": 7798000
+      "TARIF": 7224000
     },
     "raw_price_text": {
-      "KAMAR OPERASI": "7224000",
-      "DOKTER OPERATOR": "22278000",
-      "DOKTER ANESTESI": "7798000"
+      "TARIF": "7224000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020025",
+    "item_name": "Silikonoma Penis - DOKTER OPERATOR",
+    "prices": {
+      "TARIF": 22278000
+    },
+    "raw_price_text": {
+      "TARIF": "22278000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020025",
+    "item_name": "Silikonoma Penis - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 7798000
+    },
+    "raw_price_text": {
+      "TARIF": "7798000"
     },
     "remarks": ""
   },
@@ -82771,16 +83911,46 @@
     "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
     "sales_item_type": "",
     "item_code": "BPLD020026",
-    "item_name": "Silikonoma Penis + Skin Graft",
+    "item_name": "Silikonoma Penis + Skin Graft - KAMAR OPERASI",
     "prices": {
-      "KAMAR OPERASI": 11409000,
-      "DOKTER OPERATOR": 35265000,
-      "DOKTER ANESTESI": 12344000
+      "TARIF": 11409000
     },
     "raw_price_text": {
-      "KAMAR OPERASI": "11409000",
-      "DOKTER OPERATOR": "35265000",
-      "DOKTER ANESTESI": "12344000"
+      "TARIF": "11409000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020026",
+    "item_name": "Silikonoma Penis + Skin Graft - DOKTER OPERATOR",
+    "prices": {
+      "TARIF": 35265000
+    },
+    "raw_price_text": {
+      "TARIF": "35265000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020026",
+    "item_name": "Silikonoma Penis + Skin Graft - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 12344000
+    },
+    "raw_price_text": {
+      "TARIF": "12344000"
     },
     "remarks": ""
   },
@@ -82792,16 +83962,46 @@
     "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
     "sales_item_type": "",
     "item_code": "BPLD020027",
-    "item_name": "Vaginoplasti",
+    "item_name": "Vaginoplasti - KAMAR OPERASI",
     "prices": {
-      "KAMAR OPERASI": 10027000,
-      "DOKTER OPERATOR": 30955000,
-      "DOKTER ANESTESI": 10835000
+      "TARIF": 10027000
     },
     "raw_price_text": {
-      "KAMAR OPERASI": "10027000",
-      "DOKTER OPERATOR": "30955000",
-      "DOKTER ANESTESI": "10835000"
+      "TARIF": "10027000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020027",
+    "item_name": "Vaginoplasti - DOKTER OPERATOR",
+    "prices": {
+      "TARIF": 30955000
+    },
+    "raw_price_text": {
+      "TARIF": "30955000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020027",
+    "item_name": "Vaginoplasti - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 10835000
+    },
+    "raw_price_text": {
+      "TARIF": "10835000"
     },
     "remarks": ""
   },
@@ -82813,16 +84013,46 @@
     "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
     "sales_item_type": "",
     "item_code": "BPLD020033",
-    "item_name": "Reduksi Mamae",
+    "item_name": "Reduksi Mamae - KAMAR OPERASI",
     "prices": {
-      "KAMAR OPERASI": 10976000,
-      "DOKTER OPERATOR": 33885000,
-      "DOKTER ANESTESI": 11861000
+      "TARIF": 10976000
     },
     "raw_price_text": {
-      "KAMAR OPERASI": "10976000",
-      "DOKTER OPERATOR": "33885000",
-      "DOKTER ANESTESI": "11861000"
+      "TARIF": "10976000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020033",
+    "item_name": "Reduksi Mamae - DOKTER OPERATOR",
+    "prices": {
+      "TARIF": 33885000
+    },
+    "raw_price_text": {
+      "TARIF": "33885000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Depok",
+    "file": "Buku Tarif Mitra Keluarga Depok 2027.xlsx",
+    "page": 59,
+    "sheet": "57. BEDAH PLASTIK ESTETIKA",
+    "section": "TARIF TINDAKAN BEDAH PLASTIK ESTETIKA",
+    "sales_item_type": "",
+    "item_code": "BPLD020033",
+    "item_name": "Reduksi Mamae - DOKTER ANESTESI",
+    "prices": {
+      "TARIF": 11861000
+    },
+    "raw_price_text": {
+      "TARIF": "11861000"
     },
     "remarks": ""
   },

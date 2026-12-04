@@ -45542,12 +45542,27 @@
     "item_code": "CATA020001",
     "item_name": "Angiografi Koroner",
     "prices": {
-      "TARIF (RP)": 20000000,
-      "Sewa Ruang Angio (RP)": 6500000
+      "TARIF": 20000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "20000000",
-      "Sewa Ruang Angio (RP)": "6500000"
+      "TARIF": "20000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 46,
+    "sheet": "44.T.Angio Syaraf&Sewa Ruang",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS SYARAF",
+    "sales_item_type": "Angiografi Spesialis Saraf",
+    "item_code": "CATA020001",
+    "item_name": "Angiografi Koroner - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 6500000
+    },
+    "raw_price_text": {
+      "TARIF": "6500000"
     },
     "remarks": ""
   },
@@ -45561,12 +45576,27 @@
     "item_code": "CATA020002",
     "item_name": "Digital Subtraction Angiography (DSA) Diagnostik",
     "prices": {
-      "TARIF (RP)": 31050000,
-      "Sewa Ruang Angio (RP)": 7500000
+      "TARIF": 31050000
     },
     "raw_price_text": {
-      "TARIF (RP)": "31050000",
-      "Sewa Ruang Angio (RP)": "7500000"
+      "TARIF": "31050000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 46,
+    "sheet": "44.T.Angio Syaraf&Sewa Ruang",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS SYARAF",
+    "sales_item_type": "Angiografi Spesialis Saraf",
+    "item_code": "CATA020002",
+    "item_name": "Digital Subtraction Angiography (DSA) Diagnostik - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 7500000
+    },
+    "raw_price_text": {
+      "TARIF": "7500000"
     },
     "remarks": ""
   },
@@ -45580,12 +45610,27 @@
     "item_code": "CATA020003",
     "item_name": "Pemasangan IABP",
     "prices": {
-      "TARIF (RP)": 31050000,
-      "Sewa Ruang Angio (RP)": 7500000
+      "TARIF": 31050000
     },
     "raw_price_text": {
-      "TARIF (RP)": "31050000",
-      "Sewa Ruang Angio (RP)": "7500000"
+      "TARIF": "31050000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 46,
+    "sheet": "44.T.Angio Syaraf&Sewa Ruang",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS SYARAF",
+    "sales_item_type": "Angiografi Spesialis Saraf",
+    "item_code": "CATA020003",
+    "item_name": "Pemasangan IABP - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 7500000
+    },
+    "raw_price_text": {
+      "TARIF": "7500000"
     },
     "remarks": ""
   },
@@ -45599,12 +45644,27 @@
     "item_code": "CATA020004",
     "item_name": "Penyadapan Jantung kanan dan kiri",
     "prices": {
-      "TARIF (RP)": 31050000,
-      "Sewa Ruang Angio (RP)": 7500000
+      "TARIF": 31050000
     },
     "raw_price_text": {
-      "TARIF (RP)": "31050000",
-      "Sewa Ruang Angio (RP)": "7500000"
+      "TARIF": "31050000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 46,
+    "sheet": "44.T.Angio Syaraf&Sewa Ruang",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS SYARAF",
+    "sales_item_type": "Angiografi Spesialis Saraf",
+    "item_code": "CATA020004",
+    "item_name": "Penyadapan Jantung kanan dan kiri - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 7500000
+    },
+    "raw_price_text": {
+      "TARIF": "7500000"
     },
     "remarks": ""
   },
@@ -45618,12 +45678,27 @@
     "item_code": "CATA020005",
     "item_name": "Percutaneous Transluminal Angioplasty (PTA)",
     "prices": {
-      "TARIF (RP)": 31050000,
-      "Sewa Ruang Angio (RP)": 7500000
+      "TARIF": 31050000
     },
     "raw_price_text": {
-      "TARIF (RP)": "31050000",
-      "Sewa Ruang Angio (RP)": "7500000"
+      "TARIF": "31050000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 46,
+    "sheet": "44.T.Angio Syaraf&Sewa Ruang",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS SYARAF",
+    "sales_item_type": "Angiografi Spesialis Saraf",
+    "item_code": "CATA020005",
+    "item_name": "Percutaneous Transluminal Angioplasty (PTA) - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 7500000
+    },
+    "raw_price_text": {
+      "TARIF": "7500000"
     },
     "remarks": ""
   },
@@ -45637,12 +45712,27 @@
     "item_code": "CATA020011",
     "item_name": "Perikardiosintesis (pericardial tapping)",
     "prices": {
-      "TARIF (RP)": 31050000,
-      "Sewa Ruang Angio (RP)": 7500000
+      "TARIF": 31050000
     },
     "raw_price_text": {
-      "TARIF (RP)": "31050000",
-      "Sewa Ruang Angio (RP)": "7500000"
+      "TARIF": "31050000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 46,
+    "sheet": "44.T.Angio Syaraf&Sewa Ruang",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS SYARAF",
+    "sales_item_type": "Angiografi Spesialis Saraf",
+    "item_code": "CATA020011",
+    "item_name": "Perikardiosintesis (pericardial tapping) - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 7500000
+    },
+    "raw_price_text": {
+      "TARIF": "7500000"
     },
     "remarks": ""
   },
@@ -45656,12 +45746,27 @@
     "item_code": "CATA020012",
     "item_name": "PPM Dual Chamber",
     "prices": {
-      "TARIF (RP)": 35640000,
-      "Sewa Ruang Angio (RP)": 8000000
+      "TARIF": 35640000
     },
     "raw_price_text": {
-      "TARIF (RP)": "35640000",
-      "Sewa Ruang Angio (RP)": "8000000"
+      "TARIF": "35640000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 46,
+    "sheet": "44.T.Angio Syaraf&Sewa Ruang",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS SYARAF",
+    "sales_item_type": "Angiografi Spesialis Saraf",
+    "item_code": "CATA020012",
+    "item_name": "PPM Dual Chamber - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 8000000
+    },
+    "raw_price_text": {
+      "TARIF": "8000000"
     },
     "remarks": ""
   },
@@ -45675,12 +45780,27 @@
     "item_code": "CATA020013",
     "item_name": "PPM Single Chamber",
     "prices": {
-      "TARIF (RP)": 40770000,
-      "Sewa Ruang Angio (RP)": 8000000
+      "TARIF": 40770000
     },
     "raw_price_text": {
-      "TARIF (RP)": "40770000",
-      "Sewa Ruang Angio (RP)": "8000000"
+      "TARIF": "40770000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 46,
+    "sheet": "44.T.Angio Syaraf&Sewa Ruang",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS SYARAF",
+    "sales_item_type": "Angiografi Spesialis Saraf",
+    "item_code": "CATA020013",
+    "item_name": "PPM Single Chamber - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 8000000
+    },
+    "raw_price_text": {
+      "TARIF": "8000000"
     },
     "remarks": ""
   },
@@ -45694,12 +45814,27 @@
     "item_code": "CATA020014",
     "item_name": "Primary Percutaneous Coronary Intervention (Primary PCI)",
     "prices": {
-      "TARIF (RP)": 40770000,
-      "Sewa Ruang Angio (RP)": 8000000
+      "TARIF": 40770000
     },
     "raw_price_text": {
-      "TARIF (RP)": "40770000",
-      "Sewa Ruang Angio (RP)": "8000000"
+      "TARIF": "40770000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 46,
+    "sheet": "44.T.Angio Syaraf&Sewa Ruang",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS SYARAF",
+    "sales_item_type": "Angiografi Spesialis Saraf",
+    "item_code": "CATA020014",
+    "item_name": "Primary Percutaneous Coronary Intervention (Primary PCI) - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 8000000
+    },
+    "raw_price_text": {
+      "TARIF": "8000000"
     },
     "remarks": ""
   },
@@ -45713,12 +45848,27 @@
     "item_code": "CATA020015",
     "item_name": "Reposisi IABP",
     "prices": {
-      "TARIF (RP)": 40770000,
-      "Sewa Ruang Angio (RP)": 8000000
+      "TARIF": 40770000
     },
     "raw_price_text": {
-      "TARIF (RP)": "40770000",
-      "Sewa Ruang Angio (RP)": "8000000"
+      "TARIF": "40770000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 46,
+    "sheet": "44.T.Angio Syaraf&Sewa Ruang",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS SYARAF",
+    "sales_item_type": "Angiografi Spesialis Saraf",
+    "item_code": "CATA020015",
+    "item_name": "Reposisi IABP - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 8000000
+    },
+    "raw_price_text": {
+      "TARIF": "8000000"
     },
     "remarks": ""
   },
@@ -45732,12 +45882,27 @@
     "item_code": "CATA020016",
     "item_name": "Reposisi TPM",
     "prices": {
-      "TARIF (RP)": 31050000,
-      "Sewa Ruang Angio (RP)": 7500000
+      "TARIF": 31050000
     },
     "raw_price_text": {
-      "TARIF (RP)": "31050000",
-      "Sewa Ruang Angio (RP)": "7500000"
+      "TARIF": "31050000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 46,
+    "sheet": "44.T.Angio Syaraf&Sewa Ruang",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS SYARAF",
+    "sales_item_type": "Angiografi Spesialis Saraf",
+    "item_code": "CATA020016",
+    "item_name": "Reposisi TPM - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 7500000
+    },
+    "raw_price_text": {
+      "TARIF": "7500000"
     },
     "remarks": ""
   },
@@ -45751,12 +45916,27 @@
     "item_code": "CATA020017",
     "item_name": "Temporary Pace Maker (TPM)",
     "prices": {
-      "TARIF (RP)": 31050000,
-      "Sewa Ruang Angio (RP)": 7500000
+      "TARIF": 31050000
     },
     "raw_price_text": {
-      "TARIF (RP)": "31050000",
-      "Sewa Ruang Angio (RP)": "7500000"
+      "TARIF": "31050000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 46,
+    "sheet": "44.T.Angio Syaraf&Sewa Ruang",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS SYARAF",
+    "sales_item_type": "Angiografi Spesialis Saraf",
+    "item_code": "CATA020017",
+    "item_name": "Temporary Pace Maker (TPM) - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 7500000
+    },
+    "raw_price_text": {
+      "TARIF": "7500000"
     },
     "remarks": ""
   },
@@ -45770,12 +45950,27 @@
     "item_code": "CATA020018",
     "item_name": "Trans Esophageal Echocardiogram",
     "prices": {
-      "TARIF (RP)": 23220000,
-      "Sewa Ruang Angio (RP)": 6500000
+      "TARIF": 23220000
     },
     "raw_price_text": {
-      "TARIF (RP)": "23220000",
-      "Sewa Ruang Angio (RP)": "6500000"
+      "TARIF": "23220000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 46,
+    "sheet": "44.T.Angio Syaraf&Sewa Ruang",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS SYARAF",
+    "sales_item_type": "Angiografi Spesialis Saraf",
+    "item_code": "CATA020018",
+    "item_name": "Trans Esophageal Echocardiogram - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 6500000
+    },
+    "raw_price_text": {
+      "TARIF": "6500000"
     },
     "remarks": ""
   },
@@ -45789,12 +45984,27 @@
     "item_code": "CATA020019",
     "item_name": "PCI Coiling Fistula Coroner",
     "prices": {
-      "TARIF (RP)": 23220000,
-      "Sewa Ruang Angio (RP)": 6500000
+      "TARIF": 23220000
     },
     "raw_price_text": {
-      "TARIF (RP)": "23220000",
-      "Sewa Ruang Angio (RP)": "6500000"
+      "TARIF": "23220000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 46,
+    "sheet": "44.T.Angio Syaraf&Sewa Ruang",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS SYARAF",
+    "sales_item_type": "Angiografi Spesialis Saraf",
+    "item_code": "CATA020019",
+    "item_name": "PCI Coiling Fistula Coroner - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 6500000
+    },
+    "raw_price_text": {
+      "TARIF": "6500000"
     },
     "remarks": ""
   },
@@ -45808,12 +46018,27 @@
     "item_code": "CATA020032",
     "item_name": "BMV (Balon Mitral Valvuloplasty)",
     "prices": {
-      "TARIF (RP)": 40770000,
-      "Sewa Ruang Angio (RP)": 8000000
+      "TARIF": 40770000
     },
     "raw_price_text": {
-      "TARIF (RP)": "40770000",
-      "Sewa Ruang Angio (RP)": "8000000"
+      "TARIF": "40770000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 46,
+    "sheet": "44.T.Angio Syaraf&Sewa Ruang",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS SYARAF",
+    "sales_item_type": "Angiografi Spesialis Saraf",
+    "item_code": "CATA020032",
+    "item_name": "BMV (Balon Mitral Valvuloplasty) - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 8000000
+    },
+    "raw_price_text": {
+      "TARIF": "8000000"
     },
     "remarks": ""
   },
@@ -45827,12 +46052,27 @@
     "item_code": "CATA010001",
     "item_name": "Angiografi Koroner",
     "prices": {
-      "TARIF (RP)": 17550000,
-      "Sewa Ruang Angio (RP)": 6000000
+      "TARIF": 17550000
     },
     "raw_price_text": {
-      "TARIF (RP)": "17550000",
-      "Sewa Ruang Angio (RP)": "6000000"
+      "TARIF": "17550000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010001",
+    "item_name": "Angiografi Koroner - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 6000000
+    },
+    "raw_price_text": {
+      "TARIF": "6000000"
     },
     "remarks": ""
   },
@@ -45846,12 +46086,27 @@
     "item_code": "CATA010003",
     "item_name": "Digital Subtraction Angiography (DSA) Diagnostik",
     "prices": {
-      "TARIF (RP)": 20600000,
-      "Sewa Ruang Angio (RP)": 6500000
+      "TARIF": 20600000
     },
     "raw_price_text": {
-      "TARIF (RP)": "20600000",
-      "Sewa Ruang Angio (RP)": "6500000"
+      "TARIF": "20600000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010003",
+    "item_name": "Digital Subtraction Angiography (DSA) Diagnostik - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 6500000
+    },
+    "raw_price_text": {
+      "TARIF": "6500000"
     },
     "remarks": ""
   },
@@ -45865,12 +46120,27 @@
     "item_code": "CATA010008",
     "item_name": "Pemasangan IABP",
     "prices": {
-      "TARIF (RP)": 14950000,
-      "Sewa Ruang Angio (RP)": 1800000
+      "TARIF": 14950000
     },
     "raw_price_text": {
-      "TARIF (RP)": "14950000",
-      "Sewa Ruang Angio (RP)": "1800000"
+      "TARIF": "14950000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010008",
+    "item_name": "Pemasangan IABP - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 1800000
+    },
+    "raw_price_text": {
+      "TARIF": "1800000"
     },
     "remarks": ""
   },
@@ -45884,12 +46154,27 @@
     "item_code": "CATA010009",
     "item_name": "Penyadapan Jantung kanan dan kiri",
     "prices": {
-      "TARIF (RP)": 17550000,
-      "Sewa Ruang Angio (RP)": 6000000
+      "TARIF": 17550000
     },
     "raw_price_text": {
-      "TARIF (RP)": "17550000",
-      "Sewa Ruang Angio (RP)": "6000000"
+      "TARIF": "17550000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010009",
+    "item_name": "Penyadapan Jantung kanan dan kiri - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 6000000
+    },
+    "raw_price_text": {
+      "TARIF": "6000000"
     },
     "remarks": ""
   },
@@ -45903,12 +46188,27 @@
     "item_code": "CATA010011",
     "item_name": "Percutaneous Transluminal Angioplasty (PTA)",
     "prices": {
-      "TARIF (RP)": 46350000,
-      "Sewa Ruang Angio (RP)": 15000000
+      "TARIF": 46350000
     },
     "raw_price_text": {
-      "TARIF (RP)": "46350000",
-      "Sewa Ruang Angio (RP)": "15000000"
+      "TARIF": "46350000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010011",
+    "item_name": "Percutaneous Transluminal Angioplasty (PTA) - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 15000000
+    },
+    "raw_price_text": {
+      "TARIF": "15000000"
     },
     "remarks": ""
   },
@@ -45922,12 +46222,27 @@
     "item_code": "CATA010012",
     "item_name": "Perikardiosintesis (pericardial tapping)",
     "prices": {
-      "TARIF (RP)": 17000000,
-      "Sewa Ruang Angio (RP)": 6000000
+      "TARIF": 17000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "17000000",
-      "Sewa Ruang Angio (RP)": "6000000"
+      "TARIF": "17000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010012",
+    "item_name": "Perikardiosintesis (pericardial tapping) - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 6000000
+    },
+    "raw_price_text": {
+      "TARIF": "6000000"
     },
     "remarks": ""
   },
@@ -45941,12 +46256,27 @@
     "item_code": "CATA010013",
     "item_name": "PPM Dual Chamber",
     "prices": {
-      "TARIF (RP)": 74200000,
-      "Sewa Ruang Angio (RP)": 15000000
+      "TARIF": 74200000
     },
     "raw_price_text": {
-      "TARIF (RP)": "74200000",
-      "Sewa Ruang Angio (RP)": "15000000"
+      "TARIF": "74200000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010013",
+    "item_name": "PPM Dual Chamber - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 15000000
+    },
+    "raw_price_text": {
+      "TARIF": "15000000"
     },
     "remarks": ""
   },
@@ -45960,12 +46290,27 @@
     "item_code": "CATA010014",
     "item_name": "PPM Single Chamber",
     "prices": {
-      "TARIF (RP)": 59750000,
-      "Sewa Ruang Angio (RP)": 15000000
+      "TARIF": 59750000
     },
     "raw_price_text": {
-      "TARIF (RP)": "59750000",
-      "Sewa Ruang Angio (RP)": "15000000"
+      "TARIF": "59750000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010014",
+    "item_name": "PPM Single Chamber - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 15000000
+    },
+    "raw_price_text": {
+      "TARIF": "15000000"
     },
     "remarks": ""
   },
@@ -45979,12 +46324,27 @@
     "item_code": "CATA010015",
     "item_name": "Primary Percutaneous Coronary Intervention (Primary PCI)",
     "prices": {
-      "TARIF (RP)": 74200000,
-      "Sewa Ruang Angio (RP)": 15000000
+      "TARIF": 74200000
     },
     "raw_price_text": {
-      "TARIF (RP)": "74200000",
-      "Sewa Ruang Angio (RP)": "15000000"
+      "TARIF": "74200000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010015",
+    "item_name": "Primary Percutaneous Coronary Intervention (Primary PCI) - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 15000000
+    },
+    "raw_price_text": {
+      "TARIF": "15000000"
     },
     "remarks": ""
   },
@@ -45998,12 +46358,27 @@
     "item_code": "CATA010017",
     "item_name": "Reposisi IABP",
     "prices": {
-      "TARIF (RP)": 11000000,
-      "Sewa Ruang Angio (RP)": 5000000
+      "TARIF": 11000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "11000000",
-      "Sewa Ruang Angio (RP)": "5000000"
+      "TARIF": "11000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010017",
+    "item_name": "Reposisi IABP - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 5000000
+    },
+    "raw_price_text": {
+      "TARIF": "5000000"
     },
     "remarks": ""
   },
@@ -46017,12 +46392,27 @@
     "item_code": "CATA010018",
     "item_name": "Reposisi TPM",
     "prices": {
-      "TARIF (RP)": 9000000,
-      "Sewa Ruang Angio (RP)": 4200000
+      "TARIF": 9000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "9000000",
-      "Sewa Ruang Angio (RP)": "4200000"
+      "TARIF": "9000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010018",
+    "item_name": "Reposisi TPM - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 4200000
+    },
+    "raw_price_text": {
+      "TARIF": "4200000"
     },
     "remarks": ""
   },
@@ -46036,12 +46426,27 @@
     "item_code": "CATA010019",
     "item_name": "Temporary Pace Maker (TPM)",
     "prices": {
-      "TARIF (RP)": 12500000,
-      "Sewa Ruang Angio (RP)": 6200000
+      "TARIF": 12500000
     },
     "raw_price_text": {
-      "TARIF (RP)": "12500000",
-      "Sewa Ruang Angio (RP)": "6200000"
+      "TARIF": "12500000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010019",
+    "item_name": "Temporary Pace Maker (TPM) - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 6200000
+    },
+    "raw_price_text": {
+      "TARIF": "6200000"
     },
     "remarks": ""
   },
@@ -46055,12 +46460,27 @@
     "item_code": "CATA010020",
     "item_name": "Trans Esophageal Echocardiogram",
     "prices": {
-      "TARIF (RP)": 3100000,
-      "Sewa Ruang Angio (RP)": 2500000
+      "TARIF": 3100000
     },
     "raw_price_text": {
-      "TARIF (RP)": "3100000",
-      "Sewa Ruang Angio (RP)": "2500000"
+      "TARIF": "3100000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010020",
+    "item_name": "Trans Esophageal Echocardiogram - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 2500000
+    },
+    "raw_price_text": {
+      "TARIF": "2500000"
     },
     "remarks": ""
   },
@@ -46074,12 +46494,27 @@
     "item_code": "CATA010024",
     "item_name": "PCI Coiling Fistula Coroner",
     "prices": {
-      "TARIF (RP)": 61800000,
-      "Sewa Ruang Angio (RP)": 15000000
+      "TARIF": 61800000
     },
     "raw_price_text": {
-      "TARIF (RP)": "61800000",
-      "Sewa Ruang Angio (RP)": "15000000"
+      "TARIF": "61800000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010024",
+    "item_name": "PCI Coiling Fistula Coroner - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 15000000
+    },
+    "raw_price_text": {
+      "TARIF": "15000000"
     },
     "remarks": ""
   },
@@ -46093,12 +46528,27 @@
     "item_code": "CATA010025",
     "item_name": "BMV (Balon Mitral Valvuloplasty)",
     "prices": {
-      "TARIF (RP)": 77250000,
-      "Sewa Ruang Angio (RP)": 15500000
+      "TARIF": 77250000
     },
     "raw_price_text": {
-      "TARIF (RP)": "77250000",
-      "Sewa Ruang Angio (RP)": "15500000"
+      "TARIF": "77250000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010025",
+    "item_name": "BMV (Balon Mitral Valvuloplasty) - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 15500000
+    },
+    "raw_price_text": {
+      "TARIF": "15500000"
     },
     "remarks": ""
   },
@@ -46112,12 +46562,27 @@
     "item_code": "CATA010026",
     "item_name": "CRTP",
     "prices": {
-      "TARIF (RP)": 72000000,
-      "Sewa Ruang Angio (RP)": 15500000
+      "TARIF": 72000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "72000000",
-      "Sewa Ruang Angio (RP)": "15500000"
+      "TARIF": "72000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010026",
+    "item_name": "CRTP - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 15500000
+    },
+    "raw_price_text": {
+      "TARIF": "15500000"
     },
     "remarks": ""
   },
@@ -46131,12 +46596,27 @@
     "item_code": "CATA010027",
     "item_name": "CRTD",
     "prices": {
-      "TARIF (RP)": 72000000,
-      "Sewa Ruang Angio (RP)": 15500000
+      "TARIF": 72000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "72000000",
-      "Sewa Ruang Angio (RP)": "15500000"
+      "TARIF": "72000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010027",
+    "item_name": "CRTD - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 15500000
+    },
+    "raw_price_text": {
+      "TARIF": "15500000"
     },
     "remarks": ""
   },
@@ -46150,12 +46630,27 @@
     "item_code": "CATA010028",
     "item_name": "TTT (TILT TABLE TEST)",
     "prices": {
-      "TARIF (RP)": 7000000,
-      "Sewa Ruang Angio (RP)": 4500000
+      "TARIF": 7000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "7000000",
-      "Sewa Ruang Angio (RP)": "4500000"
+      "TARIF": "7000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010028",
+    "item_name": "TTT (TILT TABLE TEST) - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 4500000
+    },
+    "raw_price_text": {
+      "TARIF": "4500000"
     },
     "remarks": ""
   },
@@ -46169,12 +46664,27 @@
     "item_code": "CATA010034",
     "item_name": "Pemasangan ASO",
     "prices": {
-      "TARIF (RP)": 70000000,
-      "Sewa Ruang Angio (RP)": 18000000
+      "TARIF": 70000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "70000000",
-      "Sewa Ruang Angio (RP)": "18000000"
+      "TARIF": "70000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010034",
+    "item_name": "Pemasangan ASO - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 18000000
+    },
+    "raw_price_text": {
+      "TARIF": "18000000"
     },
     "remarks": ""
   },
@@ -46188,12 +46698,27 @@
     "item_code": "CATA010035",
     "item_name": "Pemasangan Amplatzer Ductal Occluder (ADO)",
     "prices": {
-      "TARIF (RP)": 70000000,
-      "Sewa Ruang Angio (RP)": 18000000
+      "TARIF": 70000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "70000000",
-      "Sewa Ruang Angio (RP)": "18000000"
+      "TARIF": "70000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010035",
+    "item_name": "Pemasangan Amplatzer Ductal Occluder (ADO) - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 18000000
+    },
+    "raw_price_text": {
+      "TARIF": "18000000"
     },
     "remarks": ""
   },
@@ -46207,12 +46732,27 @@
     "item_code": "CATA010036",
     "item_name": "Pemasangan Ventrikel Septal Occluder (VSO)",
     "prices": {
-      "TARIF (RP)": 70000000,
-      "Sewa Ruang Angio (RP)": 18000000
+      "TARIF": 70000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "70000000",
-      "Sewa Ruang Angio (RP)": "18000000"
+      "TARIF": "70000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010036",
+    "item_name": "Pemasangan Ventrikel Septal Occluder (VSO) - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 18000000
+    },
+    "raw_price_text": {
+      "TARIF": "18000000"
     },
     "remarks": ""
   },
@@ -46226,12 +46766,27 @@
     "item_code": "CATA010039",
     "item_name": "Alcohol Septal Ablation",
     "prices": {
-      "TARIF (RP)": 77500000,
-      "Sewa Ruang Angio (RP)": 12500000
+      "TARIF": 77500000
     },
     "raw_price_text": {
-      "TARIF (RP)": "77500000",
-      "Sewa Ruang Angio (RP)": "12500000"
+      "TARIF": "77500000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010039",
+    "item_name": "Alcohol Septal Ablation - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 12500000
+    },
+    "raw_price_text": {
+      "TARIF": "12500000"
     },
     "remarks": ""
   },
@@ -46245,12 +46800,27 @@
     "item_code": "CATA010040",
     "item_name": "Aff Permanent Pace Maker",
     "prices": {
-      "TARIF (RP)": 7500000,
-      "Sewa Ruang Angio (RP)": 3500000
+      "TARIF": 7500000
     },
     "raw_price_text": {
-      "TARIF (RP)": "7500000",
-      "Sewa Ruang Angio (RP)": "3500000"
+      "TARIF": "7500000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010040",
+    "item_name": "Aff Permanent Pace Maker - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 3500000
+    },
+    "raw_price_text": {
+      "TARIF": "3500000"
     },
     "remarks": ""
   },
@@ -46264,12 +46834,27 @@
     "item_code": "CATA010043",
     "item_name": "Evar/ Tevar Simple",
     "prices": {
-      "TARIF (RP)": 77250000,
-      "Sewa Ruang Angio (RP)": 16000000
+      "TARIF": 77250000
     },
     "raw_price_text": {
-      "TARIF (RP)": "77250000",
-      "Sewa Ruang Angio (RP)": "16000000"
+      "TARIF": "77250000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010043",
+    "item_name": "Evar/ Tevar Simple - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 16000000
+    },
+    "raw_price_text": {
+      "TARIF": "16000000"
     },
     "remarks": ""
   },
@@ -46283,12 +46868,27 @@
     "item_code": "CATA010044",
     "item_name": "Evar/ Tevar Complex",
     "prices": {
-      "TARIF (RP)": 87550000,
-      "Sewa Ruang Angio (RP)": 17000000
+      "TARIF": 87550000
     },
     "raw_price_text": {
-      "TARIF (RP)": "87550000",
-      "Sewa Ruang Angio (RP)": "17000000"
+      "TARIF": "87550000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010044",
+    "item_name": "Evar/ Tevar Complex - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 17000000
+    },
+    "raw_price_text": {
+      "TARIF": "17000000"
     },
     "remarks": ""
   },
@@ -46302,12 +46902,27 @@
     "item_code": "CATA010045",
     "item_name": "Aff Vena Cava Filter",
     "prices": {
-      "TARIF (RP)": 55000000,
-      "Sewa Ruang Angio (RP)": 13500000
+      "TARIF": 55000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "55000000",
-      "Sewa Ruang Angio (RP)": "13500000"
+      "TARIF": "55000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010045",
+    "item_name": "Aff Vena Cava Filter - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 13500000
+    },
+    "raw_price_text": {
+      "TARIF": "13500000"
     },
     "remarks": ""
   },
@@ -46321,12 +46936,27 @@
     "item_code": "CATA010046",
     "item_name": "Arteriografi",
     "prices": {
-      "TARIF (RP)": 17000000,
-      "Sewa Ruang Angio (RP)": 6067000
+      "TARIF": 17000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "17000000",
-      "Sewa Ruang Angio (RP)": "6067000"
+      "TARIF": "17000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010046",
+    "item_name": "Arteriografi - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 6067000
+    },
+    "raw_price_text": {
+      "TARIF": "6067000"
     },
     "remarks": ""
   },
@@ -46340,12 +46970,27 @@
     "item_code": "CATA010047",
     "item_name": "Venografi/ Plebografi",
     "prices": {
-      "TARIF (RP)": 2200000,
-      "Sewa Ruang Angio (RP)": 869000
+      "TARIF": 2200000
     },
     "raw_price_text": {
-      "TARIF (RP)": "2200000",
-      "Sewa Ruang Angio (RP)": "869000"
+      "TARIF": "2200000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010047",
+    "item_name": "Venografi/ Plebografi - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 869000
+    },
+    "raw_price_text": {
+      "TARIF": "869000"
     },
     "remarks": ""
   },
@@ -46359,12 +47004,27 @@
     "item_code": "CATA010049",
     "item_name": "Ablasi Atrial Fibrilation 3D",
     "prices": {
-      "TARIF (RP)": 60000000,
-      "Sewa Ruang Angio (RP)": 25000000
+      "TARIF": 60000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "60000000",
-      "Sewa Ruang Angio (RP)": "25000000"
+      "TARIF": "60000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010049",
+    "item_name": "Ablasi Atrial Fibrilation 3D - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 25000000
+    },
+    "raw_price_text": {
+      "TARIF": "25000000"
     },
     "remarks": ""
   },
@@ -46378,12 +47038,27 @@
     "item_code": "CATA010050",
     "item_name": "Ablasi Electrophysiologi ( Ep Study )",
     "prices": {
-      "TARIF (RP)": 45000000,
-      "Sewa Ruang Angio (RP)": 17000000
+      "TARIF": 45000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "45000000",
-      "Sewa Ruang Angio (RP)": "17000000"
+      "TARIF": "45000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010050",
+    "item_name": "Ablasi Electrophysiologi ( Ep Study ) - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 17000000
+    },
+    "raw_price_text": {
+      "TARIF": "17000000"
     },
     "remarks": ""
   },
@@ -46397,12 +47072,27 @@
     "item_code": "CATA010051",
     "item_name": "Ablasi Konvensional AFL",
     "prices": {
-      "TARIF (RP)": 55000000,
-      "Sewa Ruang Angio (RP)": 25000000
+      "TARIF": 55000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "55000000",
-      "Sewa Ruang Angio (RP)": "25000000"
+      "TARIF": "55000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010051",
+    "item_name": "Ablasi Konvensional AFL - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 25000000
+    },
+    "raw_price_text": {
+      "TARIF": "25000000"
     },
     "remarks": ""
   },
@@ -46416,12 +47106,27 @@
     "item_code": "CATA010052",
     "item_name": "Ablasi Konvensional AT",
     "prices": {
-      "TARIF (RP)": 55000000,
-      "Sewa Ruang Angio (RP)": 25000000
+      "TARIF": 55000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "55000000",
-      "Sewa Ruang Angio (RP)": "25000000"
+      "TARIF": "55000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010052",
+    "item_name": "Ablasi Konvensional AT - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 25000000
+    },
+    "raw_price_text": {
+      "TARIF": "25000000"
     },
     "remarks": ""
   },
@@ -46435,12 +47140,27 @@
     "item_code": "CATA010053",
     "item_name": "Ablasi Konvensional SVT/ AVJ",
     "prices": {
-      "TARIF (RP)": 55000000,
-      "Sewa Ruang Angio (RP)": 25000000
+      "TARIF": 55000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "55000000",
-      "Sewa Ruang Angio (RP)": "25000000"
+      "TARIF": "55000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010053",
+    "item_name": "Ablasi Konvensional SVT/ AVJ - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 25000000
+    },
+    "raw_price_text": {
+      "TARIF": "25000000"
     },
     "remarks": ""
   },
@@ -46454,12 +47174,27 @@
     "item_code": "CATA010054",
     "item_name": "Ablasi Konvensional VT",
     "prices": {
-      "TARIF (RP)": 55000000,
-      "Sewa Ruang Angio (RP)": 25000000
+      "TARIF": 55000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "55000000",
-      "Sewa Ruang Angio (RP)": "25000000"
+      "TARIF": "55000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010054",
+    "item_name": "Ablasi Konvensional VT - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 25000000
+    },
+    "raw_price_text": {
+      "TARIF": "25000000"
     },
     "remarks": ""
   },
@@ -46473,12 +47208,27 @@
     "item_code": "CATA010055",
     "item_name": "Left Atrial Appendage Closure",
     "prices": {
-      "TARIF (RP)": 80000000,
-      "Sewa Ruang Angio (RP)": 14700000
+      "TARIF": 80000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "80000000",
-      "Sewa Ruang Angio (RP)": "14700000"
+      "TARIF": "80000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010055",
+    "item_name": "Left Atrial Appendage Closure - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 14700000
+    },
+    "raw_price_text": {
+      "TARIF": "14700000"
     },
     "remarks": ""
   },
@@ -46492,12 +47242,27 @@
     "item_code": "CATA010056",
     "item_name": "Renal Denervasi",
     "prices": {
-      "TARIF (RP)": 75000000,
-      "Sewa Ruang Angio (RP)": 14700000
+      "TARIF": 75000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "75000000",
-      "Sewa Ruang Angio (RP)": "14700000"
+      "TARIF": "75000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010056",
+    "item_name": "Renal Denervasi - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 14700000
+    },
+    "raw_price_text": {
+      "TARIF": "14700000"
     },
     "remarks": ""
   },
@@ -46511,12 +47276,27 @@
     "item_code": "CATA010059",
     "item_name": "Trans Esophageal Echocardiogram Khusus",
     "prices": {
-      "TARIF (RP)": 7500000,
-      "Sewa Ruang Angio (RP)": 3000000
+      "TARIF": 7500000
     },
     "raw_price_text": {
-      "TARIF (RP)": "7500000",
-      "Sewa Ruang Angio (RP)": "3000000"
+      "TARIF": "7500000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010059",
+    "item_name": "Trans Esophageal Echocardiogram Khusus - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 3000000
+    },
+    "raw_price_text": {
+      "TARIF": "3000000"
     },
     "remarks": ""
   },
@@ -46530,12 +47310,27 @@
     "item_code": "CATA010060",
     "item_name": "ANGIOGRAFI KORONER + PENYULIT (Anomali Anatomi atau Obesitas atau Kondisi Kritis atau Komplikasi)",
     "prices": {
-      "TARIF (RP)": 22000000,
-      "Sewa Ruang Angio (RP)": 7000000
+      "TARIF": 22000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "22000000",
-      "Sewa Ruang Angio (RP)": "7000000"
+      "TARIF": "22000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010060",
+    "item_name": "ANGIOGRAFI KORONER + PENYULIT (Anomali Anatomi atau Obesitas atau Kondisi Kritis atau Komplikasi) - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 7000000
+    },
+    "raw_price_text": {
+      "TARIF": "7000000"
     },
     "remarks": ""
   },
@@ -46549,12 +47344,27 @@
     "item_code": "CATA010064",
     "item_name": "Trombektomi",
     "prices": {
-      "TARIF (RP)": 11000000,
-      "Sewa Ruang Angio (RP)": 5000000
+      "TARIF": 11000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "11000000",
-      "Sewa Ruang Angio (RP)": "5000000"
+      "TARIF": "11000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010064",
+    "item_name": "Trombektomi - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 5000000
+    },
+    "raw_price_text": {
+      "TARIF": "5000000"
     },
     "remarks": ""
   },
@@ -46568,12 +47378,27 @@
     "item_code": "CATA010065",
     "item_name": "Renal Angioplasty/ Stenting",
     "prices": {
-      "TARIF (RP)": 72500000,
-      "Sewa Ruang Angio (RP)": 15000000
+      "TARIF": 72500000
     },
     "raw_price_text": {
-      "TARIF (RP)": "72500000",
-      "Sewa Ruang Angio (RP)": "15000000"
+      "TARIF": "72500000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010065",
+    "item_name": "Renal Angioplasty/ Stenting - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 15000000
+    },
+    "raw_price_text": {
+      "TARIF": "15000000"
     },
     "remarks": ""
   },
@@ -46587,12 +47412,27 @@
     "item_code": "CATA010066",
     "item_name": "Carotid Angioplasty/ Stenting",
     "prices": {
-      "TARIF (RP)": 85000000,
-      "Sewa Ruang Angio (RP)": 17000000
+      "TARIF": 85000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "85000000",
-      "Sewa Ruang Angio (RP)": "17000000"
+      "TARIF": "85000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010066",
+    "item_name": "Carotid Angioplasty/ Stenting - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 17000000
+    },
+    "raw_price_text": {
+      "TARIF": "17000000"
     },
     "remarks": ""
   },
@@ -46606,12 +47446,27 @@
     "item_code": "CATA010067",
     "item_name": "Catheter-Directed Thrombolysis",
     "prices": {
-      "TARIF (RP)": 55000000,
-      "Sewa Ruang Angio (RP)": 13000000
+      "TARIF": 55000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "55000000",
-      "Sewa Ruang Angio (RP)": "13000000"
+      "TARIF": "55000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010067",
+    "item_name": "Catheter-Directed Thrombolysis - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 13000000
+    },
+    "raw_price_text": {
+      "TARIF": "13000000"
     },
     "remarks": ""
   },
@@ -46625,12 +47480,27 @@
     "item_code": "CATA010068",
     "item_name": "Trombolysis Intravena",
     "prices": {
-      "TARIF (RP)": 9000000,
-      "Sewa Ruang Angio (RP)": 3000000
+      "TARIF": 9000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "9000000",
-      "Sewa Ruang Angio (RP)": "3000000"
+      "TARIF": "9000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010068",
+    "item_name": "Trombolysis Intravena - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 3000000
+    },
+    "raw_price_text": {
+      "TARIF": "3000000"
     },
     "remarks": ""
   },
@@ -46644,12 +47514,10 @@
     "item_code": "CATA010069",
     "item_name": "Rotablator",
     "prices": {
-      "TARIF (RP)": 16500000,
-      "Sewa Ruang Angio (RP)": null
+      "TARIF": 16500000
     },
     "raw_price_text": {
-      "TARIF (RP)": "16500000",
-      "Sewa Ruang Angio (RP)": "-"
+      "TARIF": "16500000"
     },
     "remarks": ""
   },
@@ -46663,12 +47531,10 @@
     "item_code": "CATA010070",
     "item_name": "IVUS (Intravascular Ultrasound)",
     "prices": {
-      "TARIF (RP)": 11350000,
-      "Sewa Ruang Angio (RP)": null
+      "TARIF": 11350000
     },
     "raw_price_text": {
-      "TARIF (RP)": "11350000",
-      "Sewa Ruang Angio (RP)": "-"
+      "TARIF": "11350000"
     },
     "remarks": ""
   },
@@ -46682,12 +47548,27 @@
     "item_code": "CATA010071",
     "item_name": "His Bundling Pacing",
     "prices": {
-      "TARIF (RP)": 75000000,
-      "Sewa Ruang Angio (RP)": 15000000
+      "TARIF": 75000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "75000000",
-      "Sewa Ruang Angio (RP)": "15000000"
+      "TARIF": "75000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010071",
+    "item_name": "His Bundling Pacing - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 15000000
+    },
+    "raw_price_text": {
+      "TARIF": "15000000"
     },
     "remarks": ""
   },
@@ -46701,12 +47582,27 @@
     "item_code": "CATA010072",
     "item_name": "OCT (Optical Coherence Tomography)",
     "prices": {
-      "TARIF (RP)": 12000000,
-      "Sewa Ruang Angio (RP)": 5000000
+      "TARIF": 12000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "12000000",
-      "Sewa Ruang Angio (RP)": "5000000"
+      "TARIF": "12000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010072",
+    "item_name": "OCT (Optical Coherence Tomography) - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 5000000
+    },
+    "raw_price_text": {
+      "TARIF": "5000000"
     },
     "remarks": ""
   },
@@ -46720,12 +47616,27 @@
     "item_code": "CATA010073",
     "item_name": "TAVI/ TAVR",
     "prices": {
-      "TARIF (RP)": 85000000,
-      "Sewa Ruang Angio (RP)": 20000000
+      "TARIF": 85000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "85000000",
-      "Sewa Ruang Angio (RP)": "20000000"
+      "TARIF": "85000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010073",
+    "item_name": "TAVI/ TAVR - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 20000000
+    },
+    "raw_price_text": {
+      "TARIF": "20000000"
     },
     "remarks": ""
   },
@@ -46739,12 +47650,27 @@
     "item_code": "CATA010074",
     "item_name": "Angiografi Koroner Pasca CABG",
     "prices": {
-      "TARIF (RP)": 21500000,
-      "Sewa Ruang Angio (RP)": 6500000
+      "TARIF": 21500000
     },
     "raw_price_text": {
-      "TARIF (RP)": "21500000",
-      "Sewa Ruang Angio (RP)": "6500000"
+      "TARIF": "21500000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010074",
+    "item_name": "Angiografi Koroner Pasca CABG - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 6500000
+    },
+    "raw_price_text": {
+      "TARIF": "6500000"
     },
     "remarks": ""
   },
@@ -46758,12 +47684,27 @@
     "item_code": "CATA010075",
     "item_name": "Atrial Flow Regulator (AFR)",
     "prices": {
-      "TARIF (RP)": 80000000,
-      "Sewa Ruang Angio (RP)": 17500000
+      "TARIF": 80000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "80000000",
-      "Sewa Ruang Angio (RP)": "17500000"
+      "TARIF": "80000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010075",
+    "item_name": "Atrial Flow Regulator (AFR) - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 17500000
+    },
+    "raw_price_text": {
+      "TARIF": "17500000"
     },
     "remarks": ""
   },
@@ -46777,12 +47718,27 @@
     "item_code": "CATA010076",
     "item_name": "ICD 1 Chamber",
     "prices": {
-      "TARIF (RP)": 75000000,
-      "Sewa Ruang Angio (RP)": 15000000
+      "TARIF": 75000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "75000000",
-      "Sewa Ruang Angio (RP)": "15000000"
+      "TARIF": "75000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010076",
+    "item_name": "ICD 1 Chamber - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 15000000
+    },
+    "raw_price_text": {
+      "TARIF": "15000000"
     },
     "remarks": ""
   },
@@ -46796,12 +47752,27 @@
     "item_code": "CATA010078",
     "item_name": "Stem Cell",
     "prices": {
-      "TARIF (RP)": 74250000,
-      "Sewa Ruang Angio (RP)": 15857000
+      "TARIF": 74250000
     },
     "raw_price_text": {
-      "TARIF (RP)": "74250000",
-      "Sewa Ruang Angio (RP)": "15857000"
+      "TARIF": "74250000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010078",
+    "item_name": "Stem Cell - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 15857000
+    },
+    "raw_price_text": {
+      "TARIF": "15857000"
     },
     "remarks": ""
   },
@@ -46815,12 +47786,27 @@
     "item_code": "CATA010082",
     "item_name": "FFR (Fractional Flow Reserve)/ DFR (Diastolic Hyperemia Free Ratio)",
     "prices": {
-      "TARIF (RP)": 10250000,
-      "Sewa Ruang Angio (RP)": 6000000
+      "TARIF": 10250000
     },
     "raw_price_text": {
-      "TARIF (RP)": "10250000",
-      "Sewa Ruang Angio (RP)": "6000000"
+      "TARIF": "10250000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010082",
+    "item_name": "FFR (Fractional Flow Reserve)/ DFR (Diastolic Hyperemia Free Ratio) - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 6000000
+    },
+    "raw_price_text": {
+      "TARIF": "6000000"
     },
     "remarks": ""
   },
@@ -46834,12 +47820,27 @@
     "item_code": "CATA010085",
     "item_name": "Ablasi Konvensional VPC",
     "prices": {
-      "TARIF (RP)": 50000000,
-      "Sewa Ruang Angio (RP)": 25000000
+      "TARIF": 50000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "50000000",
-      "Sewa Ruang Angio (RP)": "25000000"
+      "TARIF": "50000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010085",
+    "item_name": "Ablasi Konvensional VPC - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 25000000
+    },
+    "raw_price_text": {
+      "TARIF": "25000000"
     },
     "remarks": ""
   },
@@ -46853,12 +47854,27 @@
     "item_code": "CATA010086",
     "item_name": "Ablasi 3D HD Grid VPC/ VT",
     "prices": {
-      "TARIF (RP)": 50000000,
-      "Sewa Ruang Angio (RP)": 25000000
+      "TARIF": 50000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "50000000",
-      "Sewa Ruang Angio (RP)": "25000000"
+      "TARIF": "50000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010086",
+    "item_name": "Ablasi 3D HD Grid VPC/ VT - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 25000000
+    },
+    "raw_price_text": {
+      "TARIF": "25000000"
     },
     "remarks": ""
   },
@@ -46872,12 +47888,27 @@
     "item_code": "CATA010087",
     "item_name": "Ablasi 3D VPC / VT",
     "prices": {
-      "TARIF (RP)": 50000000,
-      "Sewa Ruang Angio (RP)": 25000000
+      "TARIF": 50000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "50000000",
-      "Sewa Ruang Angio (RP)": "25000000"
+      "TARIF": "50000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010087",
+    "item_name": "Ablasi 3D VPC / VT - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 25000000
+    },
+    "raw_price_text": {
+      "TARIF": "25000000"
     },
     "remarks": ""
   },
@@ -46891,12 +47922,27 @@
     "item_code": "CATA010088",
     "item_name": "Ablasi 3D HD Grid AF/ AT Kiri/ AFL Kiri",
     "prices": {
-      "TARIF (RP)": 50000000,
-      "Sewa Ruang Angio (RP)": 25000000
+      "TARIF": 50000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "50000000",
-      "Sewa Ruang Angio (RP)": "25000000"
+      "TARIF": "50000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010088",
+    "item_name": "Ablasi 3D HD Grid AF/ AT Kiri/ AFL Kiri - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 25000000
+    },
+    "raw_price_text": {
+      "TARIF": "25000000"
     },
     "remarks": ""
   },
@@ -46910,12 +47956,27 @@
     "item_code": "CATA010089",
     "item_name": "Ablasi 3D HD Grid AT / AFL /AF Kanan",
     "prices": {
-      "TARIF (RP)": 50000000,
-      "Sewa Ruang Angio (RP)": 25000000
+      "TARIF": 50000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "50000000",
-      "Sewa Ruang Angio (RP)": "25000000"
+      "TARIF": "50000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010089",
+    "item_name": "Ablasi 3D HD Grid AT / AFL /AF Kanan - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 25000000
+    },
+    "raw_price_text": {
+      "TARIF": "25000000"
     },
     "remarks": ""
   },
@@ -46929,12 +47990,27 @@
     "item_code": "CATA010090",
     "item_name": "Ablasi 3D AT Kanan",
     "prices": {
-      "TARIF (RP)": 50000000,
-      "Sewa Ruang Angio (RP)": 25000000
+      "TARIF": 50000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "50000000",
-      "Sewa Ruang Angio (RP)": "25000000"
+      "TARIF": "50000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010090",
+    "item_name": "Ablasi 3D AT Kanan - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 25000000
+    },
+    "raw_price_text": {
+      "TARIF": "25000000"
     },
     "remarks": ""
   },
@@ -46948,12 +48024,27 @@
     "item_code": "CATA010091",
     "item_name": "Ablasi 3D HD Grid AF",
     "prices": {
-      "TARIF (RP)": 50000000,
-      "Sewa Ruang Angio (RP)": 25000000
+      "TARIF": 50000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "50000000",
-      "Sewa Ruang Angio (RP)": "25000000"
+      "TARIF": "50000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010091",
+    "item_name": "Ablasi 3D HD Grid AF - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 25000000
+    },
+    "raw_price_text": {
+      "TARIF": "25000000"
     },
     "remarks": ""
   },
@@ -46967,12 +48058,27 @@
     "item_code": "CATA010092",
     "item_name": "Ablasi 3D HD Grid VT",
     "prices": {
-      "TARIF (RP)": 50000000,
-      "Sewa Ruang Angio (RP)": 25000000
+      "TARIF": 50000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "50000000",
-      "Sewa Ruang Angio (RP)": "25000000"
+      "TARIF": "50000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010092",
+    "item_name": "Ablasi 3D HD Grid VT - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 25000000
+    },
+    "raw_price_text": {
+      "TARIF": "25000000"
     },
     "remarks": ""
   },
@@ -46986,12 +48092,27 @@
     "item_code": "CATA010093",
     "item_name": "Ablasi 3D HD Grid Epicardial",
     "prices": {
-      "TARIF (RP)": 50000000,
-      "Sewa Ruang Angio (RP)": 25000000
+      "TARIF": 50000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "50000000",
-      "Sewa Ruang Angio (RP)": "25000000"
+      "TARIF": "50000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010093",
+    "item_name": "Ablasi 3D HD Grid Epicardial - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 25000000
+    },
+    "raw_price_text": {
+      "TARIF": "25000000"
     },
     "remarks": ""
   },
@@ -47005,12 +48126,27 @@
     "item_code": "CATA010094",
     "item_name": "S - ICD (Subcutaneous Implantable Cardioverter Defibrilator)",
     "prices": {
-      "TARIF (RP)": 75000000,
-      "Sewa Ruang Angio (RP)": 15000000
+      "TARIF": 75000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "75000000",
-      "Sewa Ruang Angio (RP)": "15000000"
+      "TARIF": "75000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010094",
+    "item_name": "S - ICD (Subcutaneous Implantable Cardioverter Defibrilator) - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 15000000
+    },
+    "raw_price_text": {
+      "TARIF": "15000000"
     },
     "remarks": ""
   },
@@ -47024,12 +48160,27 @@
     "item_code": "CATA010095",
     "item_name": "CSP (Conduction System Pacing) 1 Chamber",
     "prices": {
-      "TARIF (RP)": 55000000,
-      "Sewa Ruang Angio (RP)": 15000000
+      "TARIF": 55000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "55000000",
-      "Sewa Ruang Angio (RP)": "15000000"
+      "TARIF": "55000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010095",
+    "item_name": "CSP (Conduction System Pacing) 1 Chamber - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 15000000
+    },
+    "raw_price_text": {
+      "TARIF": "15000000"
     },
     "remarks": ""
   },
@@ -47043,12 +48194,27 @@
     "item_code": "CATA010096",
     "item_name": "CSP (Conduction System Pacing) 2 Chamber",
     "prices": {
-      "TARIF (RP)": 65000000,
-      "Sewa Ruang Angio (RP)": 15000000
+      "TARIF": 65000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "65000000",
-      "Sewa Ruang Angio (RP)": "15000000"
+      "TARIF": "65000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010096",
+    "item_name": "CSP (Conduction System Pacing) 2 Chamber - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 15000000
+    },
+    "raw_price_text": {
+      "TARIF": "15000000"
     },
     "remarks": ""
   },
@@ -47062,12 +48228,27 @@
     "item_code": "CATA010097",
     "item_name": "ASD Closure",
     "prices": {
-      "TARIF (RP)": 70000000,
-      "Sewa Ruang Angio (RP)": 19000000
+      "TARIF": 70000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "70000000",
-      "Sewa Ruang Angio (RP)": "19000000"
+      "TARIF": "70000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010097",
+    "item_name": "ASD Closure - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 19000000
+    },
+    "raw_price_text": {
+      "TARIF": "19000000"
     },
     "remarks": ""
   },
@@ -47081,12 +48262,27 @@
     "item_code": "CATA010098",
     "item_name": "PFO Closure",
     "prices": {
-      "TARIF (RP)": 70000000,
-      "Sewa Ruang Angio (RP)": 19000000
+      "TARIF": 70000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "70000000",
-      "Sewa Ruang Angio (RP)": "19000000"
+      "TARIF": "70000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010098",
+    "item_name": "PFO Closure - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 19000000
+    },
+    "raw_price_text": {
+      "TARIF": "19000000"
     },
     "remarks": ""
   },
@@ -47100,12 +48296,27 @@
     "item_code": "CATA010099",
     "item_name": "ICD 2 Chamber",
     "prices": {
-      "TARIF (RP)": 80000000,
-      "Sewa Ruang Angio (RP)": 16000000
+      "TARIF": 80000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "80000000",
-      "Sewa Ruang Angio (RP)": "16000000"
+      "TARIF": "80000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010099",
+    "item_name": "ICD 2 Chamber - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 16000000
+    },
+    "raw_price_text": {
+      "TARIF": "16000000"
     },
     "remarks": ""
   },
@@ -47119,12 +48330,27 @@
     "item_code": "CATA010100",
     "item_name": "Implantable Loop Recorder (ILR)",
     "prices": {
-      "TARIF (RP)": 62000000,
-      "Sewa Ruang Angio (RP)": 890000
+      "TARIF": 62000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "62000000",
-      "Sewa Ruang Angio (RP)": "890000"
+      "TARIF": "62000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010100",
+    "item_name": "Implantable Loop Recorder (ILR) - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 890000
+    },
+    "raw_price_text": {
+      "TARIF": "890000"
     },
     "remarks": ""
   },
@@ -47138,12 +48364,27 @@
     "item_code": "CATA010101",
     "item_name": "Other Replacement of Tricuspid Valve",
     "prices": {
-      "TARIF (RP)": 80000000,
-      "Sewa Ruang Angio (RP)": 20000000
+      "TARIF": 80000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "80000000",
-      "Sewa Ruang Angio (RP)": "20000000"
+      "TARIF": "80000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010101",
+    "item_name": "Other Replacement of Tricuspid Valve - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 20000000
+    },
+    "raw_price_text": {
+      "TARIF": "20000000"
     },
     "remarks": ""
   },
@@ -47157,12 +48398,27 @@
     "item_code": "CATA010104",
     "item_name": "MITRAL CLIP",
     "prices": {
-      "TARIF (RP)": 85000000,
-      "Sewa Ruang Angio (RP)": 16500000
+      "TARIF": 85000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "85000000",
-      "Sewa Ruang Angio (RP)": "16500000"
+      "TARIF": "85000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010104",
+    "item_name": "MITRAL CLIP - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 16500000
+    },
+    "raw_price_text": {
+      "TARIF": "16500000"
     },
     "remarks": ""
   },
@@ -47176,12 +48432,27 @@
     "item_code": "CATA010105",
     "item_name": "TRICUSPID CLIP",
     "prices": {
-      "TARIF (RP)": 80000000,
-      "Sewa Ruang Angio (RP)": 16500000
+      "TARIF": 80000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "80000000",
-      "Sewa Ruang Angio (RP)": "16500000"
+      "TARIF": "80000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010105",
+    "item_name": "TRICUSPID CLIP - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 16500000
+    },
+    "raw_price_text": {
+      "TARIF": "16500000"
     },
     "remarks": ""
   },
@@ -47195,12 +48466,27 @@
     "item_code": "CATA010106",
     "item_name": "Balloon Atrial Septostomy",
     "prices": {
-      "TARIF (RP)": 68750000,
-      "Sewa Ruang Angio (RP)": 16500000
+      "TARIF": 68750000
     },
     "raw_price_text": {
-      "TARIF (RP)": "68750000",
-      "Sewa Ruang Angio (RP)": "16500000"
+      "TARIF": "68750000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010106",
+    "item_name": "Balloon Atrial Septostomy - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 16500000
+    },
+    "raw_price_text": {
+      "TARIF": "16500000"
     },
     "remarks": ""
   },
@@ -47214,12 +48500,27 @@
     "item_code": "CATA010108",
     "item_name": "IVL (Intravaskular Lithotripsy)",
     "prices": {
-      "TARIF (RP)": 17250000,
-      "Sewa Ruang Angio (RP)": 6000000
+      "TARIF": 17250000
     },
     "raw_price_text": {
-      "TARIF (RP)": "17250000",
-      "Sewa Ruang Angio (RP)": "6000000"
+      "TARIF": "17250000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010108",
+    "item_name": "IVL (Intravaskular Lithotripsy) - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 6000000
+    },
+    "raw_price_text": {
+      "TARIF": "6000000"
     },
     "remarks": ""
   },
@@ -47233,12 +48534,27 @@
     "item_code": "CATA010109",
     "item_name": "Angiografi Koroner + PCI 1 Vessel",
     "prices": {
-      "TARIF (RP)": 72100000,
-      "Sewa Ruang Angio (RP)": 15000000
+      "TARIF": 72100000
     },
     "raw_price_text": {
-      "TARIF (RP)": "72100000",
-      "Sewa Ruang Angio (RP)": "15000000"
+      "TARIF": "72100000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010109",
+    "item_name": "Angiografi Koroner + PCI 1 Vessel - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 15000000
+    },
+    "raw_price_text": {
+      "TARIF": "15000000"
     },
     "remarks": ""
   },
@@ -47252,12 +48568,27 @@
     "item_code": "CATA010110",
     "item_name": "Angiografi Koroner + PCI 2 Vessel",
     "prices": {
-      "TARIF (RP)": 77250000,
-      "Sewa Ruang Angio (RP)": 18000000
+      "TARIF": 77250000
     },
     "raw_price_text": {
-      "TARIF (RP)": "77250000",
-      "Sewa Ruang Angio (RP)": "18000000"
+      "TARIF": "77250000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010110",
+    "item_name": "Angiografi Koroner + PCI 2 Vessel - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 18000000
+    },
+    "raw_price_text": {
+      "TARIF": "18000000"
     },
     "remarks": ""
   },
@@ -47271,12 +48602,27 @@
     "item_code": "CATA010111",
     "item_name": "Angiografi Koroner + PCI 3 Vessel",
     "prices": {
-      "TARIF (RP)": 82400000,
-      "Sewa Ruang Angio (RP)": 20000000
+      "TARIF": 82400000
     },
     "raw_price_text": {
-      "TARIF (RP)": "82400000",
-      "Sewa Ruang Angio (RP)": "20000000"
+      "TARIF": "82400000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010111",
+    "item_name": "Angiografi Koroner + PCI 3 Vessel - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 20000000
+    },
+    "raw_price_text": {
+      "TARIF": "20000000"
     },
     "remarks": ""
   },
@@ -47290,12 +48636,27 @@
     "item_code": "CATA010112",
     "item_name": "Angiografi Koroner + PCI Anomali Anatomi",
     "prices": {
-      "TARIF (RP)": 77250000,
-      "Sewa Ruang Angio (RP)": 18000000
+      "TARIF": 77250000
     },
     "raw_price_text": {
-      "TARIF (RP)": "77250000",
-      "Sewa Ruang Angio (RP)": "18000000"
+      "TARIF": "77250000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010112",
+    "item_name": "Angiografi Koroner + PCI Anomali Anatomi - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 18000000
+    },
+    "raw_price_text": {
+      "TARIF": "18000000"
     },
     "remarks": ""
   },
@@ -47309,12 +48670,27 @@
     "item_code": "CATA010113",
     "item_name": "Angiografi Koroner + PCI Diffuse/ Bifurkasi",
     "prices": {
-      "TARIF (RP)": 77250000,
-      "Sewa Ruang Angio (RP)": 18000000
+      "TARIF": 77250000
     },
     "raw_price_text": {
-      "TARIF (RP)": "77250000",
-      "Sewa Ruang Angio (RP)": "18000000"
+      "TARIF": "77250000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010113",
+    "item_name": "Angiografi Koroner + PCI Diffuse/ Bifurkasi - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 18000000
+    },
+    "raw_price_text": {
+      "TARIF": "18000000"
     },
     "remarks": ""
   },
@@ -47328,12 +48704,27 @@
     "item_code": "CATA010114",
     "item_name": "PAngiografi Koroner + PCI Klasifikasi Sedang / Berat",
     "prices": {
-      "TARIF (RP)": 85000000,
-      "Sewa Ruang Angio (RP)": 20000000
+      "TARIF": 85000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "85000000",
-      "Sewa Ruang Angio (RP)": "20000000"
+      "TARIF": "85000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010114",
+    "item_name": "PAngiografi Koroner + PCI Klasifikasi Sedang / Berat - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 20000000
+    },
+    "raw_price_text": {
+      "TARIF": "20000000"
     },
     "remarks": ""
   },
@@ -47347,12 +48738,27 @@
     "item_code": "CATA010115",
     "item_name": "Angiografi Koroner + PCI Left Main",
     "prices": {
-      "TARIF (RP)": 90000000,
-      "Sewa Ruang Angio (RP)": 25000000
+      "TARIF": 90000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "90000000",
-      "Sewa Ruang Angio (RP)": "25000000"
+      "TARIF": "90000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010115",
+    "item_name": "Angiografi Koroner + PCI Left Main - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 25000000
+    },
+    "raw_price_text": {
+      "TARIF": "25000000"
     },
     "remarks": ""
   },
@@ -47366,12 +48772,27 @@
     "item_code": "CATA010116",
     "item_name": "Angiografi Koroner + PCI Chronic Total Occlusion",
     "prices": {
-      "TARIF (RP)": 90000000,
-      "Sewa Ruang Angio (RP)": 25000000
+      "TARIF": 90000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "90000000",
-      "Sewa Ruang Angio (RP)": "25000000"
+      "TARIF": "90000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Spesialis Jantung",
+    "item_code": "CATA010116",
+    "item_name": "Angiografi Koroner + PCI Chronic Total Occlusion - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 25000000
+    },
+    "raw_price_text": {
+      "TARIF": "25000000"
     },
     "remarks": ""
   },
@@ -47385,12 +48806,10 @@
     "item_code": "CATA030001",
     "item_name": "Tambahan Jasa Dokter 1 Stent",
     "prices": {
-      "TARIF (RP)": 6490000,
-      "Sewa Ruang Angio (RP)": null
+      "TARIF": 6490000
     },
     "raw_price_text": {
-      "TARIF (RP)": "6490000",
-      "Sewa Ruang Angio (RP)": "-"
+      "TARIF": "6490000"
     },
     "remarks": ""
   },
@@ -47404,12 +48823,27 @@
     "item_code": "CATA040001",
     "item_name": "DSA Diagnostik",
     "prices": {
-      "TARIF (RP)": 20520000,
-      "Sewa Ruang Angio (RP)": 7000000
+      "TARIF": 20520000
     },
     "raw_price_text": {
-      "TARIF (RP)": "20520000",
-      "Sewa Ruang Angio (RP)": "7000000"
+      "TARIF": "20520000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Radiologi Intervensi",
+    "item_code": "CATA040001",
+    "item_name": "DSA Diagnostik - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 7000000
+    },
+    "raw_price_text": {
+      "TARIF": "7000000"
     },
     "remarks": ""
   },
@@ -47423,12 +48857,27 @@
     "item_code": "CATA040004",
     "item_name": "TACI/ TACE",
     "prices": {
-      "TARIF (RP)": 35640000,
-      "Sewa Ruang Angio (RP)": 8000000
+      "TARIF": 35640000
     },
     "raw_price_text": {
-      "TARIF (RP)": "35640000",
-      "Sewa Ruang Angio (RP)": "8000000"
+      "TARIF": "35640000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Radiologi Intervensi",
+    "item_code": "CATA040004",
+    "item_name": "TACI/ TACE - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 8000000
+    },
+    "raw_price_text": {
+      "TARIF": "8000000"
     },
     "remarks": ""
   },
@@ -47442,12 +48891,27 @@
     "item_code": "CATA040006",
     "item_name": "Percutaneous Transhepatic Biliary Drainage",
     "prices": {
-      "TARIF (RP)": 35640000,
-      "Sewa Ruang Angio (RP)": 8000000
+      "TARIF": 35640000
     },
     "raw_price_text": {
-      "TARIF (RP)": "35640000",
-      "Sewa Ruang Angio (RP)": "8000000"
+      "TARIF": "35640000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Radiologi Intervensi",
+    "item_code": "CATA040006",
+    "item_name": "Percutaneous Transhepatic Biliary Drainage - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 8000000
+    },
+    "raw_price_text": {
+      "TARIF": "8000000"
     },
     "remarks": ""
   },
@@ -47461,12 +48925,27 @@
     "item_code": "CATA040007",
     "item_name": "Percutaneous Transhepatic Biliary Stenting",
     "prices": {
-      "TARIF (RP)": 35640000,
-      "Sewa Ruang Angio (RP)": 8000000
+      "TARIF": 35640000
     },
     "raw_price_text": {
-      "TARIF (RP)": "35640000",
-      "Sewa Ruang Angio (RP)": "8000000"
+      "TARIF": "35640000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Radiologi Intervensi",
+    "item_code": "CATA040007",
+    "item_name": "Percutaneous Transhepatic Biliary Stenting - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 8000000
+    },
+    "raw_price_text": {
+      "TARIF": "8000000"
     },
     "remarks": ""
   },
@@ -47480,12 +48959,27 @@
     "item_code": "CATA040008",
     "item_name": "Embolisasi",
     "prices": {
-      "TARIF (RP)": 40770000,
-      "Sewa Ruang Angio (RP)": 8000000
+      "TARIF": 40770000
     },
     "raw_price_text": {
-      "TARIF (RP)": "40770000",
-      "Sewa Ruang Angio (RP)": "8000000"
+      "TARIF": "40770000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Radiologi Intervensi",
+    "item_code": "CATA040008",
+    "item_name": "Embolisasi - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 8000000
+    },
+    "raw_price_text": {
+      "TARIF": "8000000"
     },
     "remarks": ""
   },
@@ -47499,12 +48993,27 @@
     "item_code": "CATA040009",
     "item_name": "Stenting",
     "prices": {
-      "TARIF (RP)": 40770000,
-      "Sewa Ruang Angio (RP)": 8000000
+      "TARIF": 40770000
     },
     "raw_price_text": {
-      "TARIF (RP)": "40770000",
-      "Sewa Ruang Angio (RP)": "8000000"
+      "TARIF": "40770000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Radiologi Intervensi",
+    "item_code": "CATA040009",
+    "item_name": "Stenting - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 8000000
+    },
+    "raw_price_text": {
+      "TARIF": "8000000"
     },
     "remarks": ""
   },
@@ -47518,12 +49027,27 @@
     "item_code": "CATA040010",
     "item_name": "Coiling",
     "prices": {
-      "TARIF (RP)": 40770000,
-      "Sewa Ruang Angio (RP)": 8000000
+      "TARIF": 40770000
     },
     "raw_price_text": {
-      "TARIF (RP)": "40770000",
-      "Sewa Ruang Angio (RP)": "8000000"
+      "TARIF": "40770000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Radiologi Intervensi",
+    "item_code": "CATA040010",
+    "item_name": "Coiling - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 8000000
+    },
+    "raw_price_text": {
+      "TARIF": "8000000"
     },
     "remarks": ""
   },
@@ -47537,12 +49061,27 @@
     "item_code": "CATA040011",
     "item_name": "Arteriografi",
     "prices": {
-      "TARIF (RP)": 15660000,
-      "Sewa Ruang Angio (RP)": 6000000
+      "TARIF": 15660000
     },
     "raw_price_text": {
-      "TARIF (RP)": "15660000",
-      "Sewa Ruang Angio (RP)": "6000000"
+      "TARIF": "15660000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Radiologi Intervensi",
+    "item_code": "CATA040011",
+    "item_name": "Arteriografi - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 6000000
+    },
+    "raw_price_text": {
+      "TARIF": "6000000"
     },
     "remarks": ""
   },
@@ -47556,12 +49095,27 @@
     "item_code": "CATA040012",
     "item_name": "Venografi/ Plebografi",
     "prices": {
-      "TARIF (RP)": 15660000,
-      "Sewa Ruang Angio (RP)": 6000000
+      "TARIF": 15660000
     },
     "raw_price_text": {
-      "TARIF (RP)": "15660000",
-      "Sewa Ruang Angio (RP)": "6000000"
+      "TARIF": "15660000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Radiologi Intervensi",
+    "item_code": "CATA040012",
+    "item_name": "Venografi/ Plebografi - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 6000000
+    },
+    "raw_price_text": {
+      "TARIF": "6000000"
     },
     "remarks": ""
   },
@@ -47575,12 +49129,27 @@
     "item_code": "CATA040013",
     "item_name": "DSA Cerebral",
     "prices": {
-      "TARIF (RP)": 40770000,
-      "Sewa Ruang Angio (RP)": 8000000
+      "TARIF": 40770000
     },
     "raw_price_text": {
-      "TARIF (RP)": "40770000",
-      "Sewa Ruang Angio (RP)": "8000000"
+      "TARIF": "40770000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Radiologi Intervensi",
+    "item_code": "CATA040013",
+    "item_name": "DSA Cerebral - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 8000000
+    },
+    "raw_price_text": {
+      "TARIF": "8000000"
     },
     "remarks": ""
   },
@@ -47594,12 +49163,27 @@
     "item_code": "CATA040014",
     "item_name": "DSA Balonisasi",
     "prices": {
-      "TARIF (RP)": 40770000,
-      "Sewa Ruang Angio (RP)": 8000000
+      "TARIF": 40770000
     },
     "raw_price_text": {
-      "TARIF (RP)": "40770000",
-      "Sewa Ruang Angio (RP)": "8000000"
+      "TARIF": "40770000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Radiologi Intervensi",
+    "item_code": "CATA040014",
+    "item_name": "DSA Balonisasi - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 8000000
+    },
+    "raw_price_text": {
+      "TARIF": "8000000"
     },
     "remarks": ""
   },
@@ -47613,12 +49197,27 @@
     "item_code": "CATA040015",
     "item_name": "Ethanol Ablation",
     "prices": {
-      "TARIF (RP)": 22410000,
-      "Sewa Ruang Angio (RP)": 6000000
+      "TARIF": 22410000
     },
     "raw_price_text": {
-      "TARIF (RP)": "22410000",
-      "Sewa Ruang Angio (RP)": "6000000"
+      "TARIF": "22410000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Radiologi Intervensi",
+    "item_code": "CATA040015",
+    "item_name": "Ethanol Ablation - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 6000000
+    },
+    "raw_price_text": {
+      "TARIF": "6000000"
     },
     "remarks": ""
   },
@@ -47632,12 +49231,27 @@
     "item_code": "CATA040016",
     "item_name": "Bariatric Treatment",
     "prices": {
-      "TARIF (RP)": 40770000,
-      "Sewa Ruang Angio (RP)": 8000000
+      "TARIF": 40770000
     },
     "raw_price_text": {
-      "TARIF (RP)": "40770000",
-      "Sewa Ruang Angio (RP)": "8000000"
+      "TARIF": "40770000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Radiologi Intervensi",
+    "item_code": "CATA040016",
+    "item_name": "Bariatric Treatment - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 8000000
+    },
+    "raw_price_text": {
+      "TARIF": "8000000"
     },
     "remarks": ""
   },
@@ -47651,12 +49265,27 @@
     "item_code": "CATA040017",
     "item_name": "Emergency in Gastrointestinal Bleeding or Arterial Bleeding",
     "prices": {
-      "TARIF (RP)": 40770000,
-      "Sewa Ruang Angio (RP)": 8000000
+      "TARIF": 40770000
     },
     "raw_price_text": {
-      "TARIF (RP)": "40770000",
-      "Sewa Ruang Angio (RP)": "8000000"
+      "TARIF": "40770000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Radiologi Intervensi",
+    "item_code": "CATA040017",
+    "item_name": "Emergency in Gastrointestinal Bleeding or Arterial Bleeding - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 8000000
+    },
+    "raw_price_text": {
+      "TARIF": "8000000"
     },
     "remarks": ""
   },
@@ -47670,12 +49299,27 @@
     "item_code": "CATA040018",
     "item_name": "Angioplasty & Stenting Perifer",
     "prices": {
-      "TARIF (RP)": 40770000,
-      "Sewa Ruang Angio (RP)": 8000000
+      "TARIF": 40770000
     },
     "raw_price_text": {
-      "TARIF (RP)": "40770000",
-      "Sewa Ruang Angio (RP)": "8000000"
+      "TARIF": "40770000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Radiologi Intervensi",
+    "item_code": "CATA040018",
+    "item_name": "Angioplasty & Stenting Perifer - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 8000000
+    },
+    "raw_price_text": {
+      "TARIF": "8000000"
     },
     "remarks": ""
   },
@@ -47689,12 +49333,27 @@
     "item_code": "CATA040022",
     "item_name": "OA Endovascular Treatment",
     "prices": {
-      "TARIF (RP)": 40000000,
-      "Sewa Ruang Angio (RP)": 8000000
+      "TARIF": 40000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "40000000",
-      "Sewa Ruang Angio (RP)": "8000000"
+      "TARIF": "40000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Radiologi Intervensi",
+    "item_code": "CATA040022",
+    "item_name": "OA Endovascular Treatment - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 8000000
+    },
+    "raw_price_text": {
+      "TARIF": "8000000"
     },
     "remarks": ""
   },
@@ -47708,12 +49367,27 @@
     "item_code": "CATA040023",
     "item_name": "Hemoroids Interna Endovascular Treatment",
     "prices": {
-      "TARIF (RP)": 40000000,
-      "Sewa Ruang Angio (RP)": 8000000
+      "TARIF": 40000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "40000000",
-      "Sewa Ruang Angio (RP)": "8000000"
+      "TARIF": "40000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Radiologi Intervensi",
+    "item_code": "CATA040023",
+    "item_name": "Hemoroids Interna Endovascular Treatment - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 8000000
+    },
+    "raw_price_text": {
+      "TARIF": "8000000"
     },
     "remarks": ""
   },
@@ -47727,12 +49401,27 @@
     "item_code": "CATA040024",
     "item_name": "Brain Endovascular Simple Treatment",
     "prices": {
-      "TARIF (RP)": 40000000,
-      "Sewa Ruang Angio (RP)": 8000000
+      "TARIF": 40000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "40000000",
-      "Sewa Ruang Angio (RP)": "8000000"
+      "TARIF": "40000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Radiologi Intervensi",
+    "item_code": "CATA040024",
+    "item_name": "Brain Endovascular Simple Treatment - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 8000000
+    },
+    "raw_price_text": {
+      "TARIF": "8000000"
     },
     "remarks": ""
   },
@@ -47746,12 +49435,27 @@
     "item_code": "CATA040025",
     "item_name": "BPH Embolization Treatment",
     "prices": {
-      "TARIF (RP)": 40000000,
-      "Sewa Ruang Angio (RP)": 8000000
+      "TARIF": 40000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "40000000",
-      "Sewa Ruang Angio (RP)": "8000000"
+      "TARIF": "40000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Radiologi Intervensi",
+    "item_code": "CATA040025",
+    "item_name": "BPH Embolization Treatment - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 8000000
+    },
+    "raw_price_text": {
+      "TARIF": "8000000"
     },
     "remarks": ""
   },
@@ -47765,12 +49469,27 @@
     "item_code": "CATA040026",
     "item_name": "Frozen Shoulder Endovascular Treatment",
     "prices": {
-      "TARIF (RP)": 40000000,
-      "Sewa Ruang Angio (RP)": 8000000
+      "TARIF": 40000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "40000000",
-      "Sewa Ruang Angio (RP)": "8000000"
+      "TARIF": "40000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Radiologi Intervensi",
+    "item_code": "CATA040026",
+    "item_name": "Frozen Shoulder Endovascular Treatment - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 8000000
+    },
+    "raw_price_text": {
+      "TARIF": "8000000"
     },
     "remarks": ""
   },
@@ -47784,12 +49503,27 @@
     "item_code": "CATA040027",
     "item_name": "Plantar Fascitis Vascular Treatment",
     "prices": {
-      "TARIF (RP)": 40000000,
-      "Sewa Ruang Angio (RP)": 8000000
+      "TARIF": 40000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "40000000",
-      "Sewa Ruang Angio (RP)": "8000000"
+      "TARIF": "40000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Radiologi Intervensi",
+    "item_code": "CATA040027",
+    "item_name": "Plantar Fascitis Vascular Treatment - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 8000000
+    },
+    "raw_price_text": {
+      "TARIF": "8000000"
     },
     "remarks": ""
   },
@@ -47803,12 +49537,27 @@
     "item_code": "CATA040028",
     "item_name": "Head and Neck Tumor Treatment",
     "prices": {
-      "TARIF (RP)": 40000000,
-      "Sewa Ruang Angio (RP)": 8000000
+      "TARIF": 40000000
     },
     "raw_price_text": {
-      "TARIF (RP)": "40000000",
-      "Sewa Ruang Angio (RP)": "8000000"
+      "TARIF": "40000000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 47,
+    "sheet": "45.T.Angiografi JTG&Sewa Angio",
+    "section": "TARIF JASA PROSEDUR ANGIOGRAFI SPESIALIS JANTUNG DAN RADIOLOGI INTERVENSI",
+    "sales_item_type": "Angiografi Radiologi Intervensi",
+    "item_code": "CATA040028",
+    "item_name": "Head and Neck Tumor Treatment - Sewa Ruang Angio",
+    "prices": {
+      "TARIF": 8000000
+    },
+    "raw_price_text": {
+      "TARIF": "8000000"
     },
     "remarks": ""
   },
@@ -54983,12 +56732,27 @@
     "item_code": "KKLD000004",
     "item_name": "Eksisi Sedang",
     "prices": {
-      "Tarif (Rp.)": 3445000,
-      "Sewa Ruang OK": 1190000
+      "TARIF": 3445000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "3445000",
-      "Sewa Ruang OK": "1190000"
+      "TARIF": "3445000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000004",
+    "item_name": "Eksisi Sedang - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 1190000
+    },
+    "raw_price_text": {
+      "TARIF": "1190000"
     },
     "remarks": ""
   },
@@ -55002,12 +56766,27 @@
     "item_code": "KKLD000005",
     "item_name": "Eksisi Besar",
     "prices": {
-      "Tarif (Rp.)": 5065000,
-      "Sewa Ruang OK": 1820000
+      "TARIF": 5065000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "5065000",
-      "Sewa Ruang OK": "1820000"
+      "TARIF": "5065000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000005",
+    "item_name": "Eksisi Besar - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 1820000
+    },
+    "raw_price_text": {
+      "TARIF": "1820000"
     },
     "remarks": ""
   },
@@ -55021,12 +56800,27 @@
     "item_code": "KKLD000006",
     "item_name": "Biopsi Punch",
     "prices": {
-      "Tarif (Rp.)": 1460000,
-      "Sewa Ruang OK": 1190000
+      "TARIF": 1460000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "1460000",
-      "Sewa Ruang OK": "1190000"
+      "TARIF": "1460000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000006",
+    "item_name": "Biopsi Punch - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 1190000
+    },
+    "raw_price_text": {
+      "TARIF": "1190000"
     },
     "remarks": ""
   },
@@ -55040,12 +56834,27 @@
     "item_code": "KKLD000007",
     "item_name": "Biopsi Eksisi",
     "prices": {
-      "Tarif (Rp.)": 1635000,
-      "Sewa Ruang OK": 1190000
+      "TARIF": 1635000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "1635000",
-      "Sewa Ruang OK": "1190000"
+      "TARIF": "1635000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000007",
+    "item_name": "Biopsi Eksisi - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 1190000
+    },
+    "raw_price_text": {
+      "TARIF": "1190000"
     },
     "remarks": ""
   },
@@ -55059,12 +56868,27 @@
     "item_code": "KKLD000008",
     "item_name": "Ekstraksi Kuku",
     "prices": {
-      "Tarif (Rp.)": 1635000,
-      "Sewa Ruang OK": 1190000
+      "TARIF": 1635000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "1635000",
-      "Sewa Ruang OK": "1190000"
+      "TARIF": "1635000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000008",
+    "item_name": "Ekstraksi Kuku - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 1190000
+    },
+    "raw_price_text": {
+      "TARIF": "1190000"
     },
     "remarks": ""
   },
@@ -55078,12 +56902,27 @@
     "item_code": "KKLD000009",
     "item_name": "Revisi Kuku Sedang",
     "prices": {
-      "Tarif (Rp.)": 2915000,
-      "Sewa Ruang OK": 1190000
+      "TARIF": 2915000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "2915000",
-      "Sewa Ruang OK": "1190000"
+      "TARIF": "2915000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000009",
+    "item_name": "Revisi Kuku Sedang - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 1190000
+    },
+    "raw_price_text": {
+      "TARIF": "1190000"
     },
     "remarks": ""
   },
@@ -55097,12 +56936,27 @@
     "item_code": "KKLD000010",
     "item_name": "Revisi Kuku Besar",
     "prices": {
-      "Tarif (Rp.)": 3925000,
-      "Sewa Ruang OK": 1190000
+      "TARIF": 3925000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "3925000",
-      "Sewa Ruang OK": "1190000"
+      "TARIF": "3925000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000010",
+    "item_name": "Revisi Kuku Besar - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 1190000
+    },
+    "raw_price_text": {
+      "TARIF": "1190000"
     },
     "remarks": ""
   },
@@ -55116,12 +56970,27 @@
     "item_code": "KKLD000011",
     "item_name": "Sirkumsisi",
     "prices": {
-      "Tarif (Rp.)": 3830000,
-      "Sewa Ruang OK": 1545000
+      "TARIF": 3830000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "3830000",
-      "Sewa Ruang OK": "1545000"
+      "TARIF": "3830000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000011",
+    "item_name": "Sirkumsisi - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 1545000
+    },
+    "raw_price_text": {
+      "TARIF": "1545000"
     },
     "remarks": ""
   },
@@ -55135,12 +57004,27 @@
     "item_code": "KKLD000012",
     "item_name": "Marsupialisasi",
     "prices": {
-      "Tarif (Rp.)": 3830000,
-      "Sewa Ruang OK": 1545000
+      "TARIF": 3830000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "3830000",
-      "Sewa Ruang OK": "1545000"
+      "TARIF": "3830000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000012",
+    "item_name": "Marsupialisasi - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 1545000
+    },
+    "raw_price_text": {
+      "TARIF": "1545000"
     },
     "remarks": ""
   },
@@ -55154,12 +57038,27 @@
     "item_code": "KKLD000042",
     "item_name": "Dermabrasi Kecil",
     "prices": {
-      "Tarif (Rp.)": 11235000,
-      "Sewa Ruang OK": 3525000
+      "TARIF": 11235000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "11235000",
-      "Sewa Ruang OK": "3525000"
+      "TARIF": "11235000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000042",
+    "item_name": "Dermabrasi Kecil - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 3525000
+    },
+    "raw_price_text": {
+      "TARIF": "3525000"
     },
     "remarks": ""
   },
@@ -55173,12 +57072,27 @@
     "item_code": "KKLD000013",
     "item_name": "Dermabrasi Sedang",
     "prices": {
-      "Tarif (Rp.)": 14560000,
-      "Sewa Ruang OK": 2275000
+      "TARIF": 14560000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "14560000",
-      "Sewa Ruang OK": "2275000"
+      "TARIF": "14560000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000013",
+    "item_name": "Dermabrasi Sedang - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 2275000
+    },
+    "raw_price_text": {
+      "TARIF": "2275000"
     },
     "remarks": ""
   },
@@ -55192,12 +57106,27 @@
     "item_code": "KKLD000014",
     "item_name": "Dermabrasi Besar",
     "prices": {
-      "Tarif (Rp.)": 18720000,
-      "Sewa Ruang OK": 3810000
+      "TARIF": 18720000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "18720000",
-      "Sewa Ruang OK": "3810000"
+      "TARIF": "18720000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000014",
+    "item_name": "Dermabrasi Besar - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 3810000
+    },
+    "raw_price_text": {
+      "TARIF": "3810000"
     },
     "remarks": ""
   },
@@ -55211,12 +57140,27 @@
     "item_code": "KKLD000015",
     "item_name": "Bedah Flap Type A (Sedang)",
     "prices": {
-      "Tarif (Rp.)": 4110000,
-      "Sewa Ruang OK": 1820000
+      "TARIF": 4110000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "4110000",
-      "Sewa Ruang OK": "1820000"
+      "TARIF": "4110000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000015",
+    "item_name": "Bedah Flap Type A (Sedang) - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 1820000
+    },
+    "raw_price_text": {
+      "TARIF": "1820000"
     },
     "remarks": ""
   },
@@ -55230,12 +57174,27 @@
     "item_code": "KKLD000016",
     "item_name": "Bedah Flap Type A (Besar)",
     "prices": {
-      "Tarif (Rp.)": 5450000,
-      "Sewa Ruang OK": 2000000
+      "TARIF": 5450000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "5450000",
-      "Sewa Ruang OK": "2000000"
+      "TARIF": "5450000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000016",
+    "item_name": "Bedah Flap Type A (Besar) - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 2000000
+    },
+    "raw_price_text": {
+      "TARIF": "2000000"
     },
     "remarks": ""
   },
@@ -55249,12 +57208,27 @@
     "item_code": "KKLD000017",
     "item_name": "Bedah Flap Type B (Sedang)",
     "prices": {
-      "Tarif (Rp.)": 8790000,
-      "Sewa Ruang OK": 2275000
+      "TARIF": 8790000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "8790000",
-      "Sewa Ruang OK": "2275000"
+      "TARIF": "8790000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000017",
+    "item_name": "Bedah Flap Type B (Sedang) - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 2275000
+    },
+    "raw_price_text": {
+      "TARIF": "2275000"
     },
     "remarks": ""
   },
@@ -55268,12 +57242,27 @@
     "item_code": "KKLD000018",
     "item_name": "Bedah Flap Type B (Besar)",
     "prices": {
-      "Tarif (Rp.)": 10800000,
-      "Sewa Ruang OK": 3270000
+      "TARIF": 10800000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "10800000",
-      "Sewa Ruang OK": "3270000"
+      "TARIF": "10800000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000018",
+    "item_name": "Bedah Flap Type B (Besar) - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 3270000
+    },
+    "raw_price_text": {
+      "TARIF": "3270000"
     },
     "remarks": ""
   },
@@ -55287,12 +57276,27 @@
     "item_code": "KKLD000019",
     "item_name": "Bedah Flap Type C (Sedang)",
     "prices": {
-      "Tarif (Rp.)": 20250000,
-      "Sewa Ruang OK": 4815000
+      "TARIF": 20250000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "20250000",
-      "Sewa Ruang OK": "4815000"
+      "TARIF": "20250000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000019",
+    "item_name": "Bedah Flap Type C (Sedang) - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 4815000
+    },
+    "raw_price_text": {
+      "TARIF": "4815000"
     },
     "remarks": ""
   },
@@ -55306,12 +57310,27 @@
     "item_code": "KKLD000020",
     "item_name": "Bedah Flap Type C (Besar)",
     "prices": {
-      "Tarif (Rp.)": 27020000,
-      "Sewa Ruang OK": 5810000
+      "TARIF": 27020000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "27020000",
-      "Sewa Ruang OK": "5810000"
+      "TARIF": "27020000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000020",
+    "item_name": "Bedah Flap Type C (Besar) - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 5810000
+    },
+    "raw_price_text": {
+      "TARIF": "5810000"
     },
     "remarks": ""
   },
@@ -55325,12 +57344,27 @@
     "item_code": "KKLD000021",
     "item_name": "Revisi Scar Pasca Jerawat Type A (Sedang)",
     "prices": {
-      "Tarif (Rp.)": 3445000,
-      "Sewa Ruang OK": 1190000
+      "TARIF": 3445000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "3445000",
-      "Sewa Ruang OK": "1190000"
+      "TARIF": "3445000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000021",
+    "item_name": "Revisi Scar Pasca Jerawat Type A (Sedang) - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 1190000
+    },
+    "raw_price_text": {
+      "TARIF": "1190000"
     },
     "remarks": ""
   },
@@ -55344,12 +57378,27 @@
     "item_code": "KKLD000022",
     "item_name": "Revisi Scar Pasca Jerawat Type A (Besar)",
     "prices": {
-      "Tarif (Rp.)": 5450000,
-      "Sewa Ruang OK": 2000000
+      "TARIF": 5450000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "5450000",
-      "Sewa Ruang OK": "2000000"
+      "TARIF": "5450000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000022",
+    "item_name": "Revisi Scar Pasca Jerawat Type A (Besar) - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 2000000
+    },
+    "raw_price_text": {
+      "TARIF": "2000000"
     },
     "remarks": ""
   },
@@ -55363,12 +57412,27 @@
     "item_code": "KKLD000023",
     "item_name": "Revisi Scar Pasca Jerawat Type B (Sedang)",
     "prices": {
-      "Tarif (Rp.)": 10800000,
-      "Sewa Ruang OK": 3270000
+      "TARIF": 10800000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "10800000",
-      "Sewa Ruang OK": "3270000"
+      "TARIF": "10800000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000023",
+    "item_name": "Revisi Scar Pasca Jerawat Type B (Sedang) - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 3270000
+    },
+    "raw_price_text": {
+      "TARIF": "3270000"
     },
     "remarks": ""
   },
@@ -55382,12 +57446,27 @@
     "item_code": "KKLD000024",
     "item_name": "Revisi Scar Pasca Jerawat Type B (Besar)",
     "prices": {
-      "Tarif (Rp.)": 13565000,
-      "Sewa Ruang OK": 3810000
+      "TARIF": 13565000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "13565000",
-      "Sewa Ruang OK": "3810000"
+      "TARIF": "13565000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000024",
+    "item_name": "Revisi Scar Pasca Jerawat Type B (Besar) - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 3810000
+    },
+    "raw_price_text": {
+      "TARIF": "3810000"
     },
     "remarks": ""
   },
@@ -55401,12 +57480,27 @@
     "item_code": "KKLD000025",
     "item_name": "Bedah Sedot Lemak (Liposuction) Type A",
     "prices": {
-      "Tarif (Rp.)": 16050000,
-      "Sewa Ruang OK": 5900000
+      "TARIF": 16050000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "16050000",
-      "Sewa Ruang OK": "5900000"
+      "TARIF": "16050000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000025",
+    "item_name": "Bedah Sedot Lemak (Liposuction) Type A - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 5900000
+    },
+    "raw_price_text": {
+      "TARIF": "5900000"
     },
     "remarks": ""
   },
@@ -55420,12 +57514,27 @@
     "item_code": "KKLD000026",
     "item_name": "Bedah Sedot Lemak (Liposuction) Type B",
     "prices": {
-      "Tarif (Rp.)": 22540000,
-      "Sewa Ruang OK": 6895000
+      "TARIF": 22540000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "22540000",
-      "Sewa Ruang OK": "6895000"
+      "TARIF": "22540000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000026",
+    "item_name": "Bedah Sedot Lemak (Liposuction) Type B - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 6895000
+    },
+    "raw_price_text": {
+      "TARIF": "6895000"
     },
     "remarks": ""
   },
@@ -55439,12 +57548,27 @@
     "item_code": "KKLD000027",
     "item_name": "Bedah Sedot Lemak (Liposuction) Type C",
     "prices": {
-      "Tarif (Rp.)": 36195000,
-      "Sewa Ruang OK": 8435000
+      "TARIF": 36195000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "36195000",
-      "Sewa Ruang OK": "8435000"
+      "TARIF": "36195000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000027",
+    "item_name": "Bedah Sedot Lemak (Liposuction) Type C - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 8435000
+    },
+    "raw_price_text": {
+      "TARIF": "8435000"
     },
     "remarks": ""
   },
@@ -55458,12 +57582,27 @@
     "item_code": "KKLD000028",
     "item_name": "Blefaroplasti Kelopak Mata Atas Atau Bawah",
     "prices": {
-      "Tarif (Rp.)": 22645000,
-      "Sewa Ruang OK": 6805000
+      "TARIF": 22645000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "22645000",
-      "Sewa Ruang OK": "6805000"
+      "TARIF": "22645000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000028",
+    "item_name": "Blefaroplasti Kelopak Mata Atas Atau Bawah - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 6805000
+    },
+    "raw_price_text": {
+      "TARIF": "6805000"
     },
     "remarks": ""
   },
@@ -55477,12 +57616,27 @@
     "item_code": "KKLD000029",
     "item_name": "Blefaroplasti Kelopak Mata Atas Plus Bawah",
     "prices": {
-      "Tarif (Rp.)": 39940000,
-      "Sewa Ruang OK": 11420000
+      "TARIF": 39940000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "39940000",
-      "Sewa Ruang OK": "11420000"
+      "TARIF": "39940000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000029",
+    "item_name": "Blefaroplasti Kelopak Mata Atas Plus Bawah - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 11420000
+    },
+    "raw_price_text": {
+      "TARIF": "11420000"
     },
     "remarks": ""
   },
@@ -55496,12 +57650,27 @@
     "item_code": "KKLD000030",
     "item_name": "Autologous Fat Transfer Sedang",
     "prices": {
-      "Tarif (Rp.)": 12900000,
-      "Sewa Ruang OK": 3810000
+      "TARIF": 12900000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "12900000",
-      "Sewa Ruang OK": "3810000"
+      "TARIF": "12900000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000030",
+    "item_name": "Autologous Fat Transfer Sedang - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 3810000
+    },
+    "raw_price_text": {
+      "TARIF": "3810000"
     },
     "remarks": ""
   },
@@ -55515,12 +57684,27 @@
     "item_code": "KKLD000031",
     "item_name": "Autologous Fat Transfer Besar",
     "prices": {
-      "Tarif (Rp.)": 16050000,
-      "Sewa Ruang OK": 3810000
+      "TARIF": 16050000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "16050000",
-      "Sewa Ruang OK": "3810000"
+      "TARIF": "16050000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000031",
+    "item_name": "Autologous Fat Transfer Besar - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 3810000
+    },
+    "raw_price_text": {
+      "TARIF": "3810000"
     },
     "remarks": ""
   },
@@ -55534,12 +57718,27 @@
     "item_code": "KKLD000032",
     "item_name": "Lipoinjection Sedang",
     "prices": {
-      "Tarif (Rp.)": 8320000,
-      "Sewa Ruang OK": 2275000
+      "TARIF": 8320000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "8320000",
-      "Sewa Ruang OK": "2275000"
+      "TARIF": "8320000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000032",
+    "item_name": "Lipoinjection Sedang - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 2275000
+    },
+    "raw_price_text": {
+      "TARIF": "2275000"
     },
     "remarks": ""
   },
@@ -55553,12 +57752,27 @@
     "item_code": "KKLD000033",
     "item_name": "Lipoinjection Besar",
     "prices": {
-      "Tarif (Rp.)": 10400000,
-      "Sewa Ruang OK": 2815000
+      "TARIF": 10400000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "10400000",
-      "Sewa Ruang OK": "2815000"
+      "TARIF": "10400000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000033",
+    "item_name": "Lipoinjection Besar - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 2815000
+    },
+    "raw_price_text": {
+      "TARIF": "2815000"
     },
     "remarks": ""
   },
@@ -55572,12 +57786,27 @@
     "item_code": "KKLD000034",
     "item_name": "Bedah Sedot Kelenjar Keringat Ketiak",
     "prices": {
-      "Tarif (Rp.)": 12235000,
-      "Sewa Ruang OK": 3810000
+      "TARIF": 12235000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "12235000",
-      "Sewa Ruang OK": "3810000"
+      "TARIF": "12235000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000034",
+    "item_name": "Bedah Sedot Kelenjar Keringat Ketiak - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 3810000
+    },
+    "raw_price_text": {
+      "TARIF": "3810000"
     },
     "remarks": ""
   },
@@ -55591,12 +57820,27 @@
     "item_code": "KKLD000035",
     "item_name": "Bedah Graft Sedang",
     "prices": {
-      "Tarif (Rp.)": 10705000,
-      "Sewa Ruang OK": 3715000
+      "TARIF": 10705000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "10705000",
-      "Sewa Ruang OK": "3715000"
+      "TARIF": "10705000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000035",
+    "item_name": "Bedah Graft Sedang - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 3715000
+    },
+    "raw_price_text": {
+      "TARIF": "3715000"
     },
     "remarks": ""
   },
@@ -55610,12 +57854,27 @@
     "item_code": "KKLD000036",
     "item_name": "Bedah Graft Besar",
     "prices": {
-      "Tarif (Rp.)": 15280000,
-      "Sewa Ruang OK": 5170000
+      "TARIF": 15280000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "15280000",
-      "Sewa Ruang OK": "5170000"
+      "TARIF": "15280000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000036",
+    "item_name": "Bedah Graft Besar - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 5170000
+    },
+    "raw_price_text": {
+      "TARIF": "5170000"
     },
     "remarks": ""
   },
@@ -55629,12 +57888,27 @@
     "item_code": "KKLD000038",
     "item_name": "Revisi Scar Pasca Jerawat Type C (Besar)",
     "prices": {
-      "Tarif (Rp.)": 26960000,
-      "Sewa Ruang OK": 5745000
+      "TARIF": 26960000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "26960000",
-      "Sewa Ruang OK": "5745000"
+      "TARIF": "26960000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000038",
+    "item_name": "Revisi Scar Pasca Jerawat Type C (Besar) - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 5745000
+    },
+    "raw_price_text": {
+      "TARIF": "5745000"
     },
     "remarks": ""
   },
@@ -55648,12 +57922,27 @@
     "item_code": "KKLD000039",
     "item_name": "Revisi Scar Pasca Jerawat Type C (Sedang)",
     "prices": {
-      "Tarif (Rp.)": 20220000,
-      "Sewa Ruang OK": 4785000
+      "TARIF": 20220000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "20220000",
-      "Sewa Ruang OK": "4785000"
+      "TARIF": "20220000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000039",
+    "item_name": "Revisi Scar Pasca Jerawat Type C (Sedang) - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 4785000
+    },
+    "raw_price_text": {
+      "TARIF": "4785000"
     },
     "remarks": ""
   },
@@ -55667,12 +57956,27 @@
     "item_code": "KKLD000040",
     "item_name": "Revisi Scar Pasca Jerawat Type C (Kecil)",
     "prices": {
-      "Tarif (Rp.)": 16850000,
-      "Sewa Ruang OK": 2620000
+      "TARIF": 16850000
     },
     "raw_price_text": {
-      "Tarif (Rp.)": "16850000",
-      "Sewa Ruang OK": "2620000"
+      "TARIF": "16850000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kelapa Gading",
+    "file": "Buku Tarif Mitra Keluarga Kelapa Gading 2027.xlsx",
+    "page": 64,
+    "sheet": "62. T.J.Tind.Op.Kulit&Kelamin",
+    "section": "TARIF JASA OPERASI DOKTER KULIT DAN KELAMIN",
+    "sales_item_type": "",
+    "item_code": "KKLD000040",
+    "item_name": "Revisi Scar Pasca Jerawat Type C (Kecil) - Sewa Ruang OK",
+    "prices": {
+      "TARIF": 2620000
+    },
+    "raw_price_text": {
+      "TARIF": "2620000"
     },
     "remarks": ""
   },

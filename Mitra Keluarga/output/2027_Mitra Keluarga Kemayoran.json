@@ -90572,12 +90572,27 @@
     "item_code": "CATA010001",
     "item_name": "Angiografi Koroner",
     "prices": {
-      "TARIF (Rp)": 17000000,
-      "SEWA RUANG ANGIOGRAFI (Rp)": 6000000
+      "TARIF": 17000000
     },
     "raw_price_text": {
-      "TARIF (Rp)": "17.000.000",
-      "SEWA RUANG ANGIOGRAFI (Rp)": "6.000.000"
+      "TARIF": "17.000.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kemayoran",
+    "file": "Buku Tarif Mitra Keluarga Kemayoran 2027.xlsx",
+    "page": 66,
+    "sheet": "54. ANGIOGRAFI JANTUNG",
+    "section": "TARIF TINDAKAN ANGIOGRAFI SPESIALIS JANTUNG",
+    "sales_item_type": "",
+    "item_code": "CATA010001",
+    "item_name": "Angiografi Koroner - SEWA RUANG ANGIOGRAFI",
+    "prices": {
+      "TARIF": 6000000
+    },
+    "raw_price_text": {
+      "TARIF": "6.000.000"
     },
     "remarks": ""
   },
@@ -90591,12 +90606,27 @@
     "item_code": "CATA010002",
     "item_name": "Angiografi Koroner + PCI",
     "prices": {
-      "TARIF (Rp)": 64250000,
-      "SEWA RUANG ANGIOGRAFI (Rp)": 15000000
+      "TARIF": 64250000
     },
     "raw_price_text": {
-      "TARIF (Rp)": "64.250.000",
-      "SEWA RUANG ANGIOGRAFI (Rp)": "15.000.000"
+      "TARIF": "64.250.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kemayoran",
+    "file": "Buku Tarif Mitra Keluarga Kemayoran 2027.xlsx",
+    "page": 66,
+    "sheet": "54. ANGIOGRAFI JANTUNG",
+    "section": "TARIF TINDAKAN ANGIOGRAFI SPESIALIS JANTUNG",
+    "sales_item_type": "",
+    "item_code": "CATA010002",
+    "item_name": "Angiografi Koroner + PCI - SEWA RUANG ANGIOGRAFI",
+    "prices": {
+      "TARIF": 15000000
+    },
+    "raw_price_text": {
+      "TARIF": "15.000.000"
     },
     "remarks": ""
   },
@@ -90610,12 +90640,27 @@
     "item_code": "CATA010006",
     "item_name": "PCI 2 vessel",
     "prices": {
-      "TARIF (Rp)": 66000000,
-      "SEWA RUANG ANGIOGRAFI (Rp)": 16500000
+      "TARIF": 66000000
     },
     "raw_price_text": {
-      "TARIF (Rp)": "66.000.000",
-      "SEWA RUANG ANGIOGRAFI (Rp)": "16.500.000"
+      "TARIF": "66.000.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kemayoran",
+    "file": "Buku Tarif Mitra Keluarga Kemayoran 2027.xlsx",
+    "page": 66,
+    "sheet": "54. ANGIOGRAFI JANTUNG",
+    "section": "TARIF TINDAKAN ANGIOGRAFI SPESIALIS JANTUNG",
+    "sales_item_type": "",
+    "item_code": "CATA010006",
+    "item_name": "PCI 2 vessel - SEWA RUANG ANGIOGRAFI",
+    "prices": {
+      "TARIF": 16500000
+    },
+    "raw_price_text": {
+      "TARIF": "16.500.000"
     },
     "remarks": ""
   },
@@ -90629,12 +90674,27 @@
     "item_code": "CATA010007",
     "item_name": "PCI 3 vessel",
     "prices": {
-      "TARIF (Rp)": 69000000,
-      "SEWA RUANG ANGIOGRAFI (Rp)": 16500000
+      "TARIF": 69000000
     },
     "raw_price_text": {
-      "TARIF (Rp)": "69.000.000",
-      "SEWA RUANG ANGIOGRAFI (Rp)": "16.500.000"
+      "TARIF": "69.000.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kemayoran",
+    "file": "Buku Tarif Mitra Keluarga Kemayoran 2027.xlsx",
+    "page": 66,
+    "sheet": "54. ANGIOGRAFI JANTUNG",
+    "section": "TARIF TINDAKAN ANGIOGRAFI SPESIALIS JANTUNG",
+    "sales_item_type": "",
+    "item_code": "CATA010007",
+    "item_name": "PCI 3 vessel - SEWA RUANG ANGIOGRAFI",
+    "prices": {
+      "TARIF": 16500000
+    },
+    "raw_price_text": {
+      "TARIF": "16.500.000"
     },
     "remarks": ""
   },
@@ -90648,12 +90708,27 @@
     "item_code": "CATA010008",
     "item_name": "Pemasangan IABP",
     "prices": {
-      "TARIF (Rp)": 14500000,
-      "SEWA RUANG ANGIOGRAFI (Rp)": 1800000
+      "TARIF": 14500000
     },
     "raw_price_text": {
-      "TARIF (Rp)": "14.500.000",
-      "SEWA RUANG ANGIOGRAFI (Rp)": "1.800.000"
+      "TARIF": "14.500.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kemayoran",
+    "file": "Buku Tarif Mitra Keluarga Kemayoran 2027.xlsx",
+    "page": 66,
+    "sheet": "54. ANGIOGRAFI JANTUNG",
+    "section": "TARIF TINDAKAN ANGIOGRAFI SPESIALIS JANTUNG",
+    "sales_item_type": "",
+    "item_code": "CATA010008",
+    "item_name": "Pemasangan IABP - SEWA RUANG ANGIOGRAFI",
+    "prices": {
+      "TARIF": 1800000
+    },
+    "raw_price_text": {
+      "TARIF": "1.800.000"
     },
     "remarks": ""
   },
@@ -90667,12 +90742,27 @@
     "item_code": "CATA010010",
     "item_name": "Percutaneous Coronary Intervention (PCI)",
     "prices": {
-      "TARIF (Rp)": 56000000,
-      "SEWA RUANG ANGIOGRAFI (Rp)": 13000000
+      "TARIF": 56000000
     },
     "raw_price_text": {
-      "TARIF (Rp)": "56.000.000",
-      "SEWA RUANG ANGIOGRAFI (Rp)": "13.000.000"
+      "TARIF": "56.000.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kemayoran",
+    "file": "Buku Tarif Mitra Keluarga Kemayoran 2027.xlsx",
+    "page": 66,
+    "sheet": "54. ANGIOGRAFI JANTUNG",
+    "section": "TARIF TINDAKAN ANGIOGRAFI SPESIALIS JANTUNG",
+    "sales_item_type": "",
+    "item_code": "CATA010010",
+    "item_name": "Percutaneous Coronary Intervention (PCI) - SEWA RUANG ANGIOGRAFI",
+    "prices": {
+      "TARIF": 13000000
+    },
+    "raw_price_text": {
+      "TARIF": "13.000.000"
     },
     "remarks": ""
   },
@@ -90686,12 +90776,27 @@
     "item_code": "CATA010012",
     "item_name": "Perikardiosintesis (pericardial tapping)",
     "prices": {
-      "TARIF (Rp)": 16500000,
-      "SEWA RUANG ANGIOGRAFI (Rp)": 6000000
+      "TARIF": 16500000
     },
     "raw_price_text": {
-      "TARIF (Rp)": "16.500.000",
-      "SEWA RUANG ANGIOGRAFI (Rp)": "6.000.000"
+      "TARIF": "16.500.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kemayoran",
+    "file": "Buku Tarif Mitra Keluarga Kemayoran 2027.xlsx",
+    "page": 66,
+    "sheet": "54. ANGIOGRAFI JANTUNG",
+    "section": "TARIF TINDAKAN ANGIOGRAFI SPESIALIS JANTUNG",
+    "sales_item_type": "",
+    "item_code": "CATA010012",
+    "item_name": "Perikardiosintesis (pericardial tapping) - SEWA RUANG ANGIOGRAFI",
+    "prices": {
+      "TARIF": 6000000
+    },
+    "raw_price_text": {
+      "TARIF": "6.000.000"
     },
     "remarks": ""
   },
@@ -90705,12 +90810,27 @@
     "item_code": "CATA010013",
     "item_name": "PPM Dual Chamber",
     "prices": {
-      "TARIF (Rp)": 72000000,
-      "SEWA RUANG ANGIOGRAFI (Rp)": 15000000
+      "TARIF": 72000000
     },
     "raw_price_text": {
-      "TARIF (Rp)": "72.000.000",
-      "SEWA RUANG ANGIOGRAFI (Rp)": "15.000.000"
+      "TARIF": "72.000.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kemayoran",
+    "file": "Buku Tarif Mitra Keluarga Kemayoran 2027.xlsx",
+    "page": 66,
+    "sheet": "54. ANGIOGRAFI JANTUNG",
+    "section": "TARIF TINDAKAN ANGIOGRAFI SPESIALIS JANTUNG",
+    "sales_item_type": "",
+    "item_code": "CATA010013",
+    "item_name": "PPM Dual Chamber - SEWA RUANG ANGIOGRAFI",
+    "prices": {
+      "TARIF": 15000000
+    },
+    "raw_price_text": {
+      "TARIF": "15.000.000"
     },
     "remarks": ""
   },
@@ -90724,12 +90844,27 @@
     "item_code": "CATA010014",
     "item_name": "PPM Single Chamber",
     "prices": {
-      "TARIF (Rp)": 58000000,
-      "SEWA RUANG ANGIOGRAFI (Rp)": 15000000
+      "TARIF": 58000000
     },
     "raw_price_text": {
-      "TARIF (Rp)": "58.000.000",
-      "SEWA RUANG ANGIOGRAFI (Rp)": "15.000.000"
+      "TARIF": "58.000.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kemayoran",
+    "file": "Buku Tarif Mitra Keluarga Kemayoran 2027.xlsx",
+    "page": 66,
+    "sheet": "54. ANGIOGRAFI JANTUNG",
+    "section": "TARIF TINDAKAN ANGIOGRAFI SPESIALIS JANTUNG",
+    "sales_item_type": "",
+    "item_code": "CATA010014",
+    "item_name": "PPM Single Chamber - SEWA RUANG ANGIOGRAFI",
+    "prices": {
+      "TARIF": 15000000
+    },
+    "raw_price_text": {
+      "TARIF": "15.000.000"
     },
     "remarks": ""
   },
@@ -90743,12 +90878,27 @@
     "item_code": "CATA010015",
     "item_name": "Primary Percutaneous Coronary Intervention (Primary PCI)",
     "prices": {
-      "TARIF (Rp)": 72000000,
-      "SEWA RUANG ANGIOGRAFI (Rp)": 15000000
+      "TARIF": 72000000
     },
     "raw_price_text": {
-      "TARIF (Rp)": "72.000.000",
-      "SEWA RUANG ANGIOGRAFI (Rp)": "15.000.000"
+      "TARIF": "72.000.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kemayoran",
+    "file": "Buku Tarif Mitra Keluarga Kemayoran 2027.xlsx",
+    "page": 66,
+    "sheet": "54. ANGIOGRAFI JANTUNG",
+    "section": "TARIF TINDAKAN ANGIOGRAFI SPESIALIS JANTUNG",
+    "sales_item_type": "",
+    "item_code": "CATA010015",
+    "item_name": "Primary Percutaneous Coronary Intervention (Primary PCI) - SEWA RUANG ANGIOGRAFI",
+    "prices": {
+      "TARIF": 15000000
+    },
+    "raw_price_text": {
+      "TARIF": "15.000.000"
     },
     "remarks": ""
   },
@@ -90762,12 +90912,27 @@
     "item_code": "CATA010019",
     "item_name": "Temporary Pace Maker (TPM)",
     "prices": {
-      "TARIF (Rp)": 12500000,
-      "SEWA RUANG ANGIOGRAFI (Rp)": 6200000
+      "TARIF": 12500000
     },
     "raw_price_text": {
-      "TARIF (Rp)": "12.500.000",
-      "SEWA RUANG ANGIOGRAFI (Rp)": "6.200.000"
+      "TARIF": "12.500.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kemayoran",
+    "file": "Buku Tarif Mitra Keluarga Kemayoran 2027.xlsx",
+    "page": 66,
+    "sheet": "54. ANGIOGRAFI JANTUNG",
+    "section": "TARIF TINDAKAN ANGIOGRAFI SPESIALIS JANTUNG",
+    "sales_item_type": "",
+    "item_code": "CATA010019",
+    "item_name": "Temporary Pace Maker (TPM) - SEWA RUANG ANGIOGRAFI",
+    "prices": {
+      "TARIF": 6200000
+    },
+    "raw_price_text": {
+      "TARIF": "6.200.000"
     },
     "remarks": ""
   },
@@ -90781,12 +90946,27 @@
     "item_code": "CATA010023",
     "item_name": "PCI Complex (CTO, Rotabilator, Primary PCI, 2-3 VD, LMD)",
     "prices": {
-      "TARIF (Rp)": 72000000,
-      "SEWA RUANG ANGIOGRAFI (Rp)": 15000000
+      "TARIF": 72000000
     },
     "raw_price_text": {
-      "TARIF (Rp)": "72.000.000",
-      "SEWA RUANG ANGIOGRAFI (Rp)": "15.000.000"
+      "TARIF": "72.000.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kemayoran",
+    "file": "Buku Tarif Mitra Keluarga Kemayoran 2027.xlsx",
+    "page": 66,
+    "sheet": "54. ANGIOGRAFI JANTUNG",
+    "section": "TARIF TINDAKAN ANGIOGRAFI SPESIALIS JANTUNG",
+    "sales_item_type": "",
+    "item_code": "CATA010023",
+    "item_name": "PCI Complex (CTO, Rotabilator, Primary PCI, 2-3 VD, LMD) - SEWA RUANG ANGIOGRAFI",
+    "prices": {
+      "TARIF": 15000000
+    },
+    "raw_price_text": {
+      "TARIF": "15.000.000"
     },
     "remarks": ""
   },
@@ -90800,12 +90980,27 @@
     "item_code": "CATA010040",
     "item_name": "Aff Permanent Pace Maker",
     "prices": {
-      "TARIF (Rp)": 7500000,
-      "SEWA RUANG ANGIOGRAFI (Rp)": 3500000
+      "TARIF": 7500000
     },
     "raw_price_text": {
-      "TARIF (Rp)": "7.500.000",
-      "SEWA RUANG ANGIOGRAFI (Rp)": "3.500.000"
+      "TARIF": "7.500.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kemayoran",
+    "file": "Buku Tarif Mitra Keluarga Kemayoran 2027.xlsx",
+    "page": 66,
+    "sheet": "54. ANGIOGRAFI JANTUNG",
+    "section": "TARIF TINDAKAN ANGIOGRAFI SPESIALIS JANTUNG",
+    "sales_item_type": "",
+    "item_code": "CATA010040",
+    "item_name": "Aff Permanent Pace Maker - SEWA RUANG ANGIOGRAFI",
+    "prices": {
+      "TARIF": 3500000
+    },
+    "raw_price_text": {
+      "TARIF": "3.500.000"
     },
     "remarks": ""
   },
@@ -90819,12 +91014,27 @@
     "item_code": "CATA010042",
     "item_name": "Revisi Pelepasan IABP/ TPM",
     "prices": {
-      "TARIF (Rp)": 12250000,
-      "SEWA RUANG ANGIOGRAFI (Rp)": 4750000
+      "TARIF": 12250000
     },
     "raw_price_text": {
-      "TARIF (Rp)": "12.250.000",
-      "SEWA RUANG ANGIOGRAFI (Rp)": "4.750.000"
+      "TARIF": "12.250.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kemayoran",
+    "file": "Buku Tarif Mitra Keluarga Kemayoran 2027.xlsx",
+    "page": 66,
+    "sheet": "54. ANGIOGRAFI JANTUNG",
+    "section": "TARIF TINDAKAN ANGIOGRAFI SPESIALIS JANTUNG",
+    "sales_item_type": "",
+    "item_code": "CATA010042",
+    "item_name": "Revisi Pelepasan IABP/ TPM - SEWA RUANG ANGIOGRAFI",
+    "prices": {
+      "TARIF": 4750000
+    },
+    "raw_price_text": {
+      "TARIF": "4.750.000"
     },
     "remarks": ""
   },
@@ -90838,12 +91048,27 @@
     "item_code": "CATA010048",
     "item_name": "PCI + Thrombosuction",
     "prices": {
-      "TARIF (Rp)": 63750000,
-      "SEWA RUANG ANGIOGRAFI (Rp)": 15000000
+      "TARIF": 63750000
     },
     "raw_price_text": {
-      "TARIF (Rp)": "63.750.000",
-      "SEWA RUANG ANGIOGRAFI (Rp)": "15.000.000"
+      "TARIF": "63.750.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kemayoran",
+    "file": "Buku Tarif Mitra Keluarga Kemayoran 2027.xlsx",
+    "page": 66,
+    "sheet": "54. ANGIOGRAFI JANTUNG",
+    "section": "TARIF TINDAKAN ANGIOGRAFI SPESIALIS JANTUNG",
+    "sales_item_type": "",
+    "item_code": "CATA010048",
+    "item_name": "PCI + Thrombosuction - SEWA RUANG ANGIOGRAFI",
+    "prices": {
+      "TARIF": 15000000
+    },
+    "raw_price_text": {
+      "TARIF": "15.000.000"
     },
     "remarks": ""
   },
@@ -90857,12 +91082,27 @@
     "item_code": "CATA010059",
     "item_name": "Trans Esophageal Echocardiogram Khusus",
     "prices": {
-      "TARIF (Rp)": 7500000,
-      "SEWA RUANG ANGIOGRAFI (Rp)": 3000000
+      "TARIF": 7500000
     },
     "raw_price_text": {
-      "TARIF (Rp)": "7.500.000",
-      "SEWA RUANG ANGIOGRAFI (Rp)": "3.000.000"
+      "TARIF": "7.500.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kemayoran",
+    "file": "Buku Tarif Mitra Keluarga Kemayoran 2027.xlsx",
+    "page": 66,
+    "sheet": "54. ANGIOGRAFI JANTUNG",
+    "section": "TARIF TINDAKAN ANGIOGRAFI SPESIALIS JANTUNG",
+    "sales_item_type": "",
+    "item_code": "CATA010059",
+    "item_name": "Trans Esophageal Echocardiogram Khusus - SEWA RUANG ANGIOGRAFI",
+    "prices": {
+      "TARIF": 3000000
+    },
+    "raw_price_text": {
+      "TARIF": "3.000.000"
     },
     "remarks": ""
   },
@@ -90876,12 +91116,10 @@
     "item_code": "CATA010069",
     "item_name": "Rotablator",
     "prices": {
-      "TARIF (Rp)": 16000000,
-      "SEWA RUANG ANGIOGRAFI (Rp)": null
+      "TARIF": 16000000
     },
     "raw_price_text": {
-      "TARIF (Rp)": "16.000.000",
-      "SEWA RUANG ANGIOGRAFI (Rp)": "-"
+      "TARIF": "16.000.000"
     },
     "remarks": ""
   },
@@ -90895,12 +91133,10 @@
     "item_code": "CATA010070",
     "item_name": "IVUS (Intravascular Ultrasound)",
     "prices": {
-      "TARIF (Rp)": 11000000,
-      "SEWA RUANG ANGIOGRAFI (Rp)": null
+      "TARIF": 11000000
     },
     "raw_price_text": {
-      "TARIF (Rp)": "11.000.000",
-      "SEWA RUANG ANGIOGRAFI (Rp)": "-"
+      "TARIF": "11.000.000"
     },
     "remarks": ""
   },
@@ -90914,12 +91150,27 @@
     "item_code": "CATA010082",
     "item_name": "FFR (Fractional Flow Reserve)/ DFR (Diastolic Hyperemia Free Ratio)",
     "prices": {
-      "TARIF (Rp)": 10250000,
-      "SEWA RUANG ANGIOGRAFI (Rp)": 6000000
+      "TARIF": 10250000
     },
     "raw_price_text": {
-      "TARIF (Rp)": "10.250.000",
-      "SEWA RUANG ANGIOGRAFI (Rp)": "6.000.000"
+      "TARIF": "10.250.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kemayoran",
+    "file": "Buku Tarif Mitra Keluarga Kemayoran 2027.xlsx",
+    "page": 66,
+    "sheet": "54. ANGIOGRAFI JANTUNG",
+    "section": "TARIF TINDAKAN ANGIOGRAFI SPESIALIS JANTUNG",
+    "sales_item_type": "",
+    "item_code": "CATA010082",
+    "item_name": "FFR (Fractional Flow Reserve)/ DFR (Diastolic Hyperemia Free Ratio) - SEWA RUANG ANGIOGRAFI",
+    "prices": {
+      "TARIF": 6000000
+    },
+    "raw_price_text": {
+      "TARIF": "6.000.000"
     },
     "remarks": ""
   },
@@ -90933,12 +91184,27 @@
     "item_code": "CATA010108",
     "item_name": "IVL (Intravascular Lithotripsy)",
     "prices": {
-      "TARIF (Rp)": 17250000,
-      "SEWA RUANG ANGIOGRAFI (Rp)": 6000000
+      "TARIF": 17250000
     },
     "raw_price_text": {
-      "TARIF (Rp)": "17.250.000",
-      "SEWA RUANG ANGIOGRAFI (Rp)": "6.000.000"
+      "TARIF": "17.250.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kemayoran",
+    "file": "Buku Tarif Mitra Keluarga Kemayoran 2027.xlsx",
+    "page": 66,
+    "sheet": "54. ANGIOGRAFI JANTUNG",
+    "section": "TARIF TINDAKAN ANGIOGRAFI SPESIALIS JANTUNG",
+    "sales_item_type": "",
+    "item_code": "CATA010108",
+    "item_name": "IVL (Intravascular Lithotripsy) - SEWA RUANG ANGIOGRAFI",
+    "prices": {
+      "TARIF": 6000000
+    },
+    "raw_price_text": {
+      "TARIF": "6.000.000"
     },
     "remarks": ""
   },
@@ -90952,12 +91218,27 @@
     "item_code": "CATA010076",
     "item_name": "ICD 1 Chamber",
     "prices": {
-      "TARIF (Rp)": 75000000,
-      "SEWA RUANG ANGIOGRAFI (Rp)": 15000000
+      "TARIF": 75000000
     },
     "raw_price_text": {
-      "TARIF (Rp)": "75.000.000",
-      "SEWA RUANG ANGIOGRAFI (Rp)": "15.000.000"
+      "TARIF": "75.000.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kemayoran",
+    "file": "Buku Tarif Mitra Keluarga Kemayoran 2027.xlsx",
+    "page": 66,
+    "sheet": "54. ANGIOGRAFI JANTUNG",
+    "section": "TARIF TINDAKAN ANGIOGRAFI SPESIALIS JANTUNG",
+    "sales_item_type": "",
+    "item_code": "CATA010076",
+    "item_name": "ICD 1 Chamber - SEWA RUANG ANGIOGRAFI",
+    "prices": {
+      "TARIF": 15000000
+    },
+    "raw_price_text": {
+      "TARIF": "15.000.000"
     },
     "remarks": ""
   },
@@ -90971,12 +91252,27 @@
     "item_code": "CATA010119",
     "item_name": "Angiografi Vaskular",
     "prices": {
-      "TARIF (Rp)": 17000000,
-      "SEWA RUANG ANGIOGRAFI (Rp)": 6000000
+      "TARIF": 17000000
     },
     "raw_price_text": {
-      "TARIF (Rp)": "17.000.000",
-      "SEWA RUANG ANGIOGRAFI (Rp)": "6.000.000"
+      "TARIF": "17.000.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kemayoran",
+    "file": "Buku Tarif Mitra Keluarga Kemayoran 2027.xlsx",
+    "page": 66,
+    "sheet": "54. ANGIOGRAFI JANTUNG",
+    "section": "TARIF TINDAKAN ANGIOGRAFI SPESIALIS JANTUNG",
+    "sales_item_type": "",
+    "item_code": "CATA010119",
+    "item_name": "Angiografi Vaskular - SEWA RUANG ANGIOGRAFI",
+    "prices": {
+      "TARIF": 6000000
+    },
+    "raw_price_text": {
+      "TARIF": "6.000.000"
     },
     "remarks": ""
   },
@@ -90990,12 +91286,27 @@
     "item_code": "CATA010123",
     "item_name": "Angiografi Koroner + Primary PCI",
     "prices": {
-      "TARIF (Rp)": 78000000,
-      "SEWA RUANG ANGIOGRAFI (Rp)": 15000000
+      "TARIF": 78000000
     },
     "raw_price_text": {
-      "TARIF (Rp)": "78.000.000",
-      "SEWA RUANG ANGIOGRAFI (Rp)": "15.000.000"
+      "TARIF": "78.000.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kemayoran",
+    "file": "Buku Tarif Mitra Keluarga Kemayoran 2027.xlsx",
+    "page": 66,
+    "sheet": "54. ANGIOGRAFI JANTUNG",
+    "section": "TARIF TINDAKAN ANGIOGRAFI SPESIALIS JANTUNG",
+    "sales_item_type": "",
+    "item_code": "CATA010123",
+    "item_name": "Angiografi Koroner + Primary PCI - SEWA RUANG ANGIOGRAFI",
+    "prices": {
+      "TARIF": 15000000
+    },
+    "raw_price_text": {
+      "TARIF": "15.000.000"
     },
     "remarks": ""
   },
@@ -91009,12 +91320,27 @@
     "item_code": "CATA010124",
     "item_name": "Angiografi Koroner+ PCI 2 Vessel+IVUS",
     "prices": {
-      "TARIF (Rp)": 80000000,
-      "SEWA RUANG ANGIOGRAFI (Rp)": 18000000
+      "TARIF": 80000000
     },
     "raw_price_text": {
-      "TARIF (Rp)": "80.000.000",
-      "SEWA RUANG ANGIOGRAFI (Rp)": "18.000.000"
+      "TARIF": "80.000.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kemayoran",
+    "file": "Buku Tarif Mitra Keluarga Kemayoran 2027.xlsx",
+    "page": 66,
+    "sheet": "54. ANGIOGRAFI JANTUNG",
+    "section": "TARIF TINDAKAN ANGIOGRAFI SPESIALIS JANTUNG",
+    "sales_item_type": "",
+    "item_code": "CATA010124",
+    "item_name": "Angiografi Koroner+ PCI 2 Vessel+IVUS - SEWA RUANG ANGIOGRAFI",
+    "prices": {
+      "TARIF": 18000000
+    },
+    "raw_price_text": {
+      "TARIF": "18.000.000"
     },
     "remarks": ""
   },
@@ -91028,12 +91354,27 @@
     "item_code": "CATA010125",
     "item_name": "Angiografi Koroner+ PCI 3 Vessel+IVUS",
     "prices": {
-      "TARIF (Rp)": 85000000,
-      "SEWA RUANG ANGIOGRAFI (Rp)": 20000000
+      "TARIF": 85000000
     },
     "raw_price_text": {
-      "TARIF (Rp)": "85.000.000",
-      "SEWA RUANG ANGIOGRAFI (Rp)": "20.000.000"
+      "TARIF": "85.000.000"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kemayoran",
+    "file": "Buku Tarif Mitra Keluarga Kemayoran 2027.xlsx",
+    "page": 66,
+    "sheet": "54. ANGIOGRAFI JANTUNG",
+    "section": "TARIF TINDAKAN ANGIOGRAFI SPESIALIS JANTUNG",
+    "sales_item_type": "",
+    "item_code": "CATA010125",
+    "item_name": "Angiografi Koroner+ PCI 3 Vessel+IVUS - SEWA RUANG ANGIOGRAFI",
+    "prices": {
+      "TARIF": 20000000
+    },
+    "raw_price_text": {
+      "TARIF": "20.000.000"
     },
     "remarks": ""
   },
@@ -91047,12 +91388,27 @@
     "item_code": "CATA030001",
     "item_name": "Tambahan Jasa Dokter 1 Stent",
     "prices": {
-      "TARIF (Rp)": null,
-      "SEWA RUANG ANGIOGRAFI (Rp)": 6490000
+      "TARIF": null
     },
     "raw_price_text": {
-      "TARIF (Rp)": "3%",
-      "SEWA RUANG ANGIOGRAFI (Rp)": "6490000"
+      "TARIF": "3%"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kemayoran",
+    "file": "Buku Tarif Mitra Keluarga Kemayoran 2027.xlsx",
+    "page": 66,
+    "sheet": "54. ANGIOGRAFI JANTUNG",
+    "section": "TARIF TINDAKAN ANGIOGRAFI SPESIALIS JANTUNG",
+    "sales_item_type": "TAMBAHAN JASA DOKTER OPERATOR ANGIOGRAFI",
+    "item_code": "CATA030001",
+    "item_name": "Tambahan Jasa Dokter 1 Stent - SEWA RUANG ANGIOGRAFI",
+    "prices": {
+      "TARIF": 6490000
+    },
+    "raw_price_text": {
+      "TARIF": "6490000"
     },
     "remarks": ""
   },
@@ -91066,12 +91422,27 @@
     "item_code": "CATA990003",
     "item_name": "DOKTER ANESTESI ANGIOGRAFI",
     "prices": {
-      "TARIF (Rp)": null,
-      "SEWA RUANG ANGIOGRAFI (Rp)": null
+      "TARIF": null
     },
     "raw_price_text": {
-      "TARIF (Rp)": "34% dari dokter Angiografi",
-      "SEWA RUANG ANGIOGRAFI (Rp)": "34% dari dokter Angiografi"
+      "TARIF": "34% dari dokter Angiografi"
+    },
+    "remarks": ""
+  },
+  {
+    "hospital": "Mitra Keluarga Kemayoran",
+    "file": "Buku Tarif Mitra Keluarga Kemayoran 2027.xlsx",
+    "page": 66,
+    "sheet": "54. ANGIOGRAFI JANTUNG",
+    "section": "TARIF TINDAKAN ANGIOGRAFI SPESIALIS JANTUNG",
+    "sales_item_type": "TAMBAHAN JASA DOKTER OPERATOR ANGIOGRAFI",
+    "item_code": "CATA990003",
+    "item_name": "DOKTER ANESTESI ANGIOGRAFI - SEWA RUANG ANGIOGRAFI",
+    "prices": {
+      "TARIF": null
+    },
+    "raw_price_text": {
+      "TARIF": "34% dari dokter Angiografi"
     },
     "remarks": ""
   },
