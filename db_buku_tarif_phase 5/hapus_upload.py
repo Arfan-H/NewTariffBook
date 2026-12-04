@@ -14,15 +14,15 @@ CSV boleh dipisah ',' atau ';'.
 Yang dihapus:
   TARIF (tiap shard di SHARDS):
     1. tarif_v2: baris dengan rumah_sakit_id = RS di CSV dan tahun = tahun di CSV.
-       Data RS yang sama di tahun lain TIDAK disentuh.
+       Data RS yang sama di tahun lain TIDAK disentuh, kecuali dengan --semua-tahun.
     2. Filter yang hanya dipakai data yang dihapus: baris layanan_ref, kategori_ref,
        kelas_kamar_ref yang tadi dipakai dan sekarang tidak dipakai tarif_v2 lagi.
     3. RS yang sudah tidak punya baris tarif_v2 sama sekali: rumah_sakit_ref dan
        rumahsakit (master RS) dihapus.
     4. refresh_filters() dipanggil supaya dropdown filter website ikut bersih.
   GOLONGAN (project GOLONGAN_URL):
-    golongan_operasi: baris dengan rumah_sakit = RS di CSV (+ tahun bila tabelnya
-    punya kolom tahun).
+    golongan_operasi: SEMUA baris dengan rumah_sakit = RS di CSV, apa pun tahunnya
+    (upload_golongan.py tidak mengirim tahun, jadi tahunnya bisa kosong).
 
 Kredensial sama dengan upload_tarif.py / upload_golongan.py (.env di folder yang sama).
 """
@@ -62,6 +62,15 @@ def read_targets(paths: list, need_tahun: bool) -> dict:
 
 
 # ── TARIF ────────────────────────────────────────────────────────────────────
+def all_years(clients: dict, targets: dict) -> dict:
+    """--semua-tahun: ganti tahun dari CSV dengan semua tahun RS itu di database."""
+    out = {rs: set(ys) for rs, ys in targets.items()}
+    for db in clients.values():
+        for ref in db.table("rumah_sakit_ref").select("id,nama").in_("nama", list(targets)).execute().data:
+            out[ref["nama"]] |= {r["tahun"] for r in fetch_all(db, "tarif_v2", "id,tahun", rumah_sakit_id=ref["id"])}
+    return out
+
+
 def plan_tarif(clients: dict, targets: dict) -> list:
     """[(shard, rs, rs_id, tahun, n_hapus, n_total_rs)] untuk semua shard."""
     plan, found = [], set()
@@ -103,40 +112,27 @@ def golongan_rs_names(db) -> list:
         return []
 
 
-def explain_missing(db, rs: str, has_tahun: bool, names: list) -> None:
-    """RS + tahun tidak ditemukan: tunjukkan apakah RS-nya ada dengan tahun lain/kosong,
-    atau nama RS mirip yang ada di database."""
-    total = count(db, "golongan_operasi", rumah_sakit=rs)
-    if total and has_tahun:
-        per = Counter(r.get("tahun") for r in fetch_all(db, "golongan_operasi", "id,tahun", rumah_sakit=rs))
-        print(f"      RS ini ada {fmt_int(total)} baris dengan tahun lain: "
-              + ", ".join(f"{'kosong' if t is None else t}: {fmt_int(n)}" for t, n in sorted(per.items(), key=str)))
-        return
-    close = difflib.get_close_matches(rs, names, n=3, cutoff=0.8)
-    if close:
-        print(f"      nama mirip di database: {', '.join(repr(c) for c in close)}")
-    else:
-        print("      belum pernah ter-upload (nama RS ini tidak ada di golongan_operasi)")
-
-
 def plan_golongan(db, targets: dict) -> list:
+    """Semua baris golongan_operasi milik RS di CSV, APA PUN tahunnya (upload_golongan.py
+    tidak mengirim kolom tahun, jadi tahun di database bisa kosong/berbeda dari CSV)."""
     has_tahun = golongan_has_tahun(db)
     names = golongan_rs_names(db)
     plan = []
-    print("\nRencana GOLONGAN (golongan_operasi):")
-    if not has_tahun:
-        print("  (tabel tidak punya kolom tahun: semua baris RS ini dihapus)")
+    print("\nRencana GOLONGAN (golongan_operasi, semua tahun):")
     for rs in sorted(targets):
-        years = sorted(targets[rs]) if has_tahun and targets[rs] else [None]
-        for tahun in years:
-            eq = {"rumah_sakit": rs} if tahun is None else {"rumah_sakit": rs, "tahun": tahun}
-            n = count(db, "golongan_operasi", **eq)
-            print(f"  {fmt_int(n):>8} baris  {rs}" + (f"  tahun {tahun}" if tahun else "")
-                  + ("" if n else "  (tidak ditemukan)"))
-            if not n:
-                explain_missing(db, rs, has_tahun, names)
-            if n:
-                plan.append((rs, eq, n))
+        n = count(db, "golongan_operasi", rumah_sakit=rs)
+        detail = ""
+        if n and has_tahun:
+            per = Counter(r.get("tahun") for r in fetch_all(db, "golongan_operasi", "id,tahun", rumah_sakit=rs))
+            detail = "  (tahun " + ", ".join(f"{'kosong' if t is None else t}: {fmt_int(c)}"
+                                             for t, c in sorted(per.items(), key=str)) + ")"
+        print(f"  {fmt_int(n):>8} baris  {rs}{detail}" + ("" if n else "  (tidak ditemukan)"))
+        if n:
+            plan.append((rs, {"rumah_sakit": rs}, n))
+        else:
+            close = difflib.get_close_matches(rs, names, n=3, cutoff=0.8)
+            print(f"      nama mirip di database: {', '.join(map(repr, close))}" if close
+                  else "      belum pernah ter-upload (nama RS ini tidak ada di golongan_operasi)")
     return plan
 
 
@@ -162,6 +158,8 @@ def main() -> None:
     ap = argparse.ArgumentParser(description="Hapus data upload sesuai RS + tahun di CSV")
     ap.add_argument("--tarif", nargs="*", help="CSV/Excel tarif (default folder 'db ready - tarif')")
     ap.add_argument("--golongan", nargs="*", help="CSV golongan (default folder 'db ready - penggolongan')")
+    ap.add_argument("--semua-tahun", action="store_true",
+                    help="tarif: hapus SEMUA tahun RS di CSV (default: hanya tahun yang ada di CSV)")
     ap.add_argument("--execute", action="store_true", help="benar-benar menghapus (tanpa ini: cek saja)")
     args = ap.parse_args()
     if args.tarif is None and args.golongan is None:
@@ -179,6 +177,8 @@ def main() -> None:
         print("CSV tarif:")
         targets = read_targets(args.tarif, need_tahun=True)
         clients = {sid: create_client(url, key) for sid, (url, key) in shard_config().items()}
+        if args.semua_tahun:
+            targets = all_years(clients, targets)
         tarif_plan = plan_tarif(clients, targets)
     if args.golongan:
         print("\nCSV golongan:")
