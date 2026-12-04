@@ -114,6 +114,9 @@ KEPUTUSAN = [
     "tanda kutip sama sekali: ';' di dalam data diganti ',' dan tanda kutip '\"' dibuang (28 sel: "
     "mis. 'Biopsi Tumor Eksternal (Hidung Luar; Telinga)' → '(Hidung Luar, Telinga)', 'Pelaksanaan "
     "\"Health Risk Assessment\"' → 'Pelaksanaan Health Risk Assessment'). File .xlsx tidak diubah.",
+    "Golongan Premier (Bedah Tumor Mata, GOLONGAN III): baris catatan '• Tindakan Bedah Mata Selain "
+    "Yang Disebutkan Di Atas, Maka Tarif Mengacu Pada Tarif Operasi' bukan tindakan → dihapus dari "
+    "db ready - Golongan (.xlsx) & CSV.",
 ]
 
 PERUBAHAN = {
