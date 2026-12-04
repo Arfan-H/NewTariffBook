@@ -82,6 +82,7 @@ python hapus_tarif.py --rs "Mayapada Hospital Bandung" --tahun 2026 [--execute] 
 python upload_tarif.py --dry-run         # lalu: python upload_tarif.py
 python upload_golongan.py --dry-run      # lalu: python upload_golongan.py
 python hapus_upload.py --tarif --golongan [--execute]   # hapus semua RS + tahun di CSV (tarif & golongan)
+python hapus_upload.py --golongan --tahun-kosong [--execute]   # + golongan bertahun kosong yang isinya ada di CSV
 ```
 `upload_*.py` membaca CSV `;` maupun `,`, dan menerima file, folder, atau pola glob.
 Yang dihapus: baris `tarif_v2` RS + tahun itu (tahun lain tidak disentuh), filter
